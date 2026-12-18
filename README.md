@@ -11,8 +11,8 @@ The RHEL feed is an unofficial, personal filtered view of Red Hat Enterprise
 Linux security advisories: Critical only (Red Hat's highest severity rating),
 for the latest RHEL releases and supported EUS streams, all packages.
 
-- **Feed:** https://billglick.github.io/vital-signs/feed.xml
-- **JSON:** https://billglick.github.io/vital-signs/feed.json
+- **Feed:** https://billglick.github.io/vital-signs/redhat-rhel-critical.xml
+- **JSON:** https://billglick.github.io/vital-signs/redhat-rhel-critical.json
 - **About:** https://billglick.github.io/vital-signs/
 
 The feed is rebuilt hourly from Red Hat's public RHSA feed and CSAF records by

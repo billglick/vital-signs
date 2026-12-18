@@ -6,6 +6,11 @@ name: Verify and promote feed update
 # it fast-forward main to the staging commit and tag that commit with the
 # feed's own collection timestamp (feed-YYYYMMDD-HHMM, UTC). On any
 # validation failure the workflow fails and main is untouched.
+#
+# NOTE: this repository uses the SHA-256 object format. actions/checkout
+# initialises a SHA-1 repo and its fetch fails with "mismatched
+# algorithms: client sha1; server sha256", so the checkout below is done
+# manually with --object-format=sha256.
 
 on:
   push:
@@ -22,13 +27,18 @@ jobs:
   verify-and-promote:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out staging commit
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - name: Check out staging commit (SHA-256 repo — manual checkout)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git fetch origin feed-update main
+          git checkout --detach "$GITHUB_SHA"
 
-      - name: Validate feed (feed.xml + feed.json)
-        run: python3 ci/validate_feed.py feed.xml feed.json
+      - name: Validate feed (redhat-rhel-critical.xml + .json)
+        run: python3 ci/validate_feed.py redhat-rhel-critical.xml redhat-rhel-critical.json
 
       - name: Fast-forward main to the verified staging commit
         run: |
@@ -44,7 +54,7 @@ jobs:
       - name: Tag the promoted commit with the feed collection timestamp
         run: |
           set -euo pipefail
-          read -r TAG COUNT NEWEST <<<"$(python3 ci/validate_feed.py --tag-info feed.xml feed.json | tail -n 1)"
+          read -r TAG COUNT NEWEST <<<"$(python3 ci/validate_feed.py --tag-info redhat-rhel-critical.xml redhat-rhel-critical.json | tail -n 1)"
           echo "Tag: $TAG ($COUNT items, newest $NEWEST)"
           git config user.name "Muse (for Bill Glick)"
           git config user.email "bill-muse-70@muse.ai"
