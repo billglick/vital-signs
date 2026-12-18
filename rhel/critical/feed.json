@@ -1,5 +1,37 @@
 [
  {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.8 EUS \u00b7 CVSS 9.1",
+  "id": "RHSA-2026:118889",
+  "severity": "Critical",
+  "synopsis": "kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118889",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Fri, 18 Dec 2026 20:58:54 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-139281",
+    "title": "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation",
+    "cvss": 9.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-139281"
+   },
+   {
+    "id": "CVE-2026-52910",
+    "title": "kernel: bpf: Free reuseport cBPF prog after RCU grace period",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-52910"
+   }
+  ],
+  "worst_cvss": 9.1,
+  "fixed_packages": [
+   "kpatch-patch-5_14_0-687_10_1 1-17.el9_8",
+   "kpatch-patch-5_14_0-687_42_1 1-8.el9_8",
+   "kpatch-patch-5_14_0-687_69_1 1-2.el9_8"
+  ],
+  "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "kernel live patch (kpatch)"
+ },
+ {
   "title": "Critical \u00b7 389-ds-base \u00b7 RHEL 10.3 \u00b7 CVSS 9.8",
   "id": "RHSA-2026:116552",
   "severity": "Critical",

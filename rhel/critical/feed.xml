@@ -1,15 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<title>Vital Signs — RHEL Critical Security Advisories</title>
+<title>RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 20:47:27 +0000</lastBuildDate>
-<image>
-<url>https://billglick.github.io/vital-signs/branding/avatar-badge.png</url>
-<title>Vital Signs — RHEL Critical Security Advisories</title>
-<link>https://billglick.github.io/vital-signs/</link>
-</image>
+<lastBuildDate>Fri, 18 Dec 2026 21:21:55 +0000</lastBuildDate>
+<item>
+<title>Critical · kernel live patch (kpatch) · RHEL 9.8 EUS · CVSS 9.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:118889</link>
+<guid isPermaLink="false">RHSA-2026:118889</guid>
+<pubDate>Fri, 18 Dec 2026 20:58:54 +0000</pubDate>
+<category>Critical</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:118889 · Issued: December 18, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.1 · CVE-2026-139281 — kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation</li>
+<li>CVSS 7.8 · CVE-2026-52910 — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-17.el9_8, kpatch-patch-5_14_0-687_42_1 1-8.el9_8, kpatch-patch-5_14_0-687_69_1 1-2.el9_8</p>
+<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Critical · 389-ds-base · RHEL 10.3 · CVSS 9.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116552</link>
@@ -18,10 +29,10 @@
 <category>Critical</category>
 <category>RHEL 10.3</category>
 <category>pkg:389-ds-base</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>389-ds-base</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:116552">RHSA-2026:116552</a> · Issued: Wed, 16 Dec 2026 11:08:50 +0000</p>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>389-ds-base</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:116552 · Issued: December 16, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-137554">CVE-2026-137554</a> — 389-ds-base: 389-ds-base: dynamic-certificate backend allows unauthenticated modification of the NSS certificate trust store</li>
-<li>CVSS 7.5 · <a href="https://access.redhat.com/security/cve/CVE-2026-18663">CVE-2026-18663</a> — 389-ds-base: 389-ds-base: pre-authentication double-free in get_ldapmessage_controls_ext() via critical Session Tracking control</li>
+<li>CVSS 9.8 · CVE-2026-137554 — 389-ds-base: 389-ds-base: dynamic-certificate backend allows unauthenticated modification of the NSS certificate trust store</li>
+<li>CVSS 7.5 · CVE-2026-18663 — 389-ds-base: 389-ds-base: pre-authentication double-free in get_ldapmessage_controls_ext() via critical Session Tracking control</li>
 </ul>
 <p><strong>Fixed packages:</strong> 389-ds-base 3.3.0-7.el10_3</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
@@ -34,10 +45,10 @@
 <category>Critical</category>
 <category>RHEL 10.2 EUS</category>
 <category>pkg:389-ds-base</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>389-ds-base</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:116551">RHSA-2026:116551</a> · Issued: Wed, 16 Dec 2026 11:08:49 +0000</p>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>389-ds-base</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:116551 · Issued: December 16, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-137554">CVE-2026-137554</a> — 389-ds-base: 389-ds-base: dynamic-certificate backend allows unauthenticated modification of the NSS certificate trust store</li>
-<li>CVSS 7.5 · <a href="https://access.redhat.com/security/cve/CVE-2026-18663">CVE-2026-18663</a> — 389-ds-base: 389-ds-base: pre-authentication double-free in get_ldapmessage_controls_ext() via critical Session Tracking control</li>
+<li>CVSS 9.8 · CVE-2026-137554 — 389-ds-base: 389-ds-base: dynamic-certificate backend allows unauthenticated modification of the NSS certificate trust store</li>
+<li>CVSS 7.5 · CVE-2026-18663 — 389-ds-base: 389-ds-base: pre-authentication double-free in get_ldapmessage_controls_ext() via critical Session Tracking control</li>
 </ul>
 <p><strong>Fixed packages:</strong> 389-ds-base 3.2.0-15.el10_2</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
@@ -50,17 +61,17 @@
 <category>Critical</category>
 <category>RHEL 10.2 EUS</category>
 <category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:115082">RHSA-2026:115082</a> · Issued: Tue, 15 Dec 2026 18:15:05 +0000</p>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:115082 · Issued: December 15, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.4 · <a href="https://access.redhat.com/security/cve/CVE-2026-99362">CVE-2026-99362</a> — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-52924">CVE-2026-52924</a> — kernel: sctp: purge outqueue on stale COOKIE-ECHO handling</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-72130">CVE-2026-72130</a> — kernel: nvmet-auth: reject short AUTH_RECEIVE buffers</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-74669">CVE-2026-74669</a> — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
-<li>CVSS 7.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-80714">CVE-2026-80714</a> — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
-<li>CVSS 7.3 · <a href="https://access.redhat.com/security/cve/CVE-2026-68426">CVE-2026-68426</a> — kernel: xfrm: fix stale skb-&gt;prev after async crypto steals a GSO segment</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63917">CVE-2026-63917</a> — kernel: ip6: vti: Use ip6_tnl.net in vti6_changelink()</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63921">CVE-2026-63921</a> — kernel: ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate()</li>
-<li>CVSS 6.5 · <a href="https://access.redhat.com/security/cve/CVE-2026-93827">CVE-2026-93827</a> — kernel: virtio-fs: avoid double-free on failed queue setup</li>
+<li>CVSS 9.4 · CVE-2026-99362 — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
+<li>CVSS 8.8 · CVE-2026-52924 — kernel: sctp: purge outqueue on stale COOKIE-ECHO handling</li>
+<li>CVSS 8.8 · CVE-2026-72130 — kernel: nvmet-auth: reject short AUTH_RECEIVE buffers</li>
+<li>CVSS 8.8 · CVE-2026-74669 — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
+<li>CVSS 7.8 · CVE-2026-80714 — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
+<li>CVSS 7.3 · CVE-2026-68426 — kernel: xfrm: fix stale skb-&gt;prev after async crypto steals a GSO segment</li>
+<li>CVSS 7.0 · CVE-2026-63917 — kernel: ip6: vti: Use ip6_tnl.net in vti6_changelink()</li>
+<li>CVSS 7.0 · CVE-2026-63921 — kernel: ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate()</li>
+<li>CVSS 6.5 · CVE-2026-93827 — kernel: virtio-fs: avoid double-free on failed queue setup</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-211_16_1 2-17.el10_2, kpatch-patch-6_12_0-211_49_1 2-8.el10_2</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
@@ -73,17 +84,17 @@
 <category>Critical</category>
 <category>RHEL 9.8 EUS</category>
 <category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:112667">RHSA-2026:112667</a> · Issued: Tue, 15 Dec 2026 17:07:09 +0000</p>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:112667 · Issued: December 15, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.4 · <a href="https://access.redhat.com/security/cve/CVE-2026-99362">CVE-2026-99362</a> — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-72130">CVE-2026-72130</a> — kernel: nvmet-auth: reject short AUTH_RECEIVE buffers</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-74669">CVE-2026-74669</a> — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
-<li>CVSS 7.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-80714">CVE-2026-80714</a> — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
-<li>CVSS 7.3 · <a href="https://access.redhat.com/security/cve/CVE-2026-68426">CVE-2026-68426</a> — kernel: xfrm: fix stale skb-&gt;prev after async crypto steals a GSO segment</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63886">CVE-2026-63886</a> — kernel: scsi: target: iscsi: Validate CHAP_R length before base64 decode</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63917">CVE-2026-63917</a> — kernel: ip6: vti: Use ip6_tnl.net in vti6_changelink()</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63921">CVE-2026-63921</a> — kernel: ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate()</li>
-<li>CVSS 6.5 · <a href="https://access.redhat.com/security/cve/CVE-2026-93827">CVE-2026-93827</a> — kernel: virtio-fs: avoid double-free on failed queue setup</li>
+<li>CVSS 9.4 · CVE-2026-99362 — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
+<li>CVSS 8.8 · CVE-2026-72130 — kernel: nvmet-auth: reject short AUTH_RECEIVE buffers</li>
+<li>CVSS 8.8 · CVE-2026-74669 — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
+<li>CVSS 7.8 · CVE-2026-80714 — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
+<li>CVSS 7.3 · CVE-2026-68426 — kernel: xfrm: fix stale skb-&gt;prev after async crypto steals a GSO segment</li>
+<li>CVSS 7.0 · CVE-2026-63886 — kernel: scsi: target: iscsi: Validate CHAP_R length before base64 decode</li>
+<li>CVSS 7.0 · CVE-2026-63917 — kernel: ip6: vti: Use ip6_tnl.net in vti6_changelink()</li>
+<li>CVSS 7.0 · CVE-2026-63921 — kernel: ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate()</li>
+<li>CVSS 6.5 · CVE-2026-93827 — kernel: virtio-fs: avoid double-free on failed queue setup</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-16.el9_8, kpatch-patch-5_14_0-687_42_1 1-7.el9_8, kpatch-patch-5_14_0-687_69_1 1-1.el9_8</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
@@ -96,19 +107,19 @@
 <category>Critical</category>
 <category>RHEL 8.10</category>
 <category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:115026">RHSA-2026:115026</a> · Issued: Tue, 15 Dec 2026 16:26:38 +0000</p>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:115026 · Issued: December 15, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.4 · <a href="https://access.redhat.com/security/cve/CVE-2026-99362">CVE-2026-99362</a> — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-52924">CVE-2026-52924</a> — kernel: sctp: purge outqueue on stale COOKIE-ECHO handling</li>
-<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-74669">CVE-2026-74669</a> — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
-<li>CVSS 7.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-80714">CVE-2026-80714</a> — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
-<li>CVSS 7.5 · <a href="https://access.redhat.com/security/cve/CVE-2026-99288">CVE-2026-99288</a> — kernel: kernel: Denial of Service via race condition in TCP socket lookup</li>
-<li>CVSS 7.4 · <a href="https://access.redhat.com/security/cve/CVE-2026-98549">CVE-2026-98549</a> — kernel: tcp: prevent collapsing skbs across boundary in rtx queue</li>
-<li>CVSS 7.3 · <a href="https://access.redhat.com/security/cve/CVE-2026-68426">CVE-2026-68426</a> — kernel: xfrm: fix stale skb-&gt;prev after async crypto steals a GSO segment</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63886">CVE-2026-63886</a> — kernel: scsi: target: iscsi: Validate CHAP_R length before base64 decode</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63917">CVE-2026-63917</a> — kernel: ip6: vti: Use ip6_tnl.net in vti6_changelink()</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-63921">CVE-2026-63921</a> — kernel: ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate()</li>
-<li>CVSS 7.0 · <a href="https://access.redhat.com/security/cve/CVE-2026-68476">CVE-2026-68476</a> — kernel: ipvs: reload ip header after head reallocation</li>
+<li>CVSS 9.4 · CVE-2026-99362 — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
+<li>CVSS 8.8 · CVE-2026-52924 — kernel: sctp: purge outqueue on stale COOKIE-ECHO handling</li>
+<li>CVSS 8.8 · CVE-2026-74669 — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
+<li>CVSS 7.8 · CVE-2026-80714 — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
+<li>CVSS 7.5 · CVE-2026-99288 — kernel: kernel: Denial of Service via race condition in TCP socket lookup</li>
+<li>CVSS 7.4 · CVE-2026-98549 — kernel: tcp: prevent collapsing skbs across boundary in rtx queue</li>
+<li>CVSS 7.3 · CVE-2026-68426 — kernel: xfrm: fix stale skb-&gt;prev after async crypto steals a GSO segment</li>
+<li>CVSS 7.0 · CVE-2026-63886 — kernel: scsi: target: iscsi: Validate CHAP_R length before base64 decode</li>
+<li>CVSS 7.0 · CVE-2026-63917 — kernel: ip6: vti: Use ip6_tnl.net in vti6_changelink()</li>
+<li>CVSS 7.0 · CVE-2026-63921 — kernel: ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate()</li>
+<li>CVSS 7.0 · CVE-2026-68476 — kernel: ipvs: reload ip header after head reallocation</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-4_18_0-553_109_1 1-19.el8_10, kpatch-patch-4_18_0-553_125_1 1-16.el8_10, kpatch-patch-4_18_0-553_158_1 1-8.el8_10, kpatch-patch-4_18_0-553_189_1 1-1.el8_10, kpatch-patch-4_18_0-553_85_1 1-21.el8_10</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
@@ -121,9 +132,9 @@
 <category>Critical</category>
 <category>RHEL 10.3</category>
 <category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:115172">RHSA-2026:115172</a> · Issued: Tue, 15 Dec 2026 16:06:04 +0000</p>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:115172 · Issued: December 15, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.4 · <a href="https://access.redhat.com/security/cve/CVE-2026-99362">CVE-2026-99362</a> — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
+<li>CVSS 9.4 · CVE-2026-99362 — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-264_20_1 1-2.el10_3</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
