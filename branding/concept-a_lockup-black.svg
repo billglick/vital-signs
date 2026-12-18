@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 80" role="img" aria-label="Vital Signs - pulse line lockup">
+<title>Vital Signs - pulse line lockup</title>
+<g transform="translate(8,8)"><rect x="6" y="6" width="52" height="52" rx="12" fill="none" stroke="#000000" stroke-width="4"/>
+<path d="M12 34 L22.5 34 L26 27.5 L29.5 34 L33 43.5 L38 14.5 L42.5 34 L52 34" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="88" y="52" font-family="Archivo, Montserrat, 'Noto Sans', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="33" font-weight="700" letter-spacing="0.5" fill="#000000">Vital Signs</text>
+</svg>

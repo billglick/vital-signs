@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 80" role="img" aria-label="Vital Signs - pulse and shield lockup">
+<title>Vital Signs - pulse and shield lockup</title>
+<g transform="translate(8,8)"><path d="M32 5 L53 11.5 V29 C53 43.5 44.5 52.5 32 59 C19.5 52.5 11 43.5 11 29 V11.5 Z" fill="none" stroke="#14231B" stroke-width="4" stroke-linejoin="round"/>
+<path d="M18.5 33 L25.5 33 L28.5 27 L31.5 33 L34.5 41 L38.5 20.5 L42 33 L45.5 33" fill="none" stroke="#0B7A55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="88" y="52" font-family="Archivo, Montserrat, 'Noto Sans', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="33" font-weight="700" letter-spacing="0.5" fill="#14231B">Vital Signs</text>
+</svg>
