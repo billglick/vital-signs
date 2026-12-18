@@ -4,9 +4,9 @@
 <title>Vital Signs — RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 18:10:17 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:12:50 +0000</lastBuildDate>
 <item>
-<title>IMPORTANT · php · RHEL 9.8 EUS (RHSA-2026:118808) · 10 CVEs · worst CVE 8.1</title>
+<title>Important · php · RHEL 9.8 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118808</link>
 <guid isPermaLink="false">RHSA-2026:118808</guid>
 <pubDate>Fri, 18 Dec 2026 17:16:12 +0000</pubDate>
@@ -30,7 +30,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php:8.3 · RHEL 9.6 EUS (RHSA-2026:118750) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php:8.3 · RHEL 9.6 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118750</link>
 <guid isPermaLink="false">RHSA-2026:118750</guid>
 <pubDate>Fri, 18 Dec 2026 14:40:06 +0000</pubDate>
@@ -53,7 +53,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 9.8 EUS (RHSA-2026:118674) · 1 CVE · worst CVE 8.1</title>
+<title>Important · kernel · RHEL 9.8 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118674</link>
 <guid isPermaLink="false">RHSA-2026:118674</guid>
 <pubDate>Fri, 18 Dec 2026 08:00:32 +0000</pubDate>
@@ -68,7 +68,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 9.6 EUS (RHSA-2026:118675) · 1 CVE · worst CVE 8.1</title>
+<title>Important · kernel · RHEL 9.6 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118675</link>
 <guid isPermaLink="false">RHSA-2026:118675</guid>
 <pubDate>Fri, 18 Dec 2026 07:52:27 +0000</pubDate>
@@ -83,7 +83,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 10.0 EUS (RHSA-2026:118673) · 9 CVEs · worst CVE 8.8</title>
+<title>Important · kernel · RHEL 10.0 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118673</link>
 <guid isPermaLink="false">RHSA-2026:118673</guid>
 <pubDate>Fri, 18 Dec 2026 07:48:07 +0000</pubDate>
@@ -106,7 +106,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · postgresql-odbc · RHEL 10.3 (RHSA-2026:118184) · 3 CVEs · worst CVE 8.1</title>
+<title>Important · postgresql-odbc · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118184</link>
 <guid isPermaLink="false">RHSA-2026:118184</guid>
 <pubDate>Thu, 17 Dec 2026 18:56:04 +0000</pubDate>
@@ -123,7 +123,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php:8.3 · RHEL 9.9 (RHSA-2026:118121) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php:8.3 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118121</link>
 <guid isPermaLink="false">RHSA-2026:118121</guid>
 <pubDate>Thu, 17 Dec 2026 18:42:31 +0000</pubDate>
@@ -146,7 +146,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 10.3 (RHSA-2026:117766) · 56 CVEs · worst CVE 8.8</title>
+<title>Important · kernel · RHEL 10.3 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117766</link>
 <guid isPermaLink="false">RHSA-2026:117766</guid>
 <pubDate>Thu, 17 Dec 2026 18:15:47 +0000</pubDate>
@@ -216,7 +216,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php:8.4 · RHEL 9.9 (RHSA-2026:118120) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php:8.4 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118120</link>
 <guid isPermaLink="false">RHSA-2026:118120</guid>
 <pubDate>Thu, 17 Dec 2026 17:54:49 +0000</pubDate>
@@ -239,7 +239,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php · RHEL 9.9 (RHSA-2026:118124) · 10 CVEs · worst CVE 8.1</title>
+<title>Important · php · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118124</link>
 <guid isPermaLink="false">RHSA-2026:118124</guid>
 <pubDate>Thu, 17 Dec 2026 17:54:09 +0000</pubDate>
@@ -263,7 +263,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php:7.4 · RHEL 8.10 (RHSA-2026:118125) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php:7.4 · RHEL 8.10 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118125</link>
 <guid isPermaLink="false">RHSA-2026:118125</guid>
 <pubDate>Thu, 17 Dec 2026 17:42:22 +0000</pubDate>
@@ -286,7 +286,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php:8.2 · RHEL 8.10 (RHSA-2026:118122) · 13 CVEs · worst CVE 8.1</title>
+<title>Important · php:8.2 · RHEL 8.10 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118122</link>
 <guid isPermaLink="false">RHSA-2026:118122</guid>
 <pubDate>Thu, 17 Dec 2026 17:41:23 +0000</pubDate>
@@ -311,7 +311,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php · RHEL 10.3 (RHSA-2026:118123) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118123</link>
 <guid isPermaLink="false">RHSA-2026:118123</guid>
 <pubDate>Thu, 17 Dec 2026 17:07:45 +0000</pubDate>
@@ -336,7 +336,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php8.4 · RHEL 10.3 (RHSA-2026:118126) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php8.4 · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118126</link>
 <guid isPermaLink="false">RHSA-2026:118126</guid>
 <pubDate>Thu, 17 Dec 2026 17:07:40 +0000</pubDate>
@@ -361,7 +361,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · php:8.2 · RHEL 9.9 (RHSA-2026:118078) · 11 CVEs · worst CVE 8.1</title>
+<title>Important · php:8.2 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118078</link>
 <guid isPermaLink="false">RHSA-2026:118078</guid>
 <pubDate>Thu, 17 Dec 2026 16:28:12 +0000</pubDate>
@@ -384,7 +384,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs24 · RHEL 10.3 (RHSA-2026:118084) · 16 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs24 · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118084</link>
 <guid isPermaLink="false">RHSA-2026:118084</guid>
 <pubDate>Thu, 17 Dec 2026 16:23:52 +0000</pubDate>
@@ -414,7 +414,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 10.2 EUS (RHSA-2026:118085) · 45 CVEs · worst CVE 9.1</title>
+<title>Important · kernel · RHEL 10.2 EUS · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118085</link>
 <guid isPermaLink="false">RHSA-2026:118085</guid>
 <pubDate>Thu, 17 Dec 2026 16:04:25 +0000</pubDate>
@@ -473,7 +473,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · grafana · RHEL 10.3 (RHSA-2026:118076) · 2 CVEs · worst CVE 7.7</title>
+<title>Important · grafana · RHEL 10.3 · CVSS 7.7</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118076</link>
 <guid isPermaLink="false">RHSA-2026:118076</guid>
 <pubDate>Thu, 17 Dec 2026 15:37:54 +0000</pubDate>
@@ -489,7 +489,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · grafana · RHEL 9.9 (RHSA-2026:118077) · 1 CVE · worst CVE 7.4</title>
+<title>Important · grafana · RHEL 9.9 · CVSS 7.4</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118077</link>
 <guid isPermaLink="false">RHSA-2026:118077</guid>
 <pubDate>Thu, 17 Dec 2026 15:37:15 +0000</pubDate>
@@ -504,7 +504,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · fontforge · RHEL 9.8 EUS (RHSA-2026:118074) · 1 CVE · worst CVE 7.8</title>
+<title>Important · fontforge · RHEL 9.8 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118074</link>
 <guid isPermaLink="false">RHSA-2026:118074</guid>
 <pubDate>Thu, 17 Dec 2026 15:02:53 +0000</pubDate>
@@ -519,7 +519,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · fontforge · RHEL 9.6 EUS (RHSA-2026:118079) · 1 CVE · worst CVE 7.8</title>
+<title>Important · fontforge · RHEL 9.6 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118079</link>
 <guid isPermaLink="false">RHSA-2026:118079</guid>
 <pubDate>Thu, 17 Dec 2026 14:53:50 +0000</pubDate>
@@ -534,7 +534,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · fontforge · RHEL 10.0 EUS (RHSA-2026:118033) · 1 CVE · worst CVE 7.8</title>
+<title>Important · fontforge · RHEL 10.0 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118033</link>
 <guid isPermaLink="false">RHSA-2026:118033</guid>
 <pubDate>Thu, 17 Dec 2026 13:29:11 +0000</pubDate>
@@ -549,7 +549,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · redis:6 · RHEL 8.10 (RHSA-2026:117913) · 3 CVEs · worst CVE 8.8</title>
+<title>Important · redis:6 · RHEL 8.10 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117913</link>
 <guid isPermaLink="false">RHSA-2026:117913</guid>
 <pubDate>Thu, 17 Dec 2026 12:09:32 +0000</pubDate>
@@ -564,7 +564,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · redis:7 · RHEL 9.9 (RHSA-2026:117914) · 3 CVEs · worst CVE 8.8</title>
+<title>Important · redis:7 · RHEL 9.9 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117914</link>
 <guid isPermaLink="false">RHSA-2026:117914</guid>
 <pubDate>Thu, 17 Dec 2026 12:03:12 +0000</pubDate>
@@ -579,7 +579,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · perl-libwww-perl:6.34 · RHEL 8.10 (RHSA-2026:117816) · 1 CVE · worst CVE 7.5</title>
+<title>Important · perl-libwww-perl:6.34 · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117816</link>
 <guid isPermaLink="false">RHSA-2026:117816</guid>
 <pubDate>Thu, 17 Dec 2026 11:20:29 +0000</pubDate>
@@ -592,7 +592,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs:24 · RHEL 9.8 EUS (RHSA-2026:117880) · 8 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs:24 · RHEL 9.8 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117880</link>
 <guid isPermaLink="false">RHSA-2026:117880</guid>
 <pubDate>Thu, 17 Dec 2026 10:55:59 +0000</pubDate>
@@ -612,7 +612,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs:22 · RHEL 9.9 (RHSA-2026:117817) · 14 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs:22 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117817</link>
 <guid isPermaLink="false">RHSA-2026:117817</guid>
 <pubDate>Thu, 17 Dec 2026 10:33:02 +0000</pubDate>
@@ -638,7 +638,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs:22 · RHEL 8.10 (RHSA-2026:117818) · 14 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs:22 · RHEL 8.10 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117818</link>
 <guid isPermaLink="false">RHSA-2026:117818</guid>
 <pubDate>Thu, 17 Dec 2026 10:30:35 +0000</pubDate>
@@ -664,7 +664,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs22 · RHEL 10.3 (RHSA-2026:117814) · 14 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs22 · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117814</link>
 <guid isPermaLink="false">RHSA-2026:117814</guid>
 <pubDate>Thu, 17 Dec 2026 10:29:17 +0000</pubDate>
@@ -692,7 +692,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 9.9 (RHSA-2026:117765) · 59 CVEs · worst CVE 8.8</title>
+<title>Important · kernel · RHEL 9.9 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117765</link>
 <guid isPermaLink="false">RHSA-2026:117765</guid>
 <pubDate>Thu, 17 Dec 2026 09:37:35 +0000</pubDate>
@@ -765,7 +765,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · mod_security · RHEL 8.10 (RHSA-2026:117267) · 1 CVE · worst CVE 8.6</title>
+<title>Important · mod_security · RHEL 8.10 · CVSS 8.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117267</link>
 <guid isPermaLink="false">RHSA-2026:117267</guid>
 <pubDate>Wed, 16 Dec 2026 19:52:57 +0000</pubDate>
@@ -780,7 +780,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · cockpit · RHEL 9.6 EUS (RHSA-2026:117054) · 2 CVEs · worst CVE 7.5</title>
+<title>Important · cockpit · RHEL 9.6 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117054</link>
 <guid isPermaLink="false">RHSA-2026:117054</guid>
 <pubDate>Wed, 16 Dec 2026 16:42:24 +0000</pubDate>
@@ -796,7 +796,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · libfontenc · RHEL 10.2 EUS (RHSA-2026:117053) · 1 CVE · worst CVE 7.8</title>
+<title>Important · libfontenc · RHEL 10.2 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117053</link>
 <guid isPermaLink="false">RHSA-2026:117053</guid>
 <pubDate>Wed, 16 Dec 2026 16:31:26 +0000</pubDate>
@@ -811,7 +811,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · jws6-tomcat, jws6-tomcat-native · RHEL 8.10, RHEL 9.9, RHEL 10.3 (RHSA-2026:115488) · 15 CVEs · worst CVE 9.1</title>
+<title>Important · jws6-tomcat, jws6-tomcat-native · RHEL 8.10, RHEL 9.9, RHEL 10.3 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115488</link>
 <guid isPermaLink="false">RHSA-2026:115488</guid>
 <pubDate>Wed, 16 Dec 2026 16:19:39 +0000</pubDate>
@@ -843,7 +843,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · Red Hat JBoss Web Server 6.3.0 release and · RHEL 8.10, RHEL 9.9, RHEL 10.3 (RHSA-2026:115493) · 15 CVEs · worst CVE 9.1</title>
+<title>Important · Red Hat JBoss Web Server 6.3.0 release and · RHEL 8.10, RHEL 9.9, RHEL 10.3 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115493</link>
 <guid isPermaLink="false">RHSA-2026:115493</guid>
 <pubDate>Wed, 16 Dec 2026 16:14:38 +0000</pubDate>
@@ -872,7 +872,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · freerdp · RHEL 8.10 (RHSA-2026:116917) · 1 CVE · worst CVE 7.5</title>
+<title>Important · freerdp · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116917</link>
 <guid isPermaLink="false">RHSA-2026:116917</guid>
 <pubDate>Wed, 16 Dec 2026 16:10:56 +0000</pubDate>
@@ -887,7 +887,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · evince · RHEL 8.10 (RHSA-2026:116919) · 1 CVE · worst CVE 7.8</title>
+<title>Important · evince · RHEL 8.10 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116919</link>
 <guid isPermaLink="false">RHSA-2026:116919</guid>
 <pubDate>Wed, 16 Dec 2026 16:09:02 +0000</pubDate>
@@ -902,7 +902,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 8.10 (RHSA-2026:117012) · 31 CVEs · worst CVE 8.1</title>
+<title>Important · kernel · RHEL 8.10 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117012</link>
 <guid isPermaLink="false">RHSA-2026:117012</guid>
 <pubDate>Wed, 16 Dec 2026 16:07:52 +0000</pubDate>
@@ -947,7 +947,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · freerdp · RHEL 9.9 (RHSA-2026:116921) · 1 CVE · worst CVE 7.5</title>
+<title>Important · freerdp · RHEL 9.9 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116921</link>
 <guid isPermaLink="false">RHSA-2026:116921</guid>
 <pubDate>Wed, 16 Dec 2026 15:37:22 +0000</pubDate>
@@ -962,7 +962,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · thunderbird · RHEL 8.10 (RHSA-2026:116833) · 3 CVEs · worst CVE 7.5</title>
+<title>Important · thunderbird · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116833</link>
 <guid isPermaLink="false">RHSA-2026:116833</guid>
 <pubDate>Wed, 16 Dec 2026 15:29:30 +0000</pubDate>
@@ -979,7 +979,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel-rt · RHEL 8.10 (RHSA-2026:116973) · 31 CVEs · worst CVE 8.1</title>
+<title>Important · kernel-rt · RHEL 8.10 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116973</link>
 <guid isPermaLink="false">RHSA-2026:116973</guid>
 <pubDate>Wed, 16 Dec 2026 15:16:52 +0000</pubDate>
@@ -1024,7 +1024,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · iperf3 · RHEL 10.3 (RHSA-2026:116719) · 2 CVEs · worst CVE 8.1</title>
+<title>Important · iperf3 · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116719</link>
 <guid isPermaLink="false">RHSA-2026:116719</guid>
 <pubDate>Wed, 16 Dec 2026 13:50:01 +0000</pubDate>
@@ -1040,7 +1040,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · sqlite · RHEL 10.2 EUS (RHSA-2026:116703) · 4 CVEs · worst CVE 7.8</title>
+<title>Important · sqlite · RHEL 10.2 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116703</link>
 <guid isPermaLink="false">RHSA-2026:116703</guid>
 <pubDate>Wed, 16 Dec 2026 13:28:45 +0000</pubDate>
@@ -1058,7 +1058,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · sqlite · RHEL 9.8 EUS (RHSA-2026:116701) · 3 CVEs · worst CVE 7.8</title>
+<title>Important · sqlite · RHEL 9.8 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116701</link>
 <guid isPermaLink="false">RHSA-2026:116701</guid>
 <pubDate>Wed, 16 Dec 2026 13:21:20 +0000</pubDate>
@@ -1075,7 +1075,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · python-dns · RHEL 10.3 (RHSA-2026:116704) · 1 CVE · worst CVE 7.5</title>
+<title>Important · python-dns · RHEL 10.3 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116704</link>
 <guid isPermaLink="false">RHSA-2026:116704</guid>
 <pubDate>Wed, 16 Dec 2026 13:19:53 +0000</pubDate>
@@ -1090,7 +1090,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · postgresql18 · RHEL 10.2 EUS (RHSA-2026:116654) · 38 CVEs · worst CVE 8.8</title>
+<title>Important · postgresql18 · RHEL 10.2 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116654</link>
 <guid isPermaLink="false">RHSA-2026:116654</guid>
 <pubDate>Wed, 16 Dec 2026 12:51:53 +0000</pubDate>
@@ -1142,7 +1142,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · mod_security · RHEL 9.9 (RHSA-2026:116583) · 1 CVE · worst CVE 8.6</title>
+<title>Important · mod_security · RHEL 9.9 · CVSS 8.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116583</link>
 <guid isPermaLink="false">RHSA-2026:116583</guid>
 <pubDate>Wed, 16 Dec 2026 12:15:21 +0000</pubDate>
@@ -1157,7 +1157,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · fontforge · RHEL 10.2 EUS (RHSA-2026:116558) · 1 CVE · worst CVE 7.8</title>
+<title>Important · fontforge · RHEL 10.2 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116558</link>
 <guid isPermaLink="false">RHSA-2026:116558</guid>
 <pubDate>Wed, 16 Dec 2026 11:05:25 +0000</pubDate>
@@ -1172,7 +1172,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · openssh · RHEL 10.2 EUS (RHSA-2026:116535) · 5 CVEs · worst CVE 7.0</title>
+<title>Important · openssh · RHEL 10.2 EUS · CVSS 7.0</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116535</link>
 <guid isPermaLink="false">RHSA-2026:116535</guid>
 <pubDate>Wed, 16 Dec 2026 10:35:58 +0000</pubDate>
@@ -1191,7 +1191,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · gstreamer1 · RHEL 10.2 EUS (RHSA-2026:116509) · 1 CVE · worst CVE 7.5</title>
+<title>Important · gstreamer1 · RHEL 10.2 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116509</link>
 <guid isPermaLink="false">RHSA-2026:116509</guid>
 <pubDate>Wed, 16 Dec 2026 09:27:29 +0000</pubDate>
@@ -1206,7 +1206,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · httpd:2.4 · RHEL 8.10 (RHSA-2026:116496) · 2 CVEs · worst CVE 7.5</title>
+<title>Important · httpd:2.4 · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116496</link>
 <guid isPermaLink="false">RHSA-2026:116496</guid>
 <pubDate>Wed, 16 Dec 2026 09:25:54 +0000</pubDate>
@@ -1220,7 +1220,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs22 · RHEL 10.2 EUS (RHSA-2026:116486) · 5 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs22 · RHEL 10.2 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116486</link>
 <guid isPermaLink="false">RHSA-2026:116486</guid>
 <pubDate>Wed, 16 Dec 2026 08:27:59 +0000</pubDate>
@@ -1239,7 +1239,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · mod_md · RHEL 10.3 (RHSA-2026:116481) · 1 CVE · worst CVE 7.5</title>
+<title>Important · mod_md · RHEL 10.3 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116481</link>
 <guid isPermaLink="false">RHSA-2026:116481</guid>
 <pubDate>Wed, 16 Dec 2026 08:10:14 +0000</pubDate>
@@ -1254,7 +1254,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · postgresql16 · RHEL 10.0 EUS (RHSA-2026:116469) · 31 CVEs · worst CVE 8.8</title>
+<title>Important · postgresql16 · RHEL 10.0 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116469</link>
 <guid isPermaLink="false">RHSA-2026:116469</guid>
 <pubDate>Wed, 16 Dec 2026 06:32:50 +0000</pubDate>
@@ -1299,7 +1299,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 9.9 (RHSA-2026:116455) · 23 CVEs · worst CVE 9.1</title>
+<title>Important · kernel · RHEL 9.9 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116455</link>
 <guid isPermaLink="false">RHSA-2026:116455</guid>
 <pubDate>Wed, 16 Dec 2026 04:16:21 +0000</pubDate>
@@ -1336,7 +1336,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · skopeo · RHEL 9.8 EUS (RHSA-2026:116463) · 1 CVE · worst CVE 7.5</title>
+<title>Important · skopeo · RHEL 9.8 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116463</link>
 <guid isPermaLink="false">RHSA-2026:116463</guid>
 <pubDate>Wed, 16 Dec 2026 04:01:18 +0000</pubDate>
@@ -1351,7 +1351,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 10.0 EUS (RHSA-2026:115933) · 3 CVEs · worst CVE 9.8</title>
+<title>Important · kernel · RHEL 10.0 EUS · CVSS 9.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115933</link>
 <guid isPermaLink="false">RHSA-2026:115933</guid>
 <pubDate>Tue, 15 Dec 2026 22:06:08 +0000</pubDate>
@@ -1368,7 +1368,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 10.3 (RHSA-2026:115622) · 51 CVEs · worst CVE 9.1</title>
+<title>Important · kernel · RHEL 10.3 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115622</link>
 <guid isPermaLink="false">RHSA-2026:115622</guid>
 <pubDate>Tue, 15 Dec 2026 19:28:49 +0000</pubDate>
@@ -1433,7 +1433,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel-rt · RHEL 8.10 (RHSA-2026:115621) · 19 CVEs · worst CVE 9.1</title>
+<title>Important · kernel-rt · RHEL 8.10 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115621</link>
 <guid isPermaLink="false">RHSA-2026:115621</guid>
 <pubDate>Tue, 15 Dec 2026 18:39:43 +0000</pubDate>
@@ -1466,7 +1466,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · freeradius · RHEL 9.6 EUS (RHSA-2026:115520) · 2 CVEs · worst CVE 7.5</title>
+<title>Important · freeradius · RHEL 9.6 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115520</link>
 <guid isPermaLink="false">RHSA-2026:115520</guid>
 <pubDate>Tue, 15 Dec 2026 18:33:58 +0000</pubDate>
@@ -1482,7 +1482,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · postgresql:15 · RHEL 9.8 EUS (RHSA-2026:115030) · 30 CVEs · worst CVE 8.8</title>
+<title>Important · postgresql:15 · RHEL 9.8 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115030</link>
 <guid isPermaLink="false">RHSA-2026:115030</guid>
 <pubDate>Tue, 15 Dec 2026 18:15:27 +0000</pubDate>
@@ -1524,7 +1524,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · libfontenc · RHEL 10.0 EUS (RHSA-2026:115519) · 1 CVE · worst CVE 7.8</title>
+<title>Important · libfontenc · RHEL 10.0 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115519</link>
 <guid isPermaLink="false">RHSA-2026:115519</guid>
 <pubDate>Tue, 15 Dec 2026 18:10:26 +0000</pubDate>
@@ -1539,7 +1539,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · postgresql · RHEL 9.8 EUS (RHSA-2026:115439) · 28 CVEs · worst CVE 8.8</title>
+<title>Important · postgresql · RHEL 9.8 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115439</link>
 <guid isPermaLink="false">RHSA-2026:115439</guid>
 <pubDate>Tue, 15 Dec 2026 18:09:52 +0000</pubDate>
@@ -1581,7 +1581,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · mod_md · RHEL 9.9 (RHSA-2026:115442) · 1 CVE · worst CVE 7.5</title>
+<title>Important · mod_md · RHEL 9.9 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115442</link>
 <guid isPermaLink="false">RHSA-2026:115442</guid>
 <pubDate>Tue, 15 Dec 2026 17:43:47 +0000</pubDate>
@@ -1596,7 +1596,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · nodejs:22 · RHEL 9.6 EUS (RHSA-2026:115437) · 13 CVEs · worst CVE 8.1</title>
+<title>Important · nodejs:22 · RHEL 9.6 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115437</link>
 <guid isPermaLink="false">RHSA-2026:115437</guid>
 <pubDate>Tue, 15 Dec 2026 17:42:37 +0000</pubDate>
@@ -1621,7 +1621,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · fontforge · RHEL 9.9 (RHSA-2026:115009) · 1 CVE · worst CVE 7.8</title>
+<title>Important · fontforge · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115009</link>
 <guid isPermaLink="false">RHSA-2026:115009</guid>
 <pubDate>Tue, 15 Dec 2026 17:26:12 +0000</pubDate>
@@ -1636,7 +1636,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · buildah · RHEL 9.8 EUS (RHSA-2026:114974) · 1 CVE · worst CVE 7.5</title>
+<title>Important · buildah · RHEL 9.8 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:114974</link>
 <guid isPermaLink="false">RHSA-2026:114974</guid>
 <pubDate>Tue, 15 Dec 2026 17:05:09 +0000</pubDate>
@@ -1651,7 +1651,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 10.2 EUS (RHSA-2026:115014) · 39 CVEs · worst CVE 9.8</title>
+<title>Important · kernel · RHEL 10.2 EUS · CVSS 9.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115014</link>
 <guid isPermaLink="false">RHSA-2026:115014</guid>
 <pubDate>Tue, 15 Dec 2026 17:04:49 +0000</pubDate>
@@ -1704,7 +1704,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · kernel · RHEL 8.10 (RHSA-2026:115319) · 19 CVEs · worst CVE 9.1</title>
+<title>Important · kernel · RHEL 8.10 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115319</link>
 <guid isPermaLink="false">RHSA-2026:115319</guid>
 <pubDate>Tue, 15 Dec 2026 16:59:59 +0000</pubDate>
@@ -1737,7 +1737,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · expat · RHEL 9.9 (RHSA-2026:115016) · 2 CVEs · worst CVE 7.5</title>
+<title>Important · expat · RHEL 9.9 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115016</link>
 <guid isPermaLink="false">RHSA-2026:115016</guid>
 <pubDate>Tue, 15 Dec 2026 16:29:56 +0000</pubDate>
@@ -1753,7 +1753,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · webkit2gtk3 · RHEL 8.10 (RHSA-2026:115057) · 44 CVEs · worst CVE 9.6</title>
+<title>Important · webkit2gtk3 · RHEL 8.10 · CVSS 9.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115057</link>
 <guid isPermaLink="false">RHSA-2026:115057</guid>
 <pubDate>Tue, 15 Dec 2026 16:25:42 +0000</pubDate>
@@ -1811,7 +1811,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · fontforge · RHEL 10.3 (RHSA-2026:115018) · 1 CVE · worst CVE 7.8</title>
+<title>Important · fontforge · RHEL 10.3 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115018</link>
 <guid isPermaLink="false">RHSA-2026:115018</guid>
 <pubDate>Tue, 15 Dec 2026 16:24:56 +0000</pubDate>
@@ -1826,7 +1826,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · mod_security · RHEL 10.3 (RHSA-2026:115170) · 1 CVE · worst CVE 8.6</title>
+<title>Important · mod_security · RHEL 10.3 · CVSS 8.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115170</link>
 <guid isPermaLink="false">RHSA-2026:115170</guid>
 <pubDate>Tue, 15 Dec 2026 16:15:46 +0000</pubDate>
@@ -1841,7 +1841,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · python-dns · RHEL 9.8 EUS (RHSA-2026:115081) · 1 CVE · worst CVE 7.5</title>
+<title>Important · python-dns · RHEL 9.8 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115081</link>
 <guid isPermaLink="false">RHSA-2026:115081</guid>
 <pubDate>Tue, 15 Dec 2026 16:06:59 +0000</pubDate>
@@ -1856,7 +1856,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · postgresql:15 · RHEL 9.6 EUS (RHSA-2026:115021) · 30 CVEs · worst CVE 8.8</title>
+<title>Important · postgresql:15 · RHEL 9.6 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115021</link>
 <guid isPermaLink="false">RHSA-2026:115021</guid>
 <pubDate>Tue, 15 Dec 2026 16:01:06 +0000</pubDate>
@@ -1898,7 +1898,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · rsyslog · RHEL 8.10 (RHSA-2026:115029) · 2 CVEs · worst CVE 7.5</title>
+<title>Important · rsyslog · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115029</link>
 <guid isPermaLink="false">RHSA-2026:115029</guid>
 <pubDate>Tue, 15 Dec 2026 15:58:20 +0000</pubDate>
@@ -1914,7 +1914,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · webkit2gtk3 · RHEL 9.9 (RHSA-2026:115008) · 44 CVEs · worst CVE 9.6</title>
+<title>Important · webkit2gtk3 · RHEL 9.9 · CVSS 9.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115008</link>
 <guid isPermaLink="false">RHSA-2026:115008</guid>
 <pubDate>Tue, 15 Dec 2026 15:57:42 +0000</pubDate>
@@ -1972,7 +1972,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · rsyslog · RHEL 10.2 EUS (RHSA-2026:114980) · 2 CVEs · worst CVE 8.1</title>
+<title>Important · rsyslog · RHEL 10.2 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:114980</link>
 <guid isPermaLink="false">RHSA-2026:114980</guid>
 <pubDate>Tue, 15 Dec 2026 15:48:39 +0000</pubDate>
@@ -1988,7 +1988,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · gstreamer1-plugins-bad-free · RHEL 8.10 (RHSA-2026:114997) · 1 CVE · worst CVE 7.5</title>
+<title>Important · gstreamer1-plugins-bad-free · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:114997</link>
 <guid isPermaLink="false">RHSA-2026:114997</guid>
 <pubDate>Tue, 15 Dec 2026 15:44:30 +0000</pubDate>
@@ -2003,7 +2003,7 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>IMPORTANT · emacs · RHEL 9.9 (RHSA-2026:115145) · 1 CVE · worst CVE 7.1</title>
+<title>Important · emacs · RHEL 9.9 · CVSS 7.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115145</link>
 <guid isPermaLink="false">RHSA-2026:115145</guid>
 <pubDate>Tue, 15 Dec 2026 15:42:44 +0000</pubDate>

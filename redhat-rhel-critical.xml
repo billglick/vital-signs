@@ -4,9 +4,9 @@
 <title>Vital Signs — RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 18:10:17 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:12:50 +0000</lastBuildDate>
 <item>
-<title>CRITICAL · 389-ds-base · RHEL 10.3 (RHSA-2026:116552) · 2 CVEs · worst CVE 9.8</title>
+<title>Critical · 389-ds-base · RHEL 10.3 · CVSS 9.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116552</link>
 <guid isPermaLink="false">RHSA-2026:116552</guid>
 <pubDate>Wed, 16 Dec 2026 11:08:50 +0000</pubDate>
@@ -22,7 +22,7 @@
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>CRITICAL · 389-ds-base · RHEL 10.2 EUS (RHSA-2026:116551) · 2 CVEs · worst CVE 9.8</title>
+<title>Critical · 389-ds-base · RHEL 10.2 EUS · CVSS 9.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116551</link>
 <guid isPermaLink="false">RHSA-2026:116551</guid>
 <pubDate>Wed, 16 Dec 2026 11:08:49 +0000</pubDate>
@@ -38,7 +38,7 @@
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>CRITICAL · kernel live patch (kpatch) · RHEL 10.2 EUS (RHSA-2026:115082) · 9 CVEs · worst CVE 9.4</title>
+<title>Critical · kernel live patch (kpatch) · RHEL 10.2 EUS · CVSS 9.4</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115082</link>
 <guid isPermaLink="false">RHSA-2026:115082</guid>
 <pubDate>Tue, 15 Dec 2026 18:15:05 +0000</pubDate>
@@ -61,7 +61,7 @@
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>CRITICAL · kernel live patch (kpatch) · RHEL 9.8 EUS (RHSA-2026:112667) · 9 CVEs · worst CVE 9.4</title>
+<title>Critical · kernel live patch (kpatch) · RHEL 9.8 EUS · CVSS 9.4</title>
 <link>https://access.redhat.com/errata/RHSA-2026:112667</link>
 <guid isPermaLink="false">RHSA-2026:112667</guid>
 <pubDate>Tue, 15 Dec 2026 17:07:09 +0000</pubDate>
@@ -84,7 +84,7 @@
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>CRITICAL · kernel live patch (kpatch) · RHEL 8.10 (RHSA-2026:115026) · 11 CVEs · worst CVE 9.4</title>
+<title>Critical · kernel live patch (kpatch) · RHEL 8.10 · CVSS 9.4</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115026</link>
 <guid isPermaLink="false">RHSA-2026:115026</guid>
 <pubDate>Tue, 15 Dec 2026 16:26:38 +0000</pubDate>
@@ -109,7 +109,7 @@
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>CRITICAL · kernel live patch (kpatch) · RHEL 10.3 (RHSA-2026:115172) · 1 CVE · worst CVE 9.4</title>
+<title>Critical · kernel live patch (kpatch) · RHEL 10.3 · CVSS 9.4</title>
 <link>https://access.redhat.com/errata/RHSA-2026:115172</link>
 <guid isPermaLink="false">RHSA-2026:115172</guid>
 <pubDate>Tue, 15 Dec 2026 16:06:04 +0000</pubDate>

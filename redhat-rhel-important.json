@@ -1,5 +1,6 @@
 [
  {
+  "title": "Important \u00b7 php \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118808",
   "severity": "Important",
   "synopsis": "php security update",
@@ -77,6 +78,7 @@
   "package": "php"
  },
  {
+  "title": "Important \u00b7 php:8.3 \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118750",
   "severity": "Important",
   "synopsis": "php:8.3 security update",
@@ -158,6 +160,7 @@
   "package": "php:8.3"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118674",
   "severity": "Important",
   "synopsis": "kernel security update",
@@ -181,6 +184,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118675",
   "severity": "Important",
   "synopsis": "kernel security update",
@@ -204,6 +208,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.8",
   "id": "RHSA-2026:118673",
   "severity": "Important",
   "synopsis": "kernel security update",
@@ -275,6 +280,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 postgresql-odbc \u00b7 RHEL 10.3 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118184",
   "severity": "Important",
   "synopsis": "postgresql-odbc security update",
@@ -310,6 +316,7 @@
   "package": "postgresql-odbc"
  },
  {
+  "title": "Important \u00b7 php:8.3 \u00b7 RHEL 9.9 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118121",
   "severity": "Important",
   "synopsis": "php:8.3 security update",
@@ -391,6 +398,7 @@
   "package": "php:8.3"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.3 \u00b7 CVSS 8.8",
   "id": "RHSA-2026:117766",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -744,6 +752,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 php:8.4 \u00b7 RHEL 9.9 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118120",
   "severity": "Important",
   "synopsis": "php:8.4 security update",
@@ -825,6 +834,7 @@
   "package": "php:8.4"
  },
  {
+  "title": "Important \u00b7 php \u00b7 RHEL 9.9 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118124",
   "severity": "Important",
   "synopsis": "php security update",
@@ -902,6 +912,7 @@
   "package": "php"
  },
  {
+  "title": "Important \u00b7 php:7.4 \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118125",
   "severity": "Important",
   "synopsis": "php:7.4 security update",
@@ -983,6 +994,7 @@
   "package": "php:7.4"
  },
  {
+  "title": "Important \u00b7 php:8.2 \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118122",
   "severity": "Important",
   "synopsis": "php:8.2 security update",
@@ -1076,6 +1088,7 @@
   "package": "php:8.2"
  },
  {
+  "title": "Important \u00b7 php \u00b7 RHEL 10.3 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118123",
   "severity": "Important",
   "synopsis": "php security update",
@@ -1159,6 +1172,7 @@
   "package": "php"
  },
  {
+  "title": "Important \u00b7 php8.4 \u00b7 RHEL 10.3 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118126",
   "severity": "Important",
   "synopsis": "php8.4 security update",
@@ -1242,6 +1256,7 @@
   "package": "php8.4"
  },
  {
+  "title": "Important \u00b7 php:8.2 \u00b7 RHEL 9.9 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118078",
   "severity": "Important",
   "synopsis": "php:8.2 security update",
@@ -1323,6 +1338,7 @@
   "package": "php:8.2"
  },
  {
+  "title": "Important \u00b7 nodejs24 \u00b7 RHEL 10.3 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118084",
   "severity": "Important",
   "synopsis": "nodejs24 security, bug fix, and enhancement update",
@@ -1436,6 +1452,7 @@
   "package": "nodejs24"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.2 EUS \u00b7 CVSS 9.1",
   "id": "RHSA-2026:118085",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -1723,6 +1740,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 grafana \u00b7 RHEL 10.3 \u00b7 CVSS 7.7",
   "id": "RHSA-2026:118076",
   "severity": "Important",
   "synopsis": "grafana security update",
@@ -1752,6 +1770,7 @@
   "package": "grafana"
  },
  {
+  "title": "Important \u00b7 grafana \u00b7 RHEL 9.9 \u00b7 CVSS 7.4",
   "id": "RHSA-2026:118077",
   "severity": "Important",
   "synopsis": "grafana security update",
@@ -1775,6 +1794,7 @@
   "package": "grafana"
  },
  {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:118074",
   "severity": "Important",
   "synopsis": "fontforge security update",
@@ -1798,6 +1818,7 @@
   "package": "fontforge"
  },
  {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:118079",
   "severity": "Important",
   "synopsis": "fontforge security update",
@@ -1821,6 +1842,7 @@
   "package": "fontforge"
  },
  {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:118033",
   "severity": "Important",
   "synopsis": "fontforge security update",
@@ -1844,6 +1866,7 @@
   "package": "fontforge"
  },
  {
+  "title": "Important \u00b7 redis:6 \u00b7 RHEL 8.10 \u00b7 CVSS 8.8",
   "id": "RHSA-2026:117913",
   "severity": "Important",
   "synopsis": "redis:6 security update",
@@ -1877,6 +1900,7 @@
   "package": "redis:6"
  },
  {
+  "title": "Important \u00b7 redis:7 \u00b7 RHEL 9.9 \u00b7 CVSS 8.8",
   "id": "RHSA-2026:117914",
   "severity": "Important",
   "synopsis": "redis:7 security update",
@@ -1910,6 +1934,7 @@
   "package": "redis:7"
  },
  {
+  "title": "Important \u00b7 perl-libwww-perl:6.34 \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:117816",
   "severity": "Important",
   "synopsis": "perl-libwww-perl:6.34 security update",
@@ -1931,6 +1956,7 @@
   "package": "perl-libwww-perl:6.34"
  },
  {
+  "title": "Important \u00b7 nodejs:24 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:117880",
   "severity": "Important",
   "synopsis": "nodejs:24 security update",
@@ -1994,6 +2020,7 @@
   "package": "nodejs:24"
  },
  {
+  "title": "Important \u00b7 nodejs:22 \u00b7 RHEL 9.9 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:117817",
   "severity": "Important",
   "synopsis": "nodejs:22 security, bug fix, and enhancement update",
@@ -2093,6 +2120,7 @@
   "package": "nodejs:22"
  },
  {
+  "title": "Important \u00b7 nodejs:22 \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:117818",
   "severity": "Important",
   "synopsis": "nodejs:22 security, bug fix, and enhancement update",
@@ -2192,6 +2220,7 @@
   "package": "nodejs:22"
  },
  {
+  "title": "Important \u00b7 nodejs22 \u00b7 RHEL 10.3 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:117814",
   "severity": "Important",
   "synopsis": "nodejs22 security, bug fix, and enhancement update",
@@ -2293,6 +2322,7 @@
   "package": "nodejs22"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 9.9 \u00b7 CVSS 8.8",
   "id": "RHSA-2026:117765",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -2664,6 +2694,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 mod_security \u00b7 RHEL 8.10 \u00b7 CVSS 8.6",
   "id": "RHSA-2026:117267",
   "severity": "Important",
   "synopsis": "mod_security security update",
@@ -2687,6 +2718,7 @@
   "package": "mod_security"
  },
  {
+  "title": "Important \u00b7 cockpit \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.5",
   "id": "RHSA-2026:117054",
   "severity": "Important",
   "synopsis": "cockpit security update",
@@ -2716,6 +2748,7 @@
   "package": "cockpit"
  },
  {
+  "title": "Important \u00b7 libfontenc \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:117053",
   "severity": "Important",
   "synopsis": "libfontenc security update",
@@ -2739,6 +2772,7 @@
   "package": "libfontenc"
  },
  {
+  "title": "Important \u00b7 jws6-tomcat, jws6-tomcat-native \u00b7 RHEL 8.10, RHEL 9.9, RHEL 10.3 \u00b7 CVSS 9.1",
   "id": "RHSA-2026:115488",
   "severity": "Important",
   "synopsis": "Red Hat JBoss Web Server 6.3.0 release and security update",
@@ -2847,6 +2881,7 @@
   "package": "jws6-tomcat, jws6-tomcat-native"
  },
  {
+  "title": "Important \u00b7 Red Hat JBoss Web Server 6.3.0 release and \u00b7 RHEL 8.10, RHEL 9.9, RHEL 10.3 \u00b7 CVSS 9.1",
   "id": "RHSA-2026:115493",
   "severity": "Important",
   "synopsis": "Red Hat JBoss Web Server 6.3.0 release and security update",
@@ -2952,6 +2987,7 @@
   "package": "Red Hat JBoss Web Server 6.3.0 release and"
  },
  {
+  "title": "Important \u00b7 freerdp \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116917",
   "severity": "Important",
   "synopsis": "freerdp security update",
@@ -2975,6 +3011,7 @@
   "package": "freerdp"
  },
  {
+  "title": "Important \u00b7 evince \u00b7 RHEL 8.10 \u00b7 CVSS 7.8",
   "id": "RHSA-2026:116919",
   "severity": "Important",
   "synopsis": "evince security update",
@@ -2998,6 +3035,7 @@
   "package": "evince"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:117012",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -3201,6 +3239,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 freerdp \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116921",
   "severity": "Important",
   "synopsis": "freerdp security, bug fix, and enhancement update",
@@ -3224,6 +3263,7 @@
   "package": "freerdp"
  },
  {
+  "title": "Important \u00b7 thunderbird \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116833",
   "severity": "Important",
   "synopsis": "thunderbird security update",
@@ -3259,6 +3299,7 @@
   "package": "thunderbird"
  },
  {
+  "title": "Important \u00b7 kernel-rt \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:116973",
   "severity": "Important",
   "synopsis": "kernel-rt security, bug fix, and enhancement update",
@@ -3462,6 +3503,7 @@
   "package": "kernel-rt"
  },
  {
+  "title": "Important \u00b7 iperf3 \u00b7 RHEL 10.3 \u00b7 CVSS 8.1",
   "id": "RHSA-2026:116719",
   "severity": "Important",
   "synopsis": "iperf3 security update",
@@ -3491,6 +3533,7 @@
   "package": "iperf3"
  },
  {
+  "title": "Important \u00b7 sqlite \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:116703",
   "severity": "Important",
   "synopsis": "sqlite security update",
@@ -3532,6 +3575,7 @@
   "package": "sqlite"
  },
  {
+  "title": "Important \u00b7 sqlite \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:116701",
   "severity": "Important",
   "synopsis": "sqlite security update",
@@ -3567,6 +3611,7 @@
   "package": "sqlite"
  },
  {
+  "title": "Important \u00b7 python-dns \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116704",
   "severity": "Important",
   "synopsis": "python-dns security update",
@@ -3590,6 +3635,7 @@
   "package": "python-dns"
  },
  {
+  "title": "Important \u00b7 postgresql18 \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.8",
   "id": "RHSA-2026:116654",
   "severity": "Important",
   "synopsis": "postgresql18 security update",
@@ -3835,6 +3881,7 @@
   "package": "postgresql18"
  },
  {
+  "title": "Important \u00b7 mod_security \u00b7 RHEL 9.9 \u00b7 CVSS 8.6",
   "id": "RHSA-2026:116583",
   "severity": "Important",
   "synopsis": "mod_security security, bug fix, and enhancement update",
@@ -3858,6 +3905,7 @@
   "package": "mod_security"
  },
  {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:116558",
   "severity": "Important",
   "synopsis": "fontforge security update",
@@ -3881,6 +3929,7 @@
   "package": "fontforge"
  },
  {
+  "title": "Important \u00b7 openssh \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.0",
   "id": "RHSA-2026:116535",
   "severity": "Important",
   "synopsis": "openssh security update",
@@ -3928,6 +3977,7 @@
   "package": "openssh"
  },
  {
+  "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116509",
   "severity": "Important",
   "synopsis": "gstreamer1 security update",
@@ -3951,6 +4001,7 @@
   "package": "gstreamer1"
  },
  {
+  "title": "Important \u00b7 httpd:2.4 \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116496",
   "severity": "Important",
   "synopsis": "httpd:2.4 security update",
@@ -3978,6 +4029,7 @@
   "package": "httpd:2.4"
  },
  {
+  "title": "Important \u00b7 nodejs22 \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:116486",
   "severity": "Important",
   "synopsis": "nodejs22 security update",
@@ -4025,6 +4077,7 @@
   "package": "nodejs22"
  },
  {
+  "title": "Important \u00b7 mod_md \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116481",
   "severity": "Important",
   "synopsis": "mod_md security, bug fix, and enhancement update",
@@ -4048,6 +4101,7 @@
   "package": "mod_md"
  },
  {
+  "title": "Important \u00b7 postgresql16 \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.8",
   "id": "RHSA-2026:116469",
   "severity": "Important",
   "synopsis": "postgresql16 security update",
@@ -4251,6 +4305,7 @@
   "package": "postgresql16"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 9.9 \u00b7 CVSS 9.1",
   "id": "RHSA-2026:116455",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -4406,6 +4461,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 skopeo \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
   "id": "RHSA-2026:116463",
   "severity": "Important",
   "synopsis": "skopeo security update",
@@ -4429,6 +4485,7 @@
   "package": "skopeo"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.0 EUS \u00b7 CVSS 9.8",
   "id": "RHSA-2026:115933",
   "severity": "Important",
   "synopsis": "kernel security update",
@@ -4464,6 +4521,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.3 \u00b7 CVSS 9.1",
   "id": "RHSA-2026:115622",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -4787,6 +4845,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 kernel-rt \u00b7 RHEL 8.10 \u00b7 CVSS 9.1",
   "id": "RHSA-2026:115621",
   "severity": "Important",
   "synopsis": "kernel-rt security, bug fix, and enhancement update",
@@ -4918,6 +4977,7 @@
   "package": "kernel-rt"
  },
  {
+  "title": "Important \u00b7 freeradius \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.5",
   "id": "RHSA-2026:115520",
   "severity": "Important",
   "synopsis": "freeradius security update",
@@ -4947,6 +5007,7 @@
   "package": "freeradius"
  },
  {
+  "title": "Important \u00b7 postgresql:15 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.8",
   "id": "RHSA-2026:115030",
   "severity": "Important",
   "synopsis": "postgresql:15 security, bug fix, and enhancement update",
@@ -5142,6 +5203,7 @@
   "package": "postgresql:15"
  },
  {
+  "title": "Important \u00b7 libfontenc \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.8",
   "id": "RHSA-2026:115519",
   "severity": "Important",
   "synopsis": "libfontenc security update",
@@ -5165,6 +5227,7 @@
   "package": "libfontenc"
  },
  {
+  "title": "Important \u00b7 postgresql \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.8",
   "id": "RHSA-2026:115439",
   "severity": "Important",
   "synopsis": "postgresql security update",
@@ -5350,6 +5413,7 @@
   "package": "postgresql"
  },
  {
+  "title": "Important \u00b7 mod_md \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:115442",
   "severity": "Important",
   "synopsis": "mod_md security update",
@@ -5373,6 +5437,7 @@
   "package": "mod_md"
  },
  {
+  "title": "Important \u00b7 nodejs:22 \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:115437",
   "severity": "Important",
   "synopsis": "nodejs:22 security update",
@@ -5466,6 +5531,7 @@
   "package": "nodejs:22"
  },
  {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
   "id": "RHSA-2026:115009",
   "severity": "Important",
   "synopsis": "fontforge security update",
@@ -5489,6 +5555,7 @@
   "package": "fontforge"
  },
  {
+  "title": "Important \u00b7 buildah \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
   "id": "RHSA-2026:114974",
   "severity": "Important",
   "synopsis": "buildah security update",
@@ -5512,6 +5579,7 @@
   "package": "buildah"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.2 EUS \u00b7 CVSS 9.8",
   "id": "RHSA-2026:115014",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -5763,6 +5831,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 8.10 \u00b7 CVSS 9.1",
   "id": "RHSA-2026:115319",
   "severity": "Important",
   "synopsis": "kernel security, bug fix, and enhancement update",
@@ -5894,6 +5963,7 @@
   "package": "kernel"
  },
  {
+  "title": "Important \u00b7 expat \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:115016",
   "severity": "Important",
   "synopsis": "expat security update",
@@ -5923,6 +5993,7 @@
   "package": "expat"
  },
  {
+  "title": "Important \u00b7 webkit2gtk3 \u00b7 RHEL 8.10 \u00b7 CVSS 9.6",
   "id": "RHSA-2026:115057",
   "severity": "Important",
   "synopsis": "webkit2gtk3 security update",
@@ -6204,6 +6275,7 @@
   "package": "webkit2gtk3"
  },
  {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 10.3 \u00b7 CVSS 7.8",
   "id": "RHSA-2026:115018",
   "severity": "Important",
   "synopsis": "fontforge security update",
@@ -6227,6 +6299,7 @@
   "package": "fontforge"
  },
  {
+  "title": "Important \u00b7 mod_security \u00b7 RHEL 10.3 \u00b7 CVSS 8.6",
   "id": "RHSA-2026:115170",
   "severity": "Important",
   "synopsis": "mod_security security, bug fix, and enhancement update",
@@ -6250,6 +6323,7 @@
   "package": "mod_security"
  },
  {
+  "title": "Important \u00b7 python-dns \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
   "id": "RHSA-2026:115081",
   "severity": "Important",
   "synopsis": "python-dns security update",
@@ -6273,6 +6347,7 @@
   "package": "python-dns"
  },
  {
+  "title": "Important \u00b7 postgresql:15 \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.8",
   "id": "RHSA-2026:115021",
   "severity": "Important",
   "synopsis": "postgresql:15 security update",
@@ -6468,6 +6543,7 @@
   "package": "postgresql:15"
  },
  {
+  "title": "Important \u00b7 rsyslog \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:115029",
   "severity": "Important",
   "synopsis": "rsyslog security, bug fix, and enhancement update",
@@ -6497,6 +6573,7 @@
   "package": "rsyslog"
  },
  {
+  "title": "Important \u00b7 webkit2gtk3 \u00b7 RHEL 9.9 \u00b7 CVSS 9.6",
   "id": "RHSA-2026:115008",
   "severity": "Important",
   "synopsis": "webkit2gtk3 security update",
@@ -6778,6 +6855,7 @@
   "package": "webkit2gtk3"
  },
  {
+  "title": "Important \u00b7 rsyslog \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:114980",
   "severity": "Important",
   "synopsis": "rsyslog security update",
@@ -6807,6 +6885,7 @@
   "package": "rsyslog"
  },
  {
+  "title": "Important \u00b7 gstreamer1-plugins-bad-free \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
   "id": "RHSA-2026:114997",
   "severity": "Important",
   "synopsis": "gstreamer1-plugins-bad-free security update",
@@ -6830,6 +6909,7 @@
   "package": "gstreamer1-plugins-bad-free"
  },
  {
+  "title": "Important \u00b7 emacs \u00b7 RHEL 9.9 \u00b7 CVSS 7.1",
   "id": "RHSA-2026:115145",
   "severity": "Important",
   "synopsis": "emacs security update",

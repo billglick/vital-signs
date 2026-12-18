@@ -1,5 +1,6 @@
 [
  {
+  "title": "Critical \u00b7 389-ds-base \u00b7 RHEL 10.3 \u00b7 CVSS 9.8",
   "id": "RHSA-2026:116552",
   "severity": "Critical",
   "synopsis": "389-ds-base security, bug fix, and enhancement update",
@@ -29,6 +30,7 @@
   "package": "389-ds-base"
  },
  {
+  "title": "Critical \u00b7 389-ds-base \u00b7 RHEL 10.2 EUS \u00b7 CVSS 9.8",
   "id": "RHSA-2026:116551",
   "severity": "Critical",
   "synopsis": "389-ds-base security, bug fix, and enhancement update",
@@ -58,6 +60,7 @@
   "package": "389-ds-base"
  },
  {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.2 EUS \u00b7 CVSS 9.4",
   "id": "RHSA-2026:115082",
   "severity": "Critical",
   "synopsis": "kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_77_1 security update",
@@ -130,6 +133,7 @@
   "package": "kernel live patch (kpatch)"
  },
  {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.8 EUS \u00b7 CVSS 9.4",
   "id": "RHSA-2026:112667",
   "severity": "Critical",
   "synopsis": "kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
@@ -203,6 +207,7 @@
   "package": "kernel live patch (kpatch)"
  },
  {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 8.10 \u00b7 CVSS 9.4",
   "id": "RHSA-2026:115026",
   "severity": "Critical",
   "synopsis": "kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security, bug fix, and enhancement update",
@@ -290,6 +295,7 @@
   "package": "kernel live patch (kpatch)"
  },
  {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.3 \u00b7 CVSS 9.4",
   "id": "RHSA-2026:115172",
   "severity": "Critical",
   "synopsis": "kpatch-patch-6_12_0-264_20_1 security update",
