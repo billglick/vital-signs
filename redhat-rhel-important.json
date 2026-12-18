@@ -1,5 +1,29 @@
 [
  {
+  "title": "Important \u00b7 shadow-utils \u00b7 RHEL 10.3 \u00b7 CVSS 8.8",
+  "id": "RHSA-2026:118837",
+  "severity": "Important",
+  "synopsis": "shadow-utils security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118837",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Fri, 18 Dec 2026 18:21:55 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-150246",
+    "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150246"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "shadow-utils 4.15.0-13.el10_3.1"
+  ],
+  "summary": "An update for shadow-utils is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "shadow-utils"
+ },
+ {
   "title": "Important \u00b7 php \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
   "id": "RHSA-2026:118808",
   "severity": "Important",

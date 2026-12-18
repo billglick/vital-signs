@@ -4,7 +4,27 @@
 <title>Vital Signs — RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 18:15:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:22:24 +0000</lastBuildDate>
+<image>
+<url>https://billglick.github.io/vital-signs/branding/avatar-badge.png</url>
+<title>Vital Signs — RHEL Important Security Advisories</title>
+<link>https://billglick.github.io/vital-signs/</link>
+</image>
+<item>
+<title>Important · shadow-utils · RHEL 10.3 · CVSS 8.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:118837</link>
+<guid isPermaLink="false">RHSA-2026:118837</guid>
+<pubDate>Fri, 18 Dec 2026 18:21:55 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:shadow-utils</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>shadow-utils</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:118837">RHSA-2026:118837</a> · Issued: Fri, 18 Dec 2026 18:21:55 +0000</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · <a href="https://access.redhat.com/security/cve/CVE-2026-150246">CVE-2026-150246</a> — shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root</li>
+</ul>
+<p><strong>Fixed packages:</strong> shadow-utils 4.15.0-13.el10_3.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · php · RHEL 9.8 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118808</link>
