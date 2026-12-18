@@ -4,7 +4,7 @@
 <title>Debian Important Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian security advisories (DSA for the current stable release, DLA for the current LTS release) whose highest CVE score in the U.S. National Vulnerability Database (NVD) is below 9.0, including advisories NVD has not scored yet. Debian assigns no severity ratings; the Critical/Important split is defined by Vital Signs on NVD scores. Unofficial filtered view. Source data: Debian Security Advisories (Debian Security Team / Debian LTS Team) via the Debian Security Tracker; CVE scores from the NVD; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 22:48:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:47:36 +0000</lastBuildDate>
 <item>
 <title>Important · dropbear · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
@@ -52,11 +52,11 @@
 <p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
 <p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-120375</li>
-<li>CVSS 6.5 · CVE-2026-125627</li>
 <li>CVSS 7.5 · CVE-2026-125628</li>
-<li>CVE-2026-125632</li>
+<li>CVSS 6.5 · CVE-2026-125627</li>
 <li>CVSS 4.3 · CVE-2026-125635</li>
+<li>CVE-2026-120375</li>
+<li>CVE-2026-125632</li>
 <li>CVE-2026-125636</li>
 <li>CVE-2026-135112</li>
 <li>CVE-2026-135113</li>
@@ -215,12 +215,12 @@
 <p>CVE-2026-80186</p>
 <p>Parsing a remote name copied the name into a stack buffer of HCI_MAX_NAME_LENGTH plus two bytes without first limiting the length.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.6 · CVE-2026-80186</li>
 <li>CVSS 7.1 · CVE-2026-19774</li>
 <li>CVSS 6.3 · CVE-2026-75032</li>
 <li>CVSS 5.7 · CVE-2026-80185</li>
-<li>CVSS 7.6 · CVE-2026-80186</li>
-<li>CVE-2026-85218</li>
 <li>CVSS 5.5 · CVE-2026-105460</li>
+<li>CVE-2026-85218</li>
 </ul>
 <p><strong>Fixed packages:</strong> bluez 5.66-1+deb12u3 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.6 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -237,20 +237,20 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gst-plugins-bad1.0</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6713-1 · Issued: December 14, 2026</p>
 <p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 3.7 · CVE-2026-14935</li>
-<li>CVSS 6.5 · CVE-2026-53702</li>
-<li>CVSS 7.1 · CVE-2026-59691</li>
+<li>CVSS 8.8 · CVE-2026-119777</li>
 <li>CVSS 7.5 · CVE-2026-59692</li>
+<li>CVSS 7.1 · CVE-2026-59691</li>
+<li>CVSS 7.1 · CVE-2026-125707</li>
+<li>CVSS 6.5 · CVE-2026-53702</li>
 <li>CVSS 6.5 · CVE-2026-119727</li>
 <li>CVSS 6.5 · CVE-2026-119728</li>
 <li>CVSS 6.5 · CVE-2026-119729</li>
-<li>CVSS 8.8 · CVE-2026-119777</li>
 <li>CVSS 6.5 · CVE-2026-121259</li>
-<li>CVSS 6.1 · CVE-2026-121601</li>
 <li>CVSS 6.5 · CVE-2026-121611</li>
 <li>CVSS 6.5 · CVE-2026-125706</li>
-<li>CVSS 7.1 · CVE-2026-125707</li>
 <li>CVSS 6.5 · CVE-2026-125734</li>
+<li>CVSS 6.1 · CVE-2026-121601</li>
+<li>CVSS 3.7 · CVE-2026-14935</li>
 </ul>
 <p><strong>Fixed packages:</strong> gst-plugins-bad1.0 1.26.2-3+deb13u4 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -298,10 +298,10 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openvpn</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6710-1 · Issued: December 13, 2026</p>
 <p>Multiple security vulnerabilities were discovered in OpenVPN, which could result in denial of service or authentication bypass.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.2 · CVE-2026-84471</li>
 <li>CVSS 8.7 · CVE-2026-84732</li>
-<li>CVSS 7.6 · CVE-2026-84790</li>
 <li>CVSS 8.7 · CVE-2026-135412</li>
+<li>CVSS 7.6 · CVE-2026-84790</li>
+<li>CVSS 7.2 · CVE-2026-84471</li>
 <li>CVSS 7.1 · CVE-2026-142094</li>
 </ul>
 <p><strong>Fixed packages:</strong> openvpn 2.6.14-1+deb13u4 (trixie)</p>
@@ -320,10 +320,10 @@
 <p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-85150</li>
+<li>CVSS 7.5 · CVE-2026-125712</li>
 <li>CVSS 6.5 · CVE-2026-119729</li>
 <li>CVSS 6.5 · CVE-2026-119842</li>
 <li>CVSS 6.5 · CVE-2026-125040</li>
-<li>CVSS 7.5 · CVE-2026-125712</li>
 </ul>
 <p><strong>Fixed packages:</strong> gst-plugins-base1.0 1.26.2-1+deb13u3 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -378,13 +378,13 @@
 <p>Several vulnerabilities were discovered in unbound, a validating, recursive, caching DNS resolver, which could result in denial of service or information disclosure.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-129515</li>
+<li>CVSS 6.4 · CVE-2026-134909</li>
 <li>CVSS 5.9 · CVE-2026-129554</li>
 <li>CVSS 5.9 · CVE-2026-133572</li>
 <li>CVSS 5.3 · CVE-2026-134904</li>
-<li>CVSS 6.4 · CVE-2026-134909</li>
-<li>CVSS 3.7 · CVE-2026-134912</li>
 <li>CVSS 5.3 · CVE-2026-134918</li>
 <li>CVSS 5.3 · CVE-2026-137154</li>
+<li>CVSS 3.7 · CVE-2026-134912</li>
 </ul>
 <p><strong>Fixed packages:</strong> unbound 1.26.3-0+deb13u1 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -405,9 +405,9 @@
 <p>CVE-2026-49265</p>
 <p>PKCE checks compare attacker-supplied code_verifier values with stored challenges using ordinary string equality.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.1 · CVE-2026-49264</li>
-<li>CVSS 6.8 · CVE-2026-49265</li>
 <li>CVSS 8.4 · CVE-2026-118669</li>
+<li>CVSS 6.8 · CVE-2026-49265</li>
+<li>CVSS 6.1 · CVE-2026-49264</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-oauthlib 3.2.2-1+deb12u1 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.4 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -456,8 +456,8 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>emacs</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6703-1 · Issued: December 10, 2026</p>
 <p>Two security vulnerabilities were discovered in GNU Emacs, which could result in local command execution in TRAMP or denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.1 · CVE-2026-77219</li>
 <li>CVSS 7.8 · CVE-2026-79992</li>
+<li>CVSS 7.1 · CVE-2026-77219</li>
 </ul>
 <p><strong>Fixed packages:</strong> emacs 1:30.1+1-6+deb13u2 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -490,10 +490,10 @@
 <p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-110538.html https://www.samba.org/samba/security/CVE-2026-120378.html https://www.samba.org/samba/security/CVE-2026-120972.html https://www.samba.org/samba/security/CVE-2026-126983.html</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2026-110538</li>
-<li>CVSS 4.9 · CVE-2026-120378</li>
 <li>CVSS 8.3 · CVE-2026-120972</li>
 <li>CVSS 7.4 · CVE-2026-126983</li>
 <li>CVSS 5.9 · CVE-2026-135111</li>
+<li>CVSS 4.9 · CVE-2026-120378</li>
 </ul>
 <p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u2 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -510,11 +510,11 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>containerd</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6700-1 · Issued: December 10, 2026</p>
 <p>Multiple vulnerabilities were discovered in containerd, a container runtime, which could result in security restriction bypass, denial of service, or propagation of untrusted image metadata.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-46680</li>
-<li>CVSS 5.5 · CVE-2026-47262</li>
 <li>CVSS 8.8 · CVE-2026-53488</li>
+<li>CVSS 7.8 · CVE-2026-46680</li>
 <li>CVSS 6.9 · CVE-2026-53493</li>
 <li>CVSS 6.8 · CVE-2026-53495</li>
+<li>CVSS 5.5 · CVE-2026-47262</li>
 <li>CVSS 4.6 · CVE-2026-95838</li>
 </ul>
 <p><strong>Fixed packages:</strong> containerd 1.7.24~ds1-6+deb13u2 (trixie)</p>
@@ -532,24 +532,24 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>imagemagick</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6698-1 · Issued: December 10, 2026</p>
 <p>Several vulnerabilities were discovered in ImageMagick, an image processing suite. Processing crafted images could lead to denial of service, memory corruption, disclosure of sensitive information, or bypass of file access and resource limits. In addition, a crafted output filename could inject code into source files generated by certain image encoders.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-119124</li>
+<li>CVSS 6.7 · CVE-2026-130663</li>
 <li>CVSS 6.5 · CVE-2026-123273</li>
+<li>CVSS 5.5 · CVE-2026-119124</li>
+<li>CVSS 5.3 · CVE-2026-130655</li>
+<li>CVSS 5.3 · CVE-2026-130659</li>
+<li>CVSS 5.3 · CVE-2026-130661</li>
+<li>CVSS 4.4 · CVE-2026-130657</li>
+<li>CVSS 4.4 · CVE-2026-130667</li>
+<li>CVSS 3.7 · CVE-2026-130656</li>
+<li>CVSS 3.7 · CVE-2026-130658</li>
+<li>CVSS 3.7 · CVE-2026-130665</li>
 <li>CVSS 3.3 · CVE-2026-130651</li>
 <li>CVSS 3.3 · CVE-2026-130652</li>
 <li>CVSS 3.3 · CVE-2026-130653</li>
-<li>CVSS 5.3 · CVE-2026-130655</li>
-<li>CVSS 3.7 · CVE-2026-130656</li>
-<li>CVSS 4.4 · CVE-2026-130657</li>
-<li>CVSS 3.7 · CVE-2026-130658</li>
-<li>CVSS 5.3 · CVE-2026-130659</li>
 <li>CVSS 3.3 · CVE-2026-130660</li>
-<li>CVSS 5.3 · CVE-2026-130661</li>
-<li>CVSS 6.7 · CVE-2026-130663</li>
-<li>CVSS 2.5 · CVE-2026-130664</li>
-<li>CVSS 3.7 · CVE-2026-130665</li>
-<li>CVSS 4.4 · CVE-2026-130667</li>
 <li>CVSS 3.3 · CVE-2026-130669</li>
 <li>CVSS 3.3 · CVE-2026-130670</li>
+<li>CVSS 2.5 · CVE-2026-130664</li>
 </ul>
 <p><strong>Fixed packages:</strong> imagemagick 8:7.1.1.43+dfsg1-1+deb13u15 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 6.7 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -611,12 +611,12 @@
 <p>CVE-2026-107349</p>
 <p>Jackds Security discovered that an infinite loop allows an unauthenticated remote attacker to cause a denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-6668</li>
-<li>CVSS 5.9 · CVE-2026-6669</li>
-<li>CVSS 7.5 · CVE-2026-19888</li>
-<li>CVSS 5.9 · CVE-2026-107348</li>
-<li>CVSS 7.5 · CVE-2026-107349</li>
 <li>CVSS 8.8 · CVE-2026-107350</li>
+<li>CVSS 7.5 · CVE-2026-6668</li>
+<li>CVSS 7.5 · CVE-2026-19888</li>
+<li>CVSS 7.5 · CVE-2026-107349</li>
+<li>CVSS 5.9 · CVE-2026-6669</li>
+<li>CVSS 5.9 · CVE-2026-107348</li>
 </ul>
 <p><strong>Fixed packages:</strong> pgbouncer 1.24.1-1+deb13u3 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -633,14 +633,14 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>glibc</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6693-1 · Issued: December 8, 2026</p>
 <p>Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-136270</li>
 <li>CVSS 7.0 · CVE-2026-84243</li>
-<li>CVSS 3.7 · CVE-2026-100290</li>
-<li>CVSS 4.8 · CVE-2026-115819</li>
 <li>CVSS 5.9 · CVE-2026-121757</li>
 <li>CVSS 5.9 · CVE-2026-121758</li>
 <li>CVSS 5.9 · CVE-2026-124024</li>
+<li>CVSS 4.8 · CVE-2026-115819</li>
+<li>CVSS 3.7 · CVE-2026-100290</li>
 <li>CVSS 3.7 · CVE-2026-126765</li>
-<li>CVSS 7.8 · CVE-2026-136270</li>
 </ul>
 <p><strong>Fixed packages:</strong> glibc 2.41-12+deb13u6 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -657,10 +657,10 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dbus</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6692-1 · Issued: December 8, 2026</p>
 <p>Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-143951</li>
 <li>CVSS 6.2 · CVE-2026-120749</li>
 <li>CVSS 6.2 · CVE-2026-128886</li>
 <li>CVSS 6.2 · CVE-2026-128987</li>
-<li>CVSS 8.8 · CVE-2026-143951</li>
 <li>CVSS 5.5 · CVE-2026-143952</li>
 </ul>
 <p><strong>Fixed packages:</strong> dbus 1.16.6-0+deb13u1 (trixie)</p>
@@ -717,10 +717,10 @@
 <p>Missing validation of Extended Boot Records (EBR) was found in the DOS partition table parser of libblkid. A crafted disk image could cause an integer overflow when computing partition offsets and register partitions outside the extended partition, or use EBR links pointing backwards that could cause a loop.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 2.38.1-5+deb12u4.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.0 · CVE-2026-53615</li>
+<li>CVSS 7.0 · CVE-2026-53613</li>
 <li>CVSS 5.3 · CVE-2026-13595</li>
 <li>CVSS 4.7 · CVE-2026-27456</li>
-<li>CVSS 7.0 · CVE-2026-53613</li>
-<li>CVSS 8.0 · CVE-2026-53615</li>
 </ul>
 <p><strong>Fixed packages:</strong> util-linux 2.38.1-5+deb12u4 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.0 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -738,10 +738,10 @@
 <p>Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 2.36-9+deb12u15.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 4.8 · CVE-2026-115819</li>
-<li>CVSS 5.9 · CVE-2026-121758</li>
-<li>CVSS 3.7 · CVE-2026-126765</li>
 <li>CVSS 7.8 · CVE-2026-136270</li>
+<li>CVSS 5.9 · CVE-2026-121758</li>
+<li>CVSS 4.8 · CVE-2026-115819</li>
+<li>CVSS 3.7 · CVE-2026-126765</li>
 </ul>
 <p><strong>Fixed packages:</strong> glibc 2.36-9+deb12u15 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -777,10 +777,10 @@
 <p>Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 1.14.10-1~deb12u2.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-143951</li>
 <li>CVSS 6.2 · CVE-2026-120749</li>
 <li>CVSS 6.2 · CVE-2026-128886</li>
 <li>CVSS 6.2 · CVE-2026-128987</li>
-<li>CVSS 8.8 · CVE-2026-143951</li>
 <li>CVSS 5.5 · CVE-2026-143952</li>
 </ul>
 <p><strong>Fixed packages:</strong> dbus 1.14.10-1~deb12u2 (bookworm)</p>
@@ -922,10 +922,10 @@
 <p>CVE-2026-84732</p>
 <p>The reliable control channel doubled its retransmit timeout on every retry until that calculation overflowed. It also counted an acknowledgment for a packet ID outside the send window toward an early retransmit. A remote attacker can send those acknowledgments on UDP before the TLS handshake authenticates the peer.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.2 · CVE-2026-84471</li>
 <li>CVSS 8.7 · CVE-2026-84732</li>
-<li>CVSS 7.6 · CVE-2026-84790</li>
 <li>CVSS 8.7 · CVE-2026-135412</li>
+<li>CVSS 7.6 · CVE-2026-84790</li>
+<li>CVSS 7.2 · CVE-2026-84471</li>
 <li>CVSS 7.1 · CVE-2026-142094</li>
 </ul>
 <p><strong>Fixed packages:</strong> openvpn 2.6.14-0+deb12u3 (bookworm)</p>
@@ -977,19 +977,19 @@
 <p>Several vulnerabilities have been discovered in OpenSSL, a Secure Sockets Layer toolkit, which could result in denial of service or information disclosure.</p>
 <p>Additional details can be found in the upstream advisories: https://openssl-library.org/news/secadv/20261110.txt https://openssl-library.org/news/secadv/20261117.txt https://openssl-library.org/news/secadv/20261124.txt https://openssl-library.org/news/secadv/20261201.txt</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.3 · CVE-2026-35190</li>
-<li>CVSS 6.5 · CVE-2026-84785</li>
-<li>CVSS 7.5 · CVE-2026-84786</li>
-<li>CVSS 6.5 · CVE-2026-88822</li>
-<li>CVSS 7.5 · CVE-2026-88823</li>
 <li>CVSS 8.1 · CVE-2026-95691</li>
-<li>CVSS 7.5 · CVE-2026-95692</li>
 <li>CVSS 7.7 · CVE-2026-107493</li>
+<li>CVSS 7.5 · CVE-2026-84786</li>
+<li>CVSS 7.5 · CVE-2026-88823</li>
+<li>CVSS 7.5 · CVE-2026-95692</li>
 <li>CVSS 7.5 · CVE-2026-107494</li>
 <li>CVSS 7.5 · CVE-2026-107496</li>
-<li>CVSS 6.5 · CVE-2026-120666</li>
 <li>CVSS 7.5 · CVE-2026-121482</li>
 <li>CVSS 7.5 · CVE-2026-124709</li>
+<li>CVSS 6.5 · CVE-2026-84785</li>
+<li>CVSS 6.5 · CVE-2026-88822</li>
+<li>CVSS 6.5 · CVE-2026-120666</li>
+<li>CVSS 5.3 · CVE-2026-35190</li>
 </ul>
 <p><strong>Fixed packages:</strong> openssl 3.5.10-1~deb13u1 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.1 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1036,12 +1036,12 @@
 <p>CVE-2026-10275</p>
 <p>A buffer overflow was discovered in the pkcs11-tool utility, in the test_kpgen_certwrite function. Processing specially crafted input could trigger this issue, potentially resulting in memory corruption.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.7 · CVE-2025-13763</li>
 <li>CVSS 6.8 · CVE-2025-49010</li>
 <li>CVSS 6.8 · CVE-2025-66037</li>
 <li>CVSS 6.8 · CVE-2025-66215</li>
-<li>CVSS 5.0 · CVE-2026-10275</li>
+<li>CVSS 5.7 · CVE-2025-13763</li>
 <li>CVSS 5.5 · CVE-2026-103531</li>
+<li>CVSS 5.0 · CVE-2026-10275</li>
 </ul>
 <p><strong>Fixed packages:</strong> opensc 0.23.0-0.3+deb12u3 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 6.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1214,12 +1214,12 @@
 <p>CVE-2026-84449</p>
 <p>The row stride and the row index of an interleaved image were computed in a 32-bit integer. When the stride overflows, the plane is shorter than the image and a later write walks off that buffer. When the stride still fits but the row index does not, color conversion and scaling walk off the full-size plane.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.1 · CVE-2026-32882</li>
 <li>CVSS 7.5 · CVE-2026-47247</li>
 <li>CVSS 7.5 · CVE-2026-84384</li>
 <li>CVSS 7.5 · CVE-2026-84447</li>
-<li>CVSS 3.7 · CVE-2026-84449</li>
+<li>CVSS 7.1 · CVE-2026-32882</li>
 <li>CVSS 5.9 · CVE-2026-142504</li>
+<li>CVSS 3.7 · CVE-2026-84449</li>
 </ul>
 <p><strong>Fixed packages:</strong> libheif 1.15.1-1+deb12u2 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1237,23 +1237,23 @@
 <p>Multiple security vulnerabilities were discovered in imagemagick, a software suite used for editing and manipulating digital images, which could lead to denial of service, information disclosure or potentially arbitrary code execution if malformed images are processed.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 8:6.9.11.60+dfsg-1.6+deb12u16.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 2.5 · CVE-2026-109282</li>
+<li>CVSS 6.7 · CVE-2026-130663</li>
 <li>CVSS 6.5 · CVE-2026-123273</li>
+<li>CVSS 5.3 · CVE-2026-130655</li>
+<li>CVSS 5.3 · CVE-2026-130659</li>
+<li>CVSS 4.4 · CVE-2026-130657</li>
+<li>CVSS 4.4 · CVE-2026-130667</li>
+<li>CVSS 3.7 · CVE-2026-130656</li>
+<li>CVSS 3.7 · CVE-2026-130658</li>
+<li>CVSS 3.7 · CVE-2026-130662</li>
+<li>CVSS 3.5 · CVE-2026-130654</li>
 <li>CVSS 3.3 · CVE-2026-130651</li>
 <li>CVSS 3.3 · CVE-2026-130652</li>
 <li>CVSS 3.3 · CVE-2026-130653</li>
-<li>CVSS 3.5 · CVE-2026-130654</li>
-<li>CVSS 5.3 · CVE-2026-130655</li>
-<li>CVSS 3.7 · CVE-2026-130656</li>
-<li>CVSS 4.4 · CVE-2026-130657</li>
-<li>CVSS 3.7 · CVE-2026-130658</li>
-<li>CVSS 5.3 · CVE-2026-130659</li>
 <li>CVSS 3.3 · CVE-2026-130660</li>
-<li>CVSS 3.7 · CVE-2026-130662</li>
-<li>CVSS 6.7 · CVE-2026-130663</li>
-<li>CVSS 2.5 · CVE-2026-130664</li>
-<li>CVSS 4.4 · CVE-2026-130667</li>
 <li>CVSS 3.3 · CVE-2026-130670</li>
+<li>CVSS 2.5 · CVE-2026-109282</li>
+<li>CVSS 2.5 · CVE-2026-130664</li>
 </ul>
 <p><strong>Fixed packages:</strong> imagemagick 8:6.9.11.60+dfsg-1.6+deb12u16 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 6.7 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1326,14 +1326,14 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>pdns</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6672-1 · Issued: November 30, 2026</p>
 <p>Multiple vulnerabiliites have been discovered in the PowerDNS DNS server, which could result in denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 4.3 · CVE-2026-123756</li>
-<li>CVSS 7.4 · CVE-2026-123757</li>
-<li>CVSS 4.4 · CVE-2026-123758</li>
-<li>CVSS 4.8 · CVE-2026-123759</li>
 <li>CVSS 7.6 · CVE-2026-123762</li>
 <li>CVSS 7.5 · CVE-2026-123764</li>
-<li>CVSS 6.5 · CVE-2026-124727</li>
 <li>CVSS 7.5 · CVE-2026-124728</li>
+<li>CVSS 7.4 · CVE-2026-123757</li>
+<li>CVSS 6.5 · CVE-2026-124727</li>
+<li>CVSS 4.8 · CVE-2026-123759</li>
+<li>CVSS 4.4 · CVE-2026-123758</li>
+<li>CVSS 4.3 · CVE-2026-123756</li>
 </ul>
 <p><strong>Fixed packages:</strong> pdns 4.9.20-0+deb13u1 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.6 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1384,22 +1384,22 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>symfony</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6668-1 · Issued: November 29, 2026</p>
 <p>Multiple vulnerabilities have been found in the Symfony PHP framework which could lead to a bypass of access restrictions, information disclosure or denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-133760</li>
+<li>CVSS 8.7 · CVE-2026-133761</li>
+<li>CVSS 8.3 · CVE-2026-134792</li>
+<li>CVSS 8.2 · CVE-2026-133757</li>
 <li>CVSS 7.0 · CVE-2026-133743</li>
+<li>CVSS 6.3 · CVE-2026-133748</li>
+<li>CVSS 6.3 · CVE-2026-133752</li>
+<li>CVSS 6.3 · CVE-2026-133758</li>
+<li>CVSS 6.3 · CVE-2026-133759</li>
 <li>CVSS 5.3 · CVE-2026-133745</li>
 <li>CVSS 5.3 · CVE-2026-133746</li>
-<li>CVSS 6.3 · CVE-2026-133748</li>
-<li>CVSS 2.3 · CVE-2026-133749</li>
-<li>CVSS 6.3 · CVE-2026-133752</li>
 <li>CVSS 5.3 · CVE-2026-133753</li>
 <li>CVSS 5.3 · CVE-2026-133754</li>
 <li>CVSS 5.3 · CVE-2026-133756</li>
-<li>CVSS 8.2 · CVE-2026-133757</li>
-<li>CVSS 6.3 · CVE-2026-133758</li>
-<li>CVSS 6.3 · CVE-2026-133759</li>
-<li>CVSS 8.7 · CVE-2026-133760</li>
-<li>CVSS 8.7 · CVE-2026-133761</li>
 <li>CVSS 5.3 · CVE-2026-134790</li>
-<li>CVSS 8.3 · CVE-2026-134792</li>
+<li>CVSS 2.3 · CVE-2026-133749</li>
 </ul>
 <p><strong>Fixed packages:</strong> symfony 6.4.51+dfsg-0+deb13u1 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.7 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1417,8 +1417,8 @@
 <p>Multiple security vulnerabilities were discovered in Ironic, the OpenStack component to manage and provision baremetal servers, which could result in information disclosure or denial of service.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 1:21.4.4-0+deb12u3.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.0 · CVE-2026-89419</li>
 <li>CVSS 5.4 · CVE-2026-90458</li>
+<li>CVSS 5.0 · CVE-2026-89419</li>
 <li>CVSS 4.3 · CVE-2026-115638</li>
 </ul>
 <p><strong>Fixed packages:</strong> ironic 1:21.4.4-0+deb12u3 (bookworm)</p>
@@ -1441,8 +1441,8 @@
 <p>It was discovered that DBI did not release DBD::DBM table locks upon failed `open_data`, thereby causing a subsequent open to hang indefinitely and leading to denial of service.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 1.643-4+deb12u4.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 2.9 · CVE-2026-108518</li>
 <li>CVSS 6.5 · CVE-2026-111879</li>
+<li>CVSS 2.9 · CVE-2026-108518</li>
 </ul>
 <p><strong>Fixed packages:</strong> libdbi-perl 1.643-4+deb12u4 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 6.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1481,8 +1481,8 @@
 <p>Two issues have been found in hsqldb1.8.0, a HSQLDB database enginge. They are related to information disclosure or the execution of arbitrary code.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 1.8.0.10+dfsg-11+deb12u2.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.8 · CVE-2026-101353</li>
 <li>CVSS 8.5 · CVE-2026-104692</li>
+<li>CVSS 6.8 · CVE-2026-101353</li>
 </ul>
 <p><strong>Fixed packages:</strong> hsqldb1.8.0 1.8.0.10+dfsg-11+deb12u2 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1498,25 +1498,25 @@
 <category>pkg:cups</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>cups</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4952-1 · Issued: November 29, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2025-58436</li>
-<li>CVSS 6.7 · CVE-2025-61915</li>
-<li>CVSS 6.3 · CVE-2026-27447</li>
-<li>CVSS 6.5 · CVE-2026-34978</li>
-<li>CVSS 5.3 · CVE-2026-34979</li>
 <li>CVSS 7.5 · CVE-2026-34980</li>
+<li>CVSS 6.7 · CVE-2025-61915</li>
+<li>CVSS 6.5 · CVE-2026-34978</li>
+<li>CVSS 6.5 · CVE-2026-107886</li>
+<li>CVSS 6.3 · CVE-2026-27447</li>
 <li>CVSS 6.2 · CVE-2026-39314</li>
 <li>CVSS 6.2 · CVE-2026-39316</li>
-<li>CVSS 5.4 · CVE-2026-41079</li>
-<li>CVSS 3.3 · CVE-2026-55453</li>
 <li>CVSS 5.7 · CVE-2026-55480</li>
-<li>CVSS 5.3 · CVE-2026-61702</li>
-<li>CVSS 4.3 · CVE-2026-87875</li>
-<li>CVSS 2.5 · CVE-2026-105326</li>
-<li>CVSS 4.0 · CVE-2026-107655</li>
+<li>CVSS 5.5 · CVE-2025-58436</li>
 <li>CVSS 5.5 · CVE-2026-107885</li>
-<li>CVSS 6.5 · CVE-2026-107886</li>
 <li>CVSS 5.5 · CVE-2026-107888</li>
 <li>CVSS 5.5 · CVE-2026-107890</li>
+<li>CVSS 5.4 · CVE-2026-41079</li>
+<li>CVSS 5.3 · CVE-2026-34979</li>
+<li>CVSS 5.3 · CVE-2026-61702</li>
+<li>CVSS 4.3 · CVE-2026-87875</li>
+<li>CVSS 4.0 · CVE-2026-107655</li>
+<li>CVSS 3.3 · CVE-2026-55453</li>
+<li>CVSS 2.5 · CVE-2026-105326</li>
 </ul>
 <p><strong>Fixed packages:</strong> cups 2.4.2-3+deb12u10 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1538,8 +1538,8 @@
 <p>a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller&#x27;s buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 1:1.2.13.dfsg-1+deb12u1.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-27171</li>
 <li>CVSS 7.4 · CVE-2026-85091</li>
+<li>CVSS 5.5 · CVE-2026-27171</li>
 </ul>
 <p><strong>Fixed packages:</strong> zlib 1:1.2.13.dfsg-1+deb12u1 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.4 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1635,9 +1635,9 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>ironic</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6665-1 · Issued: November 27, 2026</p>
 <p>Multiple security vulnerabilities were discovered in Ironic, the OpenStack component to manage and provision baremetal servers, which could result in information disclosure or denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.0 · CVE-2026-89419</li>
-<li>CVSS 5.4 · CVE-2026-90458</li>
 <li>CVSS 6.3 · CVE-2026-90461</li>
+<li>CVSS 5.4 · CVE-2026-90458</li>
+<li>CVSS 5.0 · CVE-2026-89419</li>
 <li>CVSS 4.3 · CVE-2026-115638</li>
 </ul>
 <p><strong>Fixed packages:</strong> ironic 1:29.0.5-0+deb13u4 (trixie)</p>
@@ -1657,13 +1657,13 @@
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.4 · CVE-2026-85561</li>
 <li>CVSS 5.3 · CVE-2026-85562</li>
-<li>CVSS 4.2 · CVE-2026-85563</li>
-<li>CVSS 4.3 · CVE-2026-85564</li>
-<li>CVSS 3.1 · CVE-2026-85565</li>
 <li>CVSS 4.8 · CVE-2026-85566</li>
-<li>CVSS 3.1 · CVE-2026-85567</li>
+<li>CVSS 4.3 · CVE-2026-85564</li>
 <li>CVSS 4.3 · CVE-2026-123755</li>
 <li>CVSS 4.3 · CVE-2026-123756</li>
+<li>CVSS 4.2 · CVE-2026-85563</li>
+<li>CVSS 3.1 · CVE-2026-85565</li>
+<li>CVSS 3.1 · CVE-2026-85567</li>
 </ul>
 <p><strong>Fixed packages:</strong> dnsdist 2.1.4-1~deb13u1 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 5.4 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1786,8 +1786,8 @@
 <p>A privilege escalation flaw where pam_namespace accesses user-controlled paths without proper protection, allowing local users to elevate privileges to root via symlink attacks and race conditions.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 1.5.2-6+deb12u3.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2024-22365</li>
 <li>CVSS 7.8 · CVE-2025-6020</li>
+<li>CVSS 5.5 · CVE-2024-22365</li>
 </ul>
 <p><strong>Fixed packages:</strong> pam 1.5.2-6+deb12u3 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 7.8 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1806,12 +1806,12 @@
 <p>This update also fixes GCVE-25-2026-11-82-1, for which a CVE has not been assigned yet.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 4.96-15+deb12u11.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · CVE-2026-137702</li>
 <li>CVSS 7.8 · CVE-2026-66140</li>
 <li>CVSS 7.8 · CVE-2026-66141</li>
-<li>CVSS 5.3 · CVE-2026-94054</li>
 <li>CVSS 7.5 · CVE-2026-94056</li>
+<li>CVSS 5.3 · CVE-2026-94054</li>
 <li>CVSS 5.3 · CVE-2026-94057</li>
-<li>CVSS 8.1 · CVE-2026-137702</li>
 </ul>
 <p><strong>Fixed packages:</strong> exim4 4.96-15+deb12u11 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.1 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -1999,15 +1999,15 @@
 <p>PostgreSQL JOIN second-order SQL injection in src/mappostgresql.c</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 8.0.0-3+deb12u2.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.1 · CVE-2026-42030</li>
-<li>CVSS 7.5 · CVE-2026-45104</li>
-<li>CVSS 5.3 · CVE-2026-54355</li>
-<li>CVSS 5.3 · CVE-2026-77323</li>
-<li>CVSS 7.5 · CVE-2026-77324</li>
-<li>CVSS 6.1 · CVE-2026-77325</li>
 <li>CVSS 8.6 · CVE-2026-77326</li>
+<li>CVSS 7.5 · CVE-2026-45104</li>
+<li>CVSS 7.5 · CVE-2026-77324</li>
 <li>CVSS 6.9 · CVE-2026-77327</li>
 <li>CVSS 6.9 · CVE-2026-77328</li>
+<li>CVSS 6.1 · CVE-2026-42030</li>
+<li>CVSS 6.1 · CVE-2026-77325</li>
+<li>CVSS 5.3 · CVE-2026-54355</li>
+<li>CVSS 5.3 · CVE-2026-77323</li>
 </ul>
 <p><strong>Fixed packages:</strong> mapserver 8.0.0-3+deb12u2 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.6 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -2082,6 +2082,29 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>mediawiki</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6654-1 · Issued: November 23, 2026</p>
 <p>Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in authorisation bypass, information disclosure, open redirects, denial of service or cross-site scripting.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-132670</li>
+<li>CVSS 8.7 · CVE-2026-132736</li>
+<li>CVSS 6.9 · CVE-2026-132706</li>
+<li>CVSS 6.9 · CVE-2026-132714</li>
+<li>CVSS 6.9 · CVE-2026-132720</li>
+<li>CVSS 6.9 · CVE-2026-132730</li>
+<li>CVSS 6.5 · CVE-2026-132672</li>
+<li>CVSS 6.5 · CVE-2026-132674</li>
+<li>CVSS 5.3 · CVE-2026-132693</li>
+<li>CVSS 5.3 · CVE-2026-132708</li>
+<li>CVSS 5.3 · CVE-2026-132709</li>
+<li>CVSS 5.3 · CVE-2026-132712</li>
+<li>CVSS 5.3 · CVE-2026-132713</li>
+<li>CVSS 5.3 · CVE-2026-132719</li>
+<li>CVSS 5.3 · CVE-2026-132732</li>
+<li>CVSS 5.1 · CVE-2026-132657</li>
+<li>CVSS 5.1 · CVE-2026-132681</li>
+<li>CVSS 5.1 · CVE-2026-132682</li>
+<li>CVSS 5.1 · CVE-2026-132707</li>
+<li>CVSS 5.1 · CVE-2026-132728</li>
+<li>CVSS 5.1 · CVE-2026-132733</li>
+<li>CVSS 4.8 · CVE-2026-132718</li>
+<li>CVSS 4.3 · CVE-2026-132673</li>
 <li>CVE-2026-102966</li>
 <li>CVE-2026-102967</li>
 <li>CVE-2026-102968</li>
@@ -2091,30 +2114,7 @@
 <li>CVE-2026-102973</li>
 <li>CVE-2026-102974</li>
 <li>CVE-2026-102975</li>
-<li>CVSS 5.1 · CVE-2026-132657</li>
-<li>CVSS 8.7 · CVE-2026-132670</li>
-<li>CVSS 6.5 · CVE-2026-132672</li>
-<li>CVSS 4.3 · CVE-2026-132673</li>
-<li>CVSS 6.5 · CVE-2026-132674</li>
 <li>CVE-2026-132680</li>
-<li>CVSS 5.1 · CVE-2026-132681</li>
-<li>CVSS 5.1 · CVE-2026-132682</li>
-<li>CVSS 5.3 · CVE-2026-132693</li>
-<li>CVSS 6.9 · CVE-2026-132706</li>
-<li>CVSS 5.1 · CVE-2026-132707</li>
-<li>CVSS 5.3 · CVE-2026-132708</li>
-<li>CVSS 5.3 · CVE-2026-132709</li>
-<li>CVSS 5.3 · CVE-2026-132712</li>
-<li>CVSS 5.3 · CVE-2026-132713</li>
-<li>CVSS 6.9 · CVE-2026-132714</li>
-<li>CVSS 4.8 · CVE-2026-132718</li>
-<li>CVSS 5.3 · CVE-2026-132719</li>
-<li>CVSS 6.9 · CVE-2026-132720</li>
-<li>CVSS 5.1 · CVE-2026-132728</li>
-<li>CVSS 6.9 · CVE-2026-132730</li>
-<li>CVSS 8.7 · CVE-2026-132736</li>
-<li>CVSS 5.3 · CVE-2026-132732</li>
-<li>CVSS 5.1 · CVE-2026-132733</li>
 </ul>
 <p><strong>Fixed packages:</strong> mediawiki 1:1.43.12+dfsg-1~deb13u1 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.7 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -2150,13 +2150,13 @@
 <p>Multiple vulnerabilities were discovered in pymongo, a Python3 interface to the MongoDB document-oriented database. An attacker may cause memory corruption, denial-of-service, target server confusion or information leak.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 3.11.0-1+deb12u2.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.3 · CVE-2026-88029</li>
-<li>CVSS 5.0 · CVE-2026-96747</li>
-<li>CVSS 6.5 · CVE-2026-96748</li>
 <li>CVSS 8.4 · CVE-2026-96749</li>
+<li>CVSS 8.3 · CVE-2026-88029</li>
+<li>CVSS 6.5 · CVE-2026-96748</li>
+<li>CVSS 5.5 · CVE-2026-129927</li>
+<li>CVSS 5.0 · CVE-2026-96747</li>
 <li>CVSS 4.7 · CVE-2026-106435</li>
 <li>CVSS 3.7 · CVE-2026-129926</li>
-<li>CVSS 5.5 · CVE-2026-129927</li>
 </ul>
 <p><strong>Fixed packages:</strong> pymongo 3.11.0-1+deb12u2 (bookworm)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.4 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -2209,24 +2209,24 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>krb5</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6650-1 · Issued: November 22, 2026</p>
 <p>Multiple security vulnerabilities were discovered in the MIT reference implementation of Kerberos, which could result in authorisation bypass, denial of service or information disclosure.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.0 · CVE-2026-11850</li>
-<li>CVSS 5.3 · CVE-2026-71199</li>
-<li>CVSS 6.3 · CVE-2026-71200</li>
-<li>CVSS 6.8 · CVE-2026-107364</li>
-<li>CVSS 4.1 · CVE-2026-107884</li>
 <li>CVSS 8.2 · CVE-2026-111423</li>
 <li>CVSS 7.5 · CVE-2026-112314</li>
-<li>CVSS 5.3 · CVE-2026-112315</li>
-<li>CVSS 6.5 · CVE-2026-112316</li>
-<li>CVSS 5.3 · CVE-2026-112317</li>
-<li>CVSS 6.5 · CVE-2026-112318</li>
-<li>CVSS 6.5 · CVE-2026-112319</li>
 <li>CVSS 7.5 · CVE-2026-112320</li>
 <li>CVSS 7.5 · CVE-2026-112321</li>
 <li>CVSS 7.5 · CVE-2026-112322</li>
 <li>CVSS 7.5 · CVE-2026-112323</li>
-<li>CVSS 4.7 · CVE-2026-118380</li>
 <li>CVSS 7.5 · CVE-2026-119079</li>
+<li>CVSS 6.8 · CVE-2026-107364</li>
+<li>CVSS 6.5 · CVE-2026-112316</li>
+<li>CVSS 6.5 · CVE-2026-112318</li>
+<li>CVSS 6.5 · CVE-2026-112319</li>
+<li>CVSS 6.3 · CVE-2026-71200</li>
+<li>CVSS 5.3 · CVE-2026-71199</li>
+<li>CVSS 5.3 · CVE-2026-112315</li>
+<li>CVSS 5.3 · CVE-2026-112317</li>
+<li>CVSS 5.0 · CVE-2026-11850</li>
+<li>CVSS 4.7 · CVE-2026-118380</li>
+<li>CVSS 4.1 · CVE-2026-107884</li>
 </ul>
 <p><strong>Fixed packages:</strong> krb5 1.21.3-5+deb13u2 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.2 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -2446,14 +2446,14 @@
 <p>Multiple vulnerabilities were discovered in Nginx, a high-performance web and reverse proxy server, which could result in remote code execution, denial of service, information disclosure or bypassing verification of client certificates.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.1 · CVE-2026-113425</li>
-<li>CVSS 7.5 · CVE-2026-118899</li>
-<li>CVSS 4.8 · CVE-2026-120967</li>
 <li>CVSS 8.1 · CVE-2026-121810</li>
 <li>CVSS 8.1 · CVE-2026-123007</li>
 <li>CVSS 8.1 · CVE-2026-123633</li>
 <li>CVSS 8.1 · CVE-2026-123634</li>
+<li>CVSS 7.5 · CVE-2026-118899</li>
 <li>CVSS 5.3 · CVE-2026-123640</li>
 <li>CVSS 5.3 · CVE-2026-125283</li>
+<li>CVSS 4.8 · CVE-2026-120967</li>
 </ul>
 <p><strong>Fixed packages:</strong> nginx 1.26.3-3+deb13u11 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.1 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
@@ -2556,30 +2556,30 @@
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libreoffice</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6635-1 · Issued: November 18, 2026</p>
 <p>Multiple security vulnerabilities were discovered in LibreOffice, which could result in denial of service, information disclosure or the execution of arbitrary code if malformed document files or hsqldb databases are opened.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.4 · CVE-2026-18563</li>
-<li>CVSS 6.9 · CVE-2026-18564</li>
-<li>CVSS 1.1 · CVE-2026-18565</li>
-<li>CVSS 5.4 · CVE-2026-18566</li>
 <li>CVSS 8.5 · CVE-2026-63277</li>
-<li>CVSS 5.4 · CVE-2026-84234</li>
 <li>CVSS 8.5 · CVE-2026-84443</li>
+<li>CVSS 8.5 · CVE-2026-101352</li>
+<li>CVSS 8.5 · CVE-2026-101892</li>
+<li>CVSS 8.5 · CVE-2026-101930</li>
+<li>CVSS 8.5 · CVE-2026-104007</li>
+<li>CVSS 8.5 · CVE-2026-104692</li>
+<li>CVSS 8.5 · CVE-2026-104920</li>
+<li>CVSS 7.3 · CVE-2026-108169</li>
+<li>CVSS 6.9 · CVE-2026-18564</li>
 <li>CVSS 6.8 · CVE-2026-87932</li>
+<li>CVSS 6.8 · CVE-2026-101353</li>
+<li>CVSS 6.7 · CVE-2026-104933</li>
+<li>CVSS 5.4 · CVE-2026-18563</li>
+<li>CVSS 5.4 · CVE-2026-18566</li>
+<li>CVSS 5.4 · CVE-2026-84234</li>
 <li>CVSS 5.4 · CVE-2026-97892</li>
 <li>CVSS 5.4 · CVE-2026-97894</li>
 <li>CVSS 5.4 · CVE-2026-97999</li>
 <li>CVSS 5.4 · CVE-2026-98100</li>
-<li>CVSS 1.9 · CVE-2026-101351</li>
-<li>CVSS 8.5 · CVE-2026-101352</li>
-<li>CVSS 6.8 · CVE-2026-101353</li>
-<li>CVSS 8.5 · CVE-2026-101892</li>
 <li>CVSS 5.4 · CVE-2026-101929</li>
-<li>CVSS 8.5 · CVE-2026-101930</li>
 <li>CVSS 5.4 · CVE-2026-101933</li>
-<li>CVSS 8.5 · CVE-2026-104007</li>
-<li>CVSS 8.5 · CVE-2026-104692</li>
-<li>CVSS 8.5 · CVE-2026-104920</li>
-<li>CVSS 6.7 · CVE-2026-104933</li>
-<li>CVSS 7.3 · CVE-2026-108169</li>
+<li>CVSS 1.9 · CVE-2026-101351</li>
+<li>CVSS 1.1 · CVE-2026-18565</li>
 </ul>
 <p><strong>Fixed packages:</strong> libreoffice 4:25.2.3-2+deb13u12 (trixie)</p>
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
