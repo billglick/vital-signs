@@ -4,12 +4,37 @@
 <title>Vital Signs — RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 19:47:22 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:47:27 +0000</lastBuildDate>
 <image>
 <url>https://billglick.github.io/vital-signs/branding/avatar-badge.png</url>
 <title>Vital Signs — RHEL Important Security Advisories</title>
 <link>https://billglick.github.io/vital-signs/</link>
 </image>
+<item>
+<title>Important · php8.4 · RHEL 10.2 EUS · CVSS 8.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:118858</link>
+<guid isPermaLink="false">RHSA-2026:118858</guid>
+<pubDate>Fri, 18 Dec 2026 20:29:54 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:php8.4</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>php8.4</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: <a href="https://access.redhat.com/errata/RHSA-2026:118858">RHSA-2026:118858</a> · Issued: Fri, 18 Dec 2026 20:29:54 +0000</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · <a href="https://access.redhat.com/security/cve/CVE-2026-128988">CVE-2026-128988</a> — php: Shell escaping bypass with legacy charsets can lead to command injection</li>
+<li>CVSS 8.1 · <a href="https://access.redhat.com/security/cve/CVE-2026-150691">CVE-2026-150691</a> — php: JIT memory corruption after a process is terminated during a compilation</li>
+<li>CVSS 7.5 · <a href="https://access.redhat.com/security/cve/CVE-2024-8928">CVE-2024-8928</a> — php: temporary files left behind by aborted requests can fill the disk</li>
+<li>CVSS 7.4 · <a href="https://access.redhat.com/security/cve/CVE-2026-151070">CVE-2026-151070</a> — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
+<li>CVSS 6.1 · <a href="https://access.redhat.com/security/cve/CVE-2026-150387">CVE-2026-150387</a> — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
+<li>CVSS 5.9 · <a href="https://access.redhat.com/security/cve/CVE-2026-150690">CVE-2026-150690</a> — php: php: Denial of Service via concurrency issue in OPcache</li>
+<li>CVSS 5.9 · <a href="https://access.redhat.com/security/cve/CVE-2026-150739">CVE-2026-150739</a> — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
+<li>CVSS 5.3 · <a href="https://access.redhat.com/security/cve/CVE-2026-151055">CVE-2026-151055</a> — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
+<li>CVSS 5.3 · <a href="https://access.redhat.com/security/cve/CVE-2026-151056">CVE-2026-151056</a> — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
+<li>CVSS 3.7 · <a href="https://access.redhat.com/security/cve/CVE-2026-150728">CVE-2026-150728</a> — php: PHP: Information disclosure via session ID directory traversal</li>
+<li>CVSS 3.7 · <a href="https://access.redhat.com/security/cve/CVE-2026-151083">CVE-2026-151083</a> — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
+</ul>
+<p><strong>Fixed packages:</strong> php8.4 8.4.29-1.el10_2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · php · RHEL 9.6 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118840</link>
