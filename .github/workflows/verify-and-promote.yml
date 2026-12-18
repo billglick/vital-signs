@@ -7,6 +7,11 @@ name: Verify and promote feed update
 # fast-forward main to the staging commit and tag that commit with the
 # feeds' own collection timestamp (feed-YYYYMMDD-HHMM, UTC). On any
 # validation failure the workflow fails and main is untouched.
+# The tag step is idempotent: a push that does not change the feeds
+# (e.g. a page-only change) re-derives the existing tag; if that tag
+# peels to a commit whose feeds carry the same lastBuildDate it is
+# skipped with a notice and the run succeeds, and only a same-named tag
+# naming a *different* collection fails the run.
 #
 # NOTE: this repository uses the SHA-256 object format. actions/checkout
 # initialises a SHA-1 repo and its fetch fails with "mismatched
@@ -57,7 +62,27 @@ jobs:
           set -euo pipefail
           read -r TAG C_COUNT C_NEWEST I_COUNT I_NEWEST <<<"$(python3 ci/validate_feed.py --tag-info | tail -n 1)"
           echo "Tag: $TAG (Critical: $C_COUNT items, newest $C_NEWEST; Important: $I_COUNT items, newest $I_NEWEST)"
-          git config user.name "Muse (for Bill Glick)"
-          git config user.email "bill-muse-70@muse.ai"
-          git tag -a "$TAG" -m "Vital Signs feed update — Critical: $C_COUNT items (newest $C_NEWEST); Important: $I_COUNT items (newest $I_NEWEST). Tag name encodes the feeds' lastBuildDate (UTC, YYYYMMDD-HHMM)." "$GITHUB_SHA"
-          git push origin "refs/tags/$TAG"
+          # Idempotency: the tag name derives from the feeds' lastBuildDate,
+          # so a push that does not change the feeds (e.g. a page-only
+          # change) re-derives the tag of the collection already promoted.
+          # If that tag already exists AND peels to a commit whose feeds
+          # carry the same lastBuildDate, it genuinely names this same
+          # collection — skip creation and let the run succeed. If a tag of
+          # this name exists but names a different collection, fail loudly.
+          if git ls-remote --exit-code --tags origin "refs/tags/$TAG" >/dev/null 2>&1; then
+            git fetch origin "refs/tags/$TAG:refs/tags/$TAG"
+            TAGGED_COMMIT="$(git rev-parse "refs/tags/$TAG^{commit}")"
+            TAGGED_LBD="$(git show "$TAGGED_COMMIT:redhat-rhel-critical.xml" | grep -o '<lastBuildDate>[^<]*</lastBuildDate>' | head -n 1 | sed -e 's/<[^>]*>//g')"
+            TAGGED_TAG="$(python3 -c "from email.utils import parsedate_to_datetime; from datetime import timezone; import sys; print(parsedate_to_datetime(sys.argv[1]).astimezone(timezone.utc).strftime('feed-%Y%m%d-%H%M'))" "$TAGGED_LBD")"
+            if [ "$TAGGED_TAG" = "$TAG" ]; then
+              echo "::notice::Tag $TAG already exists and peels to $TAGGED_COMMIT, whose feeds carry the same lastBuildDate ($TAGGED_LBD) — this push did not change the feeds, so tag creation is skipped."
+            else
+              echo "Refusing to tag: $TAG already exists but peels to $TAGGED_COMMIT, whose feeds derive $TAGGED_TAG — a different collection. Investigate before re-running." >&2
+              exit 1
+            fi
+          else
+            git config user.name "Muse (for Bill Glick)"
+            git config user.email "bill-muse-70@muse.ai"
+            git tag -a "$TAG" -m "Vital Signs feed update — Critical: $C_COUNT items (newest $C_NEWEST); Important: $I_COUNT items (newest $I_NEWEST). Tag name encodes the feeds' lastBuildDate (UTC, YYYYMMDD-HHMM)." "$GITHUB_SHA"
+            git push origin "refs/tags/$TAG"
+          fi
