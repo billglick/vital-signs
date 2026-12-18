@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vital Signs — RHEL Security Feed (Critical only, enriched)</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 44rem;
+         margin: 2.5rem auto; padding: 0 1rem; line-height: 1.55; color: #1c1c1c; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  .sub { color: #555; margin-top: 0; }
+  code { background: #f0f0f0; padding: .1em .35em; border-radius: .25em; }
+  a.button { display: inline-block; margin: .4rem .4rem .4rem 0; padding: .5rem .9rem;
+             border: 1px solid #a00; color: #a00; border-radius: .4rem; text-decoration: none; }
+  a.button:hover { background: #a00; color: #fff; }
+  footer { margin-top: 3rem; font-size: .85rem; color: #555; border-top: 1px solid #ddd; padding-top: 1rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16161a; color: #e8e8e8; } .sub, footer { color: #aaa; }
+    code { background: #2a2a30; } footer { border-color: #333; }
+  }
+</style>
+</head>
+<body>
+<h1>Vital Signs</h1>
+<p class="sub">Critical-only security advisory feeds, enriched — starting with Red Hat
+Enterprise Linux. An unofficial, personal filtered view.</p>
+
+<p>Vital Signs watches the advisory streams the way a monitor watches a patient: quietly,
+unless something is actually critical. Vendor feeds carry everything, in boilerplate; a
+Vital Signs feed keeps only the critical items for the streams you run, and says what each
+update actually fixes. The first feed covers Red Hat Enterprise Linux:</p>
+
+<ul>
+  <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
+      RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
+  <li><strong>Severity:</strong> Critical (Red Hat's highest rating) only — stated in
+      every title and as a filterable category on every item</li>
+  <li><strong>Packages:</strong> all of them — no package filter; severity and stream
+      do the narrowing</li>
+  <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores,
+      the fixed package versions, and any mitigation Red Hat published</li>
+</ul>
+
+<p>
+  <a class="button" href="feed.xml">Subscribe — RSS feed</a>
+  <a class="button" href="feed.json">JSON version</a>
+</p>
+
+<p>Every item links to the original advisory at Red Hat. Point any feed reader — or a Slack
+RSS integration — at <code>feed.xml</code> and filter on the severity, stream, or
+<code>pkg:</code> categories as you like.</p>
+
+<footer>
+  <p>Source data: <a href="https://access.redhat.com/security/data">Red Hat Security Data</a>,
+  licensed under the
+  <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
+  International License</a>. This is a modified, filtered view of that data, published with
+  attribution; each item links to the original advisory. Not an official Red Hat product and
+  not affiliated with or endorsed by Red Hat, Inc. Red Hat and Red Hat Enterprise Linux are
+  trademarks of Red Hat, Inc.</p>
+</footer>
+</body>
+</html>
