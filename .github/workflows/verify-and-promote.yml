@@ -1,0 +1,52 @@
+name: Verify and promote feed update
+
+# Bill's pipeline design (2026-12-18): hourly feed updates land on the
+# `feed-update` staging branch, never directly on main. This workflow
+# verifies the staged feed with ci/validate_feed.py; only on success does
+# it fast-forward main to the staging commit and tag that commit with the
+# feed's own collection timestamp (feed-YYYYMMDD-HHMM, UTC). On any
+# validation failure the workflow fails and main is untouched.
+
+on:
+  push:
+    branches: [feed-update]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-promotion
+  cancel-in-progress: false
+
+jobs:
+  verify-and-promote:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staging commit
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate feed (feed.xml + feed.json)
+        run: python3 ci/validate_feed.py feed.xml feed.json
+
+      - name: Fast-forward main to the verified staging commit
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          if ! git merge-base --is-ancestor origin/main "$GITHUB_SHA"; then
+            echo "Refusing to promote: origin/main is not an ancestor of the staging commit." >&2
+            exit 1
+          fi
+          git push origin "$GITHUB_SHA:refs/heads/main"
+          echo "main fast-forwarded to $GITHUB_SHA"
+
+      - name: Tag the promoted commit with the feed collection timestamp
+        run: |
+          set -euo pipefail
+          read -r TAG COUNT NEWEST <<<"$(python3 ci/validate_feed.py --tag-info feed.xml feed.json | tail -n 1)"
+          echo "Tag: $TAG ($COUNT items, newest $NEWEST)"
+          git config user.name "Muse (for Bill Glick)"
+          git config user.email "bill-muse-70@muse.ai"
+          git tag -a "$TAG" -m "Vital Signs feed update — $COUNT items; newest advisory $NEWEST. Tag name encodes the feed's lastBuildDate (UTC, YYYYMMDD-HHMM)." "$GITHUB_SHA"
+          git push origin "refs/tags/$TAG"
