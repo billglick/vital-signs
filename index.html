@@ -34,8 +34,8 @@ a patient: quietly, unless something is actually critical. Vendor feeds carry
 everything, in boilerplate, at full volume. A Vital Signs feed keeps only what
 genuinely matters — the advisories the vendor itself rates at its highest
 severity — and enriches each one with the details you need to act: per-CVE
-plain-language descriptions, CVSS scores, the fixed package versions, and any
-mitigation the vendor published. Every item links to the original advisory.</p>
+plain-language descriptions, CVSS scores, and the fixed package versions.
+Every item links to the original advisory.</p>
 
 <p>Each feed below covers one vendor stream, filtered and enriched the same
 way. More feeds may follow under the same name.</p>
@@ -56,8 +56,8 @@ way. More feeds may follow under the same name.</p>
         filterable category on every item</li>
     <li><strong>Packages:</strong> all of them — no package filter; severity and stream
         do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores,
-        the fixed package versions, and any mitigation Red Hat published</li>
+    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
+        and the fixed package versions</li>
   </ul>
 
   <p>
@@ -70,15 +70,45 @@ way. More feeds may follow under the same name.</p>
   <code>pkg:</code> categories as you like. The feed is rebuilt hourly; every
   published update is verified before it lands here and tagged with the time
   its data was collected.</p>
-
-  <p class="note">Source data: <a href="https://access.redhat.com/security/data">Red Hat
-  Security Data</a>, licensed under the
-  <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
-  International License</a>. This is a modified, filtered view of that data, published with
-  attribution; each item links to the original advisory. Not an official Red Hat product and
-  not affiliated with or endorsed by Red Hat, Inc. Red Hat and Red Hat Enterprise Linux are
-  trademarks of Red Hat, Inc.</p>
 </section>
+
+<section class="feed" id="redhat-rhel-important">
+  <h3>Red Hat Enterprise Linux — Important alerts</h3>
+
+  <p>The companion Vital Signs feed: Red Hat Enterprise Linux security advisories
+  rated <strong>Important</strong> — the severity one step below Critical in
+  Red Hat's rating scale — enriched from Red Hat's RHSA feed and CSAF records.</p>
+
+  <ul>
+    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
+        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
+    <li><strong>Severity:</strong> Important only — stated in every title and as a
+        filterable category on every item</li>
+    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
+        do the narrowing</li>
+    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
+        and the fixed package versions</li>
+  </ul>
+
+  <p>
+    <a class="button" href="redhat-rhel-important.xml">Subscribe — RSS feed</a>
+    <a class="button" href="redhat-rhel-important.json">JSON version</a>
+  </p>
+
+  <p>Point any feed reader — or a Slack RSS integration — at
+  <code>redhat-rhel-important.xml</code> and filter on the severity, stream, or
+  <code>pkg:</code> categories as you like. The feed is rebuilt hourly; every
+  published update is verified before it lands here and tagged with the time
+  its data was collected.</p>
+</section>
+
+<p class="note">Source data for both Red Hat feeds: <a href="https://access.redhat.com/security/data">Red Hat
+Security Data</a>, licensed under the
+<a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
+International License</a>. These feeds are a modified, filtered view of that data, published with
+attribution; each item links to the original advisory. Not an official Red Hat product and
+not affiliated with or endorsed by Red Hat, Inc. Red Hat and Red Hat Enterprise Linux are
+trademarks of Red Hat, Inc.</p>
 
 <footer>
   <p>Vital Signs is an unofficial, personal project: a filtered view of the

@@ -1,32 +1,45 @@
 #!/usr/bin/env python3
-"""Validate the Vital Signs feed pair (redhat-rhel-critical.xml + redhat-rhel-critical.json) before promotion.
+"""Validate the Vital Signs feed pairs before promotion.
+
+Feeds (each an RSS XML + JSON twin, validated against its own severity):
+  * redhat-rhel-critical.xml  / redhat-rhel-critical.json  — Critical only
+  * redhat-rhel-important.xml / redhat-rhel-important.json — Important only
 
 Run by .github/workflows/verify-and-promote.yml on every push to the
-`feed-update` staging branch. Exits 0 only if BOTH files pass every check:
+`feed-update` staging branch. Exits 0 only if EVERY feed passes every check:
 
-  * redhat-rhel-critical.xml is well-formed XML / parseable RSS; redhat-rhel-critical.json parses as JSON.
+  * The XML is well-formed / parseable RSS; the JSON parses as JSON.
   * The advisory ID set (RHSA-YYYY:NNNNNN) is identical in XML and JSON.
-  * Every item is Critical severity (XML: the severity <category>;
-    JSON: the "severity" field). Any non-Critical item fails.
+  * Every item carries the feed's own severity (XML: the severity
+    <category>; JSON: the "severity" field). An item of any other severity
+    fails — e.g. an Important item in the Critical feed, or vice versa.
   * Every item has: an advisory ID, a non-empty title (JSON: "synopsis"),
     a link matching https://access.redhat.com/errata/RHSA-..., a parseable
     publication date, and at least one CVE reference.
-  * Item count >= 1.
+  * Item count >= 1 per feed.
   * The channel lastBuildDate is fresh: within 3 hours of the run.
-    (redhat-rhel-critical.json is a bare array of records with no generated-timestamp
-    field; it is written by the same builder run as redhat-rhel-critical.xml, so the
+    (Each JSON file is a bare array of records with no generated-timestamp
+    field; it is written by the same builder run as its XML twin, so the
     XML lastBuildDate is the freshness stamp for the pair.)
 
 Usage:
-    validate_feed.py [--tag-info] [redhat-rhel-critical.xml] [redhat-rhel-critical.json]
+    validate_feed.py [--tag-info]
+    validate_feed.py [--tag-info] [--severity SEVERITY] [feed.xml] [feed.json]
+
+With no file arguments, all known feeds are validated. With file arguments,
+that single pair is validated against --severity (default Critical).
 
 With --tag-info, on success the last line of stdout is:
-    <tag-name> <item-count> <newest-advisory-id>
-where <tag-name> is feed-YYYYMMDD-HHMM from the lastBuildDate in UTC.
+    <tag-name> <critical-count> <critical-newest-id> <important-count> <important-newest-id>
+where <tag-name> is feed-YYYYMMDD-HHMM from the Critical feed's lastBuildDate
+in UTC (both feeds are written by the same builder run, so one timestamp
+names the pair). In single-pair mode the line is:
+    <tag-name> <count> <newest-id>
 Stdlib only.
 """
 
 import json
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -40,6 +53,13 @@ CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
 CONTENT_ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
 MAX_AGE = timedelta(hours=3)
 MAX_FUTURE_SKEW = timedelta(minutes=15)
+
+# (xml filename, json filename, expected severity) — validated in this order;
+# the first feed's lastBuildDate provides the tag timestamp.
+FEEDS = [
+    ("redhat-rhel-critical.xml", "redhat-rhel-critical.json", "Critical"),
+    ("redhat-rhel-important.xml", "redhat-rhel-important.json", "Important"),
+]
 
 errors = []
 
@@ -88,46 +108,47 @@ def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts):
     return pub
 
 
-def validate_xml(path):
+def validate_xml(path, severity):
     """Returns (ids, last_build_date, newest_id)."""
+    label = os.path.basename(path)
     try:
         tree = ET.parse(path)
     except ET.ParseError as e:
-        err(f"redhat-rhel-critical.xml: not well-formed XML: {e}")
+        err(f"{label}: not well-formed XML: {e}")
         return set(), None, None
     except OSError as e:
-        err(f"redhat-rhel-critical.xml: cannot read {path}: {e}")
+        err(f"{label}: cannot read {path}: {e}")
         return set(), None, None
     root = tree.getroot()
     if root.tag != "rss":
-        err(f"redhat-rhel-critical.xml: root element is <{root.tag}>, expected <rss>")
+        err(f"{label}: root element is <{root.tag}>, expected <rss>")
         return set(), None, None
     channel = root.find("channel")
     if channel is None:
-        err("redhat-rhel-critical.xml: no <channel> element")
+        err(f"{label}: no <channel> element")
         return set(), None, None
 
     lbd_raw = channel.findtext("lastBuildDate")
-    last_build = parse_date(lbd_raw, "redhat-rhel-critical.xml channel lastBuildDate")
+    last_build = parse_date(lbd_raw, f"{label} channel lastBuildDate")
     if last_build is not None:
         age = datetime.now(timezone.utc) - last_build
         if age > MAX_AGE:
-            err(f"redhat-rhel-critical.xml: lastBuildDate is stale ({age} old, max {MAX_AGE})")
+            err(f"{label}: lastBuildDate is stale ({age} old, max {MAX_AGE})")
         elif age < -MAX_FUTURE_SKEW:
-            err(f"redhat-rhel-critical.xml: lastBuildDate is {-age} in the future")
+            err(f"{label}: lastBuildDate is {-age} in the future")
 
     items = channel.findall("item")
     if len(items) < 1:
-        err("redhat-rhel-critical.xml: item count is 0")
+        err(f"{label}: item count is 0")
     ids = set()
     newest_id, newest_pub = None, None
     for i, item in enumerate(items):
         guid = (item.findtext("guid") or "").strip()
-        where = f"redhat-rhel-critical.xml item {guid or i}"
+        where = f"{label} item {guid or i}"
         cats = [(c.text or "").strip() for c in item.findall("category")]
         sev_cats = [c for c in cats if c in SEVERITY_WORDS]
-        if sev_cats != ["Critical"]:
-            err(f"{where}: severity categories {sev_cats}, expected ['Critical']")
+        if sev_cats != [severity]:
+            err(f"{where}: severity categories {sev_cats}, expected ['{severity}']")
         blob = [item.findtext("title"), item.findtext("description"),
                 item.findtext(CONTENT_ENCODED)]
         pub = check_item_common(where, guid, item.findtext("title"),
@@ -135,35 +156,36 @@ def validate_xml(path):
                                 item.findtext("pubDate"), blob)
         if guid:
             if guid in ids:
-                err(f"{where}: duplicate advisory ID in redhat-rhel-critical.xml")
+                err(f"{where}: duplicate advisory ID in {label}")
             ids.add(guid)
         if pub is not None and (newest_pub is None or pub > newest_pub):
             newest_pub, newest_id = pub, guid
     return ids, last_build, newest_id
 
 
-def validate_json(path):
+def validate_json(path, severity):
     """Returns set of advisory IDs."""
+    label = os.path.basename(path)
     try:
         with open(path, encoding="utf-8") as f:
             records = json.load(f)
     except (OSError, json.JSONDecodeError) as e:
-        err(f"redhat-rhel-critical.json: cannot parse: {e}")
+        err(f"{label}: cannot parse: {e}")
         return set()
     if not isinstance(records, list):
-        err("redhat-rhel-critical.json: top level is not a JSON array")
+        err(f"{label}: top level is not a JSON array")
         return set()
     if len(records) < 1:
-        err("redhat-rhel-critical.json: item count is 0")
+        err(f"{label}: item count is 0")
     ids = set()
     for i, rec in enumerate(records):
         if not isinstance(rec, dict):
-            err(f"redhat-rhel-critical.json record {i}: not an object")
+            err(f"{label} record {i}: not an object")
             continue
         adv_id = (rec.get("id") or "").strip()
-        where = f"redhat-rhel-critical.json record {adv_id or i}"
-        if rec.get("severity") != "Critical":
-            err(f"{where}: severity {rec.get('severity')!r}, expected 'Critical'")
+        where = f"{label} record {adv_id or i}"
+        if rec.get("severity") != severity:
+            err(f"{where}: severity {rec.get('severity')!r}, expected '{severity}'")
         cve_texts = [c.get("id", "") for c in rec.get("cves") or []
                      if isinstance(c, dict)]
         check_item_common(where, adv_id, rec.get("synopsis"),
@@ -171,40 +193,67 @@ def validate_json(path):
                           rec.get("pubDate"), cve_texts)
         if adv_id:
             if adv_id in ids:
-                err(f"{where}: duplicate advisory ID in redhat-rhel-critical.json")
+                err(f"{where}: duplicate advisory ID in {label}")
             ids.add(adv_id)
     return ids
 
 
-def main(argv):
-    args = [a for a in argv[1:] if a != "--tag-info"]
-    tag_info = "--tag-info" in argv
-    xml_path = args[0] if len(args) > 0 else "redhat-rhel-critical.xml"
-    json_path = args[1] if len(args) > 1 else "redhat-rhel-critical.json"
-
-    xml_ids, last_build, newest_id = validate_xml(xml_path)
-    json_ids = validate_json(json_path)
+def validate_pair(xml_path, json_path, severity):
+    """Validate one feed pair. Returns (count, last_build, newest_id)."""
+    xml_ids, last_build, newest_id = validate_xml(xml_path, severity)
+    json_ids = validate_json(json_path, severity)
 
     if xml_ids and json_ids and xml_ids != json_ids:
         only_xml = sorted(xml_ids - json_ids)
         only_json = sorted(json_ids - xml_ids)
-        err(f"advisory ID sets differ between redhat-rhel-critical.xml and redhat-rhel-critical.json: "
+        err(f"advisory ID sets differ between {os.path.basename(xml_path)} and "
+            f"{os.path.basename(json_path)}: "
             f"only in XML: {only_xml}; only in JSON: {only_json}")
+    return len(xml_ids), last_build, newest_id
+
+
+def main(argv):
+    tag_info = "--tag-info" in argv
+    args = [a for a in argv[1:] if a != "--tag-info"]
+    severity = "Critical"
+    if "--severity" in args:
+        i = args.index("--severity")
+        severity = args[i + 1]
+        args = args[:i] + args[i + 2:]
+
+    if args:
+        pairs = [(args[0], args[1] if len(args) > 1 else "", severity)]
+        single = True
+    else:
+        pairs = FEEDS
+        single = False
+
+    results = []  # (severity, count, last_build, newest_id)
+    for xml_path, json_path, sev in pairs:
+        count, last_build, newest_id = validate_pair(xml_path, json_path, sev)
+        results.append((sev, count, last_build, newest_id))
 
     if errors:
         for e in errors:
             print(f"VALIDATION FAILED: {e}", file=sys.stderr)
         return 1
 
-    count = len(xml_ids)
-    print(f"OK: {count} items, all Critical, XML/JSON advisory sets identical, "
-          f"lastBuildDate fresh.")
+    for sev, count, _lb, _newest in results:
+        print(f"OK: {sev} feed — {count} items, all {sev}, "
+              f"XML/JSON advisory sets identical, lastBuildDate fresh.")
     if tag_info:
-        if last_build is None or newest_id is None:
+        first = results[0]
+        if first[2] is None or first[3] is None:
             print("VALIDATION FAILED: cannot derive tag info", file=sys.stderr)
             return 1
-        tag = last_build.astimezone(timezone.utc).strftime("feed-%Y%m%d-%H%M")
-        print(f"{tag} {count} {newest_id}")
+        tag = first[2].astimezone(timezone.utc).strftime("feed-%Y%m%d-%H%M")
+        if single:
+            print(f"{tag} {first[1]} {first[3]}")
+        else:
+            parts = [tag]
+            for _sev, count, _lb, newest in results:
+                parts += [str(count), newest]
+            print(" ".join(parts))
     return 0
 
 

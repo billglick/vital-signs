@@ -2,9 +2,10 @@ name: Verify and promote feed update
 
 # Bill's pipeline design (2026-12-18): hourly feed updates land on the
 # `feed-update` staging branch, never directly on main. This workflow
-# verifies the staged feed with ci/validate_feed.py; only on success does
-# it fast-forward main to the staging commit and tag that commit with the
-# feed's own collection timestamp (feed-YYYYMMDD-HHMM, UTC). On any
+# verifies the staged feeds (redhat-rhel-critical + redhat-rhel-important,
+# XML + JSON each) with ci/validate_feed.py; only on success does it
+# fast-forward main to the staging commit and tag that commit with the
+# feeds' own collection timestamp (feed-YYYYMMDD-HHMM, UTC). On any
 # validation failure the workflow fails and main is untouched.
 #
 # NOTE: this repository uses the SHA-256 object format. actions/checkout
@@ -37,8 +38,8 @@ jobs:
           git fetch origin feed-update main
           git checkout --detach "$GITHUB_SHA"
 
-      - name: Validate feed (redhat-rhel-critical.xml + .json)
-        run: python3 ci/validate_feed.py redhat-rhel-critical.xml redhat-rhel-critical.json
+      - name: Validate feeds (redhat-rhel-critical + redhat-rhel-important, XML + JSON)
+        run: python3 ci/validate_feed.py
 
       - name: Fast-forward main to the verified staging commit
         run: |
@@ -54,9 +55,9 @@ jobs:
       - name: Tag the promoted commit with the feed collection timestamp
         run: |
           set -euo pipefail
-          read -r TAG COUNT NEWEST <<<"$(python3 ci/validate_feed.py --tag-info redhat-rhel-critical.xml redhat-rhel-critical.json | tail -n 1)"
-          echo "Tag: $TAG ($COUNT items, newest $NEWEST)"
+          read -r TAG C_COUNT C_NEWEST I_COUNT I_NEWEST <<<"$(python3 ci/validate_feed.py --tag-info | tail -n 1)"
+          echo "Tag: $TAG (Critical: $C_COUNT items, newest $C_NEWEST; Important: $I_COUNT items, newest $I_NEWEST)"
           git config user.name "Muse (for Bill Glick)"
           git config user.email "bill-muse-70@muse.ai"
-          git tag -a "$TAG" -m "Vital Signs feed update — $COUNT items; newest advisory $NEWEST. Tag name encodes the feed's lastBuildDate (UTC, YYYYMMDD-HHMM)." "$GITHUB_SHA"
+          git tag -a "$TAG" -m "Vital Signs feed update — Critical: $C_COUNT items (newest $C_NEWEST); Important: $I_COUNT items (newest $I_NEWEST). Tag name encodes the feeds' lastBuildDate (UTC, YYYYMMDD-HHMM)." "$GITHUB_SHA"
           git push origin "refs/tags/$TAG"
