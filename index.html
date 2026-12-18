@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vital Signs — Critical-only security advisory feeds, enriched</title>
-<meta name="description" content="Critical-only security advisory feeds, enriched. An unofficial, personal filtered view.">
+<title>Vital Signs — security advisory alerts, filtered and enriched</title>
+<meta name="description" content="Vital Signs: security advisory alerts, filtered and enriched. An unofficial, personal filtered view.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Vital Signs — Critical-only security advisory feeds, enriched">
-<meta property="og:description" content="Critical-only security advisory feeds, enriched. An unofficial, personal filtered view.">
+<meta property="og:title" content="Vital Signs — security advisory alerts, filtered and enriched">
+<meta property="og:description" content="Vital Signs: security advisory alerts, filtered and enriched. An unofficial, personal filtered view.">
 <meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
 <meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B1712" media="(prefers-color-scheme: dark)">
-<link rel="icon" type="image/svg+xml" href="branding/concept-a_icon.svg">
+<link rel="icon" type="image/svg+xml" href="./branding/concept-a_icon.svg">
 <link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
 <style>
   :root {
@@ -77,106 +77,68 @@
   section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
   footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
            border-top: 1px solid var(--border); padding-top: 1rem; }
+
+  /* Alert lists (Phase 2 list pages): title links out, date rides along. */
+  ul.alerts { list-style: none; padding: 0; margin: .6rem 0 .4rem; }
+  ul.alerts li { padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  ul.alerts li:last-child { border-bottom: none; }
+  .alert-date { color: var(--muted); font-size: .88rem; white-space: nowrap; margin-left: .5rem; }
+
+  /* Per-item feed description under each alert title (refinement, 2026-12-18). */
+  .alert-body { font-size: .95rem; margin: .35rem 0 .2rem; }
+  .alert-body p { margin: .45rem 0; }
+  .alert-body ul { margin: .3rem 0 .45rem; padding-left: 1.3rem; }
+  .alert-body li { padding: .15rem 0; border-bottom: none; }
+
+  /* Shared collection-detail block: identical on product + alert pages. */
+  section.collection-detail { background: var(--panel); border: 1px solid var(--border);
+                 border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
 </style>
 </head>
 <body>
 <header class="site-header">
   <a class="brand" href="./" aria-label="Vital Signs — home">
-    <img class="brand-icon" src="branding/concept-a_icon.svg" alt="" width="48" height="48">
+    <img class="brand-icon" src="./branding/concept-a_icon.svg" alt="" width="48" height="48">
     <h1>Vital Signs</h1>
   </a>
-  <p class="sub">Critical-only security advisory feeds, enriched. An unofficial,
-  personal filtered view.</p>
 </header>
 
 <p>Vital Signs watches vendor security advisory streams the way a monitor watches
-a patient: quietly, unless something is actually critical. Vendor feeds carry
-everything, in boilerplate, at full volume. A Vital Signs feed keeps only what
-genuinely matters — the advisories the vendor itself rates at its highest
-severity — and enriches each one with the details you need to act: per-CVE
-plain-language descriptions, CVSS scores, and the fixed package versions.
-Every item links to the original advisory.</p>
-
-<p>Each feed below covers one vendor stream, filtered and enriched the same
-way. More feeds may follow under the same name.</p>
+a patient: quietly, unless something is actually critical. Each feed keeps
+only the advisories that genuinely matter and enriches each one with the
+details you need to act. Every item links to the original advisory.</p>
 
 <h2>Red Hat Enterprise Linux (RHEL)</h2>
 
-<p>Two sets of alerts for RHEL:</p>
-
-<p><a href="./rhel/">View alerts</a></p>
+<p>Two sets of alerts for RHEL. Full detail on what is collected is on the
+<a href="./rhel/">RHEL product page</a> and on each alert list page.</p>
 
 <section class="feed critical" id="redhat-rhel-critical">
   <h3>Critical alerts</h3>
 
-  <p>Red Hat Enterprise Linux security advisories
-  rated <strong>Critical</strong> (Red Hat's highest severity rating), enriched
-  from Red Hat's RHSA feed and CSAF records.</p>
-
-  <ul>
-    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
-        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
-    <li><strong>Severity:</strong> Critical only — stated in every title and as a
-        filterable category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
-        do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
-        and the fixed package versions</li>
-  </ul>
+  <p><a href="./rhel/critical/">View the Critical alerts list</a></p>
 
   <p>
     <a class="button" href="./rhel/critical/feed.xml">Subscribe — RSS feed</a>
     <a class="button" href="./rhel/critical/feed.json">JSON version</a>
   </p>
-
-  <p><a href="./rhel/critical/">View the Critical alerts list</a></p>
-
-  <p>Point any feed reader — or a Slack RSS integration — at
-  <code>rhel/critical/feed.xml</code> and filter on the severity, stream, or
-  <code>pkg:</code> categories as you like. The feed is rebuilt hourly; every
-  published update is verified before it lands here and tagged with the time
-  its data was collected.</p>
 </section>
 
 <section class="feed" id="redhat-rhel-important">
   <h3>Important alerts</h3>
 
-  <p>Red Hat Enterprise Linux security advisories
-  rated <strong>Important</strong> — the severity one step below Critical in
-  Red Hat's rating scale — enriched from Red Hat's RHSA feed and CSAF records.</p>
-
-  <ul>
-    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
-        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
-    <li><strong>Severity:</strong> Important only — stated in every title and as a
-        filterable category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
-        do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
-        and the fixed package versions</li>
-  </ul>
+  <p><a href="./rhel/important/">View the Important alerts list</a></p>
 
   <p>
     <a class="button" href="./rhel/important/feed.xml">Subscribe — RSS feed</a>
     <a class="button" href="./rhel/important/feed.json">JSON version</a>
   </p>
-
-  <p><a href="./rhel/important/">View the Important alerts list</a></p>
-
-  <p>Point any feed reader — or a Slack RSS integration — at
-  <code>rhel/important/feed.xml</code> and filter on the severity, stream, or
-  <code>pkg:</code> categories as you like. The feed is rebuilt hourly; every
-  published update is verified before it lands here and tagged with the time
-  its data was collected.</p>
 </section>
 
-<p class="note">Source data for both sets of Red Hat alerts: <a href="https://access.redhat.com/security/data">Red Hat
+<p class="note">Source data: <a href="https://access.redhat.com/security/data">Red Hat
 Security Data</a>, licensed under the
 <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
-International License</a>. These alerts are a modified, filtered view of that data, published with
-attribution; each item links to the original advisory. Not an official Red Hat product and
-not affiliated with or endorsed by Red Hat, Inc. Red Hat and Red Hat Enterprise Linux are
-trademarks of Red Hat, Inc.</p>
+International License</a>; full attribution is on the product and alert pages.</p>
 
 <footer>
   <p>Vital Signs is an unofficial, personal project: a filtered view of the
