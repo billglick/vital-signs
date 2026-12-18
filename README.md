@@ -1,25 +1,37 @@
 # Vital Signs
 
 Critical-only security advisory feeds, enriched. Vital Signs watches vendor
-advisory streams and republishes only the items rated **Critical**, with the
-detail the vendor boilerplate leaves out: per-CVE descriptions, CVSS scores,
-fixed package versions, and published mitigations. The first feed covers Red
-Hat Enterprise Linux; feeds for other distributions may follow under the same
-name.
+security advisory streams and republishes only the items the vendor rates at
+its highest severity, with the detail the vendor boilerplate leaves out:
+per-CVE descriptions, CVSS scores, fixed package versions, and published
+mitigations. Every item links to the original advisory.
 
-The RHEL feed is an unofficial, personal filtered view of Red Hat Enterprise
-Linux security advisories: Critical only (Red Hat's highest severity rating),
-for the latest RHEL releases and supported EUS streams, all packages.
+Each feed covers one vendor stream, filtered and enriched the same way.
+Feeds for other distributions and vendors may follow under the same name.
+Vital Signs is an unofficial, personal project — a filtered view of the
+vendors' own published advisories, not a product of any vendor named here.
+
+- **About:** https://billglick.github.io/vital-signs/
+
+## Feeds
+
+### Red Hat Enterprise Linux — Critical alerts
+
+Red Hat Enterprise Linux security advisories rated **Critical** (Red Hat's
+highest severity rating) only, for the latest RHEL releases and supported
+EUS streams, all packages — enriched from Red Hat's RHSA feed and CSAF
+records.
 
 - **Feed:** https://billglick.github.io/vital-signs/redhat-rhel-critical.xml
 - **JSON:** https://billglick.github.io/vital-signs/redhat-rhel-critical.json
-- **About:** https://billglick.github.io/vital-signs/
 
 The feed is rebuilt hourly from Red Hat's public RHSA feed and CSAF records by
 `build_feed.py` (in the maintainer's workspace; this repo holds the published
-output and this landing page).
+output and this landing page). Updates land on a staging branch first, are
+verified by CI, and only then are promoted to `main` and tagged with the
+collection timestamp (`feed-YYYYMMDD-HHMM`, UTC).
 
-## Data license and attribution
+#### Data license and attribution
 
 Source data: [Red Hat Security Data](https://access.redhat.com/security/data),
 licensed under the
