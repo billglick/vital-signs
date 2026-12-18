@@ -22,8 +22,8 @@ highest severity rating) only, for the latest RHEL releases and supported
 EUS streams, all packages — enriched from Red Hat's RHSA feed and CSAF
 records.
 
-- **Feed:** https://billglick.github.io/vital-signs/redhat-rhel-critical.xml
-- **JSON:** https://billglick.github.io/vital-signs/redhat-rhel-critical.json
+- **Feed:** https://billglick.github.io/vital-signs/rhel/critical/feed.xml
+- **JSON:** https://billglick.github.io/vital-signs/rhel/critical/feed.json
 
 ### Red Hat Enterprise Linux — Important alerts
 
@@ -32,8 +32,8 @@ severity one step below Critical in Red Hat's rating scale — for the latest
 RHEL releases and supported EUS streams, all packages — enriched from Red
 Hat's RHSA feed and CSAF records.
 
-- **Feed:** https://billglick.github.io/vital-signs/redhat-rhel-important.xml
-- **JSON:** https://billglick.github.io/vital-signs/redhat-rhel-important.json
+- **Feed:** https://billglick.github.io/vital-signs/rhel/important/feed.xml
+- **JSON:** https://billglick.github.io/vital-signs/rhel/important/feed.json
 
 Both feeds are rebuilt hourly from Red Hat's public RHSA feed and CSAF records by
 `build_feed.py` (in the maintainer's workspace; this repo holds the published

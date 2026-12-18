@@ -100,12 +100,14 @@ Every item links to the original advisory.</p>
 <p>Each feed below covers one vendor stream, filtered and enriched the same
 way. More feeds may follow under the same name.</p>
 
-<h2>Feeds</h2>
+<h2>Red Hat Enterprise Linux (RHEL)</h2>
+
+<p>Two sets of alerts for RHEL:</p>
 
 <section class="feed critical" id="redhat-rhel-critical">
-  <h3>Red Hat Enterprise Linux — Critical alerts</h3>
+  <h3>Critical alerts</h3>
 
-  <p>The first Vital Signs feed: Red Hat Enterprise Linux security advisories
+  <p>Red Hat Enterprise Linux security advisories
   rated <strong>Critical</strong> (Red Hat's highest severity rating), enriched
   from Red Hat's RHSA feed and CSAF records.</p>
 
@@ -121,21 +123,21 @@ way. More feeds may follow under the same name.</p>
   </ul>
 
   <p>
-    <a class="button" href="redhat-rhel-critical.xml">Subscribe — RSS feed</a>
-    <a class="button" href="redhat-rhel-critical.json">JSON version</a>
+    <a class="button" href="./rhel/critical/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./rhel/critical/feed.json">JSON version</a>
   </p>
 
   <p>Point any feed reader — or a Slack RSS integration — at
-  <code>redhat-rhel-critical.xml</code> and filter on the severity, stream, or
+  <code>rhel/critical/feed.xml</code> and filter on the severity, stream, or
   <code>pkg:</code> categories as you like. The feed is rebuilt hourly; every
   published update is verified before it lands here and tagged with the time
   its data was collected.</p>
 </section>
 
 <section class="feed" id="redhat-rhel-important">
-  <h3>Red Hat Enterprise Linux — Important alerts</h3>
+  <h3>Important alerts</h3>
 
-  <p>The companion Vital Signs feed: Red Hat Enterprise Linux security advisories
+  <p>Red Hat Enterprise Linux security advisories
   rated <strong>Important</strong> — the severity one step below Critical in
   Red Hat's rating scale — enriched from Red Hat's RHSA feed and CSAF records.</p>
 
@@ -151,21 +153,21 @@ way. More feeds may follow under the same name.</p>
   </ul>
 
   <p>
-    <a class="button" href="redhat-rhel-important.xml">Subscribe — RSS feed</a>
-    <a class="button" href="redhat-rhel-important.json">JSON version</a>
+    <a class="button" href="./rhel/important/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./rhel/important/feed.json">JSON version</a>
   </p>
 
   <p>Point any feed reader — or a Slack RSS integration — at
-  <code>redhat-rhel-important.xml</code> and filter on the severity, stream, or
+  <code>rhel/important/feed.xml</code> and filter on the severity, stream, or
   <code>pkg:</code> categories as you like. The feed is rebuilt hourly; every
   published update is verified before it lands here and tagged with the time
   its data was collected.</p>
 </section>
 
-<p class="note">Source data for both Red Hat feeds: <a href="https://access.redhat.com/security/data">Red Hat
+<p class="note">Source data for both sets of Red Hat alerts: <a href="https://access.redhat.com/security/data">Red Hat
 Security Data</a>, licensed under the
 <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
-International License</a>. These feeds are a modified, filtered view of that data, published with
+International License</a>. These alerts are a modified, filtered view of that data, published with
 attribution; each item links to the original advisory. Not an official Red Hat product and
 not affiliated with or endorsed by Red Hat, Inc. Red Hat and Red Hat Enterprise Linux are
 trademarks of Red Hat, Inc.</p>

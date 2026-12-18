@@ -2,8 +2,8 @@
 """Validate the Vital Signs feed pairs before promotion.
 
 Feeds (each an RSS XML + JSON twin, validated against its own severity):
-  * redhat-rhel-critical.xml  / redhat-rhel-critical.json  — Critical only
-  * redhat-rhel-important.xml / redhat-rhel-important.json — Important only
+  * rhel/critical/feed.xml  / rhel/critical/feed.json  — Critical only
+  * rhel/important/feed.xml / rhel/important/feed.json — Important only
 
 Run by .github/workflows/verify-and-promote.yml on every push to the
 `feed-update` staging branch. Exits 0 only if EVERY feed passes every check:
@@ -57,8 +57,8 @@ MAX_FUTURE_SKEW = timedelta(minutes=15)
 # (xml filename, json filename, expected severity) — validated in this order;
 # the first feed's lastBuildDate provides the tag timestamp.
 FEEDS = [
-    ("redhat-rhel-critical.xml", "redhat-rhel-critical.json", "Critical"),
-    ("redhat-rhel-important.xml", "redhat-rhel-important.json", "Important"),
+    ("rhel/critical/feed.xml", "rhel/critical/feed.json", "Critical"),
+    ("rhel/important/feed.xml", "rhel/important/feed.json", "Important"),
 ]
 
 errors = []
@@ -110,7 +110,7 @@ def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts):
 
 def validate_xml(path, severity):
     """Returns (ids, last_build_date, newest_id)."""
-    label = os.path.basename(path)
+    label = path  # full relative path: both feeds are named feed.xml
     try:
         tree = ET.parse(path)
     except ET.ParseError as e:
@@ -165,7 +165,7 @@ def validate_xml(path, severity):
 
 def validate_json(path, severity):
     """Returns set of advisory IDs."""
-    label = os.path.basename(path)
+    label = path  # full relative path: both feeds are named feed.json
     try:
         with open(path, encoding="utf-8") as f:
             records = json.load(f)
@@ -206,8 +206,8 @@ def validate_pair(xml_path, json_path, severity):
     if xml_ids and json_ids and xml_ids != json_ids:
         only_xml = sorted(xml_ids - json_ids)
         only_json = sorted(json_ids - xml_ids)
-        err(f"advisory ID sets differ between {os.path.basename(xml_path)} and "
-            f"{os.path.basename(json_path)}: "
+        err(f"advisory ID sets differ between {xml_path} and "
+            f"{json_path}: "
             f"only in XML: {only_xml}; only in JSON: {only_json}")
     return len(xml_ids), last_build, newest_id
 

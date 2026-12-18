@@ -2,7 +2,7 @@ name: Verify and promote feed update
 
 # Bill's pipeline design (2026-12-18): hourly feed updates land on the
 # `feed-update` staging branch, never directly on main. This workflow
-# verifies the staged feeds (redhat-rhel-critical + redhat-rhel-important,
+# verifies the staged feeds (rhel/critical + rhel/important,
 # XML + JSON each) with ci/validate_feed.py; only on success does it
 # fast-forward main to the staging commit and tag that commit with the
 # feeds' own collection timestamp (feed-YYYYMMDD-HHMM, UTC). On any
@@ -43,7 +43,7 @@ jobs:
           git fetch origin feed-update main
           git checkout --detach "$GITHUB_SHA"
 
-      - name: Validate feeds (redhat-rhel-critical + redhat-rhel-important, XML + JSON)
+      - name: Validate feeds (rhel/critical + rhel/important, XML + JSON)
         run: python3 ci/validate_feed.py
 
       - name: Fast-forward main to the verified staging commit
@@ -72,7 +72,7 @@ jobs:
           if git ls-remote --exit-code --tags origin "refs/tags/$TAG" >/dev/null 2>&1; then
             git fetch origin "refs/tags/$TAG:refs/tags/$TAG"
             TAGGED_COMMIT="$(git rev-parse "refs/tags/$TAG^{commit}")"
-            TAGGED_LBD="$(git show "$TAGGED_COMMIT:redhat-rhel-critical.xml" | grep -o '<lastBuildDate>[^<]*</lastBuildDate>' | head -n 1 | sed -e 's/<[^>]*>//g')"
+            TAGGED_LBD="$(git show "$TAGGED_COMMIT:rhel/critical/feed.xml" | grep -o '<lastBuildDate>[^<]*</lastBuildDate>' | head -n 1 | sed -e 's/<[^>]*>//g')"
             TAGGED_TAG="$(python3 -c "from email.utils import parsedate_to_datetime; from datetime import timezone; import sys; print(parsedate_to_datetime(sys.argv[1]).astimezone(timezone.utc).strftime('feed-%Y%m%d-%H%M'))" "$TAGGED_LBD")"
             if [ "$TAGGED_TAG" = "$TAG" ]; then
               echo "::notice::Tag $TAG already exists and peels to $TAGGED_COMMIT, whose feeds carry the same lastBuildDate ($TAGGED_LBD) — this push did not change the feeds, so tag creation is skipped."
