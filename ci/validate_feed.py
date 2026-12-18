@@ -4,6 +4,20 @@
 Feeds (each an RSS XML + JSON twin, validated against its own severity):
   * rhel/critical/feed.xml  / rhel/critical/feed.json  — Critical only
   * rhel/important/feed.xml / rhel/important/feed.json — Important only
+  * debian/critical/feed.xml  / debian/critical/feed.json  — Critical only
+  * debian/important/feed.xml / debian/important/feed.json — Important only
+
+Debian pairs (added 2026-12-18 with the Debian product) are validated
+with the analogous checks, adjusted for Debian's data: advisory IDs are
+DSA-NNNN-R / DLA-NNNN-R, links point at the advisory's Debian Security
+Tracker page, the JSON title field is "title", and — because Debian
+assigns no severity ratings and Vital Signs defines the sets by NVD
+score (Bill, 2026-12-18) — a set-purity rule replaces the RHEL
+severity-source check: every Critical item's headline score (the
+highest CVSS among its CVEs) is >= 9.0, and every Important item's
+headline is < 9.0 or absent (not yet scored). The --tag-info line is
+unchanged: it still reports the RHEL pairs only, in the original
+format, because the promote workflow parses exactly those fields.
 
 Run by .github/workflows/verify-and-promote.yml on every push to the
 `feed-update` staging branch. Exits 0 only if EVERY feed passes every check:
@@ -53,16 +67,24 @@ from email.utils import parsedate_to_datetime
 SEVERITY_WORDS = {"Critical", "Important", "Moderate", "Low"}
 ID_RE = re.compile(r"^RHSA-\d{4}:\d{4,6}$")
 LINK_RE = re.compile(r"^https://access\.redhat\.com/errata/(RHSA-\d{4}:\d{4,6})$")
+DEB_ID_RE = re.compile(r"^(?:DSA|DLA)-\d+-\d+$")
+DEB_LINK_RE = re.compile(
+    r"^https://security-tracker\.debian\.org/tracker/((?:DSA|DLA)-\d+-\d+)$")
+DEB_CRITICAL_MIN = 9.0  # Vital Signs' Debian set definition (Bill, 2026-12-18)
+TITLE_CVSS_RE = re.compile(r"CVSS (\d+\.\d+)$")
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
 CONTENT_ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
 MAX_AGE = timedelta(hours=3)
 MAX_FUTURE_SKEW = timedelta(minutes=15)
 
-# (xml filename, json filename, expected severity) — validated in this order;
-# the first feed's lastBuildDate provides the tag timestamp.
+# (xml filename, json filename, expected severity, kind) — validated in
+# this order; the RHEL pairs stay first because the first feed's
+# lastBuildDate provides the tag timestamp.
 FEEDS = [
-    ("rhel/critical/feed.xml", "rhel/critical/feed.json", "Critical"),
-    ("rhel/important/feed.xml", "rhel/important/feed.json", "Important"),
+    ("rhel/critical/feed.xml", "rhel/critical/feed.json", "Critical", "rhel"),
+    ("rhel/important/feed.xml", "rhel/important/feed.json", "Important", "rhel"),
+    ("debian/critical/feed.xml", "debian/critical/feed.json", "Critical", "debian"),
+    ("debian/important/feed.xml", "debian/important/feed.json", "Important", "debian"),
 ]
 
 errors = []
@@ -90,16 +112,19 @@ def parse_date(value, what):
     return dt
 
 
-def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts):
-    """Checks shared by both formats. Returns parsed pubDate or None."""
-    if not adv_id or not ID_RE.match(adv_id):
+def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts,
+                      id_re=ID_RE, link_re=LINK_RE,
+                      link_desc="https://access.redhat.com/errata/RHSA-..."):
+    """Checks shared by both formats. Returns parsed pubDate or None.
+    The ID/link patterns are per product kind (RHEL defaults; Debian
+    passes its DSA/DLA patterns)."""
+    if not adv_id or not id_re.match(adv_id):
         err(f"{where}: bad or missing advisory ID {adv_id!r}")
     if not title or not title.strip():
         err(f"{where}: empty title")
-    m = LINK_RE.match(link or "")
+    m = link_re.match(link or "")
     if not m:
-        err(f"{where}: link {link!r} does not match "
-            f"https://access.redhat.com/errata/RHSA-...")
+        err(f"{where}: link {link!r} does not match {link_desc}")
     elif adv_id and m.group(1) != adv_id:
         err(f"{where}: link advisory {m.group(1)} != item advisory {adv_id}")
     pub = parse_date(pubdate_raw, where)
@@ -114,7 +139,24 @@ def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts):
     return pub
 
 
-def validate_xml(path, severity):
+def check_debian_purity(where, severity, headline):
+    """Debian set purity (Bill, 2026-12-18): the sets are defined by the
+    headline NVD score — Critical holds headline >= 9.0 only; Important
+    holds headline < 9.0 or no score yet."""
+    if severity == "Critical":
+        if headline is None:
+            err(f"{where}: unscored item in the Critical feed "
+                f"(Critical requires a headline score >= {DEB_CRITICAL_MIN})")
+        elif headline < DEB_CRITICAL_MIN:
+            err(f"{where}: headline score {headline} in the Critical feed "
+                f"(< {DEB_CRITICAL_MIN})")
+    else:
+        if headline is not None and headline >= DEB_CRITICAL_MIN:
+            err(f"{where}: headline score {headline} in the Important feed "
+                f"(>= {DEB_CRITICAL_MIN} belongs in Critical)")
+
+
+def validate_xml(path, severity, kind="rhel"):
     """Returns (ids, last_build_date, newest_id)."""
     label = path  # full relative path: both feeds are named feed.xml
     try:
@@ -157,9 +199,22 @@ def validate_xml(path, severity):
             err(f"{where}: severity categories {sev_cats}, expected ['{severity}']")
         blob = [item.findtext("title"), item.findtext("description"),
                 item.findtext(CONTENT_ENCODED)]
-        pub = check_item_common(where, guid, item.findtext("title"),
-                                (item.findtext("link") or "").strip(),
-                                item.findtext("pubDate"), blob)
+        if kind == "debian":
+            pub = check_item_common(
+                where, guid, item.findtext("title"),
+                (item.findtext("link") or "").strip(),
+                item.findtext("pubDate"), blob,
+                id_re=DEB_ID_RE, link_re=DEB_LINK_RE,
+                link_desc="https://security-tracker.debian.org/tracker/DSA-...")
+            # Debian XML purity: the headline score rides in the title's
+            # trailing CVSS element (absent when unscored).
+            tm = TITLE_CVSS_RE.search((item.findtext("title") or "").strip())
+            check_debian_purity(where, severity,
+                                float(tm.group(1)) if tm else None)
+        else:
+            pub = check_item_common(where, guid, item.findtext("title"),
+                                    (item.findtext("link") or "").strip(),
+                                    item.findtext("pubDate"), blob)
         if guid:
             if guid in ids:
                 err(f"{where}: duplicate advisory ID in {label}")
@@ -169,7 +224,7 @@ def validate_xml(path, severity):
     return ids, last_build, newest_id
 
 
-def validate_json(path, severity):
+def validate_json(path, severity, kind="rhel"):
     """Returns set of advisory IDs."""
     label = path  # full relative path: both feeds are named feed.json
     try:
@@ -194,9 +249,18 @@ def validate_json(path, severity):
             err(f"{where}: severity {rec.get('severity')!r}, expected '{severity}'")
         cve_texts = [c.get("id", "") for c in rec.get("cves") or []
                      if isinstance(c, dict)]
-        check_item_common(where, adv_id, rec.get("synopsis"),
-                          (rec.get("link") or "").strip(),
-                          rec.get("pubDate"), cve_texts)
+        if kind == "debian":
+            check_item_common(where, adv_id, rec.get("title"),
+                              (rec.get("link") or "").strip(),
+                              rec.get("pubDate"), cve_texts,
+                              id_re=DEB_ID_RE, link_re=DEB_LINK_RE,
+                              link_desc="https://security-tracker.debian.org/tracker/DSA-...")
+            # Debian JSON purity: the record carries its headline score.
+            check_debian_purity(where, severity, rec.get("worst_cvss"))
+        else:
+            check_item_common(where, adv_id, rec.get("synopsis"),
+                              (rec.get("link") or "").strip(),
+                              rec.get("pubDate"), cve_texts)
         if adv_id:
             if adv_id in ids:
                 err(f"{where}: duplicate advisory ID in {label}")
@@ -204,10 +268,10 @@ def validate_json(path, severity):
     return ids
 
 
-def validate_pair(xml_path, json_path, severity):
+def validate_pair(xml_path, json_path, severity, kind="rhel"):
     """Validate one feed pair. Returns (count, last_build, newest_id)."""
-    xml_ids, last_build, newest_id = validate_xml(xml_path, severity)
-    json_ids = validate_json(json_path, severity)
+    xml_ids, last_build, newest_id = validate_xml(xml_path, severity, kind)
+    json_ids = validate_json(json_path, severity, kind)
 
     if xml_ids and json_ids and xml_ids != json_ids:
         only_xml = sorted(xml_ids - json_ids)
@@ -228,24 +292,29 @@ def main(argv):
         args = args[:i] + args[i + 2:]
 
     if args:
-        pairs = [(args[0], args[1] if len(args) > 1 else "", severity)]
+        pairs = [(args[0], args[1] if len(args) > 1 else "", severity, "rhel")]
         single = True
     else:
         pairs = FEEDS
         single = False
 
-    results = []  # (severity, count, last_build, newest_id)
-    for xml_path, json_path, sev in pairs:
-        count, last_build, newest_id = validate_pair(xml_path, json_path, sev)
-        results.append((sev, count, last_build, newest_id))
+    results = []  # (severity, count, last_build, newest_id, kind)
+    for xml_path, json_path, sev, kind in pairs:
+        count, last_build, newest_id = validate_pair(
+            xml_path, json_path, sev, kind)
+        results.append((sev, count, last_build, newest_id, kind))
 
     if not single:
         # Phase 2 (2026-12-18): the builder emits the product page and one
         # list page per feed directory on every run; a staged tree missing
-        # any of them is incomplete.
+        # any of them is incomplete. The Debian pages joined the list when
+        # the Debian product shipped (2026-12-18).
         for page in ("index.html", "rhel/index.html",
                      "rhel/critical/index.html",
-                     "rhel/important/index.html"):
+                     "rhel/important/index.html",
+                     "debian/index.html",
+                     "debian/critical/index.html",
+                     "debian/important/index.html"):
             if not os.path.isfile(page):
                 err(f"missing generated page: {page}")
 
@@ -254,11 +323,16 @@ def main(argv):
             print(f"VALIDATION FAILED: {e}", file=sys.stderr)
         return 1
 
-    for sev, count, _lb, _newest in results:
-        print(f"OK: {sev} feed — {count} items, all {sev}, "
+    for sev, count, _lb, _newest, kind in results:
+        print(f"OK: {kind} {sev} feed — {count} items, all {sev}, "
               f"XML/JSON advisory sets identical, lastBuildDate fresh.")
     if tag_info:
-        first = results[0]
+        # The tag line keeps its original RHEL-only shape (the promote
+        # workflow parses exactly: tag, RHEL Critical count/newest, RHEL
+        # Important count/newest); Debian pairs are validated above but
+        # do not extend the line.
+        rhel = [r for r in results if r[4] == "rhel"]
+        first = rhel[0]
         if first[2] is None or first[3] is None:
             print("VALIDATION FAILED: cannot derive tag info", file=sys.stderr)
             return 1
@@ -267,7 +341,7 @@ def main(argv):
             print(f"{tag} {first[1]} {first[3]}")
         else:
             parts = [tag]
-            for _sev, count, _lb, newest in results:
+            for _sev, count, _lb, newest, _kind in rhel:
                 parts += [str(count), newest]
             print(" ".join(parts))
     return 0

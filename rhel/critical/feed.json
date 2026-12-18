@@ -1,31 +1,121 @@
 [
  {
-  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.6 EUS",
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.9",
+  "id": "RHSA-2026:118890",
+  "severity": "Critical",
+  "synopsis": "kpatch-patch-5_14_0-741_27_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118890",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Fri, 18 Dec 2026 21:18:31 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 9",
+  "package": "kernel live patch (kpatch)"
+ },
+ {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.3",
+  "id": "RHSA-2026:118891",
+  "severity": "Critical",
+  "synopsis": "kpatch-patch-6_12_0-264_20_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118891",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Fri, 18 Dec 2026 21:07:26 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 10",
+  "package": "kernel live patch (kpatch)"
+ },
+ {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.6 EUS \u00b7 CVSS 9.1",
   "id": "RHSA-2026:118888",
   "severity": "Critical",
   "synopsis": "kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:118888",
   "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
   "pubDate": "Fri, 18 Dec 2026 21:01:31 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-139281",
+    "title": "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation",
+    "cvss": 9.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-139281"
+   },
+   {
+    "id": "CVE-2026-52910",
+    "title": "kernel: bpf: Free reuseport cBPF prog after RCU grace period",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-52910"
+   },
+   {
+    "id": "CVE-2026-52912",
+    "title": "kernel: netfilter: nf_queue: hold bridge skb->dev while queued",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-52912"
+   },
+   {
+    "id": "CVE-2026-72255",
+    "title": "kernel: netfilter: nf_queue: pin bridge device while NFQUEUE holds fake dst",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-72255"
+   }
+  ],
+  "worst_cvss": 9.1,
+  "fixed_packages": [
+   "kpatch-patch-5_14_0-570_116_1 1-18.el9_6",
+   "kpatch-patch-5_14_0-570_135_1 1-9.el9_6",
+   "kpatch-patch-5_14_0-570_159_1 1-2.el9_6",
+   "kpatch-patch-5_14_0-570_66_1 1-23.el9_6",
+   "kpatch-patch-5_14_0-570_94_1 1-21.el9_6"
+  ],
+  "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.6 Extended Update Support",
   "package": "kernel live patch (kpatch)"
  },
  {
-  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.2 EUS",
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.2 EUS \u00b7 CVSS 9.1",
   "id": "RHSA-2026:118892",
   "severity": "Critical",
   "synopsis": "kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:118892",
   "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
   "pubDate": "Fri, 18 Dec 2026 21:01:06 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-139281",
+    "title": "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation",
+    "cvss": 9.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-139281"
+   },
+   {
+    "id": "CVE-2026-52910",
+    "title": "kernel: bpf: Free reuseport cBPF prog after RCU grace period",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-52910"
+   },
+   {
+    "id": "CVE-2026-53000",
+    "title": "kernel: netfilter: nat: use kfree_rcu to release ops",
+    "cvss": 7.0,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-53000"
+   },
+   {
+    "id": "CVE-2026-53002",
+    "title": "kernel: netfilter: conntrack: remove sprintf usage",
+    "cvss": 7.0,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-53002"
+   }
+  ],
+  "worst_cvss": 9.1,
+  "fixed_packages": [
+   "kpatch-patch-6_12_0-211_16_1 2-18.el10_2",
+   "kpatch-patch-6_12_0-211_49_1 2-9.el10_2",
+   "kpatch-patch-6_12_0-211_78_1 1-1.el10_2"
+  ],
+  "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10.2 Extended Update Support",
   "package": "kernel live patch (kpatch)"
  },
@@ -59,6 +149,21 @@
   ],
   "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "kernel live patch (kpatch)"
+ },
+ {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 8.10",
+  "id": "RHSA-2026:118765",
+  "severity": "Critical",
+  "synopsis": "kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118765",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Fri, 18 Dec 2026 15:45:28 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 8",
   "package": "kernel live patch (kpatch)"
  },
  {

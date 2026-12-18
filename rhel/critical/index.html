@@ -153,13 +153,35 @@
   official Red Hat errata page.</p>
 
   <ul class="alerts">
-    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118888">Critical · kernel live patch (kpatch) · RHEL 9.6 EUS</a><span class="alert-date">18 Dec 2026</span></h3>
+    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118890">Critical · kernel live patch (kpatch) · RHEL 9.9</a><span class="alert-date">18 Dec 2026</span></h3>
+    <div class="alert-body">
+<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:118890 · Issued: December 18, 2026</p>
+    </div></li>
+    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118891">Critical · kernel live patch (kpatch) · RHEL 10.3</a><span class="alert-date">18 Dec 2026</span></h3>
+    <div class="alert-body">
+<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:118891 · Issued: December 18, 2026</p>
+    </div></li>
+    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118888">Critical · kernel live patch (kpatch) · RHEL 9.6 EUS · CVSS 9.1</a><span class="alert-date">18 Dec 2026</span></h3>
     <div class="alert-body">
 <p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:118888 · Issued: December 18, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.1 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-139281">CVE-2026-139281</a> — kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation</li>
+<li>CVSS 7.8 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-52910">CVE-2026-52910</a> — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
+<li>CVSS 7.8 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-52912">CVE-2026-52912</a> — kernel: netfilter: nf_queue: hold bridge skb-&gt;dev while queued</li>
+<li>CVSS 7.8 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-72255">CVE-2026-72255</a> — kernel: netfilter: nf_queue: pin bridge device while NFQUEUE holds fake dst</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-570_116_1 1-18.el9_6, kpatch-patch-5_14_0-570_135_1 1-9.el9_6, kpatch-patch-5_14_0-570_159_1 1-2.el9_6, kpatch-patch-5_14_0-570_66_1 1-23.el9_6, kpatch-patch-5_14_0-570_94_1 1-21.el9_6</p>
     </div></li>
-    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118892">Critical · kernel live patch (kpatch) · RHEL 10.2 EUS</a><span class="alert-date">18 Dec 2026</span></h3>
+    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118892">Critical · kernel live patch (kpatch) · RHEL 10.2 EUS · CVSS 9.1</a><span class="alert-date">18 Dec 2026</span></h3>
     <div class="alert-body">
 <p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:118892 · Issued: December 18, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.1 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-139281">CVE-2026-139281</a> — kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation</li>
+<li>CVSS 7.8 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-52910">CVE-2026-52910</a> — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
+<li>CVSS 7.0 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-53000">CVE-2026-53000</a> — kernel: netfilter: nat: use kfree_rcu to release ops</li>
+<li>CVSS 7.0 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-53002">CVE-2026-53002</a> — kernel: netfilter: conntrack: remove sprintf usage</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-211_16_1 2-18.el10_2, kpatch-patch-6_12_0-211_49_1 2-9.el10_2, kpatch-patch-6_12_0-211_78_1 1-1.el10_2</p>
     </div></li>
     <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118889">Critical · kernel live patch (kpatch) · RHEL 9.8 EUS · CVSS 9.1</a><span class="alert-date">18 Dec 2026</span></h3>
     <div class="alert-body">
@@ -169,6 +191,10 @@
 <li>CVSS 7.8 · <a href="https://www.cve.org/CVERecord?id=CVE-2026-52910">CVE-2026-52910</a> — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-17.el9_8, kpatch-patch-5_14_0-687_42_1 1-8.el9_8, kpatch-patch-5_14_0-687_69_1 1-2.el9_8</p>
+    </div></li>
+    <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:118765">Critical · kernel live patch (kpatch) · RHEL 8.10</a><span class="alert-date">18 Dec 2026</span></h3>
+    <div class="alert-body">
+<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:118765 · Issued: December 18, 2026</p>
     </div></li>
     <li><h3 class="alert-title"><a href="https://access.redhat.com/errata/RHSA-2026:116552">Critical · 389-ds-base · RHEL 10.3 · CVSS 9.8</a><span class="alert-date">16 Dec 2026</span></h3>
     <div class="alert-body">

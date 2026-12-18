@@ -1,0 +1,4671 @@
+[
+ {
+  "title": "Important \u00b7 dropbear \u00b7 trixie \u00b7 CVSS 8.7",
+  "id": "DSA-6722-1",
+  "stream": "DSA",
+  "package": "dropbear",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2025.89-1~deb13u2"
+  },
+  "fixed_packages": [
+   "dropbear 2025.89-1~deb13u2 (trixie)"
+  ],
+  "date": "2026-12-17",
+  "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6722-1",
+  "cves": [
+   {
+    "id": "CVE-2026-146431",
+    "cvss": 8.7
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys."
+ },
+ {
+  "title": "Important \u00b7 libtomcrypt \u00b7 trixie \u00b7 CVSS 8.7",
+  "id": "DSA-6721-1",
+  "stream": "DSA",
+  "package": "libtomcrypt",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.18.2+dfsg-7+deb13u1"
+  },
+  "fixed_packages": [
+   "libtomcrypt 1.18.2+dfsg-7+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-17",
+  "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6721-1",
+  "cves": [
+   {
+    "id": "CVE-2026-146431",
+    "cvss": 8.7
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit library, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys."
+ },
+ {
+  "title": "Important \u00b7 samba \u00b7 trixie \u00b7 CVSS 7.5",
+  "id": "DSA-6719-1",
+  "stream": "DSA",
+  "package": "samba",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2:4.22.11+dfsg-0+deb13u3"
+  },
+  "fixed_packages": [
+   "samba 2:4.22.11+dfsg-0+deb13u3 (trixie)"
+  ],
+  "date": "2026-12-17",
+  "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6719-1",
+  "cves": [
+   {
+    "id": "CVE-2026-120375",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-125627",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-125628",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-125632",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-125635",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-125636",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-135112",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-135113",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-135115",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-142144",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-142145",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-142146",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-142147",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-142149",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-151236",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-154252",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-154253",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-154254",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.\n\nDetails can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html"
+ },
+ {
+  "title": "Important \u00b7 ark \u00b7 trixie",
+  "id": "DSA-6718-1",
+  "stream": "DSA",
+  "package": "ark",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4:25.04.3-1+deb13u1"
+  },
+  "fixed_packages": [
+   "ark 4:25.04.3-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6718-1",
+  "cves": [
+   {
+    "id": "CVE-2026-131961",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory."
+ },
+ {
+  "title": "Important \u00b7 puppetserver \u00b7 trixie \u00b7 CVSS 7.1",
+  "id": "DSA-6717-1",
+  "stream": "DSA",
+  "package": "puppetserver",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "8.7.0-5+deb13u1"
+  },
+  "fixed_packages": [
+   "puppetserver 8.7.0-5+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6717-1",
+  "cves": [
+   {
+    "id": "CVE-2026-137807",
+    "cvss": 7.1
+   }
+  ],
+  "worst_cvss": 7.1,
+  "severity": "Important",
+  "summary": "It was discovered that the CA service of the Puppet configuration management system performed incomplete validation of certificate names, which could result in spoofing."
+ },
+ {
+  "title": "Important \u00b7 strongswan \u00b7 bookworm",
+  "id": "DLA-4992-1",
+  "stream": "DLA",
+  "package": "strongswan",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "5.9.8-5+deb12u7"
+  },
+  "fixed_packages": [
+   "strongswan 5.9.8-5+deb12u7 (bookworm)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4992-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132811",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132812",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132813",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132815",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132816",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132817",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132818",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132819",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132820",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132821",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.\n\nThree fixes change existing behavior. Certificate revocation lists sent by the peer are no longer accepted unless charon.accept_crls is enabled. Fetching a certificate via hash and URL now requires the URL to match the new charon.hash_and_url.allowed_urls whitelist. The high availability sync protocol version is bumped from 3 to 4, so cluster nodes must be upgraded together.\n\nCVE-2026-132811\n\nWhen EAP authentication is in use, an omitted AUTH payload was treated as permission to continue with EAP-only authentication even when the remote configuration required something else. A rogue server, or an attacker in the middle, could obtain the client's password or password hash before authenticating itself.\n\nCVE-2026-132812\n\nA certificate revocation list received from the peer was preferred over a locally cached list and could suppress a fetch of a newer one. A peer could prolong its own revocation by sending a list that was still valid and omitted its certificate. Cached lists and OCSP responses are checked so a newer result wins over an older one.\n\nCVE-2026-132813\n\nThe PT-TLS reader took the 32-bit length from an incoming message and allocated a buffer of that size without an upper bound. A peer that has completed the TLS handshake can announce a huge length. The allocation then fails and the daemon crashes, or it consumes a large amount of memory.\n\nCVE-2026-132815\n\nCertificates encoded as hash and URL were fetched from whatever URL the peer supplied."
+ },
+ {
+  "title": "Important \u00b7 wpa \u00b7 trixie \u00b7 CVSS 6.5",
+  "id": "DSA-6715-1",
+  "stream": "DSA",
+  "package": "wpa",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2:2.10-24+deb13u2"
+  },
+  "fixed_packages": [
+   "wpa 2:2.10-24+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6715-1",
+  "cves": [
+   {
+    "id": "CVE-2026-149800",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 6.5,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in wpasupplicant, a userspace daemon handling connection and authentication in wireless and wired networks, which could result in local privilege escalation or denial of service."
+ },
+ {
+  "title": "Important \u00b7 shadow \u00b7 trixie \u00b7 CVSS 8.8",
+  "id": "DSA-6714-1",
+  "stream": "DSA",
+  "package": "shadow",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:4.17.5-0+deb13u1"
+  },
+  "fixed_packages": [
+   "shadow 1:4.17.5-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6714-1",
+  "cves": [
+   {
+    "id": "CVE-2026-150246",
+    "cvss": 8.8
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService."
+ },
+ {
+  "title": "Important \u00b7 shadow \u00b7 bookworm \u00b7 CVSS 8.8",
+  "id": "DLA-4990-1",
+  "stream": "DLA",
+  "package": "shadow",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1:4.13.1+dfsg1-0+deb12u1"
+  },
+  "fixed_packages": [
+   "shadow 1:4.13.1+dfsg1-0+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4990-1",
+  "cves": [
+   {
+    "id": "CVE-2026-150246",
+    "cvss": 8.8
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1:4.13.1+dfsg1-0+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 bluez \u00b7 bookworm \u00b7 CVSS 7.6",
+  "id": "DLA-4988-1",
+  "stream": "DLA",
+  "package": "bluez",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "5.66-1+deb12u3"
+  },
+  "fixed_packages": [
+   "bluez 5.66-1+deb12u3 (bookworm)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4988-1",
+  "cves": [
+   {
+    "id": "CVE-2026-19774",
+    "cvss": 7.1
+   },
+   {
+    "id": "CVE-2026-75032",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-80185",
+    "cvss": 5.7
+   },
+   {
+    "id": "CVE-2026-80186",
+    "cvss": 7.6
+   },
+   {
+    "id": "CVE-2026-85218",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-105460",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 7.6,
+  "severity": "Important",
+  "summary": "Several memory-safety flaws were found in BlueZ, the Linux Bluetooth stack. A nearby device can overflow a stack buffer while a codec capability is stored and while a remote name is parsed, and it can drive an out-of-bounds write or an out-of-bounds read in AVRCP. A local user can crash bluetoothd by registering a profile over D-Bus with a crafted SDP XML record, and a short HCI capture can make btmon read past the end of an event.\n\nCVE-2026-19774\n\nThe A2DP codec capability is stored as two hex characters per byte. The cache buffer was too small for a full capability, and the following load of a cached endpoint could write past the end of the capability array. The store buffer is now large enough for a full capability, and the load is bounded.\n\nCVE-2026-75032\n\nThe AVRCP GetFolderItems parser copied a displayable name using the length in the item without also limiting that copy to the bytes still left in the item. The copy is now clamped to those remaining bytes and to the name buffer, and the name stays NUL-terminated.\n\nCVE-2026-80185\n\nA local user could crash bluetoothd by registering a profile over D-Bus with a crafted SDP XML record, which could make the parser treat a scalar value as a sequence when a nested attribute was closed. It also leaked the XML parse stack on malformed input. A nested attribute and a sequence close that does not match a sequence are rejected, and the leftover stack is freed.\n\nCVE-2026-80186\n\nParsing a remote name copied the name into a stack buffer of HCI_MAX_NAME_LENGTH plus two bytes without first limiting the length."
+ },
+ {
+  "title": "Important \u00b7 gst-plugins-bad1.0 \u00b7 trixie \u00b7 CVSS 8.8",
+  "id": "DSA-6713-1",
+  "stream": "DSA",
+  "package": "gst-plugins-bad1.0",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.26.2-3+deb13u4"
+  },
+  "fixed_packages": [
+   "gst-plugins-bad1.0 1.26.2-3+deb13u4 (trixie)"
+  ],
+  "date": "2026-12-14",
+  "pubDate": "Mon, 14 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6713-1",
+  "cves": [
+   {
+    "id": "CVE-2026-14935",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-53702",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-59691",
+    "cvss": 7.1
+   },
+   {
+    "id": "CVE-2026-59692",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-119727",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-119728",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-119729",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-119777",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-121259",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-121601",
+    "cvss": 6.1
+   },
+   {
+    "id": "CVE-2026-121611",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-125706",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-125707",
+    "cvss": 7.1
+   },
+   {
+    "id": "CVE-2026-125734",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened."
+ },
+ {
+  "title": "Important \u00b7 network-manager-sstp \u00b7 trixie \u00b7 CVSS 7.8",
+  "id": "DSA-6712-1",
+  "stream": "DSA",
+  "package": "network-manager-sstp",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.3.2-1+deb13u1"
+  },
+  "fixed_packages": [
+   "network-manager-sstp 1.3.2-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-14",
+  "pubDate": "Mon, 14 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6712-1",
+  "cves": [
+   {
+    "id": "CVE-2026-91838",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "Andres Berbescu discovered a vulnerability in the SSTP connection plugin of Network Manager which allows a local user permitted to create / activate personal VPN connections to escalate their privileges to root."
+ },
+ {
+  "title": "Important \u00b7 jcodings \u00b7 trixie",
+  "id": "DSA-6711-1",
+  "stream": "DSA",
+  "package": "jcodings",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.0.58-1+deb13u1"
+  },
+  "fixed_packages": [
+   "jcodings 1.0.58-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6711-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "It was discovered that missing validation of multibyte Emacs-Mule sequences in Jcodings, a Java library for handling JRuby string encodings, could result in denial of service by triggering an infinite loop."
+ },
+ {
+  "title": "Important \u00b7 openvpn \u00b7 trixie \u00b7 CVSS 8.7",
+  "id": "DSA-6710-1",
+  "stream": "DSA",
+  "package": "openvpn",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2.6.14-1+deb13u4"
+  },
+  "fixed_packages": [
+   "openvpn 2.6.14-1+deb13u4 (trixie)"
+  ],
+  "date": "2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6710-1",
+  "cves": [
+   {
+    "id": "CVE-2026-84471",
+    "cvss": 7.2
+   },
+   {
+    "id": "CVE-2026-84732",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-84790",
+    "cvss": 7.6
+   },
+   {
+    "id": "CVE-2026-135412",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-142094",
+    "cvss": 7.1
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in OpenVPN, which could result in denial of service or authentication bypass."
+ },
+ {
+  "title": "Important \u00b7 gst-plugins-base1.0 \u00b7 trixie \u00b7 CVSS 7.5",
+  "id": "DSA-6708-1",
+  "stream": "DSA",
+  "package": "gst-plugins-base1.0",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.26.2-1+deb13u3"
+  },
+  "fixed_packages": [
+   "gst-plugins-base1.0 1.26.2-1+deb13u3 (trixie)"
+  ],
+  "date": "2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6708-1",
+  "cves": [
+   {
+    "id": "CVE-2026-85150",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-119729",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-119842",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-125040",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-125712",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened."
+ },
+ {
+  "title": "Important \u00b7 dropbear \u00b7 bookworm \u00b7 CVSS 8.7",
+  "id": "DLA-4986-1",
+  "stream": "DLA",
+  "package": "dropbear",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2022.83-1+deb12u4"
+  },
+  "fixed_packages": [
+   "dropbear 2022.83-1+deb12u4 (bookworm)"
+  ],
+  "date": "2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4986-1",
+  "cves": [
+   {
+    "id": "CVE-2026-146431",
+    "cvss": 8.7
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, was prone to network-visible timing variation in ECDSA signing, which could leak private host keys via repeated handshakes.\n\nUpgrading dropbear is not enough to fix this issue: The full fix requires a patched libtomcrypt as well. For Debian 12 bookworm, libtomcrypt was fixed in version 1.18.2-6+deb12u1, see DLA-4985-1.\n\nFor Debian 12 bookworm, this problem has been fixed in version 2022.83-1+deb12u4."
+ },
+ {
+  "title": "Important \u00b7 libtomcrypt \u00b7 bookworm \u00b7 CVSS 8.7",
+  "id": "DLA-4985-1",
+  "stream": "DLA",
+  "package": "libtomcrypt",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.18.2-6+deb12u1"
+  },
+  "fixed_packages": [
+   "libtomcrypt 1.18.2-6+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4985-1",
+  "cves": [
+   {
+    "id": "CVE-2026-146431",
+    "cvss": 8.7
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit, was prone to network-visible timing variation in ECDSA signing, which could leak private key material in application code via repeated handshake.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.18.2-6+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 unbound \u00b7 trixie \u00b7 CVSS 7.5",
+  "id": "DSA-6707-1",
+  "stream": "DSA",
+  "package": "unbound",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.26.3-0+deb13u1"
+  },
+  "fixed_packages": [
+   "unbound 1.26.3-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-12",
+  "pubDate": "Sat, 12 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6707-1",
+  "cves": [
+   {
+    "id": "CVE-2026-129515",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-129554",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-133572",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-134904",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-134909",
+    "cvss": 6.4
+   },
+   {
+    "id": "CVE-2026-134912",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-134918",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-137154",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in unbound, a validating, recursive, caching DNS resolver, which could result in denial of service or information disclosure."
+ },
+ {
+  "title": "Important \u00b7 python-oauthlib \u00b7 bookworm \u00b7 CVSS 8.4",
+  "id": "DLA-4984-1",
+  "stream": "DLA",
+  "package": "python-oauthlib",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.2.2-1+deb12u1"
+  },
+  "fixed_packages": [
+   "python-oauthlib 3.2.2-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-12",
+  "pubDate": "Sat, 12 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4984-1",
+  "cves": [
+   {
+    "id": "CVE-2026-49264",
+    "cvss": 6.1
+   },
+   {
+    "id": "CVE-2026-49265",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-118669",
+    "cvss": 8.4
+   }
+  ],
+  "worst_cvss": 8.4,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in python-oauthlib, a generic, spec-compliant implementation of the OAuth request-signing logic for Python. These issues could result in cross-site scripting (XSS), recovery of PKCE code verifiers through a timing side channel, or the issuing of tokens with unauthorized grants or scopes.\n\nCVE-2026-49264\n\nOAuthLib's RevocationEndpoint reflects an unvalidated callback request parameter into success and error response bodies when enable_jsonp=True. The callback can come from the query string or request body and is used without restricting it to a legal JavaScript function name. A browser application that loads the revocation response as trusted JSONP can execute attacker-controlled JavaScript in the including application's origin, with access to its DOM and script-accessible data.\n\nCVE-2026-49265\n\nPKCE checks compare attacker-supplied code_verifier values with stored challenges using ordinary string equality."
+ },
+ {
+  "title": "Important \u00b7 libheif \u00b7 trixie",
+  "id": "DSA-6706-1",
+  "stream": "DSA",
+  "package": "libheif",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.23.7-2~deb13u1"
+  },
+  "fixed_packages": [
+   "libheif 1.23.7-2~deb13u1 (trixie)"
+  ],
+  "date": "2026-12-11",
+  "pubDate": "Fri, 11 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6706-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Package : libheif\n\nSeveral vulnerabilities were discovered in libheif, a library for reading and writing HEIF and AVIF images. A specially crafted image or image sequence could cause an application using libheif to crash, hang or consume excessive CPU time. The fixes include a use-after-free when decoding image tiles in parallel and a heap buffer overflow when padding an image."
+ },
+ {
+  "title": "Important \u00b7 tryton-server \u00b7 bookworm",
+  "id": "DLA-4983-1",
+  "stream": "DLA",
+  "package": "tryton-server",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "6.0.29-2+deb12u5"
+  },
+  "fixed_packages": [
+   "tryton-server 6.0.29-2+deb12u5 (bookworm)"
+  ],
+  "date": "2026-12-11",
+  "pubDate": "Fri, 11 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4983-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Two security vulnerabilities were discovered in the server of the Tryton application platform, which could lead to arbitrary command execution via malformed email/report templates, and information disclosure when rendering HTML reports to PDF.\n\nThe vulnerable template feature is not used by modules shipped in bookworm. However, with these fixes, custom reports could fail if they use the now forbidden template functions. Additionally, email templates in Tryton modules are not protected against template functions execution.\n\nStarting from this version, due to the complexity of backporting fixes, and to the low user base, the tryton-server package is no longer covered by security support in bookworm. Please upgrade to the stable release (trixie) to continue receiving tryton-server updates.\n\nFor Debian 12 bookworm, these problems have been fixed in version 6.0.29-2+deb12u5."
+ },
+ {
+  "title": "Important \u00b7 emacs \u00b7 trixie \u00b7 CVSS 7.8",
+  "id": "DSA-6703-1",
+  "stream": "DSA",
+  "package": "emacs",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:30.1+1-6+deb13u2"
+  },
+  "fixed_packages": [
+   "emacs 1:30.1+1-6+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6703-1",
+  "cves": [
+   {
+    "id": "CVE-2026-77219",
+    "cvss": 7.1
+   },
+   {
+    "id": "CVE-2026-79992",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "Two security vulnerabilities were discovered in GNU Emacs, which could result in local command execution in TRAMP or denial of service."
+ },
+ {
+  "title": "Important \u00b7 tryton-server \u00b7 trixie",
+  "id": "DSA-6702-1",
+  "stream": "DSA",
+  "package": "tryton-server",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "7.0.30-1+deb13u3"
+  },
+  "fixed_packages": [
+   "tryton-server 7.0.30-1+deb13u3 (trixie)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6702-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in the server of the Tryton application platform, which could result in bypass of access restrictions, denial of service, information disclosure or cross-site scripting."
+ },
+ {
+  "title": "Important \u00b7 samba \u00b7 trixie \u00b7 CVSS 8.8",
+  "id": "DSA-6701-1",
+  "stream": "DSA",
+  "package": "samba",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2:4.22.11+dfsg-0+deb13u2"
+  },
+  "fixed_packages": [
+   "samba 2:4.22.11+dfsg-0+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6701-1",
+  "cves": [
+   {
+    "id": "CVE-2026-110538",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-120378",
+    "cvss": 4.9
+   },
+   {
+    "id": "CVE-2026-120972",
+    "cvss": 8.3
+   },
+   {
+    "id": "CVE-2026-126983",
+    "cvss": 7.4
+   },
+   {
+    "id": "CVE-2026-135111",
+    "cvss": 5.9
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.\n\nDetails can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-110538.html https://www.samba.org/samba/security/CVE-2026-120378.html https://www.samba.org/samba/security/CVE-2026-120972.html https://www.samba.org/samba/security/CVE-2026-126983.html"
+ },
+ {
+  "title": "Important \u00b7 containerd \u00b7 trixie \u00b7 CVSS 8.8",
+  "id": "DSA-6700-1",
+  "stream": "DSA",
+  "package": "containerd",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.7.24~ds1-6+deb13u2"
+  },
+  "fixed_packages": [
+   "containerd 1.7.24~ds1-6+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6700-1",
+  "cves": [
+   {
+    "id": "CVE-2026-46680",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-47262",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2026-53488",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-53493",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-53495",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-95838",
+    "cvss": 4.6
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in containerd, a container runtime, which could result in security restriction bypass, denial of service, or propagation of untrusted image metadata."
+ },
+ {
+  "title": "Important \u00b7 imagemagick \u00b7 trixie \u00b7 CVSS 6.7",
+  "id": "DSA-6698-1",
+  "stream": "DSA",
+  "package": "imagemagick",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "8:7.1.1.43+dfsg1-1+deb13u15"
+  },
+  "fixed_packages": [
+   "imagemagick 8:7.1.1.43+dfsg1-1+deb13u15 (trixie)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6698-1",
+  "cves": [
+   {
+    "id": "CVE-2026-119124",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2026-123273",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-130651",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130652",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130653",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130655",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-130656",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-130657",
+    "cvss": 4.4
+   },
+   {
+    "id": "CVE-2026-130658",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-130659",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-130660",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130661",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-130663",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-130664",
+    "cvss": 2.5
+   },
+   {
+    "id": "CVE-2026-130665",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-130667",
+    "cvss": 4.4
+   },
+   {
+    "id": "CVE-2026-130669",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130670",
+    "cvss": 3.3
+   }
+  ],
+  "worst_cvss": 6.7,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in ImageMagick, an image processing suite. Processing crafted images could lead to denial of service, memory corruption, disclosure of sensitive information, or bypass of file access and resource limits. In addition, a crafted output filename could inject code into source files generated by certain image encoders."
+ },
+ {
+  "title": "Important \u00b7 exim4 \u00b7 bookworm \u00b7 CVSS 8.1",
+  "id": "DLA-4980-1",
+  "stream": "DLA",
+  "package": "exim4",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "4.96-15+deb12u12"
+  },
+  "fixed_packages": [
+   "exim4 4.96-15+deb12u12 (bookworm)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4980-1",
+  "cves": [
+   {
+    "id": "CVE-2026-141382",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect header parsing in the Exim mail transport agent could potentially result in the execution of arbitrary code.\n\nFor Debian 12 bookworm, this problem has been fixed in version 4.96-15+deb12u12."
+ },
+ {
+  "title": "Important \u00b7 exim4 \u00b7 trixie \u00b7 CVSS 8.1",
+  "id": "DSA-6697-1",
+  "stream": "DSA",
+  "package": "exim4",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.98.2-1+deb13u7"
+  },
+  "fixed_packages": [
+   "exim4 4.98.2-1+deb13u7 (trixie)"
+  ],
+  "date": "2026-12-09",
+  "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6697-1",
+  "cves": [
+   {
+    "id": "CVE-2026-141382",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect header parsing in the Exim mail transport agent could potentially result in the execution of arbitrary code."
+ },
+ {
+  "title": "Important \u00b7 pgbouncer \u00b7 trixie \u00b7 CVSS 8.8",
+  "id": "DSA-6694-1",
+  "stream": "DSA",
+  "package": "pgbouncer",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.24.1-1+deb13u3"
+  },
+  "fixed_packages": [
+   "pgbouncer 1.24.1-1+deb13u3 (trixie)"
+  ],
+  "date": "2026-12-09",
+  "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6694-1",
+  "cves": [
+   {
+    "id": "CVE-2026-6668",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-6669",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-19888",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-107348",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-107349",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-107350",
+    "cvss": 8.8
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Multiple security issues were found in PgBouncer, a lightweight connection pooler for PostgreSQL, which could result in denial of service or information disclosure.\n\nCVE-2026-6668\n\nIt has been discovered that integer overflow in the packet buffer growth logic allows an unauthenticated remote attacker to cause a denial of service. Sufficiently large input makes the buffer size computation overflow, leaving the growth loop unable to terminate.\n\nCVE-2026-6669\n\nHaruto Kimura discovered that missing upper bound on the key derivation iteration count accepted during SCRAM authentication to a backend server allows a malicious or compromised PostgreSQL backend to cause uncontrolled CPU consumption in PgBouncer.\n\nCVE-2026-19888\n\nIt has been discovered that missing validation of a mandatory attribute in the SCRAM client-final-message parser allows an unauthenticated remote attacker to crash the process. A malformed message can make the parser report success while leaving a required value unset, which is then dereferenced as a NULL pointer.\n\nCVE-2026-107348\n\nBrian Cosgrove discovered that integer overflow in the message buffer growth logic (mbuf_make_room) allows a remote attacker to cause a denial of service when max_packet_size is configured above 2147483648. A packet header declaring a length above 2^31 makes the buffer size computation overflow, leaving the growth loop unable to terminate.\n\nCVE-2026-107349\n\nJackds Security discovered that an infinite loop allows an unauthenticated remote attacker to cause a denial of service."
+ },
+ {
+  "title": "Important \u00b7 glibc \u00b7 trixie \u00b7 CVSS 7.8",
+  "id": "DSA-6693-1",
+  "stream": "DSA",
+  "package": "glibc",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2.41-12+deb13u6"
+  },
+  "fixed_packages": [
+   "glibc 2.41-12+deb13u6 (trixie)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6693-1",
+  "cves": [
+   {
+    "id": "CVE-2026-84243",
+    "cvss": 7.0
+   },
+   {
+    "id": "CVE-2026-100290",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-115819",
+    "cvss": 4.8
+   },
+   {
+    "id": "CVE-2026-121757",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-121758",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-124024",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-126765",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-136270",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root."
+ },
+ {
+  "title": "Important \u00b7 dbus \u00b7 trixie \u00b7 CVSS 8.8",
+  "id": "DSA-6692-1",
+  "stream": "DSA",
+  "package": "dbus",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.16.6-0+deb13u1"
+  },
+  "fixed_packages": [
+   "dbus 1.16.6-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6692-1",
+  "cves": [
+   {
+    "id": "CVE-2026-120749",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-128886",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-128987",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-143951",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-143952",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root."
+ },
+ {
+  "title": "Important \u00b7 strongswan \u00b7 trixie",
+  "id": "DSA-6689-2",
+  "stream": "DSA",
+  "package": "strongswan",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "6.0.1-6+deb13u9"
+  },
+  "fixed_packages": [
+   "strongswan 6.0.1-6+deb13u9 (trixie)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6689-2",
+  "cves": [
+   {
+    "id": "CVE-2026-132821",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.\n\nCVE-2026-132811 EAP Credentials Sent Without Server Authentication\n\nA vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in the disclosure of the client's password or password hash to an unauthenticated server.\n\nCVE-2026-132812 Revocation Bypass Using Stale CRLs\n\nA vulnerability in libcharon, libstrongswan and the revocation plugin related to the handling of CRLs received in CERT payloads can prevent a revoked peer's certificate from being rejected.\n\nCVE-2026-132813 Unbounded PT-TLS Message Length\n\nA vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.\n\nCVE-2026-132815 Unrestricted Fetching of Hash-and-URL Certificates\n\nA vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery or a denial of service.\n\nCVE-2026-132816 IKEv1 SAs Created for Incomplete Fragments Are Never Deleted\n\nA vulnerability in libcharon related to the handling of fragmented initial IKEv1 messages can result in resource exhaustion due to the unlimited creation of IKE SA objects.\n\nCVE-2026-132817 Crash When Handling INFORMATIONAL Requests on Unestablished IKE SAs\n\nA vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.\n\nCVE-2026-132818 Missing Limits for RSA Public Key Parameters"
+ },
+ {
+  "title": "Important \u00b7 util-linux \u00b7 bookworm \u00b7 CVSS 8.0",
+  "id": "DLA-4976-1",
+  "stream": "DLA",
+  "package": "util-linux",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.38.1-5+deb12u4"
+  },
+  "fixed_packages": [
+   "util-linux 2.38.1-5+deb12u4 (bookworm)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4976-1",
+  "cves": [
+   {
+    "id": "CVE-2026-13595",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-27456",
+    "cvss": 4.7
+   },
+   {
+    "id": "CVE-2026-53613",
+    "cvss": 7.0
+   },
+   {
+    "id": "CVE-2026-53615",
+    "cvss": 8.0
+   }
+  ],
+  "worst_cvss": 8.0,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities have been found in util-linux, a collection of miscellaneous system utilities, which could result in denial of service when processing crafted disk images, or allow local users to perform symlink attacks during mount operations.\n\nCVE-2026-13595\n\nA use-after-free was found in libblkid when probing nested partitions. When the internal list of partitions was reallocated, pointers to previously added partitions were left dangling. A crafted disk image could trigger this issue.\n\nCVE-2026-27456\n\nA race condition (TOCTOU) was found in the loop device setup done by mount. When a non-root user mounted a loop device listed in /etc/fstab, the backing file path was resolved and opened as root following symlinks. An attacker could replace the backing file with a symlink to an arbitrary root-owned file. The fix prevents symlinks from being followed for these restricted mounts.\n\nCVE-2026-53613\n\nA race condition (TOCTOU) was found in libmount, where the mount target could be replaced with a symlink between the moment it was checked and the moment it was used. The fix opens and pins the mount target in advance, rejecting symlinks in any component of the path.\n\nCVE-2026-53615\n\nMissing validation of Extended Boot Records (EBR) was found in the DOS partition table parser of libblkid. A crafted disk image could cause an integer overflow when computing partition offsets and register partitions outside the extended partition, or use EBR links pointing backwards that could cause a loop.\n\nFor Debian 12 bookworm, these problems have been fixed in version 2.38.1-5+deb12u4."
+ },
+ {
+  "title": "Important \u00b7 glibc \u00b7 bookworm \u00b7 CVSS 7.8",
+  "id": "DLA-4975-1",
+  "stream": "DLA",
+  "package": "glibc",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.36-9+deb12u15"
+  },
+  "fixed_packages": [
+   "glibc 2.36-9+deb12u15 (bookworm)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4975-1",
+  "cves": [
+   {
+    "id": "CVE-2026-115819",
+    "cvss": 4.8
+   },
+   {
+    "id": "CVE-2026-121758",
+    "cvss": 5.9
+   },
+   {
+    "id": "CVE-2026-126765",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-136270",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root.\n\nFor Debian 12 bookworm, these problems have been fixed in version 2.36-9+deb12u15."
+ },
+ {
+  "title": "Important \u00b7 corosync-qdevice \u00b7 bookworm \u00b7 CVSS 5.3",
+  "id": "DLA-4973-1",
+  "stream": "DLA",
+  "package": "corosync-qdevice",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.0.3-1+deb12u1"
+  },
+  "fixed_packages": [
+   "corosync-qdevice 3.0.3-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4973-1",
+  "cves": [
+   {
+    "id": "CVE-2026-137818",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect message validation in corosync-qnetd, a cluster engine quorum device daemon for Corosync, could result in denial of service.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.0.3-1+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 dbus \u00b7 bookworm \u00b7 CVSS 8.8",
+  "id": "DLA-4972-1",
+  "stream": "DLA",
+  "package": "dbus",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.14.10-1~deb12u2"
+  },
+  "fixed_packages": [
+   "dbus 1.14.10-1~deb12u2 (bookworm)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4972-1",
+  "cves": [
+   {
+    "id": "CVE-2026-120749",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-128886",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-128987",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-143951",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-143952",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1.14.10-1~deb12u2."
+ },
+ {
+  "title": "Important \u00b7 wpa \u00b7 trixie \u00b7 CVSS 7.1",
+  "id": "DSA-6690-1",
+  "stream": "DSA",
+  "package": "wpa",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2:2.10-24+deb13u1"
+  },
+  "fixed_packages": [
+   "wpa 2:2.10-24+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6690-1",
+  "cves": [
+   {
+    "id": "CVE-2026-78807",
+    "cvss": 7.1
+   }
+  ],
+  "worst_cvss": 7.1,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in wpasupplicant, a userspace daemon handling connection and authentication in wireless and wired networks, which could result in local privilege escalation or bypass of authentication steps."
+ },
+ {
+  "title": "Important \u00b7 strongswan \u00b7 trixie",
+  "id": "DSA-6689-1",
+  "stream": "DSA",
+  "package": "strongswan",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "6.0.1-6+deb13u8"
+  },
+  "fixed_packages": [
+   "strongswan 6.0.1-6+deb13u8 (trixie)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6689-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132811",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132812",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132813",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132815",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132816",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132817",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132818",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132819",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132820",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.\n\nCVE-2026-132811 EAP Credentials Sent Without Server Authentication\n\nA vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in the disclosure of the client's password or password hash to an unauthenticated server.\n\nCVE-2026-132812 Revocation Bypass Using Stale CRLs\n\nA vulnerability in libcharon, libstrongswan and the revocation plugin related to the handling of CRLs received in CERT payloads can prevent a revoked peer's certificate from being rejected.\n\nCVE-2026-132813 Unbounded PT-TLS Message Length\n\nA vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.\n\nCVE-2026-132815 Unrestricted Fetching of Hash-and-URL Certificates\n\nA vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery or a denial of service.\n\nCVE-2026-132816 IKEv1 SAs Created for Incomplete Fragments Are Never Deleted\n\nA vulnerability in libcharon related to the handling of fragmented initial IKEv1 messages can result in resource exhaustion due to the unlimited creation of IKE SA objects.\n\nCVE-2026-132817 Crash When Handling INFORMATIONAL Requests on Unestablished IKE SAs\n\nA vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.\n\nCVE-2026-132818 Missing Limits for RSA Public Key Parameters"
+ },
+ {
+  "title": "Important \u00b7 aegisub \u00b7 bookworm \u00b7 CVSS 7.8",
+  "id": "DLA-4971-1",
+  "stream": "DLA",
+  "package": "aegisub",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.2.2+dfsg-7+deb12u1"
+  },
+  "fixed_packages": [
+   "aegisub 3.2.2+dfsg-7+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4971-1",
+  "cves": [
+   {
+    "id": "CVE-2026-92705",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "A vulnerability was discovered in Aegisub, a subtitle editor. An attacker could execute arbitrary code through a malicious .ass subtitles file referencing or embedding Automation scripts.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.2.2+dfsg-7+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 corosync-qdevice \u00b7 trixie \u00b7 CVSS 5.3",
+  "id": "DSA-6687-1",
+  "stream": "DSA",
+  "package": "corosync-qdevice",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.0.3-2+deb13u1"
+  },
+  "fixed_packages": [
+   "corosync-qdevice 3.0.3-2+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-06",
+  "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6687-1",
+  "cves": [
+   {
+    "id": "CVE-2026-137818",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect message validation in corosync-qnetd, a cluster engine quorum device daemon for Corosync, could result in denial of service."
+ },
+ {
+  "title": "Important \u00b7 prosody \u00b7 trixie",
+  "id": "DSA-6686-1",
+  "stream": "DSA",
+  "package": "prosody",
+  "release": "trixie",
+  "release_label": "Debian 131 (trixie)",
+  "releases": {
+   "trixie": "13.0.1-1+deb131u3"
+  },
+  "fixed_packages": [
+   "prosody 13.0.1-1+deb131u3 (trixie)"
+  ],
+  "date": "2026-12-06",
+  "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6686-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "It was discovered that Prosody, a lightweight Jabber/XMPP server, performed incorrect filtering of the muc#user namespace in multi-user chats."
+ },
+ {
+  "title": "Important \u00b7 libde265 \u00b7 trixie",
+  "id": "DSA-6685-1",
+  "stream": "DSA",
+  "package": "libde265",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.1.3-0+deb13u1"
+  },
+  "fixed_packages": [
+   "libde265 1.1.3-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-06",
+  "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6685-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple security issues were discovered in libde265, an implementation of the H.265 video codec which may result in denial of service."
+ },
+ {
+  "title": "Important \u00b7 openvpn \u00b7 bookworm \u00b7 CVSS 8.7",
+  "id": "DLA-4970-1",
+  "stream": "DLA",
+  "package": "openvpn",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.6.14-0+deb12u3"
+  },
+  "fixed_packages": [
+   "openvpn 2.6.14-0+deb12u3 (bookworm)"
+  ],
+  "date": "2026-12-06",
+  "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4970-1",
+  "cves": [
+   {
+    "id": "CVE-2026-84471",
+    "cvss": 7.2
+   },
+   {
+    "id": "CVE-2026-84732",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-84790",
+    "cvss": 7.6
+   },
+   {
+    "id": "CVE-2026-135412",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-142094",
+    "cvss": 7.1
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "OpenVPN is a VPN daemon. It authenticates peers with TLS and runs a reliability layer so the control channel can ride on UDP.\n\nAn authenticated peer can crash the process by retiring a TLS key while the packet being sent still points into that key's buffer. A remote attacker can stall the reliability layer until the VPN session drops. An authenticated client can also satisfy a certificate name check as a shorter name when the certificate subject contains an embedded null byte. A host on the same link can end the process with one UDP datagram whose source address is unspecified, before any authentication.\n\nDuring verification this upload also rejects a certificate whose serial number is longer than 40 bytes. That is hardening on Debian's OpenSSL build; the reported denial of service is in the Mbed TLS backend only.\n\nCVE-2026-84471\n\nThe check for a buffer that still belongs to a TLS session ran when the whole session was freed. Retiring one key frees that key on its own. The packet being sent can still point into that key's buffer, so the process keeps using the buffer after the key has freed it. An authenticated peer that sends control-channel packets during that retirement can crash the process or disclose memory from the buffer.\n\nCVE-2026-84732\n\nThe reliable control channel doubled its retransmit timeout on every retry until that calculation overflowed. It also counted an acknowledgment for a packet ID outside the send window toward an early retransmit. A remote attacker can send those acknowledgments on UDP before the TLS handshake authenticates the peer."
+ },
+ {
+  "title": "Important \u00b7 shibboleth-sp \u00b7 bookworm",
+  "id": "DLA-4967-1",
+  "stream": "DLA",
+  "package": "shibboleth-sp",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.4.1+dfsg-2+deb12u2"
+  },
+  "fixed_packages": [
+   "shibboleth-sp 3.4.1+dfsg-2+deb12u2 (bookworm)"
+  ],
+  "date": "2026-12-05",
+  "pubDate": "Sat, 05 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4967-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Timothy Dudley and Matz Hilven discovered SQL injection vulnerabilities in the ODBC plugin of the Shibboleth Service Provider.\n\nFor additional information please refer to the upstream advisory at https://shibboleth.net/community/advisories/secadv_20261130a.txt.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.4.1+dfsg-2+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 rtpengine \u00b7 trixie \u00b7 CVSS 6.9",
+  "id": "DSA-6683-1",
+  "stream": "DSA",
+  "package": "rtpengine",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "12.5.1.31-1+deb13u1"
+  },
+  "fixed_packages": [
+   "rtpengine 12.5.1.31-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-04",
+  "pubDate": "Fri, 04 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6683-1",
+  "cves": [
+   {
+    "id": "CVE-2025-53399",
+    "cvss": 6.9
+   }
+  ],
+  "worst_cvss": 6.9,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect origin validation in the rtpengine RTP/media proxy could result in the interception of RTP streams."
+ },
+ {
+  "title": "Important \u00b7 openssl \u00b7 trixie \u00b7 CVSS 8.1",
+  "id": "DSA-6682-1",
+  "stream": "DSA",
+  "package": "openssl",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.5.10-1~deb13u1"
+  },
+  "fixed_packages": [
+   "openssl 3.5.10-1~deb13u1 (trixie)"
+  ],
+  "date": "2026-12-04",
+  "pubDate": "Fri, 04 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6682-1",
+  "cves": [
+   {
+    "id": "CVE-2026-35190",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-84785",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-84786",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-88822",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-88823",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-95691",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-95692",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-107493",
+    "cvss": 7.7
+   },
+   {
+    "id": "CVE-2026-107494",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-107496",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-120666",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-121482",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-124709",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in OpenSSL, a Secure Sockets Layer toolkit, which could result in denial of service or information disclosure.\n\nAdditional details can be found in the upstream advisories: https://openssl-library.org/news/secadv/20261110.txt https://openssl-library.org/news/secadv/20261117.txt https://openssl-library.org/news/secadv/20261124.txt https://openssl-library.org/news/secadv/20261201.txt"
+ },
+ {
+  "title": "Important \u00b7 libheif \u00b7 bookworm",
+  "id": "DLA-4966-1",
+  "stream": "DLA",
+  "package": "libheif",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.15.1-1+deb12u3"
+  },
+  "fixed_packages": [
+   "libheif 1.15.1-1+deb12u3 (bookworm)"
+  ],
+  "date": "2026-12-04",
+  "pubDate": "Fri, 04 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4966-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Package : libheif Version : 1.15.1-1+deb12u3\n\nlibheif decodes and encodes HEIF and AVIF images. An attacker who can supply a crafted file, or who can choose the dimensions of a padding call, can crash the process, force a very large allocation, or keep a worker busy for a long time.\n\nThe CVE identifiers for these issues are not yet available.\n\nGHSA-jx54-6rm6-2cgj\n\nThe check that reads an AV1 sequence header for its coded size stopped when it met an Open Bitstream Unit (OBU) that carried no size field. libaom skipped that unit and decoded a later sequence header. That header named a coded frame much larger than the size the check had accepted, and libaom allocated the frame. A file of about 700 bytes was enough to drive the allocation into the hundreds of megabytes. This affects applications that decode AV1 with libaom; dav1d is the default AV1 decoder in this package.\n\nGHSA-fpr5-xpfr-vcq3\n\nThe same check read num_ticks_per_picture_minus_1 with a shared unsigned variable-length reader that stops after 20 leading zero bits. An AV1 sequence header may use up to 31 leading zero bits for that field, and the check continued after the reader stopped. With 21 leading zeros, the check skipped the sequence header and missed the real coded size. With 31 leading zeros, the check could read a small decoy size. libaom then allocates the frame the sequence header actually declares."
+ },
+ {
+  "title": "Important \u00b7 opensc \u00b7 bookworm \u00b7 CVSS 6.8",
+  "id": "DLA-4965-1",
+  "stream": "DLA",
+  "package": "opensc",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.23.0-0.3+deb12u3"
+  },
+  "fixed_packages": [
+   "opensc 0.23.0-0.3+deb12u3 (bookworm)"
+  ],
+  "date": "2026-12-04",
+  "pubDate": "Fri, 04 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4965-1",
+  "cves": [
+   {
+    "id": "CVE-2025-13763",
+    "cvss": 5.7
+   },
+   {
+    "id": "CVE-2025-49010",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2025-66037",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2025-66215",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-10275",
+    "cvss": 5.0
+   },
+   {
+    "id": "CVE-2026-103531",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 6.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in OpenSC, an open-source smart card tools and middleware package.\n\nCVE-2025-13763\n\nMultiple uses of uninitialized variables were found in libopensc. A specially crafted USB device or smart card could trigger these issues, potentially resulting in information disclosure or an application crash. Thanks to Matteo Marini and Aldo Ristori for reporting these issues.\n\nCVE-2025-49010\n\nA stack-based buffer overflow was discovered in the handling of GET RESPONSE APDUs. A specially crafted USB device or smart card could trigger this issue when a user or administrator accesses a token, potentially resulting in memory corruption. Thanks to the OSS-Fuzz project for reporting this issue.\n\nCVE-2025-66037\n\nAn out-of-bounds heap read was discovered in the handling of Subject Public Key Info (SPKI) data. A specially crafted input could trigger an out-of-bounds read, potentially resulting in an application crash or unexpected behaviour. Thanks to Aldo Ristori for reporting this issue via OSS-Fuzz.\n\nCVE-2025-66215\n\nA stack-based buffer overflow was discovered in the Oberthur card driver. A specially crafted smart card could trigger an out-of-bounds write, potentially resulting in memory corruption or an application crash. Thanks to the OSS-Fuzz project for reporting this issue.\n\nCVE-2026-10275\n\nA buffer overflow was discovered in the pkcs11-tool utility, in the test_kpgen_certwrite function. Processing specially crafted input could trigger this issue, potentially resulting in memory corruption."
+ },
+ {
+  "title": "Important \u00b7 freeradius \u00b7 trixie \u00b7 CVSS 7.5",
+  "id": "DSA-6680-1",
+  "stream": "DSA",
+  "package": "freeradius",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.2.7+dfsg-1+deb13u3"
+  },
+  "fixed_packages": [
+   "freeradius 3.2.7+dfsg-1+deb13u3 (trixie)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6680-1",
+  "cves": [
+   {
+    "id": "CVE-2026-127029",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-127030",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in the EAP implementation of the FreeRadius RADIUS server, which could result in denial of service."
+ },
+ {
+  "title": "Important \u00b7 mercurial \u00b7 trixie",
+  "id": "DSA-6679-1",
+  "stream": "DSA",
+  "package": "mercurial",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "7.0.1-2+deb13u2"
+  },
+  "fixed_packages": [
+   "mercurial 7.0.1-2+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6679-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in Mercurial, a distributed version control system, which could result arbitrary code execution on clients and remote code execution on servers."
+ },
+ {
+  "title": "Important \u00b7 libvisio \u00b7 bookworm \u00b7 CVSS 5.4",
+  "id": "DLA-4963-1",
+  "stream": "DLA",
+  "package": "libvisio",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.1.7-1+deb12u1"
+  },
+  "fixed_packages": [
+   "libvisio 0.1.7-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4963-1",
+  "cves": [
+   {
+    "id": "CVE-2026-106535",
+    "cvss": 5.4
+   }
+  ],
+  "worst_cvss": 5.4,
+  "severity": "Important",
+  "summary": "It was discovered that missing input sanitising in libvisio, a library to read drawings in the VSD/VSDX formats, could result in denial of service or potentially the execution of arbitrary code.\n\nFor Debian 12 bookworm, this problem has been fixed in version 0.1.7-1+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 nginx \u00b7 bookworm \u00b7 CVSS 5.3",
+  "id": "DLA-4962-1",
+  "stream": "DLA",
+  "package": "nginx",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.22.1-9+deb12u12"
+  },
+  "fixed_packages": [
+   "nginx 1.22.1-9+deb12u12 (bookworm)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4962-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132779",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "A vulnerability has been discovered in Nginx, a high-performance web and reverse proxy server: If the \"ssl_early_data\" directive is used, incorrect request handling could lead to a stalled worker, resulting in denial of service.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.22.1-9+deb12u12."
+ },
+ {
+  "title": "Important \u00b7 prosody \u00b7 trixie",
+  "id": "DSA-6678-1",
+  "stream": "DSA",
+  "package": "prosody",
+  "release": "trixie",
+  "release_label": "Debian 131 (trixie)",
+  "releases": {
+   "trixie": "13.0.1-1+deb131u2"
+  },
+  "fixed_packages": [
+   "prosody 13.0.1-1+deb131u2 (trixie)"
+  ],
+  "date": "2026-12-02",
+  "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6678-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple security issues were found in Prosody, a lightweight Jabber / XMPP server, which could result in denial of service, incomplete access controls, incomplete enforcement of configuration settings, information disclosure or incorrect password validation via LDAP/Oauth.\n\nMore details can be found in the upstream advisory at https://prosody.im/security/advisory_2026_8112eaa9/"
+ },
+ {
+  "title": "Important \u00b7 nginx \u00b7 trixie \u00b7 CVSS 5.3",
+  "id": "DSA-6677-1",
+  "stream": "DSA",
+  "package": "nginx",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.26.3-3+deb13u12"
+  },
+  "fixed_packages": [
+   "nginx 1.26.3-3+deb13u12 (trixie)"
+  ],
+  "date": "2026-12-02",
+  "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6677-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132779",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "A vulnerability has been discovered in Nginx, a high-performance web and reverse proxy server: If the \"ssl_early_data\" directive is used, incorrect request handling could lead to a stalled worker, resulting in denial of service."
+ },
+ {
+  "title": "Important \u00b7 wireless-regdb \u00b7 bookworm",
+  "id": "DLA-4960-1",
+  "stream": "DLA",
+  "package": "wireless-regdb",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2026.09.03-1~deb12u1"
+  },
+  "fixed_packages": [
+   "wireless-regdb 2026.09.03-1~deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-02",
+  "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4960-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Package : wireless-regdb Version : 2026.09.03-1~deb12u1\n\nThis update includes the changes in wireless-regdb 2026.09.03, reflecting changes to radio regulations in several countries.\n\nFor Debian 12 bookworm, this update is available as version 2026.09.03-1~deb12u1."
+ },
+ {
+  "title": "Important \u00b7 cups \u00b7 bookworm",
+  "id": "DLA-4952-2",
+  "stream": "DLA",
+  "package": "cups",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.4.2-3+deb12u11"
+  },
+  "fixed_packages": [
+   "cups 2.4.2-3+deb12u11 (bookworm)"
+  ],
+  "date": "2026-12-02",
+  "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4952-2",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": ""
+ },
+ {
+  "title": "Important \u00b7 okular \u00b7 trixie",
+  "id": "DSA-6676-1",
+  "stream": "DSA",
+  "package": "okular",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4:25.04.2-1+deb13u2"
+  },
+  "fixed_packages": [
+   "okular 4:25.04.2-1+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6676-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124454",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect memory management in the JavaScript support of the Okular document viewer could potentially result in the execution of arbitrary code if a malformed PDF is opened."
+ },
+ {
+  "title": "Important \u00b7 libheif \u00b7 bookworm \u00b7 CVSS 7.5",
+  "id": "DLA-4959-1",
+  "stream": "DLA",
+  "package": "libheif",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.15.1-1+deb12u2"
+  },
+  "fixed_packages": [
+   "libheif 1.15.1-1+deb12u2 (bookworm)"
+  ],
+  "date": "2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4959-1",
+  "cves": [
+   {
+    "id": "CVE-2026-32882",
+    "cvss": 7.1
+   },
+   {
+    "id": "CVE-2026-47247",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-84384",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-84447",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-84449",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-142504",
+    "cvss": 5.9
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "libheif decodes and encodes HEIF and AVIF images. An attacker who can supply a file can crash an application linked to the library, return image data taken from adjacent memory, or make the process hold hundreds of megabytes for one small metadata item.\n\nCVE-2026-32882\n\nThe overlay compositor indexed the alpha plane with the color plane's row stride. When that stride is longer than the alpha plane, the blend reads past the alpha allocation. The output pixel then contains adjacent memory, and the process can crash.\n\nCVE-2026-47247\n\nA newly allocated image plane left the padding at the end of each row uninitialized. Anything that reads that padding sees leftover heap contents.\n\nCVE-2026-84384\n\nMetadata stored with content encoding \"deflate\" was inflated with no size cap. A small compressed item can expand until the process runs out of memory.\n\nCVE-2026-84447\n\nAn overlay, a grid, or an identity reference chain can decode the same images again with no bound on how many times, and a cycle in that chain recurses until the stack is exhausted. The process crashes.\n\nCVE-2026-84449\n\nThe row stride and the row index of an interleaved image were computed in a 32-bit integer. When the stride overflows, the plane is shorter than the image and a later write walks off that buffer. When the stride still fits but the row index does not, color conversion and scaling walk off the full-size plane."
+ },
+ {
+  "title": "Important \u00b7 imagemagick \u00b7 bookworm \u00b7 CVSS 6.7",
+  "id": "DLA-4958-1",
+  "stream": "DLA",
+  "package": "imagemagick",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "8:6.9.11.60+dfsg-1.6+deb12u16"
+  },
+  "fixed_packages": [
+   "imagemagick 8:6.9.11.60+dfsg-1.6+deb12u16 (bookworm)"
+  ],
+  "date": "2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4958-1",
+  "cves": [
+   {
+    "id": "CVE-2026-109282",
+    "cvss": 2.5
+   },
+   {
+    "id": "CVE-2026-123273",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-130651",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130652",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130653",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130654",
+    "cvss": 3.5
+   },
+   {
+    "id": "CVE-2026-130655",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-130656",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-130657",
+    "cvss": 4.4
+   },
+   {
+    "id": "CVE-2026-130658",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-130659",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-130660",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-130662",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-130663",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-130664",
+    "cvss": 2.5
+   },
+   {
+    "id": "CVE-2026-130667",
+    "cvss": 4.4
+   },
+   {
+    "id": "CVE-2026-130670",
+    "cvss": 3.3
+   }
+  ],
+  "worst_cvss": 6.7,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in imagemagick, a software suite used for editing and manipulating digital images, which could lead to denial of service, information disclosure or potentially arbitrary code execution if malformed images are processed.\n\nFor Debian 12 bookworm, these problems have been fixed in version 8:6.9.11.60+dfsg-1.6+deb12u16."
+ },
+ {
+  "title": "Important \u00b7 libreoffice \u00b7 trixie \u00b7 CVSS 6.7",
+  "id": "DSA-6675-1",
+  "stream": "DSA",
+  "package": "libreoffice",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4:26.8.3.1-0+deb13u1"
+  },
+  "fixed_packages": [
+   "libreoffice 4:26.8.3.1-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6675-1",
+  "cves": [
+   {
+    "id": "CVE-2026-5202",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-63271",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-104815",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-126796",
+    "cvss": 6.7
+   }
+  ],
+  "worst_cvss": 6.7,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in LibreOffice, which could result in information disclosure."
+ },
+ {
+  "title": "Important \u00b7 libapache2-mod-perl2 \u00b7 trixie \u00b7 CVSS 7.5",
+  "id": "DSA-6674-1",
+  "stream": "DSA",
+  "package": "libapache2-mod-perl2",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2.0.14-1~deb13u1"
+  },
+  "fixed_packages": [
+   "libapache2-mod-perl2 2.0.14-1~deb13u1 (trixie)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6674-1",
+  "cves": [
+   {
+    "id": "CVE-2026-116001",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116005",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116032",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116043",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116772",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116799",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in libapache2-mod-perl2, a module for the integration of perl with the Apache HTTP server, which could result in information disclosure or denial of service."
+ },
+ {
+  "title": "Important \u00b7 wordpress \u00b7 trixie",
+  "id": "DSA-6673-1",
+  "stream": "DSA",
+  "package": "wordpress",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "6.8.13+dfsg1-0+deb13u1"
+  },
+  "fixed_packages": [
+   "wordpress 6.8.13+dfsg1-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6673-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in wordpress, a web blogging tool, which could result in denial of service, cross-site scripting, SQL injection, information disclosure, privilege escalation or remote code execution."
+ },
+ {
+  "title": "Important \u00b7 pdns \u00b7 trixie \u00b7 CVSS 7.6",
+  "id": "DSA-6672-1",
+  "stream": "DSA",
+  "package": "pdns",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.9.20-0+deb13u1"
+  },
+  "fixed_packages": [
+   "pdns 4.9.20-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6672-1",
+  "cves": [
+   {
+    "id": "CVE-2026-123756",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-123757",
+    "cvss": 7.4
+   },
+   {
+    "id": "CVE-2026-123758",
+    "cvss": 4.4
+   },
+   {
+    "id": "CVE-2026-123759",
+    "cvss": 4.8
+   },
+   {
+    "id": "CVE-2026-123762",
+    "cvss": 7.6
+   },
+   {
+    "id": "CVE-2026-123764",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-124727",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-124728",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.6,
+  "severity": "Important",
+  "summary": "Multiple vulnerabiliites have been discovered in the PowerDNS DNS server, which could result in denial of service."
+ },
+ {
+  "title": "Important \u00b7 shibboleth-sp \u00b7 trixie",
+  "id": "DSA-6671-1",
+  "stream": "DSA",
+  "package": "shibboleth-sp",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.5.0+dfsg-2+deb13u2"
+  },
+  "fixed_packages": [
+   "shibboleth-sp 3.5.0+dfsg-2+deb13u2 (trixie)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6671-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Timothy Dudley and Matz Hilven discovered SQL injection vulnerabilities in the ODBC plugin of the Shibboleth Service Provider.\n\nFor additional information please refer to the upstream advisory at https://shibboleth.net/community/advisories/secadv_20261130a.txt"
+ },
+ {
+  "title": "Important \u00b7 cifs-utils \u00b7 bookworm \u00b7 CVSS 7.8",
+  "id": "DLA-4957-1",
+  "stream": "DLA",
+  "package": "cifs-utils",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2:7.0-2+deb12u1"
+  },
+  "fixed_packages": [
+   "cifs-utils 2:7.0-2+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4957-1",
+  "cves": [
+   {
+    "id": "CVE-2026-12505",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-104715",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "Two security vulnerabilities were discovered in cifs-utils, a package providing utilities for mounting and managing SMB/CIFS network file shares, these vulnerabilities could let an unprivileged local user to achieve privilege escalation.\n\nFor Debian 12 bookworm, these problems have been fixed in version 2:7.0-2+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 symfony \u00b7 trixie \u00b7 CVSS 8.7",
+  "id": "DSA-6668-1",
+  "stream": "DSA",
+  "package": "symfony",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "6.4.51+dfsg-0+deb13u1"
+  },
+  "fixed_packages": [
+   "symfony 6.4.51+dfsg-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6668-1",
+  "cves": [
+   {
+    "id": "CVE-2026-133743",
+    "cvss": 7.0
+   },
+   {
+    "id": "CVE-2026-133745",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-133746",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-133748",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-133749",
+    "cvss": 2.3
+   },
+   {
+    "id": "CVE-2026-133752",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-133753",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-133754",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-133756",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-133757",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-133758",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-133759",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-133760",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-133761",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-134790",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-134792",
+    "cvss": 8.3
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities have been found in the Symfony PHP framework which could lead to a bypass of access restrictions, information disclosure or denial of service."
+ },
+ {
+  "title": "Important \u00b7 ironic \u00b7 bookworm \u00b7 CVSS 5.4",
+  "id": "DLA-4956-1",
+  "stream": "DLA",
+  "package": "ironic",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1:21.4.4-0+deb12u3"
+  },
+  "fixed_packages": [
+   "ironic 1:21.4.4-0+deb12u3 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4956-1",
+  "cves": [
+   {
+    "id": "CVE-2026-89419",
+    "cvss": 5.0
+   },
+   {
+    "id": "CVE-2026-90458",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-115638",
+    "cvss": 4.3
+   }
+  ],
+  "worst_cvss": 5.4,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in Ironic, the OpenStack component to manage and provision baremetal servers, which could result in information disclosure or denial of service.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1:21.4.4-0+deb12u3."
+ },
+ {
+  "title": "Important \u00b7 libdbi-perl \u00b7 bookworm \u00b7 CVSS 6.5",
+  "id": "DLA-4955-1",
+  "stream": "DLA",
+  "package": "libdbi-perl",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.643-4+deb12u4"
+  },
+  "fixed_packages": [
+   "libdbi-perl 1.643-4+deb12u4 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4955-1",
+  "cves": [
+   {
+    "id": "CVE-2026-108518",
+    "cvss": 2.9
+   },
+   {
+    "id": "CVE-2026-111879",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 6.5,
+  "severity": "Important",
+  "summary": "Vulnerabilities were discovered in libdbi-perl, the Perl Database Interface (DBI), which may lead to denial of service.\n\nCVE-2026-108518\n\nHenrik Teichmann discovered that DBI was prone to crash via type confusion in `dbi_profile` when a database handle is destroyed under a Profile Path with an `{attr}` element.\n\nCVE-2026-111879\n\nIt was discovered that DBI did not release DBD::DBM table locks upon failed `open_data`, thereby causing a subsequent open to hang indefinitely and leading to denial of service.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1.643-4+deb12u4."
+ },
+ {
+  "title": "Important \u00b7 libde265 \u00b7 bookworm \u00b7 CVSS 7.5",
+  "id": "DLA-4954-1",
+  "stream": "DLA",
+  "package": "libde265",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.0.11-1+deb12u4"
+  },
+  "fixed_packages": [
+   "libde265 1.0.11-1+deb12u4 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4954-1",
+  "cves": [
+   {
+    "id": "CVE-2026-88373",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "An issue has been found in libde265, an open source implementation of the H.265 video codec, which may result in denial of service.\n\nAdditionally, a regression in DLA-4789-1 has been fixed: The upstream fix for CVE-2026-49337 was incomplete and could cause a heap-use-after-free.\n\nCVE-2026-88373\n\nlibde265 had a NULL pointer dereference in the NAL parsing path. Processing a zero-length NAL unit could result in an invalid buffer pointer being passed to memcpy(), causing undefined behavior and potentially process termination and denial of service.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1.0.11-1+deb12u4."
+ },
+ {
+  "title": "Important \u00b7 hsqldb1.8.0 \u00b7 bookworm \u00b7 CVSS 8.5",
+  "id": "DLA-4953-1",
+  "stream": "DLA",
+  "package": "hsqldb1.8.0",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.8.0.10+dfsg-11+deb12u2"
+  },
+  "fixed_packages": [
+   "hsqldb1.8.0 1.8.0.10+dfsg-11+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4953-1",
+  "cves": [
+   {
+    "id": "CVE-2026-101353",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-104692",
+    "cvss": 8.5
+   }
+  ],
+  "worst_cvss": 8.5,
+  "severity": "Important",
+  "summary": "Two issues have been found in hsqldb1.8.0, a HSQLDB database enginge. They are related to information disclosure or the execution of arbitrary code.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1.8.0.10+dfsg-11+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 cups \u00b7 bookworm \u00b7 CVSS 7.5",
+  "id": "DLA-4952-1",
+  "stream": "DLA",
+  "package": "cups",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.4.2-3+deb12u10"
+  },
+  "fixed_packages": [
+   "cups 2.4.2-3+deb12u10 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4952-1",
+  "cves": [
+   {
+    "id": "CVE-2025-58436",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2025-61915",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-27447",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-34978",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-34979",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-34980",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-39314",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-39316",
+    "cvss": 6.2
+   },
+   {
+    "id": "CVE-2026-41079",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-55453",
+    "cvss": 3.3
+   },
+   {
+    "id": "CVE-2026-55480",
+    "cvss": 5.7
+   },
+   {
+    "id": "CVE-2026-61702",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-87875",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-105326",
+    "cvss": 2.5
+   },
+   {
+    "id": "CVE-2026-107655",
+    "cvss": 4.0
+   },
+   {
+    "id": "CVE-2026-107885",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2026-107886",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-107888",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2026-107890",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": ""
+ },
+ {
+  "title": "Important \u00b7 zlib \u00b7 bookworm \u00b7 CVSS 7.4",
+  "id": "DLA-4951-1",
+  "stream": "DLA",
+  "package": "zlib",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1:1.2.13.dfsg-1+deb12u1"
+  },
+  "fixed_packages": [
+   "zlib 1:1.2.13.dfsg-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4951-1",
+  "cves": [
+   {
+    "id": "CVE-2026-27171",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2026-85091",
+    "cvss": 7.4
+   }
+  ],
+  "worst_cvss": 7.4,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in the zlib compression library, which could result in denial of service or potentially the execution of arbitrary code if specially crafted input is processed.\n\nCVE-2026-27171\n\nCPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.\n\nCVE-2026-85091\n\na heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller's buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1:1.2.13.dfsg-1+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 ruby-rmagick \u00b7 bookworm \u00b7 CVSS 3.3",
+  "id": "DLA-4950-1",
+  "stream": "DLA",
+  "package": "ruby-rmagick",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "4.2.3-2+deb12u1"
+  },
+  "fixed_packages": [
+   "ruby-rmagick 4.2.3-2+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4950-1",
+  "cves": [
+   {
+    "id": "CVE-2023-5349",
+    "cvss": 3.3
+   }
+  ],
+  "worst_cvss": 3.3,
+  "severity": "Important",
+  "summary": "ruby-rmagick a ruby wrapper arround imagemagick was affected by a vulnerability. A memory leak flaw was found. This issue can lead to a denial of service (DOS) by memory exhaustion.\n\nFor Debian 12 bookworm, this problem has been fixed in version 4.2.3-2+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 roundcube \u00b7 bookworm",
+  "id": "DLA-4948-1",
+  "stream": "DLA",
+  "package": "roundcube",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.6.5+dfsg-1+deb12u14"
+  },
+  "fixed_packages": [
+   "roundcube 1.6.5+dfsg-1+deb12u14 (bookworm)"
+  ],
+  "date": "2026-11-28",
+  "pubDate": "Sat, 28 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4948-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in Roundcube, a skinnable AJAX based webmail solution for IMAP servers, which could result in cross-site scripting, information disclosure, HTTP request injection, CSS-scoping bypass, remote content blocking bypass, sieve script injection, denial of service, or potentially remote code execution.\n\nAnkesh Singh discovered that spellcheck ATD backend is prone to HTTP request injection.\n\nThe CSS sanitizer is prone to scoping bypass via HTML comments in inline style.\n\nInsufficient HTML/CSS sanitization may lead to remote image blocking bypass or XSS via CSS comments in FuncIRI attributes.\n\nWahab \"NeoX\" Khadir discovered that the CSS sanitizer is prone to scoping bypass via direct access to CSS proxy and multiple style links.\n\nMohamed Elgzouli discovered that the CSS proxy is prone to response disclosure via leading whitespace/BOM.\n\nThe HTML sanitizer is prone to namespace-prefixed attribute bypass on PHP <8.4 and libxml2 <2.14.\n\nInsecure attachment content (such as PDF, PostScript or SVG) may be passed to ImageMagick, which in turn could be used to chain an exploit.\n\nThe managesieve plugin is prone to script injection via crafted comparator name.\n\nSourabh Singh discovered that `rcube_tnef_decoder()` is prone to denial of service via uncapped MAPI multi-value loop.\n\nMohammed Fathy discovered that the XIMSS driver of the password plugin is prone to XML injection.\n\nDickson Wu discovered that the IMAP, SMTP and Managesieve connections fallback to insecure plaintext mode when TLS is configured and no STARTTLS capability is advertised.\n\nShu Jie"
+ },
+ {
+  "title": "Important \u00b7 libzstd \u00b7 bookworm \u00b7 CVSS 3.7",
+  "id": "DLA-4946-1",
+  "stream": "DLA",
+  "package": "libzstd",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.5.4+dfsg2-5+deb12u1"
+  },
+  "fixed_packages": [
+   "libzstd 1.5.4+dfsg2-5+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-28",
+  "pubDate": "Sat, 28 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4946-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124851",
+    "cvss": 3.7
+   }
+  ],
+  "worst_cvss": 3.7,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect buffer management in the implementation of the Zstandard compression algorithm could result in information disclosure.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.5.4+dfsg2-5+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 postfixadmin \u00b7 trixie \u00b7 CVSS 8.1",
+  "id": "DSA-6666-1",
+  "stream": "DSA",
+  "package": "postfixadmin",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.3.15+ds-2+deb13u1"
+  },
+  "fixed_packages": [
+   "postfixadmin 3.3.15+ds-2+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6666-1",
+  "cves": [
+   {
+    "id": "CVE-2026-127178",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "A cross-site scripting vulnerability was discovered in Postfixadmin, a web interface to manage virtual users and domains for a Postfix mail transport agent."
+ },
+ {
+  "title": "Important \u00b7 ironic \u00b7 trixie \u00b7 CVSS 6.3",
+  "id": "DSA-6665-1",
+  "stream": "DSA",
+  "package": "ironic",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:29.0.5-0+deb13u4"
+  },
+  "fixed_packages": [
+   "ironic 1:29.0.5-0+deb13u4 (trixie)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6665-1",
+  "cves": [
+   {
+    "id": "CVE-2026-89419",
+    "cvss": 5.0
+   },
+   {
+    "id": "CVE-2026-90458",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-90461",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-115638",
+    "cvss": 4.3
+   }
+  ],
+  "worst_cvss": 6.3,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in Ironic, the OpenStack component to manage and provision baremetal servers, which could result in information disclosure or denial of service."
+ },
+ {
+  "title": "Important \u00b7 dnsdist \u00b7 trixie \u00b7 CVSS 5.4",
+  "id": "DSA-6664-1",
+  "stream": "DSA",
+  "package": "dnsdist",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2.1.4-1~deb13u1"
+  },
+  "fixed_packages": [
+   "dnsdist 2.1.4-1~deb13u1 (trixie)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6664-1",
+  "cves": [
+   {
+    "id": "CVE-2026-85561",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-85562",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-85563",
+    "cvss": 4.2
+   },
+   {
+    "id": "CVE-2026-85564",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-85565",
+    "cvss": 3.1
+   },
+   {
+    "id": "CVE-2026-85566",
+    "cvss": 4.8
+   },
+   {
+    "id": "CVE-2026-85567",
+    "cvss": 3.1
+   },
+   {
+    "id": "CVE-2026-123755",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-123756",
+    "cvss": 4.3
+   }
+  ],
+  "worst_cvss": 5.4,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in the dnsdist DNS loadbalancer, which could result in denial of service, spoofing, cache pollution or authentication bypass."
+ },
+ {
+  "title": "Important \u00b7 poetry \u00b7 bookworm \u00b7 CVSS 8.7",
+  "id": "DLA-4947-1",
+  "stream": "DLA",
+  "package": "poetry",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.3.2+dfsg-3+deb12u1"
+  },
+  "fixed_packages": [
+   "poetry 1.3.2+dfsg-3+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4947-1",
+  "cves": [
+   {
+    "id": "CVE-2026-41140",
+    "cvss": 8.7
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "A path traversal vulnerability was discovered in poetry, a dependency manager and packaging tool for Python.\n\nCVE-2026-41140\n\nWhen extracting a source distribution (sdist) to inspect its metadata, poetry did not validate the member paths and link targets contained in the archive. A maliciously crafted sdist could write files outside the intended target directory, potentially overwriting arbitrary files on the system of a user resolving or installing the package.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.3.2+dfsg-3+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 patch \u00b7 bookworm \u00b7 CVSS 5.5",
+  "id": "DLA-4945-1",
+  "stream": "DLA",
+  "package": "patch",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.7.6-7+deb12u1"
+  },
+  "fixed_packages": [
+   "patch 2.7.6-7+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4945-1",
+  "cves": [
+   {
+    "id": "CVE-2026-115207",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 5.5,
+  "severity": "Important",
+  "summary": "GNU patch applies a diff to a set of files. An attacker who can get a user or an automated job to apply a crafted patch with patch's -p0 option could create a new file at an arbitrary absolute path, with attacker-chosen contents and the privileges of that user.\n\nCVE-2026-115207\n\nWhen patch reversed a hunk automatically, either in batch mode (-t) or after the user answered yes to \"Assume -R?\", or when -R was used on a patch that creates a file, it did not check the file name first. A crafted patch could name an absolute path, and patch would create the file there. A git-style header could also make the new file executable or a symbolic link.\n\nFor Debian 12 bookworm, this problem has been fixed in version 2.7.6-7+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 request-tracker5 \u00b7 bookworm \u00b7 CVSS 5.3",
+  "id": "DLA-4944-1",
+  "stream": "DLA",
+  "package": "request-tracker5",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "5.0.3+dfsg-3~deb12u7"
+  },
+  "fixed_packages": [
+   "request-tracker5 5.0.3+dfsg-3~deb12u7 (bookworm)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4944-1",
+  "cves": [
+   {
+    "id": "CVE-2026-105454",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-108270",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108271",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108272",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108273",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108274",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108275",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108276",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108277",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108278",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108280",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108281",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108282",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108342",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108343",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108344",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108346",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108347",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108348",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108349",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108350",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108351",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108352",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108353",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108363",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108365",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108371",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in Request Tracker, an extensible trouble-ticket tracking system, which could result in privilege escalation, authorization bypass, information disclosure, cross-site scripting, forged cryptographic signature status shown in tickets, denial of service and remote code execution.\n\nFor Debian 12 bookworm, these problems have been fixed in version 5.0.3+dfsg-3~deb12u7."
+ },
+ {
+  "title": "Important \u00b7 node-dompurify \u00b7 bookworm",
+  "id": "DLA-4943-1",
+  "stream": "DLA",
+  "package": "node-dompurify",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.4.1+dfsg+~2.4.0-2+deb12u2"
+  },
+  "fixed_packages": [
+   "node-dompurify 2.4.1+dfsg+~2.4.0-2+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4943-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "DOMPurify is a DOM-only XSS sanitizer for HTML, MathML and SVG.\n\nThe fix for CVE-2024-45801 shipped in version 2.4.1+dfsg+~2.4.0-2+deb12u1 was applied to the wrong code path. The extra check meant to catch a tampered nesting depth landed in the FORCE_BODY handling of sanitize() instead of the shadow DOM depth check. As a result, sanitize() raised a ReferenceError on any markup, and the shadow DOM path was still exposed to the depth-check bypass (prototype pollution leading to mXSS) described in CVE-2024-45801.\n\nFor Debian 12 bookworm, this problem has been fixed in version 2.4.1+dfsg+~2.4.0-2+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 pam \u00b7 bookworm \u00b7 CVSS 7.8",
+  "id": "DLA-4941-1",
+  "stream": "DLA",
+  "package": "pam",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.5.2-6+deb12u3"
+  },
+  "fixed_packages": [
+   "pam 1.5.2-6+deb12u3 (bookworm)"
+  ],
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4941-1",
+  "cves": [
+   {
+    "id": "CVE-2024-22365",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2025-6020",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "PAM (Pluggable Authentication Modules) a Linux framework that handles user authentication and access control by allowing system administrators to choose and stack how applications verify users' identities without modifying the applications themselves was affected by two vulnerabilities.\n\nPrevious fixes of PAM were not applied correctly during build.\n\nCVE-2024-22365\n\nA denial of service vulnerability (blocking login processes) via mkfifo because an openat call lacks O_DIRECTORY.\n\nCVE-2025-6020\n\nA privilege escalation flaw where pam_namespace accesses user-controlled paths without proper protection, allowing local users to elevate privileges to root via symlink attacks and race conditions.\n\nFor Debian 12 bookworm, these problems have been fixed in version 1.5.2-6+deb12u3."
+ },
+ {
+  "title": "Important \u00b7 exim4 \u00b7 bookworm \u00b7 CVSS 8.1",
+  "id": "DLA-4940-1",
+  "stream": "DLA",
+  "package": "exim4",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "4.96-15+deb12u11"
+  },
+  "fixed_packages": [
+   "exim4 4.96-15+deb12u11 (bookworm)"
+  ],
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4940-1",
+  "cves": [
+   {
+    "id": "CVE-2026-66140",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-66141",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-94054",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-94056",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-94057",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-137702",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in the Exim mail transport agent, which could result in SMTP smuggling, information disclosure, denial of service, privilege escalation or the execution of arbitrary code.\n\nThis update also fixes GCVE-25-2026-11-82-1, for which a CVE has not been assigned yet.\n\nFor Debian 12 bookworm, these problems have been fixed in version 4.96-15+deb12u11."
+ },
+ {
+  "title": "Important \u00b7 lrzsz \u00b7 bookworm \u00b7 CVSS 7.5",
+  "id": "DLA-4937-1",
+  "stream": "DLA",
+  "package": "lrzsz",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.12.21-10+deb12u1"
+  },
+  "fixed_packages": [
+   "lrzsz 0.12.21-10+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4937-1",
+  "cves": [
+   {
+    "id": "CVE-2026-105840",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-105842",
+    "cvss": 6.4
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "Two vulnerabilities were found in lrzsz, a tool for zmodem/xmodem/ymodem file transfer.\n\nCVE-2026-105840\n\na path traversal vulnerability in the lrz receive utility's restricted mode that allows malicious ZMODEM senders to write files outside the current directory using absolute pathnames. Because checkpath() in src/lrz.c only rejects '../' sequences unless built with --enable-pubdir, attackers can send files named with absolute paths to overwrite any file writable by the receiving user.\n\nCVE-2026-105842\n\na heap-based buffer overflow vulnerability in procheader() of the lrz receive utility when copying overlong sender-supplied filenames into Pathname. Malicious ZMODEM senders can supply filenames up to 8192 bytes, overflowing the buffer via sprintf() in pipe mode or strcpy() to corrupt heap memory and crash lrz\n\nFor Debian 12 bookworm, these problems have been fixed in version 0.12.21-10+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 shadow \u00b7 trixie \u00b7 CVSS 4.4",
+  "id": "DSA-6661-1",
+  "stream": "DSA",
+  "package": "shadow",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:4.17.4-2+deb13u1"
+  },
+  "fixed_packages": [
+   "shadow 1:4.17.4-2+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6661-1",
+  "cves": [
+   {
+    "id": "CVE-2026-135901",
+    "cvss": 4.4
+   }
+  ],
+  "worst_cvss": 4.4,
+  "severity": "Important",
+  "summary": "It was discovered that the newuidmap and newgidmap tools, helping unprivileged users create uid and gid mappings in user namespaces, do not properly validate a file descriptor location, which could result in local denial of service via file corruption."
+ },
+ {
+  "title": "Important \u00b7 roundcube \u00b7 trixie",
+  "id": "DSA-6660-1",
+  "stream": "DSA",
+  "package": "roundcube",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.6.22+dfsg-0+deb13u1"
+  },
+  "fixed_packages": [
+   "roundcube 1.6.22+dfsg-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6660-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in roundcube, a skinnable AJAX based webmail solution for IMAP servers, which could result in HTTP request injection, CSS-scoping bypass, remote content blocking bypass, sieve script injection, information disclosure, denial of service or remote code execution."
+ },
+ {
+  "title": "Important \u00b7 exim4 \u00b7 trixie \u00b7 CVSS 8.1",
+  "id": "DSA-6659-1",
+  "stream": "DSA",
+  "package": "exim4",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.98.2-1+deb13u6"
+  },
+  "fixed_packages": [
+   "exim4 4.98.2-1+deb13u6 (trixie)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6659-1",
+  "cves": [
+   {
+    "id": "CVE-2026-137702",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "An out-of-bounds write vulnerability when decoding headers was discovered in the Exim mail transport agent, which could result in the execution of arbitrary code."
+ },
+ {
+  "title": "Important \u00b7 request-tracker5 \u00b7 trixie \u00b7 CVSS 5.3",
+  "id": "DSA-6658-1",
+  "stream": "DSA",
+  "package": "request-tracker5",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "5.0.7+dfsg-4+deb13u4"
+  },
+  "fixed_packages": [
+   "request-tracker5 5.0.7+dfsg-4+deb13u4 (trixie)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6658-1",
+  "cves": [
+   {
+    "id": "CVE-2026-105454",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-108270",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108271",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108272",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108273",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108274",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108275",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108276",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108277",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108278",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108279",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108280",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108281",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108282",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108342",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108343",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108344",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108346",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108347",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108348",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108349",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108350",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108351",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108352",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108353",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108363",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108365",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-108371",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in Request Tracker, an extensible trouble-ticket tracking system, which could result in privilege escalation, authorization bypass, information disclosure, cross-site scripting, forged cryptographic signature status shown in tickets, denial of service and remote code execution."
+ },
+ {
+  "title": "Important \u00b7 runc \u00b7 trixie \u00b7 CVSS 7.8",
+  "id": "DSA-6656-1",
+  "stream": "DSA",
+  "package": "runc",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.1.15+ds1-2+deb13u1"
+  },
+  "fixed_packages": [
+   "runc 1.1.15+ds1-2+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6656-1",
+  "cves": [
+   {
+    "id": "CVE-2025-31133",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2025-52565",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-41579",
+    "cvss": 3.3
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in runc, the Open Container Initiative runtime. Depending on the configuration, exploitation could expose host resources, cause a denial of service, or permit container escape."
+ },
+ {
+  "title": "Important \u00b7 librsvg \u00b7 bookworm \u00b7 CVSS 7.8",
+  "id": "DLA-4936-1",
+  "stream": "DLA",
+  "package": "librsvg",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.54.7+dfsg-1~deb12u2"
+  },
+  "fixed_packages": [
+   "librsvg 2.54.7+dfsg-1~deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4936-1",
+  "cves": [
+   {
+    "id": "CVE-2026-96889",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "A vulnerability was discovered in librsvg, a renderer for Scalable Vector Graphics (SVG) pictures. librsvg uses libxml2, a C library, to parse XML. When librsvg parses an SVG document which has a nested Xinclude, an XML entity declaration with a duplicate name as an existing one can cause a use-after-free error.\n\nFor Debian 12 bookworm, this problem has been fixed in version 2.54.7+dfsg-1~deb12u2."
+ },
+ {
+  "title": "Important \u00b7 mapserver \u00b7 bookworm \u00b7 CVSS 8.6",
+  "id": "DLA-4935-1",
+  "stream": "DLA",
+  "package": "mapserver",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "8.0.0-3+deb12u2"
+  },
+  "fixed_packages": [
+   "mapserver 8.0.0-3+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4935-1",
+  "cves": [
+   {
+    "id": "CVE-2026-42030",
+    "cvss": 6.1
+   },
+   {
+    "id": "CVE-2026-45104",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-54355",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-77323",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-77324",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-77325",
+    "cvss": 6.1
+   },
+   {
+    "id": "CVE-2026-77326",
+    "cvss": 8.6
+   },
+   {
+    "id": "CVE-2026-77327",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-77328",
+    "cvss": 6.9
+   }
+  ],
+  "worst_cvss": 8.6,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in mapserver, a CGI-based framework for Internet map services\n\nCVE-2026-42030\n\nreflected XSS vulnerability in MapServer's WMS server allows an unauthenticated attacker to inject arbitrary HTML/JavaScript into the browser of any user who opens a crafted WMS URL. The vulnerability is triggered via FORMAT=application/openlayers combined with an unsanitized SRS parameter\n\nCVE-2026-45104\n\nNULL pointer dereference in SLD `<ElseFilter>` rule parsing reachable via WMS `SLD_BODY`\n\nCVE-2026-54355\n\nReflected XSS in OpenLayers HTML Output via `HTTP_X_FORWARDED_HOST`\n\nCVE-2026-77323\n\nReflected XSS via unescaped offset/limit query params injected into <script> in OGC API Features HTML output\n\nCVE-2026-77324\n\nWCS POST: NULL-Dereference Denial of Service When `BoundingBox` Omits `crs`\n\nCVE-2026-77325\n\nReflected XSS in WMS OpenLayers output via the `X-Forwarded-Host` header\n\nCVE-2026-77326\n\nHeap buffer overflow in WMS GetLegendGraphic via repeated LAYER parameters\n\nCVE-2026-77327\n\nMySQL JOIN second-order SQL injection in src/mapjoin.c\n\nCVE-2026-77328\n\nPostgreSQL JOIN second-order SQL injection in src/mappostgresql.c\n\nFor Debian 12 bookworm, these problems have been fixed in version 8.0.0-3+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 libzstd \u00b7 trixie \u00b7 CVSS 3.7",
+  "id": "DSA-6657-1",
+  "stream": "DSA",
+  "package": "libzstd",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.5.7+dfsg-1+deb13u1"
+  },
+  "fixed_packages": [
+   "libzstd 1.5.7+dfsg-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-24",
+  "pubDate": "Tue, 24 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6657-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124851",
+    "cvss": 3.7
+   }
+  ],
+  "worst_cvss": 3.7,
+  "severity": "Important",
+  "summary": "It was discovered that incorrect buffer management in the implementation of the Zstandard compression algorithm could result in information disclosure."
+ },
+ {
+  "title": "Important \u00b7 flatpak \u00b7 trixie \u00b7 CVSS 8.2",
+  "id": "DSA-6655-1",
+  "stream": "DSA",
+  "package": "flatpak",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.16.6-1~deb13u4"
+  },
+  "fixed_packages": [
+   "flatpak 1.16.6-1~deb13u4 (trixie)"
+  ],
+  "date": "2026-11-24",
+  "pubDate": "Tue, 24 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6655-1",
+  "cves": [
+   {
+    "id": "CVE-2026-133842",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-133845",
+    "cvss": 7.3
+   }
+  ],
+  "worst_cvss": 8.2,
+  "severity": "Important",
+  "summary": "The following security vulnerabilities were discovered in Flatpak, an application deployment framework for desktop apps:\n\nCVE-2026-133842\n\nA compromised or malicious app/runtime/extension with extra-data can create setuid root files on the host system when installed.\n\nCVE-2026-133845\n\nA compromised or malicious app can escape the sandbox by manipulating file descriptor passing via flatpak-portal."
+ },
+ {
+  "title": "Important \u00b7 libeot \u00b7 bookworm",
+  "id": "DLA-4933-1",
+  "stream": "DLA",
+  "package": "libeot",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.01-5+deb12u1"
+  },
+  "fixed_packages": [
+   "libeot 0.01-5+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-24",
+  "pubDate": "Tue, 24 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4933-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132998",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132999",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in Libeot, a library for parsing Embedded OpenType files and converting them to other formats, which could result in denial of service or potentially the execution of arbitrary code.\n\nFor Debian 12 bookworm, these problems have been fixed in version 0.01-5+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 mediawiki \u00b7 trixie \u00b7 CVSS 8.7",
+  "id": "DSA-6654-1",
+  "stream": "DSA",
+  "package": "mediawiki",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:1.43.12+dfsg-1~deb13u1"
+  },
+  "fixed_packages": [
+   "mediawiki 1:1.43.12+dfsg-1~deb13u1 (trixie)"
+  ],
+  "date": "2026-11-23",
+  "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6654-1",
+  "cves": [
+   {
+    "id": "CVE-2026-102966",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102967",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102968",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102970",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102971",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102972",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102973",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102974",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-102975",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132657",
+    "cvss": 5.1
+   },
+   {
+    "id": "CVE-2026-132670",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-132672",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-132673",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-132674",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-132680",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132681",
+    "cvss": 5.1
+   },
+   {
+    "id": "CVE-2026-132682",
+    "cvss": 5.1
+   },
+   {
+    "id": "CVE-2026-132693",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132706",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-132707",
+    "cvss": 5.1
+   },
+   {
+    "id": "CVE-2026-132708",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132709",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132712",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132713",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132714",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-132718",
+    "cvss": 4.8
+   },
+   {
+    "id": "CVE-2026-132719",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132720",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-132728",
+    "cvss": 5.1
+   },
+   {
+    "id": "CVE-2026-132730",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-132736",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-132732",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-132733",
+    "cvss": 5.1
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Important",
+  "summary": "Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in authorisation bypass, information disclosure, open redirects, denial of service or cross-site scripting."
+ },
+ {
+  "title": "Important \u00b7 radsecproxy \u00b7 bookworm",
+  "id": "DLA-4931-1",
+  "stream": "DLA",
+  "package": "radsecproxy",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.9.2-2+deb12u1"
+  },
+  "fixed_packages": [
+   "radsecproxy 1.9.2-2+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-23",
+  "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4931-1",
+  "cves": [
+   {
+    "id": "CVE-2026-104201",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Two vulnerabilities were discovered in radsecproxy, a RADIUS protocol proxy supporting RadSec, which could result in denial of service or potentially the execution of arbitrary code.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.9.2-2+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 pymongo \u00b7 bookworm \u00b7 CVSS 8.4",
+  "id": "DLA-4930-1",
+  "stream": "DLA",
+  "package": "pymongo",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.11.0-1+deb12u2"
+  },
+  "fixed_packages": [
+   "pymongo 3.11.0-1+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-23",
+  "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4930-1",
+  "cves": [
+   {
+    "id": "CVE-2026-88029",
+    "cvss": 8.3
+   },
+   {
+    "id": "CVE-2026-96747",
+    "cvss": 5.0
+   },
+   {
+    "id": "CVE-2026-96748",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-96749",
+    "cvss": 8.4
+   },
+   {
+    "id": "CVE-2026-106435",
+    "cvss": 4.7
+   },
+   {
+    "id": "CVE-2026-129926",
+    "cvss": 3.7
+   },
+   {
+    "id": "CVE-2026-129927",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 8.4,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in pymongo, a Python3 interface to the MongoDB document-oriented database. An attacker may cause memory corruption, denial-of-service, target server confusion or information leak.\n\nFor Debian 12 bookworm, these problems have been fixed in version 3.11.0-1+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 anope \u00b7 bookworm \u00b7 CVSS 5.3",
+  "id": "DLA-4929-1",
+  "stream": "DLA",
+  "package": "anope",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.0.12-1+deb12u1"
+  },
+  "fixed_packages": [
+   "anope 2.0.12-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-23",
+  "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4929-1",
+  "cves": [
+   {
+    "id": "CVE-2024-30187",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in anope, a set of IRC services designed for flexibility and ease of use, which could result in nickname impersonation/takeover, account takeovers, information leaks, email confirmation bypass, SQL injections, LDAP injections and denial of service.\n\nFor Debian 12 bookworm, this problem has been fixed in version 2.0.12-1+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 libeot \u00b7 trixie",
+  "id": "DSA-6651-1",
+  "stream": "DSA",
+  "package": "libeot",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "0.01-5+deb13u1"
+  },
+  "fixed_packages": [
+   "libeot 0.01-5+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-22",
+  "pubDate": "Sun, 22 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6651-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132998",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-132999",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in Libeot, a library for parsing Embedded OpenType files and converting them to other formats, which could result in denial of service or potentially the execution of arbitrary code."
+ },
+ {
+  "title": "Important \u00b7 krb5 \u00b7 trixie \u00b7 CVSS 8.2",
+  "id": "DSA-6650-1",
+  "stream": "DSA",
+  "package": "krb5",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.21.3-5+deb13u2"
+  },
+  "fixed_packages": [
+   "krb5 1.21.3-5+deb13u2 (trixie)"
+  ],
+  "date": "2026-11-22",
+  "pubDate": "Sun, 22 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6650-1",
+  "cves": [
+   {
+    "id": "CVE-2026-11850",
+    "cvss": 5.0
+   },
+   {
+    "id": "CVE-2026-71199",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-71200",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-107364",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-107884",
+    "cvss": 4.1
+   },
+   {
+    "id": "CVE-2026-111423",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-112314",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-112315",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-112316",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-112317",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-112318",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-112319",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-112320",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-112321",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-112322",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-112323",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-118380",
+    "cvss": 4.7
+   },
+   {
+    "id": "CVE-2026-119079",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 8.2,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in the MIT reference implementation of Kerberos, which could result in authorisation bypass, denial of service or information disclosure."
+ },
+ {
+  "title": "Important \u00b7 anope \u00b7 trixie",
+  "id": "DSA-6649-1",
+  "stream": "DSA",
+  "package": "anope",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2.0.17-1+deb13u1"
+  },
+  "fixed_packages": [
+   "anope 2.0.17-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-22",
+  "pubDate": "Sun, 22 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6649-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Several vulnerabilities were discovered in anope, a set of IRC services designed for flexibility and ease of use, which could result in nickname impersonation/takeover, account takeovers, information leaks, email confirmation bypass, SQL injections, LDAP injections and denial of service."
+ },
+ {
+  "title": "Important \u00b7 ruby3.1 \u00b7 bookworm",
+  "id": "DLA-4926-2",
+  "stream": "DLA",
+  "package": "ruby3.1",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.1.7+really3.1.2-0+deb12u1"
+  },
+  "fixed_packages": [
+   "ruby3.1 3.1.7+really3.1.2-0+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-22",
+  "pubDate": "Sun, 22 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4926-2",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in the interpreter for the Ruby language, which may result in the execution of arbitrary code.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.1.7-1~deb12u2."
+ },
+ {
+  "title": "Important \u00b7 gpgme1.0 \u00b7 trixie \u00b7 CVSS 8.1",
+  "id": "DSA-6646-1",
+  "stream": "DSA",
+  "package": "gpgme1.0",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.24.2-3+deb13u1"
+  },
+  "fixed_packages": [
+   "gpgme1.0 1.24.2-3+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6646-1",
+  "cves": [
+   {
+    "id": "CVE-2026-129975",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "Johan Carlsson discovered that GPGME, a library designed to make access to GnuPG easier for applications, does not properly handle OpenPGP keys containing a crafted very long user id, which could result in information disclosure, denial of service and potentially the execution of arbitrary code."
+ },
+ {
+  "title": "Important \u00b7 libgd2 \u00b7 trixie",
+  "id": "DSA-6645-1",
+  "stream": "DSA",
+  "package": "libgd2",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "2.3.3-14~deb13u3"
+  },
+  "fixed_packages": [
+   "libgd2 2.3.3-14~deb13u3 (trixie)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6645-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in libgd2, a library for programmatic graphics creation and manipulation, which could result in denial of service or information leaks."
+ },
+ {
+  "title": "Important \u00b7 ruby3.3 \u00b7 trixie \u00b7 CVSS 7.4",
+  "id": "DSA-6644-1",
+  "stream": "DSA",
+  "package": "ruby3.3",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.3.14-0+deb13u1"
+  },
+  "fixed_packages": [
+   "ruby3.3 3.3.14-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6644-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132825",
+    "cvss": 7.4
+   }
+  ],
+  "worst_cvss": 7.4,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in the interpreter for the Ruby language, which may result in the execution of arbitrary code."
+ },
+ {
+  "title": "Important \u00b7 ruby3.1 \u00b7 bookworm \u00b7 CVSS 7.4",
+  "id": "DLA-4926-1",
+  "stream": "DLA",
+  "package": "ruby3.1",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.1.7-1~deb12u2"
+  },
+  "fixed_packages": [
+   "ruby3.1 3.1.7-1~deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4926-1",
+  "cves": [
+   {
+    "id": "CVE-2026-132825",
+    "cvss": 7.4
+   }
+  ],
+  "worst_cvss": 7.4,
+  "severity": "Important",
+  "summary": "Several vulnerabilities have been discovered in the interpreter for the Ruby language, which may result in the execution of arbitrary code.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.1.7-1~deb12u2."
+ },
+ {
+  "title": "Important \u00b7 postfixadmin \u00b7 bookworm \u00b7 CVSS 8.1",
+  "id": "DLA-4925-1",
+  "stream": "DLA",
+  "package": "postfixadmin",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.3.13-1+deb12u1"
+  },
+  "fixed_packages": [
+   "postfixadmin 3.3.13-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4925-1",
+  "cves": [
+   {
+    "id": "CVE-2026-127178",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "Mirko Vogt discovered that postfixadmin, a virtual mail hosting interface for Postfix, did not properly validate new aliases or escape quotes when listing aliases. A malicious logged in admin may inject crafted aliases to hijack other admin sessions.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.3.13-1+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 gpgme1.0 \u00b7 bookworm \u00b7 CVSS 8.1",
+  "id": "DLA-4924-1",
+  "stream": "DLA",
+  "package": "gpgme1.0",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.18.0-3+deb12u1"
+  },
+  "fixed_packages": [
+   "gpgme1.0 1.18.0-3+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4924-1",
+  "cves": [
+   {
+    "id": "CVE-2026-129975",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "Johan Carlsson discovered that GPGME, a library designed to make access to GnuPG easier for applications, does not properly handle OpenPGP keys containing a crafted very long user id, which could result in information disclosure, denial of service and potentially the execution of arbitrary code.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.18.0-3+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 sympa \u00b7 bookworm",
+  "id": "DLA-4923-1",
+  "stream": "DLA",
+  "package": "sympa",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "6.2.70~dfsg-2+deb12u2"
+  },
+  "fixed_packages": [
+   "sympa 6.2.70~dfsg-2+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4923-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "It was discovered that Sympa, a mailing list manager, is prone to a path traversal and an unauthorized access bypass, which could result in access to deleted or raw archive files.\n\nFor Debian 12 bookworm, this problem has been fixed in version 6.2.70~dfsg-2+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 network-manager-iodine \u00b7 bookworm \u00b7 CVSS 7.8",
+  "id": "DLA-4922-1",
+  "stream": "DLA",
+  "package": "network-manager-iodine",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.2.0-3.2+deb12u1"
+  },
+  "fixed_packages": [
+   "network-manager-iodine 1.2.0-3.2+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4922-1",
+  "cves": [
+   {
+    "id": "CVE-2026-91837",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Important",
+  "summary": "network-manager-iodine is the iodine VPN plugin for NetworkManager. A local user with network privileges can run a command as root when this plugin is installed.\n\nCVE-2026-91837\n\nThe nameserver and the top domain are appended to iodine's command. iodine reads a value that begins with a dash as an option. On Linux the device name is copied into a shell command that runs before iodine drops root privileges.\n\nFor Debian 12 bookworm, this problem has been fixed in version 1.2.0-3.2+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 needrestart \u00b7 bookworm",
+  "id": "DLA-4921-1",
+  "stream": "DLA",
+  "package": "needrestart",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.6-4+deb12u4"
+  },
+  "fixed_packages": [
+   "needrestart 3.6-4+deb12u4 (bookworm)"
+  ],
+  "date": "2026-11-20",
+  "pubDate": "Fri, 20 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4921-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124757",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Armaan Sandhu discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, did not validate process names and session cgroup paths, which could allow a local attacker to gain root privileges.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.6-4+deb12u4."
+ },
+ {
+  "title": "Important \u00b7 pam-mysql \u00b7 trixie",
+  "id": "DSA-6643-1",
+  "stream": "DSA",
+  "package": "pam-mysql",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "0.8.2-2.1+deb13u1"
+  },
+  "fixed_packages": [
+   "pam-mysql 0.8.2-2.1+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-19",
+  "pubDate": "Thu, 19 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6643-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124749",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Andrey Vasilevsky discovered that pam-mysql, a PAM module interfacing with MySQL databases, did not properly handle PAM_DISALLOW_NULL_AUTHTOK. Users with a NULL password were authenticated by the pam_mysql module, contrary to the PAM specification.\n\nThis update introduces the \"nullok\" option. If enabled in the configuration or on the module command line, it allows users with a NULL password to get authenticated unless the caller forbids this via the PAM_DISALLOW_NULL_AUTHTOK flag."
+ },
+ {
+  "title": "Important \u00b7 nginx \u00b7 trixie \u00b7 CVSS 8.1",
+  "id": "DSA-6642-1",
+  "stream": "DSA",
+  "package": "nginx",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.26.3-3+deb13u11"
+  },
+  "fixed_packages": [
+   "nginx 1.26.3-3+deb13u11 (trixie)"
+  ],
+  "date": "2026-11-19",
+  "pubDate": "Thu, 19 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6642-1",
+  "cves": [
+   {
+    "id": "CVE-2026-113425",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-118899",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-120967",
+    "cvss": 4.8
+   },
+   {
+    "id": "CVE-2026-121810",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-123007",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-123633",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-123634",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-123640",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-125283",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 8.1,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in Nginx, a high-performance web and reverse proxy server, which could result in remote code execution, denial of service, information disclosure or bypassing verification of client certificates."
+ },
+ {
+  "title": "Important \u00b7 needrestart \u00b7 trixie",
+  "id": "DSA-6637-2",
+  "stream": "DSA",
+  "package": "needrestart",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.11-1.1~deb13u2"
+  },
+  "fixed_packages": [
+   "needrestart 3.11-1.1~deb13u2 (trixie)"
+  ],
+  "date": "2026-11-19",
+  "pubDate": "Thu, 19 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6637-2",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root."
+ },
+ {
+  "title": "Important \u00b7 electrum \u00b7 bookworm \u00b7 CVSS 7.5",
+  "id": "DLA-4920-1",
+  "stream": "DLA",
+  "package": "electrum",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "4.3.4+dfsg1-1+deb12u2"
+  },
+  "fixed_packages": [
+   "electrum 4.3.4+dfsg1-1+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-19",
+  "pubDate": "Thu, 19 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4920-1",
+  "cves": [
+   {
+    "id": "CVE-2026-117601",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Important",
+  "summary": "A vulnerability was discovered in Electrum, a lightweight Bitcoin wallet. An attacker who controls the server the wallet connects to can cause the user to sign a replacement of a transaction the user just broadcast, paying the funds to an address the attacker controls.\n\nElectrum trusts that server for information about unconfirmed transactions and accepts wallet-owned inputs in those transactions with their signatures unchecked. The server can withhold a transaction the user has just broadcast and replace it in the wallet history with a conflicting transaction whose signatures are invalid. If the user then raises the fee of that transaction (replace-by-fee), Electrum signs the replacement. This has been observed in the wild (GHSA-6jp4-8v48-cc5v).\n\nFor Debian 12 bookworm, this problem has been fixed in version 4.3.4+dfsg1-1+deb12u2."
+ },
+ {
+  "title": "Important \u00b7 pam-mysql \u00b7 bookworm",
+  "id": "DLA-4919-1",
+  "stream": "DLA",
+  "package": "pam-mysql",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.8.2-2+deb12u1"
+  },
+  "fixed_packages": [
+   "pam-mysql 0.8.2-2+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-19",
+  "pubDate": "Thu, 19 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4919-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124749",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Andrey Vasilevsky discovered that pam-mysql, a PAM module interfacing with MySQL databases, did not properly handle PAM_DISALLOW_NULL_AUTHTOK. Users with a NULL password were authenticated by the pam_mysql module, contrary to the PAM specification.\n\nThis update introduces the \"nullok\" option. If enabled in the configuration or on the module command line, it allows users with a NULL password to get authenticated unless the caller forbids this via the PAM_DISALLOW_NULL_AUTHTOK flag.\n\nFor Debian 12 bookworm, this problem has been fixed in version 0.8.2-2+deb12u1."
+ },
+ {
+  "title": "Important \u00b7 needrestart \u00b7 trixie",
+  "id": "DSA-6637-1",
+  "stream": "DSA",
+  "package": "needrestart",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.11-1.1~deb13u1"
+  },
+  "fixed_packages": [
+   "needrestart 3.11-1.1~deb13u1 (trixie)"
+  ],
+  "date": "2026-11-18",
+  "pubDate": "Wed, 18 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6637-1",
+  "cves": [
+   {
+    "id": "CVE-2026-124757",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root."
+ },
+ {
+  "title": "Important \u00b7 libvisio \u00b7 trixie \u00b7 CVSS 5.4",
+  "id": "DSA-6636-1",
+  "stream": "DSA",
+  "package": "libvisio",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "0.1.7-1+deb13u1"
+  },
+  "fixed_packages": [
+   "libvisio 0.1.7-1+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-18",
+  "pubDate": "Wed, 18 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6636-1",
+  "cves": [
+   {
+    "id": "CVE-2026-106535",
+    "cvss": 5.4
+   }
+  ],
+  "worst_cvss": 5.4,
+  "severity": "Important",
+  "summary": "It was discovered that missing input sanitising in libvisio, a library to read drawings in the VSD/VSDX formats, could result in denial of service or potentially the execution of arbitrary code."
+ },
+ {
+  "title": "Important \u00b7 libreoffice \u00b7 trixie \u00b7 CVSS 8.5",
+  "id": "DSA-6635-1",
+  "stream": "DSA",
+  "package": "libreoffice",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4:25.2.3-2+deb13u12"
+  },
+  "fixed_packages": [
+   "libreoffice 4:25.2.3-2+deb13u12 (trixie)"
+  ],
+  "date": "2026-11-18",
+  "pubDate": "Wed, 18 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6635-1",
+  "cves": [
+   {
+    "id": "CVE-2026-18563",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-18564",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-18565",
+    "cvss": 1.1
+   },
+   {
+    "id": "CVE-2026-18566",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-63277",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-84234",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-84443",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-87932",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-97892",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-97894",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-97999",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-98100",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-101351",
+    "cvss": 1.9
+   },
+   {
+    "id": "CVE-2026-101352",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-101353",
+    "cvss": 6.8
+   },
+   {
+    "id": "CVE-2026-101892",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-101929",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-101930",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-101933",
+    "cvss": 5.4
+   },
+   {
+    "id": "CVE-2026-104007",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-104692",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-104920",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-104933",
+    "cvss": 6.7
+   },
+   {
+    "id": "CVE-2026-108169",
+    "cvss": 7.3
+   }
+  ],
+  "worst_cvss": 8.5,
+  "severity": "Important",
+  "summary": "Multiple security vulnerabilities were discovered in LibreOffice, which could result in denial of service, information disclosure or the execution of arbitrary code if malformed document files or hsqldb databases are opened."
+ },
+ {
+  "title": "Important \u00b7 roundcube \u00b7 trixie \u00b7 CVSS 6.8",
+  "id": "DSA-6634-1",
+  "stream": "DSA",
+  "package": "roundcube",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.6.21+dfsg-0+deb13u1"
+  },
+  "fixed_packages": [
+   "roundcube 1.6.21+dfsg-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-11-17",
+  "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6634-1",
+  "cves": [
+   {
+    "id": "CVE-2026-126813",
+    "cvss": 6.8
+   }
+  ],
+  "worst_cvss": 6.8,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in roundcube, a skinnable AJAX based webmail solution for IMAP servers, which could result in IMAP command injection, cross-site scripting, SSRF bypass, email header injection, information disclosure, denial of service or privilege escalation."
+ },
+ {
+  "title": "Important \u00b7 openexr \u00b7 trixie",
+  "id": "DSA-6618-2",
+  "stream": "DSA",
+  "package": "openexr",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "3.2.12-1~deb13u2"
+  },
+  "fixed_packages": [
+   "openexr 3.2.12-1~deb13u2 (trixie)"
+  ],
+  "date": "2026-11-17",
+  "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6618-2",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Multiple vulnerabilities were discovered in OpenEXR, a library for handling high dynamic range images. Processing malformed image files could cause denial of service or out-of-bounds memory reads and writes.\n\nThis update moves to OpenEXR 3.2 series while retaining compatibility with the existing Debian trixie library ABI."
+ },
+ {
+  "title": "Important \u00b7 librest \u00b7 bookworm \u00b7 CVSS 6.8",
+  "id": "DLA-4915-1",
+  "stream": "DLA",
+  "package": "librest",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.9.1-6+deb12u1"
+  },
+  "fixed_packages": [
+   "librest 0.9.1-6+deb12u1 (bookworm)"
+  ],
+  "date": "2026-11-17",
+  "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4915-1",
+  "cves": [
+   {
+    "id": "CVE-2026-16615",
+    "cvss": 6.8
+   }
+  ],
+  "worst_cvss": 6.8,
+  "severity": "Important",
+  "summary": "It was discovered that librest, a HTTP REST access library, used a weak source of random numbers.\n\nCVE-2026-16615\n\nFix insufficient entropy in OAuth PKCE code verifier generation caused by using GLib's non-cryptographic GRand PRNG, which could allow attackers to predict verifiers and bypass PKCE protections."
+ },
+ {
+  "title": "Important \u00b7 znc \u00b7 bookworm",
+  "id": "DLA-4913-1",
+  "stream": "DLA",
+  "package": "znc",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.8.2-3.1+deb12u2"
+  },
+  "fixed_packages": [
+   "znc 1.8.2-3.1+deb12u2 (bookworm)"
+  ],
+  "date": "2026-11-17",
+  "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4913-1",
+  "cves": [
+   {
+    "id": "CVE-2026-82373",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-82374",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Important",
+  "summary": "Two vulnerabilities were discovered in znc, an IRC bouncer.\n\nCVE-2026-82373\n\nUse-after-free when unloading modules, triggered by unprivileged users.\n\nCVE-2026-82374\n\nNull pointer dereference in crypt module, triggered by IRC server."
+ }
+]
