@@ -233,6 +233,15 @@ def main(argv):
         count, last_build, newest_id = validate_pair(xml_path, json_path, sev)
         results.append((sev, count, last_build, newest_id))
 
+    if not single:
+        # Phase 2 (2026-12-18): the builder emits the product page and one
+        # list page per feed directory on every run; a staged tree missing
+        # any of them is incomplete.
+        for page in ("rhel/index.html", "rhel/critical/index.html",
+                     "rhel/important/index.html"):
+            if not os.path.isfile(page):
+                err(f"missing generated page: {page}")
+
     if errors:
         for e in errors:
             print(f"VALIDATION FAILED: {e}", file=sys.stderr)

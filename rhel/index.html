@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vital Signs — Red Hat Enterprise Linux (RHEL) alerts</title>
+<meta name="description" content="Red Hat Enterprise Linux (RHEL) security alerts from Vital Signs: the Critical and Important sets, filtered and enriched.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vital Signs — Red Hat Enterprise Linux (RHEL) alerts">
+<meta property="og:description" content="Red Hat Enterprise Linux (RHEL) security alerts from Vital Signs: the Critical and Important sets, filtered and enriched.">
+<meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1712" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../branding/concept-a_icon.svg">
+<link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Night Monitor — light presentation: Paper / Ink / Trace Deep */
+    --bg: #F7F2E7;
+    --panel: #FFFDF6;
+    --text: #14231B;
+    --muted: #4C5B52;
+    --accent: #0B7A55;          /* Trace Deep — links & trace accents on light */
+    --accent-hover-text: #F7F2E7;
+    --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
+    --critical-hover-text: #F7F2E7;
+    --border: rgba(20, 35, 27, .18);
+    --code-bg: rgba(20, 35, 27, .07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Night Monitor — dark presentation: Monitor / Paper / Phosphor */
+      --bg: #0B1712;
+      --panel: #132219;
+      --text: #F7F2E7;
+      --muted: #9DB4A8;
+      --accent: #2FE6A7;        /* Phosphor — never on Paper (1.45:1) */
+      --accent-hover-text: #0B1712;
+      --critical: #FF5147;      /* Critical — Critical severity ONLY */
+      --critical-hover-text: #0B1712;
+      --border: rgba(247, 242, 231, .18);
+      --code-bg: rgba(247, 242, 231, .09);
+    }
+  }
+  body { font-family: Archivo, Montserrat, "Noto Sans", "Liberation Sans", "DejaVu Sans",
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 44rem; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.55;
+         background: var(--bg); color: var(--text); }
+  a { color: var(--accent); }
+  a:focus-visible, .brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Header — Concept A badge + real-text wordmark; the banner links home. */
+  .site-header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.2rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); }
+  .brand-icon { width: 48px; height: 48px; flex: none; }
+  .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: .6rem 0 0; }
+
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
+
+  /* Feed sections as panels; the top rule carries the severity accent. */
+  section.feed { background: var(--panel); border: 1px solid var(--border);
+                 border-top: 3px solid var(--accent); border-radius: .6rem;
+                 margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+  section.feed.critical { border-top-color: var(--critical); }
+
+  .note { font-size: .85rem; color: var(--muted); }
+  code { background: var(--code-bg); padding: .1em .35em; border-radius: .25em;
+         font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: .92em; }
+  a.button { display: inline-block; margin: .4rem .4rem .4rem 0; padding: .5rem .9rem;
+             border: 1px solid var(--accent); color: var(--accent); border-radius: .4rem;
+             text-decoration: none; font-weight: 600; }
+  a.button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  section.feed.critical a.button { border-color: var(--critical); color: var(--critical); }
+  section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
+  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
+           border-top: 1px solid var(--border); padding-top: 1rem; }
+
+  /* Alert lists (Phase 2 list pages): title links out, date rides along. */
+  ul.alerts { list-style: none; padding: 0; margin: .6rem 0 .4rem; }
+  ul.alerts li { padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  ul.alerts li:last-child { border-bottom: none; }
+  .alert-date { color: var(--muted); font-size: .88rem; white-space: nowrap; margin-left: .5rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../" aria-label="Vital Signs — home">
+    <img class="brand-icon" src="../branding/concept-a_icon.svg" alt="" width="48" height="48">
+    <h1>Vital Signs</h1>
+  </a>
+</header>
+
+<h2>Red Hat Enterprise Linux (RHEL)</h2>
+
+<p>Two sets of alerts for RHEL:</p>
+
+<section class="feed critical" id="redhat-rhel-critical">
+  <h3>Critical alerts</h3>
+
+  <p>Red Hat Enterprise Linux security advisories
+  rated <strong>Critical</strong> (Red Hat's highest severity rating), enriched
+  from Red Hat's RHSA feed and CSAF records.</p>
+
+  <ul>
+    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
+        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
+    <li><strong>Severity:</strong> Critical only — stated in every title and as a
+        filterable category on every item</li>
+    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
+        do the narrowing</li>
+    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
+        and the fixed package versions</li>
+  </ul>
+
+  <p><a href="./critical/">View the Critical alerts list</a></p>
+
+  <p>
+    <a class="button" href="./critical/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./critical/feed.json">JSON version</a>
+  </p>
+</section>
+
+<section class="feed" id="redhat-rhel-important">
+  <h3>Important alerts</h3>
+
+  <p>Red Hat Enterprise Linux security advisories
+  rated <strong>Important</strong> — the severity one step below Critical in
+  Red Hat's rating scale — enriched from Red Hat's RHSA feed and CSAF records.</p>
+
+  <ul>
+    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
+        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
+    <li><strong>Severity:</strong> Important only — stated in every title and as a
+        filterable category on every item</li>
+    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
+        do the narrowing</li>
+    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
+        and the fixed package versions</li>
+  </ul>
+
+  <p><a href="./important/">View the Important alerts list</a></p>
+
+  <p>
+    <a class="button" href="./important/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./important/feed.json">JSON version</a>
+  </p>
+</section>
+
+<p class="note">Source data for both sets of Red Hat alerts: <a href="https://access.redhat.com/security/data">Red Hat
+Security Data</a>, licensed under the
+<a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0
+International License</a>. These alerts are a modified, filtered view of that data, published with
+attribution; each item links to the original advisory. Not an official Red Hat product and
+not affiliated with or endorsed by Red Hat, Inc. Red Hat and Red Hat Enterprise Linux are
+trademarks of Red Hat, Inc.</p>
+
+<footer>
+  <p>Vital Signs is an unofficial, personal project: a filtered view of the
+  vendors' own published advisories, not a product of any vendor named here.</p>
+</footer>
+</body>
+</html>

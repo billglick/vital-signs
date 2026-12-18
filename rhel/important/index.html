@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vital Signs — RHEL Important alerts</title>
+<meta name="description" content="The current Red Hat Enterprise Linux Important alerts in the Vital Signs feed, newest first; each links to the official Red Hat errata page.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vital Signs — RHEL Important alerts">
+<meta property="og:description" content="The current Red Hat Enterprise Linux Important alerts in the Vital Signs feed, newest first; each links to the official Red Hat errata page.">
+<meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1712" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../../branding/concept-a_icon.svg">
+<link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Night Monitor — light presentation: Paper / Ink / Trace Deep */
+    --bg: #F7F2E7;
+    --panel: #FFFDF6;
+    --text: #14231B;
+    --muted: #4C5B52;
+    --accent: #0B7A55;          /* Trace Deep — links & trace accents on light */
+    --accent-hover-text: #F7F2E7;
+    --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
+    --critical-hover-text: #F7F2E7;
+    --border: rgba(20, 35, 27, .18);
+    --code-bg: rgba(20, 35, 27, .07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Night Monitor — dark presentation: Monitor / Paper / Phosphor */
+      --bg: #0B1712;
+      --panel: #132219;
+      --text: #F7F2E7;
+      --muted: #9DB4A8;
+      --accent: #2FE6A7;        /* Phosphor — never on Paper (1.45:1) */
+      --accent-hover-text: #0B1712;
+      --critical: #FF5147;      /* Critical — Critical severity ONLY */
+      --critical-hover-text: #0B1712;
+      --border: rgba(247, 242, 231, .18);
+      --code-bg: rgba(247, 242, 231, .09);
+    }
+  }
+  body { font-family: Archivo, Montserrat, "Noto Sans", "Liberation Sans", "DejaVu Sans",
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 44rem; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.55;
+         background: var(--bg); color: var(--text); }
+  a { color: var(--accent); }
+  a:focus-visible, .brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Header — Concept A badge + real-text wordmark; the banner links home. */
+  .site-header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.2rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); }
+  .brand-icon { width: 48px; height: 48px; flex: none; }
+  .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: .6rem 0 0; }
+
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
+
+  /* Feed sections as panels; the top rule carries the severity accent. */
+  section.feed { background: var(--panel); border: 1px solid var(--border);
+                 border-top: 3px solid var(--accent); border-radius: .6rem;
+                 margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+  section.feed.critical { border-top-color: var(--critical); }
+
+  .note { font-size: .85rem; color: var(--muted); }
+  code { background: var(--code-bg); padding: .1em .35em; border-radius: .25em;
+         font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: .92em; }
+  a.button { display: inline-block; margin: .4rem .4rem .4rem 0; padding: .5rem .9rem;
+             border: 1px solid var(--accent); color: var(--accent); border-radius: .4rem;
+             text-decoration: none; font-weight: 600; }
+  a.button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  section.feed.critical a.button { border-color: var(--critical); color: var(--critical); }
+  section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
+  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
+           border-top: 1px solid var(--border); padding-top: 1rem; }
+
+  /* Alert lists (Phase 2 list pages): title links out, date rides along. */
+  ul.alerts { list-style: none; padding: 0; margin: .6rem 0 .4rem; }
+  ul.alerts li { padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  ul.alerts li:last-child { border-bottom: none; }
+  .alert-date { color: var(--muted); font-size: .88rem; white-space: nowrap; margin-left: .5rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../../" aria-label="Vital Signs — home">
+    <img class="brand-icon" src="../../branding/concept-a_icon.svg" alt="" width="48" height="48">
+    <h1>Vital Signs</h1>
+  </a>
+</header>
+
+<section class="feed">
+  <h2>RHEL Important alerts</h2>
+
+  <p>
+    <a class="button" href="./feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./feed.json">JSON version</a>
+  </p>
+
+  <p>Every current alert in this set, newest first. Each entry links to the
+  official Red Hat errata page.</p>
+
+  <ul class="alerts">
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118840">Important · php · RHEL 9.6 EUS · CVSS 8.1</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118837">Important · shadow-utils · RHEL 10.3 · CVSS 8.8</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118808">Important · php · RHEL 9.8 EUS · CVSS 8.1</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118750">Important · php:8.3 · RHEL 9.6 EUS · CVSS 8.1</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118674">Important · kernel · RHEL 9.8 EUS · CVSS 8.1</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118675">Important · kernel · RHEL 9.6 EUS · CVSS 8.1</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118673">Important · kernel · RHEL 10.0 EUS · CVSS 8.8</a><span class="alert-date">18 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118184">Important · postgresql-odbc · RHEL 10.3 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118121">Important · php:8.3 · RHEL 9.9 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117766">Important · kernel · RHEL 10.3 · CVSS 8.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118120">Important · php:8.4 · RHEL 9.9 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118124">Important · php · RHEL 9.9 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118125">Important · php:7.4 · RHEL 8.10 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118122">Important · php:8.2 · RHEL 8.10 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118123">Important · php · RHEL 10.3 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118126">Important · php8.4 · RHEL 10.3 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118078">Important · php:8.2 · RHEL 9.9 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118084">Important · nodejs24 · RHEL 10.3 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118085">Important · kernel · RHEL 10.2 EUS · CVSS 9.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118076">Important · grafana · RHEL 10.3 · CVSS 7.7</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118077">Important · grafana · RHEL 9.9 · CVSS 7.4</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118074">Important · fontforge · RHEL 9.8 EUS · CVSS 7.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118079">Important · fontforge · RHEL 9.6 EUS · CVSS 7.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:118033">Important · fontforge · RHEL 10.0 EUS · CVSS 7.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117913">Important · redis:6 · RHEL 8.10 · CVSS 8.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117914">Important · redis:7 · RHEL 9.9 · CVSS 8.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117816">Important · perl-libwww-perl:6.34 · RHEL 8.10 · CVSS 7.5</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117880">Important · nodejs:24 · RHEL 9.8 EUS · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117817">Important · nodejs:22 · RHEL 9.9 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117818">Important · nodejs:22 · RHEL 8.10 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117814">Important · nodejs22 · RHEL 10.3 · CVSS 8.1</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117765">Important · kernel · RHEL 9.9 · CVSS 8.8</a><span class="alert-date">17 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117267">Important · mod_security · RHEL 8.10 · CVSS 8.6</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117054">Important · cockpit · RHEL 9.6 EUS · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117053">Important · libfontenc · RHEL 10.2 EUS · CVSS 7.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115488">Important · jws6-tomcat, jws6-tomcat-native · RHEL 8.10, RHEL 9.9, RHEL 10.3 · CVSS 9.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115493">Important · Red Hat JBoss Web Server 6.3.0 release and · RHEL 8.10, RHEL 9.9, RHEL 10.3 · CVSS 9.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116917">Important · freerdp · RHEL 8.10 · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116919">Important · evince · RHEL 8.10 · CVSS 7.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:117012">Important · kernel · RHEL 8.10 · CVSS 8.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116921">Important · freerdp · RHEL 9.9 · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116833">Important · thunderbird · RHEL 8.10 · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116973">Important · kernel-rt · RHEL 8.10 · CVSS 8.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116719">Important · iperf3 · RHEL 10.3 · CVSS 8.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116703">Important · sqlite · RHEL 10.2 EUS · CVSS 7.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116701">Important · sqlite · RHEL 9.8 EUS · CVSS 7.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116704">Important · python-dns · RHEL 10.3 · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116654">Important · postgresql18 · RHEL 10.2 EUS · CVSS 8.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116583">Important · mod_security · RHEL 9.9 · CVSS 8.6</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116558">Important · fontforge · RHEL 10.2 EUS · CVSS 7.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116535">Important · openssh · RHEL 10.2 EUS · CVSS 7.0</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116509">Important · gstreamer1 · RHEL 10.2 EUS · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116496">Important · httpd:2.4 · RHEL 8.10 · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116486">Important · nodejs22 · RHEL 10.2 EUS · CVSS 8.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116481">Important · mod_md · RHEL 10.3 · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116469">Important · postgresql16 · RHEL 10.0 EUS · CVSS 8.8</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116455">Important · kernel · RHEL 9.9 · CVSS 9.1</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:116463">Important · skopeo · RHEL 9.8 EUS · CVSS 7.5</a><span class="alert-date">16 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115933">Important · kernel · RHEL 10.0 EUS · CVSS 9.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115622">Important · kernel · RHEL 10.3 · CVSS 9.1</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115621">Important · kernel-rt · RHEL 8.10 · CVSS 9.1</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115520">Important · freeradius · RHEL 9.6 EUS · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115030">Important · postgresql:15 · RHEL 9.8 EUS · CVSS 8.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115519">Important · libfontenc · RHEL 10.0 EUS · CVSS 7.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115439">Important · postgresql · RHEL 9.8 EUS · CVSS 8.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115442">Important · mod_md · RHEL 9.9 · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115437">Important · nodejs:22 · RHEL 9.6 EUS · CVSS 8.1</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115009">Important · fontforge · RHEL 9.9 · CVSS 7.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:114974">Important · buildah · RHEL 9.8 EUS · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115014">Important · kernel · RHEL 10.2 EUS · CVSS 9.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115319">Important · kernel · RHEL 8.10 · CVSS 9.1</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115016">Important · expat · RHEL 9.9 · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115057">Important · webkit2gtk3 · RHEL 8.10 · CVSS 9.6</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115018">Important · fontforge · RHEL 10.3 · CVSS 7.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115170">Important · mod_security · RHEL 10.3 · CVSS 8.6</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115081">Important · python-dns · RHEL 9.8 EUS · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115021">Important · postgresql:15 · RHEL 9.6 EUS · CVSS 8.8</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115029">Important · rsyslog · RHEL 8.10 · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115008">Important · webkit2gtk3 · RHEL 9.9 · CVSS 9.6</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:114980">Important · rsyslog · RHEL 10.2 EUS · CVSS 8.1</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:114997">Important · gstreamer1-plugins-bad-free · RHEL 8.10 · CVSS 7.5</a><span class="alert-date">15 Dec 2026</span></li>
+    <li><a href="https://access.redhat.com/errata/RHSA-2026:115145">Important · emacs · RHEL 9.9 · CVSS 7.1</a><span class="alert-date">15 Dec 2026</span></li>
+  </ul>
+</section>
+
+<footer>
+  <p>Vital Signs is an unofficial, personal project: a filtered view of the
+  vendors' own published advisories, not a product of any vendor named here.</p>
+</footer>
+</body>
+</html>
