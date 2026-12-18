@@ -14,8 +14,12 @@ Run by .github/workflows/verify-and-promote.yml on every push to the
     <category>; JSON: the "severity" field). An item of any other severity
     fails — e.g. an Important item in the Critical feed, or vice versa.
   * Every item has: an advisory ID, a non-empty title (JSON: "synopsis"),
-    a link matching https://access.redhat.com/errata/RHSA-..., a parseable
-    publication date, and at least one CVE reference.
+    a link matching https://access.redhat.com/errata/RHSA-..., and a
+    parseable publication date. CVE references are NOT required
+    (Bill, 2026-12-18): when Red Hat's CSAF document for a newly
+    published advisory is not yet available, the advisory is emitted
+    best-effort with zero CVE references and enriched on a later run —
+    incomplete data is included, never held back.
   * Item count >= 1 per feed.
   * The channel lastBuildDate is fresh: within 3 hours of the run.
     (Each JSON file is a bare array of records with no generated-timestamp
@@ -103,8 +107,10 @@ def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts):
     for text in cve_texts:
         if text:
             cves.update(CVE_RE.findall(text))
-    if not cves:
-        err(f"{where}: no CVE reference found")
+    # No error when `cves` is empty (Bill, 2026-12-18): an item may
+    # legitimately carry zero CVE references while its CSAF document
+    # is still unpublished; it is emitted best-effort and enriched on
+    # a later builder run. Every other check in this function stands.
     return pub
 
 

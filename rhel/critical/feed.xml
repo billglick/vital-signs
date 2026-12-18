@@ -4,7 +4,27 @@
 <title>RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 21:47:24 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:55:03 +0000</lastBuildDate>
+<item>
+<title>Critical · kernel live patch (kpatch) · RHEL 9.6 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:118888</link>
+<guid isPermaLink="false">RHSA-2026:118888</guid>
+<pubDate>Fri, 18 Dec 2026 21:01:31 +0000</pubDate>
+<category>Critical</category>
+<category>RHEL 9.6 EUS</category>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:118888 · Issued: December 18, 2026</p>
+<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Critical · kernel live patch (kpatch) · RHEL 10.2 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:118892</link>
+<guid isPermaLink="false">RHSA-2026:118892</guid>
+<pubDate>Fri, 18 Dec 2026 21:01:06 +0000</pubDate>
+<category>Critical</category>
+<category>RHEL 10.2 EUS</category>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:118892 · Issued: December 18, 2026</p>
+<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Critical · kernel live patch (kpatch) · RHEL 9.8 EUS · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118889</link>

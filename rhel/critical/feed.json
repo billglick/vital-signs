@@ -1,5 +1,35 @@
 [
  {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.6 EUS",
+  "id": "RHSA-2026:118888",
+  "severity": "Critical",
+  "synopsis": "kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118888",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Fri, 18 Dec 2026 21:01:31 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "kernel live patch (kpatch)"
+ },
+ {
+  "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.2 EUS",
+  "id": "RHSA-2026:118892",
+  "severity": "Critical",
+  "synopsis": "kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:118892",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Fri, 18 Dec 2026 21:01:06 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "kernel live patch (kpatch)"
+ },
+ {
   "title": "Critical \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.8 EUS \u00b7 CVSS 9.1",
   "id": "RHSA-2026:118889",
   "severity": "Critical",
