@@ -1,5 +1,90 @@
 [
  {
+  "title": "Important \u00b7 php \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>php</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119021 \u00b7 Issued: December 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128988\">CVE-2026-128988</a> \u2014 php: Shell escaping bypass with legacy charsets can lead to command injection</li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150691\">CVE-2026-150691</a> \u2014 php: JIT memory corruption after a process is terminated during a compilation</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-8928\">CVE-2024-8928</a> \u2014 php: temporary files left behind by aborted requests can fill the disk</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151070\">CVE-2026-151070</a> \u2014 php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150387\">CVE-2026-150387</a> \u2014 php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150690\">CVE-2026-150690</a> \u2014 php: php: Denial of Service via concurrency issue in OPcache</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150739\">CVE-2026-150739</a> \u2014 php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151055\">CVE-2026-151055</a> \u2014 php: php: Denial of Service via self-referencing WSDL schema attributes</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151056\">CVE-2026-151056</a> \u2014 php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150728\">CVE-2026-150728</a> \u2014 php: PHP: Information disclosure via session ID directory traversal</li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151083\">CVE-2026-151083</a> \u2014 php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>\n</ul>\n<p><strong>Fixed packages:</strong> php 8.3.38-1.el10_0</p>",
+  "id": "RHSA-2026:119021",
+  "severity": "Important",
+  "synopsis": "php security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119021",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Sat, 19 Dec 2026 02:27:50 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-128988",
+    "title": "php: Shell escaping bypass with legacy charsets can lead to command injection",
+    "cvss": 8.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-128988"
+   },
+   {
+    "id": "CVE-2026-150691",
+    "title": "php: JIT memory corruption after a process is terminated during a compilation",
+    "cvss": 8.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150691"
+   },
+   {
+    "id": "CVE-2024-8928",
+    "title": "php: temporary files left behind by aborted requests can fill the disk",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2024-8928"
+   },
+   {
+    "id": "CVE-2026-151070",
+    "title": "php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151070"
+   },
+   {
+    "id": "CVE-2026-150387",
+    "title": "php: PHP-FPM: Cross-Site Scripting via unescaped status page values",
+    "cvss": 6.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150387"
+   },
+   {
+    "id": "CVE-2026-150690",
+    "title": "php: php: Denial of Service via concurrency issue in OPcache",
+    "cvss": 5.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150690"
+   },
+   {
+    "id": "CVE-2026-150739",
+    "title": "php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service",
+    "cvss": 5.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150739"
+   },
+   {
+    "id": "CVE-2026-151055",
+    "title": "php: php: Denial of Service via self-referencing WSDL schema attributes",
+    "cvss": 5.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151055"
+   },
+   {
+    "id": "CVE-2026-151056",
+    "title": "php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing",
+    "cvss": 5.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151056"
+   },
+   {
+    "id": "CVE-2026-150728",
+    "title": "php: PHP: Information disclosure via session ID directory traversal",
+    "cvss": 3.7,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150728"
+   },
+   {
+    "id": "CVE-2026-151083",
+    "title": "php: PHP: Information disclosure via out-of-bounds read in mysqlnd",
+    "cvss": 3.7,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151083"
+   }
+  ],
+  "worst_cvss": 8.1,
+  "fixed_packages": [
+   "php 8.3.38-1.el10_0"
+  ],
+  "summary": "An update for php is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "php"
+ },
+ {
   "title": "Important \u00b7 php \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.1",
   "body_html": "<p><strong>Important</strong> security update for <strong>php</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:118859 \u00b7 Issued: December 18, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128988\">CVE-2026-128988</a> \u2014 php: Shell escaping bypass with legacy charsets can lead to command injection</li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150691\">CVE-2026-150691</a> \u2014 php: JIT memory corruption after a process is terminated during a compilation</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-8928\">CVE-2024-8928</a> \u2014 php: temporary files left behind by aborted requests can fill the disk</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151070\">CVE-2026-151070</a> \u2014 php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150387\">CVE-2026-150387</a> \u2014 php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150690\">CVE-2026-150690</a> \u2014 php: php: Denial of Service via concurrency issue in OPcache</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150739\">CVE-2026-150739</a> \u2014 php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151055\">CVE-2026-151055</a> \u2014 php: php: Denial of Service via self-referencing WSDL schema attributes</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151056\">CVE-2026-151056</a> \u2014 php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150728\">CVE-2026-150728</a> \u2014 php: PHP: Information disclosure via session ID directory traversal</li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151083\">CVE-2026-151083</a> \u2014 php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>\n</ul>\n<p><strong>Fixed packages:</strong> php 8.3.38-1.el10_2</p>",
   "id": "RHSA-2026:118859",

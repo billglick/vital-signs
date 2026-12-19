@@ -198,6 +198,29 @@
  {
   "product": "rhel",
   "set": "important",
+  "id": "RHSA-2026:119021",
+  "title": "Important \u00b7 php \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.1",
+  "package": "php",
+  "cves": [
+   "CVE-2026-128988",
+   "CVE-2026-150691",
+   "CVE-2024-8928",
+   "CVE-2026-151070",
+   "CVE-2026-150387",
+   "CVE-2026-150690",
+   "CVE-2026-150739",
+   "CVE-2026-151055",
+   "CVE-2026-151056",
+   "CVE-2026-150728",
+   "CVE-2026-151083"
+  ],
+  "date": "2026-12-19",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119021",
+  "list": "rhel/important/#adv-RHSA-2026:119021"
+ },
+ {
+  "product": "rhel",
+  "set": "important",
   "id": "RHSA-2026:118859",
   "title": "Important \u00b7 php \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.1",
   "package": "php",
