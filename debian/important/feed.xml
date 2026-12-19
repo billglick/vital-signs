@@ -4,7 +4,33 @@
 <title>Debian Important Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian security advisories (DSA for the current stable release, DLA for the current LTS release) whose highest CVE score in the U.S. National Vulnerability Database (NVD) is below 9.0, including advisories NVD has not scored yet. Debian assigns no severity ratings; the Critical/Important split is defined by Vital Signs on NVD scores. Unofficial filtered view. Source data: Debian Security Advisories (Debian Security Team / Debian LTS Team) via the Debian Security Tracker; CVE scores from the NVD; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 12:47:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:47:44 +0000</lastBuildDate>
+<item>
+<title>Important · expat · bookworm · CVSS 8.2</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4995-1</link>
+<guid isPermaLink="false">DLA-4995-1</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<category>Important</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:expat</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>expat</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4995-1 · Issued: December 19, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.2 · CVE-2026-118370</li>
+<li>CVSS 7.5 · CVE-2026-113351</li>
+<li>CVSS 7.5 · CVE-2026-115506</li>
+<li>CVSS 7.5 · CVE-2026-117610</li>
+<li>CVSS 7.5 · CVE-2026-137992</li>
+<li>CVSS 7.5 · CVE-2026-141595</li>
+<li>CVSS 5.9 · CVE-2026-141596</li>
+<li>CVSS 4.8 · CVE-2026-124317</li>
+<li>CVSS 4.4 · CVE-2026-128241</li>
+<li>CVSS 3.7 · CVE-2026-134703</li>
+<li>CVSS 2.9 · CVE-2026-41080</li>
+</ul>
+<p><strong>Fixed packages:</strong> expat 2.5.0-1+deb12u6 (bookworm)</p>
+<p><em>Severity: Important (Vital Signs definition: highest CVE score 8.2 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · dropbear · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
