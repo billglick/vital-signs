@@ -9833,9 +9833,10 @@
   "product": "debian",
   "set": "important",
   "id": "DSA-6719-1",
-  "title": "Important \u00b7 samba \u00b7 trixie \u00b7 CVSS 7.5",
+  "title": "Important \u00b7 samba \u00b7 trixie \u00b7 CVSS 8.1",
   "package": "samba",
   "cves": [
+   "CVE-2026-151236",
    "CVE-2026-125628",
    "CVE-2026-125627",
    "CVE-2026-125635",
@@ -9850,7 +9851,6 @@
    "CVE-2026-142146",
    "CVE-2026-142147",
    "CVE-2026-142149",
-   "CVE-2026-151236",
    "CVE-2026-154252",
    "CVE-2026-154253",
    "CVE-2026-154254"

@@ -4,7 +4,7 @@
 <title>Debian Important Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian security advisories (DSA for the current stable release, DLA for the current LTS release) whose highest CVE score in the U.S. National Vulnerability Database (NVD) is below 9.0, including advisories NVD has not scored yet. Debian assigns no severity ratings; the Critical/Important split is defined by Vital Signs on NVD scores. Unofficial filtered view. Source data: Debian Security Advisories (Debian Security Team / Debian LTS Team) via the Debian Security Tracker; CVE scores from the NVD; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 00:47:30 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 01:48:08 +0000</lastBuildDate>
 <item>
 <title>Important · dropbear · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
@@ -40,7 +40,7 @@
 <p><em>Severity: Important (Vital Signs definition: highest CVE score 8.7 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · samba · trixie · CVSS 7.5</title>
+<title>Important · samba · trixie · CVSS 8.1</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6719-1</link>
 <guid isPermaLink="false">DSA-6719-1</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -52,6 +52,7 @@
 <p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
 <p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · CVE-2026-151236</li>
 <li>CVSS 7.5 · CVE-2026-125628</li>
 <li>CVSS 6.5 · CVE-2026-125627</li>
 <li>CVSS 4.3 · CVE-2026-125635</li>
@@ -66,13 +67,12 @@
 <li>CVE-2026-142146</li>
 <li>CVE-2026-142147</li>
 <li>CVE-2026-142149</li>
-<li>CVE-2026-151236</li>
 <li>CVE-2026-154252</li>
 <li>CVE-2026-154253</li>
 <li>CVE-2026-154254</li>
 </ul>
 <p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>
-<p><em>Severity: Important (Vital Signs definition: highest CVE score 7.5 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Important (Vital Signs definition: highest CVE score 8.1 (below 9.0) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
 <title>Important · ark · trixie</title>
