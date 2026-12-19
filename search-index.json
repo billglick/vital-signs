@@ -198,6 +198,29 @@
  {
   "product": "rhel",
   "set": "important",
+  "id": "RHSA-2026:119052",
+  "title": "Important \u00b7 php:8.3 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
+  "package": "php:8.3",
+  "cves": [
+   "CVE-2026-128988",
+   "CVE-2026-150691",
+   "CVE-2024-8928",
+   "CVE-2026-151070",
+   "CVE-2026-150387",
+   "CVE-2026-150690",
+   "CVE-2026-150739",
+   "CVE-2026-151055",
+   "CVE-2026-151056",
+   "CVE-2026-150728",
+   "CVE-2026-151083"
+  ],
+  "date": "2026-12-19",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119052",
+  "list": "rhel/important/#adv-RHSA-2026:119052"
+ },
+ {
+  "product": "rhel",
+  "set": "important",
   "id": "RHSA-2026:119028",
   "title": "Important \u00b7 php:8.2 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
   "package": "php:8.2",
@@ -2225,6 +2248,19 @@
   "date": "2026-12-15",
   "link": "https://access.redhat.com/errata/RHSA-2026:115145",
   "list": "rhel/important/#adv-RHSA-2026:115145"
+ },
+ {
+  "product": "debian",
+  "set": "critical",
+  "id": "DLA-4994-1",
+  "title": "Critical \u00b7 ruby-graphql \u00b7 bookworm \u00b7 CVSS 9.0",
+  "package": "ruby-graphql",
+  "cves": [
+   "CVE-2025-27407"
+  ],
+  "date": "2026-12-19",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4994-1",
+  "list": "debian/critical/#adv-DLA-4994-1"
  },
  {
   "product": "debian",

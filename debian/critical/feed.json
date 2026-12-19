@@ -1,5 +1,32 @@
 [
  {
+  "title": "Critical \u00b7 ruby-graphql \u00b7 bookworm \u00b7 CVSS 9.0",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>ruby-graphql</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4994-1 \u00b7 Issued: December 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-27407\">CVE-2025-27407</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-graphql 1.13.15-1+deb12u1 (bookworm)</p>",
+  "id": "DLA-4994-1",
+  "stream": "DLA",
+  "package": "ruby-graphql",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.13.15-1+deb12u1"
+  },
+  "fixed_packages": [
+   "ruby-graphql 1.13.15-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-19",
+  "pubDate": "Sat, 19 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4994-1",
+  "cves": [
+   {
+    "id": "CVE-2025-27407",
+    "cvss": 9.0
+   }
+  ],
+  "worst_cvss": 9.0,
+  "severity": "Critical",
+  "summary": ""
+ },
+ {
   "title": "Critical \u00b7 php8.4 \u00b7 trixie \u00b7 CVSS 9.3",
   "body_html": "<p><strong>Critical</strong> security update for <strong>php8.4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6720-1 \u00b7 Issued: December 17, 2026</p>\n<p>Multiple security issues were found in PHP, a widely-used open source general purpose scripting language which could result in denial of service, information disclosure, SQL injection, cross-site scripting or potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151070\">CVE-2026-151070</a></li>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128988\">CVE-2026-128988</a></li>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150630\">CVE-2026-150630</a></li>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150691\">CVE-2026-150691</a></li>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151113\">CVE-2026-151113</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-8928\">CVE-2024-8928</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150185\">CVE-2026-150185</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150739\">CVE-2026-150739</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151055\">CVE-2026-151055</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151056\">CVE-2026-151056</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151083\">CVE-2026-151083</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151112\">CVE-2026-151112</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150690\">CVE-2026-150690</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150728\">CVE-2026-150728</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150387\">CVE-2026-150387</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> php8.4 8.4.29-1~deb13u1 (trixie)</p>",
   "id": "DSA-6720-1",
