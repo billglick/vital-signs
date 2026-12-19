@@ -28,7 +28,8 @@
   "worst_cvss": 3.3,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "libgeotiff could be made to crash if it opened a specially crafted file."
+  "summary": "libgeotiff could be made to crash if it opened a specially crafted file.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 bzip2 \u00b7 stonking",
@@ -55,7 +56,8 @@
   "worst_cvss": null,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "bzip2 could be made to crash if it processed a specially crafted archive."
+  "summary": "bzip2 could be made to crash if it processed a specially crafted archive.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 wavpack \u00b7 jammy \u00b7 CVSS 5.5",
@@ -87,7 +89,8 @@
   "worst_cvss": 5.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "WavPack could be made to crash if it opened a specially crafted audio file."
+  "summary": "WavPack could be made to crash if it opened a specially crafted audio file.",
+  "cve_total": 2
  },
  {
   "title": "Low \u00b7 patch \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 5.5",
@@ -125,7 +128,8 @@
   "worst_cvss": 5.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "Several security issues were fixed in GNU patch."
+  "summary": "Several security issues were fixed in GNU patch.",
+  "cve_total": 2
  },
  {
   "title": "Low \u00b7 icu \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.0",
@@ -158,7 +162,8 @@
   "worst_cvss": 7.0,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "ICU could be made to crash or run programs as your login if it opened a specially crafted file."
+  "summary": "ICU could be made to crash or run programs as your login if it opened a specially crafted file.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 harfbuzz \u00b7 noble \u00b7 CVSS 5.3",
@@ -185,7 +190,8 @@
   "worst_cvss": 5.3,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "Applications using HarfBuzz could crash when subsetting fonts."
+  "summary": "Applications using HarfBuzz could crash when subsetting fonts.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 ncurses \u00b7 jammy \u00b7 CVSS 6.5",
@@ -212,7 +218,8 @@
   "worst_cvss": 6.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "ncurses could be made to crash if it received specially crafted input."
+  "summary": "ncurses could be made to crash if it received specially crafted input.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 taglib \u00b7 noble, jammy \u00b7 CVSS 6.5",
@@ -246,7 +253,8 @@
   "worst_cvss": 6.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "TagLib could be made to crash or expose sensitive information if it opened a specially crafted file."
+  "summary": "TagLib could be made to crash or expose sensitive information if it opened a specially crafted file.",
+  "cve_total": 2
  },
  {
   "title": "Low \u00b7 dbus \u00b7 jammy \u00b7 CVSS 6.5",
@@ -273,7 +281,8 @@
   "worst_cvss": 6.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "DBus could be made to crash if it received a specially crafted request."
+  "summary": "DBus could be made to crash if it received a specially crafted request.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 scilab \u00b7 noble, jammy \u00b7 CVSS 7.5",
@@ -322,7 +331,8 @@
   "worst_cvss": 7.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "Several security issues were fixed in Scilab."
+  "summary": "Several security issues were fixed in Scilab.",
+  "cve_total": 5
  },
  {
   "title": "Low \u00b7 nasm \u00b7 stonking \u00b7 CVSS 5.3",
@@ -349,7 +359,8 @@
   "worst_cvss": 5.3,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "USN-9253-1 included a change for CVE-2025-8843 that has been removed."
+  "summary": "USN-9253-1 included a change for CVE-2025-8843 that has been removed.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 libpam-tacplus \u00b7 jammy \u00b7 CVSS 9.8",
@@ -376,7 +387,8 @@
   "worst_cvss": 9.8,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "pam_tacplus could be made to crash or run programs if it received specially crafted network traffic."
+  "summary": "pam_tacplus could be made to crash or run programs if it received specially crafted network traffic.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 icu \u00b7 noble, jammy \u00b7 CVSS 7.0",
@@ -405,7 +417,8 @@
   "worst_cvss": 7.0,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "ICU could be made to crash or corrupt memory if it opened a specially crafted file."
+  "summary": "ICU could be made to crash or corrupt memory if it opened a specially crafted file.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 awstats \u00b7 resolute, noble, jammy \u00b7 CVSS 7.8",
@@ -436,7 +449,8 @@
   "worst_cvss": 7.8,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "AWStats could be made to run programs if it loaded a specially crafted configuration file."
+  "summary": "AWStats could be made to run programs if it loaded a specially crafted configuration file.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 slang2 \u00b7 resolute, noble, jammy \u00b7 CVSS 9.1",
@@ -467,7 +481,8 @@
   "worst_cvss": 9.1,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "S-Lang could be made to crash if it opened a specially crafted file."
+  "summary": "S-Lang could be made to crash if it opened a specially crafted file.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 libsdl2 \u00b7 jammy \u00b7 CVSS 7.5",
@@ -494,7 +509,8 @@
   "worst_cvss": 7.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "Simple DirectMedia Layer could be made to consume resources."
+  "summary": "Simple DirectMedia Layer could be made to consume resources.",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 elfutils \u00b7 noble, jammy \u00b7 CVSS 5.0",
@@ -528,7 +544,8 @@
   "worst_cvss": 5.0,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "Several security issues were fixed in elfutils."
+  "summary": "Several security issues were fixed in elfutils.",
+  "cve_total": 2
  },
  {
   "title": "Low \u00b7 pcre3 \u00b7 noble \u00b7 CVSS 7.5",
@@ -555,6 +572,7 @@
   "worst_cvss": 7.5,
   "max_priority": "low",
   "severity": "Low",
-  "summary": "PCRE could be made to expose sensitive information if it received specially crafted input."
+  "summary": "PCRE could be made to expose sensitive information if it received specially crafted input.",
+  "cve_total": 1
  }
 ]

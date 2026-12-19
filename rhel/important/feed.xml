@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:00:06 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:23:34 +0000</lastBuildDate>
 <item>
 <title>Important · php:8.3 · RHEL 9.8 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119052</link>
@@ -19,13 +19,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -42,13 +37,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -65,13 +55,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -89,13 +74,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> php 8.3.38-1.el10_0</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -114,13 +94,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> php 8.3.38-1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -139,13 +114,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> php8.4 8.4.29-1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -164,12 +134,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 5 more CVEs</p>
 <p><strong>Fixed packages:</strong> php 8.0.30-3.el9_6.4</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -203,12 +169,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 5 more CVEs</p>
 <p><strong>Fixed packages:</strong> php 8.0.30-8.el9_8.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -226,13 +188,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -280,11 +237,8 @@
 <li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
 <li>CVSS 7.5 · CVE-2026-68131 — kernel: rbd: Reset positive result codes to zero in object map update path</li>
 <li>CVSS 7.3 · CVE-2026-64563 — kernel: rhashtable: clear stale iter-&gt;p on table restart</li>
-<li>CVSS 7.1 · CVE-2026-68155 — kernel: Linux kernel (libceph): Denial of Service due to malformed monitor maps</li>
-<li>CVSS 7.0 · CVE-2026-90227 — kernel: nvme/ioctl: check SUBMIT_IO with nvme_cmd_allowed()</li>
-<li>CVSS 5.5 · CVE-2026-22977 — kernel: Kernel: Denial of Service in network socket error handling</li>
-<li>CVSS 4.7 · CVE-2026-23007 — kernel: block: zero non-PI portion of auto integrity buffer</li>
 </ul>
+<p class="cve-more">…and 4 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-55.127.1.el10_0</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -319,13 +273,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -343,58 +292,8 @@
 <li>CVSS 8.1 · CVE-2026-89662 — kernel: NFSD: Prevent lock owner use-after-free during client teardown</li>
 <li>CVSS 8.1 · CVE-2026-138814 — kernel: kernel: mutual authentication bypass in NVMe via unverified controller response</li>
 <li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
-<li>CVSS 7.8 · CVE-2026-74503 — kernel: ALSA: timer: Clear SNDRV_TIMER_IFLG_DEAD once the close completes</li>
-<li>CVSS 7.8 · CVE-2026-80700 — kernel: drm/vmwgfx: validate external BO copy bounds for both stride paths</li>
-<li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
-<li>CVSS 7.8 · CVE-2026-89801 — kernel: drm/nouveau/uvmm: fix premature region free on failed OP_UNMAP_SPARSE</li>
-<li>CVSS 7.8 · CVE-2026-99568 — kernel: kernel: out-of-bounds memory write in iommufd via missing bounds check in IOVA bitmap</li>
-<li>CVSS 7.8 · CVE-2026-139361 — kernel: kernel: Privilege escalation via use-after-free in ALSA audio subsystem</li>
-<li>CVSS 7.8 · CVE-2026-139388 — kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls</li>
-<li>CVSS 7.8 · CVE-2026-139400 — kernel: kernel: unauthorized data access via NVMe partition boundary bypass</li>
-<li>CVSS 7.8 · CVE-2026-139479 — kernel: kernel: Use-after-free in ALSA HDA driver via audio jack table reallocation</li>
-<li>CVSS 7.8 · CVE-2026-142836 — kernel: kernel: cs46xx audio driver: Memory corruption via incorrect DSP bounds check</li>
-<li>CVSS 7.8 · CVE-2026-142903 — kernel: kernel: Denial of Service via use-after-free in ALSA virtual master controls</li>
-<li>CVSS 7.8 · CVE-2026-142910 — kernel: kernel: Use-after-free flaw via concurrent ALSA PCM buffer synchronization</li>
-<li>CVSS 7.8 · CVE-2026-142913 — kernel: kernel: Denial of Service via use-after-free in ALSA PCM subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143204 — kernel: kernel: Denial of service via invalid TCP socket state transitions</li>
-<li>CVSS 7.8 · CVE-2026-143332 — kernel: kernel: Denial of Service via double free in vDPA netlink interface</li>
-<li>CVSS 7.8 · CVE-2026-143335 — kernel: kernel: memory corruption via stale DMA mapping invalidation in vDPA</li>
-<li>CVSS 7.8 · CVE-2026-143483 — kernel: kernel: Use-after-free via race condition in ALSA timer subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143533 — kernel: kernel: SELinux permission check bypass via improper memory mapping validation</li>
-<li>CVSS 7.8 · CVE-2026-143638 — kernel: ZDI-CAN-31271:Linux vmwgfx DRM Driver Improper Update of Reference Count Local Privilege Escalation Vulnerability</li>
-<li>CVSS 7.8 · CVE-2026-143732 — kernel: kernel: information disclosure via unvalidated s390 certificate store key creation</li>
-<li>CVSS 7.5 · CVE-2026-74394 — kernel: RDMA/srpt: fix integer overflow in immediate data length check</li>
-<li>CVSS 7.5 · CVE-2026-89532 — kernel: svcrdma: Fix pcl_for_each_segment for empty chunks</li>
-<li>CVSS 7.5 · CVE-2026-89664 — kernel: nfsd: release OPEN-decoded posix ACLs via op_release</li>
-<li>CVSS 7.5 · CVE-2026-90104 — kernel: NFSv4.1: zero referring call lists before decoding</li>
-<li>CVSS 7.5 · CVE-2026-90413 — kernel: IB/isert: reject login PDUs declaring more data than was received</li>
-<li>CVSS 7.5 · CVE-2026-90414 — kernel: IB/isert: reject PDUs declaring more data than was received</li>
-<li>CVSS 7.5 · CVE-2026-99591 — kernel: kernel: hypervisor memory corruption via AMD IOMMU device table out-of-bounds read</li>
-<li>CVSS 7.5 · CVE-2026-143273 — kernel: kernel: Denial of Service via race condition in Realtek 8139cp network driver</li>
-<li>CVSS 7.5 · CVE-2026-143514 — kernel: kernel: Denial of Service in NVMe over TCP target via improper inline data validation</li>
-<li>CVSS 7.5 · CVE-2026-145913 — kernel: kernel: Denial of service via repeated I/O cancellation in pNFS flexfiles layout</li>
-<li>CVSS 7.1 · CVE-2026-143450 — kernel: kernel: ath12k: Memory corruption via missing array bounds check</li>
-<li>CVSS 7.0 · CVE-2026-74440 — kernel: drm/xe: Wait on external BO kernel fences in exec IOCTL</li>
-<li>CVSS 7.0 · CVE-2026-74611 — kernel: tls: rx: restore msg_iter before TLS 1.3 optimistic retry</li>
-<li>CVSS 7.0 · CVE-2026-80716 — kernel: ALSA: pcm: wake linked drain waiters on unlink</li>
-<li>CVSS 7.0 · CVE-2026-80852 — kernel: tls: device: fix out-of-bounds write in tls_append_frag()</li>
-<li>CVSS 7.0 · CVE-2026-89548 — kernel: SUNRPC: always drain cache_cleaner before destroying a cache_detail</li>
-<li>CVSS 7.0 · CVE-2026-89803 — kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context</li>
-<li>CVSS 7.0 · CVE-2026-90151 — kernel: NFSv4: remove callback IDR entry on client allocation failure</li>
-<li>CVSS 7.0 · CVE-2026-90240 — kernel: iommu/vt-d: Flush context cache with correct SID when tearing down aliases</li>
-<li>CVSS 7.0 · CVE-2026-90244 — kernel: iommu/dma: Restore locking around msi_page_list</li>
-<li>CVSS 7.0 · CVE-2026-90294 — kernel: IB/isert: delay the final Login Response until the session is registered</li>
-<li>CVSS 7.0 · CVE-2026-99586 — kernel: kernel: arm-smmu-v3: unauthorized memory access via incomplete TLB range invalidation</li>
-<li>CVSS 7.0 · CVE-2026-143528 — kernel: kernel: Denial of service via use-after-free in XArray iterator</li>
-<li>CVSS 6.6 · CVE-2026-99148 — kernel: kernel: amdgpu: memory corruption via premature eviction fence detachment</li>
-<li>CVSS 6.5 · CVE-2026-89705 — kernel: nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths</li>
-<li>CVSS 5.5 · CVE-2026-72095 — kernel: dma-fence: Make dma_fence_dedup_array() robust against 0-count input</li>
-<li>CVSS 5.5 · CVE-2026-74481 — kernel: mm/page_reporting: use system_freezable_wq to fix UAF during suspend</li>
-<li>CVSS 5.5 · CVE-2026-80909 — kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs</li>
-<li>CVSS 5.3 · CVE-2026-89703 — kernel: nfsd: set SC_STATUS_FREED in nfsd4_drop_revoked_stid for delegations</li>
-<li>CVSS 5.3 · CVE-2026-90037 — kernel: NFSD: Prevent client use-after-free during close_lru reaping</li>
-<li>CVSS 4.7 · CVE-2026-99013 — kernel: Bluetooth: ISO: Reject concurrent BIS listener setup</li>
 </ul>
+<p class="cve-more">…and 51 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-264.28.1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -412,13 +311,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -436,12 +330,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 5 more CVEs</p>
 <p><strong>Fixed packages:</strong> php 8.0.30-8.el9_9.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -459,13 +349,8 @@
 <li>CVSS 8.1 · CVE-2026-151113 — php: PHP Apache module use-after-free during internal redirects</li>
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
-<li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -482,15 +367,8 @@
 <li>CVSS 8.1 · CVE-2026-150691 — php: JIT memory corruption after a process is terminated during a compilation</li>
 <li>CVSS 8.1 · CVE-2026-151113 — php: PHP Apache module use-after-free during internal redirects</li>
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
-<li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
-<li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 8 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -508,13 +386,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> php 8.3.38-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -533,13 +406,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> php8.4 8.4.29-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -557,13 +425,8 @@
 <li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
 <li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-<li>CVSS 5.9 · CVE-2026-150690 — php: php: Denial of Service via concurrency issue in OPcache</li>
-<li>CVSS 5.9 · CVE-2026-150739 — php: unbounded loop in DateTimeZone::getTransitions() can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-151055 — php: php: Denial of Service via self-referencing WSDL schema attributes</li>
-<li>CVSS 5.3 · CVE-2026-151056 — php: php: Denial of Service via unbounded recursion in SOAP WSDL schema processing</li>
-<li>CVSS 3.7 · CVE-2026-150728 — php: PHP: Information disclosure via session ID directory traversal</li>
-<li>CVSS 3.7 · CVE-2026-151083 — php: PHP: Information disclosure via out-of-bounds read in mysqlnd</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -581,18 +444,8 @@
 <li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
 <li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
 <li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-<li>CVSS 6.8 · CVE-2026-143938 — nodejs: Node.js: Mutual TLS authentication bypass via improper SNI trust store handling</li>
-<li>CVSS 6.8 · CVE-2026-143940 — nodejs: Node.js: Client certificate revocation bypass via certificate-less SNI context handling</li>
-<li>CVSS 6.8 · CVE-2026-143947 — nodejs: Node.js: Client certificate authorization bypass via TLS session resumption</li>
-<li>CVSS 6.2 · CVE-2026-144275 — nodejs: Node.js: Information disclosure via improper proxy credential sanitization</li>
-<li>CVSS 5.9 · CVE-2026-143884 — nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown</li>
-<li>CVSS 5.9 · CVE-2026-143936 — nodejs: Node.js: Denial of Service via improper HTTP/2 session memory accounting</li>
-<li>CVSS 5.9 · CVE-2026-144276 — nodejs: nodejs: Information disclosure via TLS certificate validation bypass</li>
-<li>CVSS 5.9 · CVE-2026-144277 — nodejs: Node.js: Information disclosure via TLS session resumption hostname verification bypass</li>
-<li>CVSS 5.9 · CVE-2026-144283 — nodejs: nodejs: Authorization bypass via improper socket handling during TLS connection rejection</li>
-<li>CVSS 4.8 · CVE-2026-143949 — nodejs: nodejs: Authorization bypass via omitted network block list during server transfer to worker threads</li>
-<li>CVSS 3.3 · CVE-2026-123873 — nodejs: Node.js: Information disclosure via Permission Model heap snapshot bypass</li>
 </ul>
+<p class="cve-more">…and 11 more CVEs</p>
 <p><strong>Fixed packages:</strong> nodejs24 24.24.0-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -611,47 +464,8 @@
 <li>CVSS 8.8 · CVE-2026-89656 — kernel: libceph: reject buckets with mismatched CRUSH ids</li>
 <li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
 <li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
-<li>CVSS 7.8 · CVE-2026-74630 — kernel: ipv6: prevent in6_dev_get() from resurrecting inet6_dev</li>
-<li>CVSS 7.8 · CVE-2026-80700 — kernel: drm/vmwgfx: validate external BO copy bounds for both stride paths</li>
-<li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
-<li>CVSS 7.8 · CVE-2026-81003 — kernel: net/iucv: filter frames in afiucv_hs_rcv() by ingress device</li>
-<li>CVSS 7.8 · CVE-2026-89801 — kernel: drm/nouveau/uvmm: fix premature region free on failed OP_UNMAP_SPARSE</li>
-<li>CVSS 7.8 · CVE-2026-90435 — kernel: RDMA/mlx5: Fix integer overflow of user QP buffer size</li>
-<li>CVSS 7.5 · CVE-2026-64125 — kernel: net: bcmgenet: keep RBUF EEE/PM disabled</li>
-<li>CVSS 7.5 · CVE-2026-68131 — kernel: rbd: Reset positive result codes to zero in object map update path</li>
-<li>CVSS 7.5 · CVE-2026-72065 — kernel: net: mana: Validate the packet length reported by the NIC</li>
-<li>CVSS 7.5 · CVE-2026-74695 — kernel: netfilter: nf_flow_table: drop existing skb dst before skb_dst_set_noref()</li>
-<li>CVSS 7.5 · CVE-2026-89968 — kernel: nvmet-tcp: reject unsolicited H2CData PDUs</li>
-<li>CVSS 7.5 · CVE-2026-98173 — kernel: smb: client: fix use-after-free of iface in cifs_try_adding_channels()</li>
-<li>CVSS 7.5 · CVE-2026-98175 — kernel: smb: client: cancel reconnect work in clean_demultiplex_info()</li>
-<li>CVSS 7.5 · CVE-2026-98853 — kernel: net: gso: limit recursive IP-in-IP segmentation</li>
-<li>CVSS 7.0 · CVE-2026-64517 — kernel: drm/xe/gsc: Fix double-free of managed BO in error path</li>
-<li>CVSS 7.0 · CVE-2026-68400 — kernel: firmware: arm_ffa: Fix Endpoint Memory Access Descriptor offset calculation</li>
-<li>CVSS 7.0 · CVE-2026-74440 — kernel: drm/xe: Wait on external BO kernel fences in exec IOCTL</li>
-<li>CVSS 7.0 · CVE-2026-74611 — kernel: tls: rx: restore msg_iter before TLS 1.3 optimistic retry</li>
-<li>CVSS 7.0 · CVE-2026-80852 — kernel: tls: device: fix out-of-bounds write in tls_append_frag()</li>
-<li>CVSS 7.0 · CVE-2026-89803 — kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context</li>
-<li>CVSS 6.6 · CVE-2026-99148 — kernel: kernel: amdgpu: memory corruption via premature eviction fence detachment</li>
-<li>CVSS 6.5 · CVE-2026-80681 — kernel: vxlan: re-fetch eth header after route_shortcircuit()</li>
-<li>CVSS 6.5 · CVE-2026-90230 — kernel: nvmet: fix heap out-of-bounds read in nvmet_auth_negotiate()</li>
-<li>CVSS 5.9 · CVE-2026-74624 — kernel: netfilter: nf_conntrack: defer invalid log until after unlock</li>
-<li>CVSS 5.9 · CVE-2026-89654 — kernel: ceph: fix UAF in check_new_map() on session freed during unlock</li>
-<li>CVSS 5.9 · CVE-2026-98261 — kernel: cifs: Fix server use-after-free in cifs_chan_skip_or_disable()</li>
-<li>CVSS 5.5 · CVE-2026-72095 — kernel: dma-fence: Make dma_fence_dedup_array() robust against 0-count input</li>
-<li>CVSS 5.5 · CVE-2026-74565 — kernel: netfilter: nf_tables: make nft_object rhltable per table</li>
-<li>CVSS 5.5 · CVE-2026-80909 — kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs</li>
-<li>CVSS 5.5 · CVE-2026-80971 — kernel: ALSA: bcd2000: clear the URB pointers on disconnect</li>
-<li>CVSS 5.5 · CVE-2026-90013 — kernel: tracing: Take trace_array reference when opening options file</li>
-<li>CVSS 5.5 · CVE-2026-93250 — kernel: vxlan: mdb: Fix use-after-free in vxlan_mdb_flush()</li>
-<li>CVSS 5.5 · CVE-2026-98122 — kernel: vxlan: mdb: Fix use-after-free in vxlan_mdb_remote_src_del()</li>
-<li>CVSS 5.3 · CVE-2026-23247 — kernel: Linux kernel: Information disclosure via off-path TCP source port leakage</li>
-<li>CVSS 5.3 · CVE-2026-72072 — kernel: net/mlx5e: macsec: fix use-after-free of metadata_dst on RX SC delete</li>
-<li>CVSS 5.3 · CVE-2026-98174 — kernel: smb: client: fix rlist race and missing initialization</li>
-<li>CVSS 5.1 · CVE-2026-74473 — kernel: vxlan: use pskb_network_may_pull() in route_shortcircuit()</li>
-<li>CVSS 4.7 · CVE-2026-89636 — kernel: smb: client: clear ce-&gt;tgthint in free_tgts()</li>
-<li>CVSS 4.7 · CVE-2026-89899 — kernel: media: cec: disable delayed work before freeing an interrupted transmit</li>
-<li>CVSS 4.7 · CVE-2026-98015 — kernel: net/mlx5: E-Switch: fix use-after-free in mlx5_eswitch_termtbl_put</li>
 </ul>
+<p class="cve-more">…and 40 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-211.84.1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -788,10 +602,8 @@
 <li>CVSS 7.5 · CVE-2026-123865 — nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown</li>
 <li>CVSS 7.5 · CVE-2026-123866 — nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown</li>
 <li>CVSS 7.5 · CVE-2026-123874 — nodejs: nodejs: Denial of Service via HTTP/2 use-after-free</li>
-<li>CVSS 7.5 · CVE-2026-126051 — nodejs: nodejs: Denial of service via premature socket closure during TLS handshake</li>
-<li>CVSS 7.4 · CVE-2026-116592 — undici: undici: Cache poisoning via intermediate redirect hops</li>
-<li>CVSS 7.4 · CVE-2026-123864 — nodejs: nodejs: Information disclosure via HTTPS parser re-entrancy</li>
 </ul>
+<p class="cve-more">…and 3 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -808,16 +620,8 @@
 <li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
 <li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
 <li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-<li>CVSS 6.8 · CVE-2026-143938 — nodejs: Node.js: Mutual TLS authentication bypass via improper SNI trust store handling</li>
-<li>CVSS 6.8 · CVE-2026-143940 — nodejs: Node.js: Client certificate revocation bypass via certificate-less SNI context handling</li>
-<li>CVSS 6.8 · CVE-2026-143947 — nodejs: Node.js: Client certificate authorization bypass via TLS session resumption</li>
-<li>CVSS 6.2 · CVE-2026-144275 — nodejs: Node.js: Information disclosure via improper proxy credential sanitization</li>
-<li>CVSS 5.9 · CVE-2026-143884 — nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown</li>
-<li>CVSS 5.9 · CVE-2026-144276 — nodejs: nodejs: Information disclosure via TLS certificate validation bypass</li>
-<li>CVSS 5.9 · CVE-2026-144277 — nodejs: Node.js: Information disclosure via TLS session resumption hostname verification bypass</li>
-<li>CVSS 5.9 · CVE-2026-144283 — nodejs: nodejs: Authorization bypass via improper socket handling during TLS connection rejection</li>
-<li>CVSS 3.3 · CVE-2026-123873 — nodejs: Node.js: Information disclosure via Permission Model heap snapshot bypass</li>
 </ul>
+<p class="cve-more">…and 9 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -834,16 +638,8 @@
 <li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
 <li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
 <li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-<li>CVSS 6.8 · CVE-2026-143938 — nodejs: Node.js: Mutual TLS authentication bypass via improper SNI trust store handling</li>
-<li>CVSS 6.8 · CVE-2026-143940 — nodejs: Node.js: Client certificate revocation bypass via certificate-less SNI context handling</li>
-<li>CVSS 6.8 · CVE-2026-143947 — nodejs: Node.js: Client certificate authorization bypass via TLS session resumption</li>
-<li>CVSS 6.2 · CVE-2026-144275 — nodejs: Node.js: Information disclosure via improper proxy credential sanitization</li>
-<li>CVSS 5.9 · CVE-2026-143884 — nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown</li>
-<li>CVSS 5.9 · CVE-2026-144276 — nodejs: nodejs: Information disclosure via TLS certificate validation bypass</li>
-<li>CVSS 5.9 · CVE-2026-144277 — nodejs: Node.js: Information disclosure via TLS session resumption hostname verification bypass</li>
-<li>CVSS 5.9 · CVE-2026-144283 — nodejs: nodejs: Authorization bypass via improper socket handling during TLS connection rejection</li>
-<li>CVSS 3.3 · CVE-2026-123873 — nodejs: Node.js: Information disclosure via Permission Model heap snapshot bypass</li>
 </ul>
+<p class="cve-more">…and 9 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -861,16 +657,8 @@
 <li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
 <li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
 <li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-<li>CVSS 6.8 · CVE-2026-143938 — nodejs: Node.js: Mutual TLS authentication bypass via improper SNI trust store handling</li>
-<li>CVSS 6.8 · CVE-2026-143940 — nodejs: Node.js: Client certificate revocation bypass via certificate-less SNI context handling</li>
-<li>CVSS 6.8 · CVE-2026-143947 — nodejs: Node.js: Client certificate authorization bypass via TLS session resumption</li>
-<li>CVSS 6.2 · CVE-2026-144275 — nodejs: Node.js: Information disclosure via improper proxy credential sanitization</li>
-<li>CVSS 5.9 · CVE-2026-143884 — nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown</li>
-<li>CVSS 5.9 · CVE-2026-144276 — nodejs: nodejs: Information disclosure via TLS certificate validation bypass</li>
-<li>CVSS 5.9 · CVE-2026-144277 — nodejs: Node.js: Information disclosure via TLS session resumption hostname verification bypass</li>
-<li>CVSS 5.9 · CVE-2026-144283 — nodejs: nodejs: Authorization bypass via improper socket handling during TLS connection rejection</li>
-<li>CVSS 3.3 · CVE-2026-123873 — nodejs: Node.js: Information disclosure via Permission Model heap snapshot bypass</li>
 </ul>
+<p class="cve-more">…and 9 more CVEs</p>
 <p><strong>Fixed packages:</strong> nodejs22 22.24.0-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -889,61 +677,8 @@
 <li>CVSS 8.1 · CVE-2026-89662 — kernel: NFSD: Prevent lock owner use-after-free during client teardown</li>
 <li>CVSS 8.1 · CVE-2026-99064 — kernel: cipso: adjust cached option offsets when removing CIPSO</li>
 <li>CVSS 8.1 · CVE-2026-138814 — kernel: kernel: mutual authentication bypass in NVMe via unverified controller response</li>
-<li>CVSS 8.1 · CVE-2026-138816 — kernel: kernel: Memory corruption in nvme-rdma via improper remote key invalidation</li>
-<li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
-<li>CVSS 7.8 · CVE-2026-74270 — kernel: handshake: Require admin permission for DONE command</li>
-<li>CVSS 7.8 · CVE-2026-74503 — kernel: ALSA: timer: Clear SNDRV_TIMER_IFLG_DEAD once the close completes</li>
-<li>CVSS 7.8 · CVE-2026-80700 — kernel: drm/vmwgfx: validate external BO copy bounds for both stride paths</li>
-<li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
-<li>CVSS 7.8 · CVE-2026-89801 — kernel: drm/nouveau/uvmm: fix premature region free on failed OP_UNMAP_SPARSE</li>
-<li>CVSS 7.8 · CVE-2026-139126 — kernel: kernel: Denial of Service via out-of-bounds read in blk-mq polling</li>
-<li>CVSS 7.8 · CVE-2026-139361 — kernel: kernel: Privilege escalation via use-after-free in ALSA audio subsystem</li>
-<li>CVSS 7.8 · CVE-2026-139388 — kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls</li>
-<li>CVSS 7.8 · CVE-2026-139400 — kernel: kernel: unauthorized data access via NVMe partition boundary bypass</li>
-<li>CVSS 7.8 · CVE-2026-139479 — kernel: kernel: Use-after-free in ALSA HDA driver via audio jack table reallocation</li>
-<li>CVSS 7.8 · CVE-2026-142836 — kernel: kernel: cs46xx audio driver: Memory corruption via incorrect DSP bounds check</li>
-<li>CVSS 7.8 · CVE-2026-142903 — kernel: kernel: Denial of Service via use-after-free in ALSA virtual master controls</li>
-<li>CVSS 7.8 · CVE-2026-142910 — kernel: kernel: Use-after-free flaw via concurrent ALSA PCM buffer synchronization</li>
-<li>CVSS 7.8 · CVE-2026-142913 — kernel: kernel: Denial of Service via use-after-free in ALSA PCM subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143204 — kernel: kernel: Denial of service via invalid TCP socket state transitions</li>
-<li>CVSS 7.8 · CVE-2026-143332 — kernel: kernel: Denial of Service via double free in vDPA netlink interface</li>
-<li>CVSS 7.8 · CVE-2026-143483 — kernel: kernel: Use-after-free via race condition in ALSA timer subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143533 — kernel: kernel: SELinux permission check bypass via improper memory mapping validation</li>
-<li>CVSS 7.8 · CVE-2026-143567 — kernel: kernel: information disclosure via improper handling of uninitialized memory pages in madvise</li>
-<li>CVSS 7.8 · CVE-2026-143638 — kernel: ZDI-CAN-31271:Linux vmwgfx DRM Driver Improper Update of Reference Count Local Privilege Escalation Vulnerability</li>
-<li>CVSS 7.5 · CVE-2026-89532 — kernel: svcrdma: Fix pcl_for_each_segment for empty chunks</li>
-<li>CVSS 7.5 · CVE-2026-90104 — kernel: NFSv4.1: zero referring call lists before decoding</li>
-<li>CVSS 7.5 · CVE-2026-99858 — kernel: kernel: Denial of Service via out-of-bounds write in nvmet-rdma</li>
-<li>CVSS 7.5 · CVE-2026-139770 — kernel: kernel: Denial of Service via invalid lock modes in DLM recovery</li>
-<li>CVSS 7.5 · CVE-2026-143254 — kernel: kernel: Denial of Service via socket memory leak in CALIPSO</li>
-<li>CVSS 7.5 · CVE-2026-143273 — kernel: kernel: Denial of Service via race condition in Realtek 8139cp network driver</li>
-<li>CVSS 7.5 · CVE-2026-143285 — kernel: kernel: Denial of Service via deadlock in NVMe-RDMA connection handling</li>
-<li>CVSS 7.5 · CVE-2026-143514 — kernel: kernel: Denial of Service in NVMe over TCP target via improper inline data validation</li>
-<li>CVSS 7.5 · CVE-2026-145913 — kernel: kernel: Denial of service via repeated I/O cancellation in pNFS flexfiles layout</li>
-<li>CVSS 7.1 · CVE-2026-143450 — kernel: kernel: ath12k: Memory corruption via missing array bounds check</li>
-<li>CVSS 7.0 · CVE-2026-74440 — kernel: drm/xe: Wait on external BO kernel fences in exec IOCTL</li>
-<li>CVSS 7.0 · CVE-2026-74611 — kernel: tls: rx: restore msg_iter before TLS 1.3 optimistic retry</li>
-<li>CVSS 7.0 · CVE-2026-80716 — kernel: ALSA: pcm: wake linked drain waiters on unlink</li>
-<li>CVSS 7.0 · CVE-2026-89548 — kernel: SUNRPC: always drain cache_cleaner before destroying a cache_detail</li>
-<li>CVSS 7.0 · CVE-2026-89803 — kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context</li>
-<li>CVSS 7.0 · CVE-2026-90151 — kernel: NFSv4: remove callback IDR entry on client allocation failure</li>
-<li>CVSS 7.0 · CVE-2026-139144 — kernel: kernel: Denial of service via use-after-free in blk-iolatency controller</li>
-<li>CVSS 7.0 · CVE-2026-139145 — kernel: kernel: Denial of service via race condition in block cgroup subsystem</li>
-<li>CVSS 7.0 · CVE-2026-139788 — kernel: kernel: privilege escalation via race condition in CIPSO socket option handling</li>
-<li>CVSS 7.0 · CVE-2026-143528 — kernel: kernel: Denial of service via use-after-free in XArray iterator</li>
-<li>CVSS 6.6 · CVE-2026-99148 — kernel: kernel: amdgpu: memory corruption via premature eviction fence detachment</li>
-<li>CVSS 6.5 · CVE-2026-53221 — kernel: ip6_vti: fix incorrect tunnel matching in vti6_tnl_lookup()</li>
-<li>CVSS 6.5 · CVE-2026-89705 — kernel: nfsd: restore rq_status_counter to even on all nfsd_dispatch() exit paths</li>
-<li>CVSS 6.4 · CVE-2026-98365 — kernel: RDMA/rxe: Fix integer overflow in mr_check_range() leading to OOB access</li>
-<li>CVSS 5.8 · CVE-2026-98214 — kernel: selinux: recheck intermediate backing files on mprotect()</li>
-<li>CVSS 5.5 · CVE-2026-52909 — kernel: ip6_vti: set netns_immutable on the fallback device</li>
-<li>CVSS 5.5 · CVE-2026-72095 — kernel: dma-fence: Make dma_fence_dedup_array() robust against 0-count input</li>
-<li>CVSS 5.5 · CVE-2026-80909 — kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs</li>
-<li>CVSS 5.5 · CVE-2026-93154 — kernel: RDMA/irdma: Add refcounting to user ring MRs</li>
-<li>CVSS 5.3 · CVE-2026-89703 — kernel: nfsd: set SC_STATUS_FREED in nfsd4_drop_revoked_stid for delegations</li>
-<li>CVSS 5.3 · CVE-2026-90037 — kernel: NFSD: Prevent client use-after-free during close_lru reaping</li>
-<li>CVSS 4.7 · CVE-2026-99156 — kernel: kernel: Denial of Service via use-after-free race condition in SCSI tape driver</li>
 </ul>
+<p class="cve-more">…and 54 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 5.14.0-741.37.1.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1011,17 +746,8 @@
 <li>CVSS 7.5 · CVE-2026-116830 — tomcat: tomcat: Denial of Service via resource leak in HTTP/2 connection handling</li>
 <li>CVSS 7.5 · CVE-2026-121649 — tomcat: tomcat: Information disclosure via ExpiresFilter cache-control header removal</li>
 <li>CVSS 7.4 · CVE-2026-101296 — tomcat: tomcat: Authentication bypass via non-GSSAPI SASL in JNDI realm</li>
-<li>CVSS 6.5 · CVE-2026-77762 — tomcat: Apache Tomcat: Race condition allows HTTP/2 request manipulation</li>
-<li>CVSS 6.5 · CVE-2026-87022 — tomcat: Apache Tomcat: WebSocket message smuggling via improper length handling</li>
-<li>CVSS 5.3 · CVE-2026-77756 — tomcat: Apache Tomcat: Request smuggling vulnerability can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-78437 — tomcat: Apache Tomcat: Denial of Service via malformed HTTP/2 request</li>
-<li>CVSS 5.3 · CVE-2026-93446 — tomcat: Apache Tomcat: Possible TLS 1.3 connection failures</li>
-<li>CVSS 5.3 · CVE-2026-101356 — tomcat: tomcat: Information disclosure via incorrect object recycling in HTTP/2 processing</li>
-<li>CVSS 3.7 · CVE-2026-74048 — tomcat: Tomcat: Cryptographic policy bypass via FIPS activation failure</li>
-<li>CVSS 3.7 · CVE-2026-74049 — tomcat: Apache Tomcat: Jasper JSTL &lt;c:redirect&gt; plug-in implementation omits page abort (SKIP_PAGE)</li>
-<li>CVSS 3.7 · CVE-2026-88041 — tomcat: tomcat: Information disclosure via incomplete HTTP trailer cleanup</li>
-<li>CVE-2026-75973 — tomcat: Apache Tomcat: Cross-context authentication mix-up via Jakarta Authentication misconfiguration</li>
 </ul>
+<p class="cve-more">…and 10 more CVEs</p>
 <p><strong>Fixed packages:</strong> jws6-tomcat 10.1.63-1.redhat_00001.1.el10jws, jws6-tomcat-native 1.3.10-1.redhat_1.el10jws</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1041,17 +767,8 @@
 <li>CVSS 7.5 · CVE-2026-116830 — tomcat: tomcat: Denial of Service via resource leak in HTTP/2 connection handling</li>
 <li>CVSS 7.5 · CVE-2026-121649 — tomcat: tomcat: Information disclosure via ExpiresFilter cache-control header removal</li>
 <li>CVSS 7.4 · CVE-2026-101296 — tomcat: tomcat: Authentication bypass via non-GSSAPI SASL in JNDI realm</li>
-<li>CVSS 6.5 · CVE-2026-77762 — tomcat: Apache Tomcat: Race condition allows HTTP/2 request manipulation</li>
-<li>CVSS 6.5 · CVE-2026-87022 — tomcat: Apache Tomcat: WebSocket message smuggling via improper length handling</li>
-<li>CVSS 5.3 · CVE-2026-77756 — tomcat: Apache Tomcat: Request smuggling vulnerability can lead to denial of service</li>
-<li>CVSS 5.3 · CVE-2026-78437 — tomcat: Apache Tomcat: Denial of Service via malformed HTTP/2 request</li>
-<li>CVSS 5.3 · CVE-2026-93446 — tomcat: Apache Tomcat: Possible TLS 1.3 connection failures</li>
-<li>CVSS 5.3 · CVE-2026-101356 — tomcat: tomcat: Information disclosure via incorrect object recycling in HTTP/2 processing</li>
-<li>CVSS 3.7 · CVE-2026-74048 — tomcat: Tomcat: Cryptographic policy bypass via FIPS activation failure</li>
-<li>CVSS 3.7 · CVE-2026-74049 — tomcat: Apache Tomcat: Jasper JSTL &lt;c:redirect&gt; plug-in implementation omits page abort (SKIP_PAGE)</li>
-<li>CVSS 3.7 · CVE-2026-88041 — tomcat: tomcat: Information disclosure via incomplete HTTP trailer cleanup</li>
-<li>CVE-2026-75973 — tomcat: Apache Tomcat: Cross-context authentication mix-up via Jakarta Authentication misconfiguration</li>
 </ul>
+<p class="cve-more">…and 10 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -1099,33 +816,8 @@
 <li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
 <li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
 <li>CVSS 7.8 · CVE-2026-139388 — kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls</li>
-<li>CVSS 7.8 · CVE-2026-142836 — kernel: kernel: cs46xx audio driver: Memory corruption via incorrect DSP bounds check</li>
-<li>CVSS 7.8 · CVE-2026-142903 — kernel: kernel: Denial of Service via use-after-free in ALSA virtual master controls</li>
-<li>CVSS 7.8 · CVE-2026-142910 — kernel: kernel: Use-after-free flaw via concurrent ALSA PCM buffer synchronization</li>
-<li>CVSS 7.8 · CVE-2026-142913 — kernel: kernel: Denial of Service via use-after-free in ALSA PCM subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143483 — kernel: kernel: Use-after-free via race condition in ALSA timer subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143532 — kernel: kernel: unauthorized port binding via SO_REUSEPORT cache validation flaw</li>
-<li>CVSS 7.8 · CVE-2026-143533 — kernel: kernel: SELinux permission check bypass via improper memory mapping validation</li>
-<li>CVSS 7.5 · CVE-2026-89532 — kernel: svcrdma: Fix pcl_for_each_segment for empty chunks</li>
-<li>CVSS 7.5 · CVE-2026-90104 — kernel: NFSv4.1: zero referring call lists before decoding</li>
-<li>CVSS 7.5 · CVE-2026-98175 — kernel: smb: client: cancel reconnect work in clean_demultiplex_info()</li>
-<li>CVSS 7.5 · CVE-2026-143254 — kernel: kernel: Denial of Service via socket memory leak in CALIPSO</li>
-<li>CVSS 7.5 · CVE-2026-143273 — kernel: kernel: Denial of Service via race condition in Realtek 8139cp network driver</li>
-<li>CVSS 7.5 · CVE-2026-143514 — kernel: kernel: Denial of Service in NVMe over TCP target via improper inline data validation</li>
-<li>CVSS 7.0 · CVE-2023-52935 — kernel: mm/khugepaged: fix -&gt;anon_vma race</li>
-<li>CVSS 7.0 · CVE-2026-80716 — kernel: ALSA: pcm: wake linked drain waiters on unlink</li>
-<li>CVSS 7.0 · CVE-2026-89548 — kernel: SUNRPC: always drain cache_cleaner before destroying a cache_detail</li>
-<li>CVSS 7.0 · CVE-2026-89580 — kernel: bpf: Disable preemption in __bpf_get_stack</li>
-<li>CVSS 7.0 · CVE-2026-89803 — kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context</li>
-<li>CVSS 7.0 · CVE-2026-90151 — kernel: NFSv4: remove callback IDR entry on client allocation failure</li>
-<li>CVSS 7.0 · CVE-2026-97991 — kernel: vdpa_sim_blk: reject out-of-range sector starts</li>
-<li>CVSS 7.0 · CVE-2026-139788 — kernel: kernel: privilege escalation via race condition in CIPSO socket option handling</li>
-<li>CVSS 7.0 · CVE-2026-143528 — kernel: kernel: Denial of service via use-after-free in XArray iterator</li>
-<li>CVSS 5.5 · CVE-2026-80909 — kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs</li>
-<li>CVSS 5.3 · CVE-2026-90037 — kernel: NFSD: Prevent client use-after-free during close_lru reaping</li>
-<li>CVSS 5.3 · CVE-2026-98174 — kernel: smb: client: fix rlist race and missing initialization</li>
-<li>CVSS 4.7 · CVE-2026-89636 — kernel: smb: client: clear ce-&gt;tgthint in free_tgts()</li>
 </ul>
+<p class="cve-more">…and 26 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 4.18.0-553.200.1.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1176,33 +868,8 @@
 <li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
 <li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
 <li>CVSS 7.8 · CVE-2026-139388 — kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls</li>
-<li>CVSS 7.8 · CVE-2026-142836 — kernel: kernel: cs46xx audio driver: Memory corruption via incorrect DSP bounds check</li>
-<li>CVSS 7.8 · CVE-2026-142903 — kernel: kernel: Denial of Service via use-after-free in ALSA virtual master controls</li>
-<li>CVSS 7.8 · CVE-2026-142910 — kernel: kernel: Use-after-free flaw via concurrent ALSA PCM buffer synchronization</li>
-<li>CVSS 7.8 · CVE-2026-142913 — kernel: kernel: Denial of Service via use-after-free in ALSA PCM subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143483 — kernel: kernel: Use-after-free via race condition in ALSA timer subsystem</li>
-<li>CVSS 7.8 · CVE-2026-143532 — kernel: kernel: unauthorized port binding via SO_REUSEPORT cache validation flaw</li>
-<li>CVSS 7.8 · CVE-2026-143533 — kernel: kernel: SELinux permission check bypass via improper memory mapping validation</li>
-<li>CVSS 7.5 · CVE-2026-89532 — kernel: svcrdma: Fix pcl_for_each_segment for empty chunks</li>
-<li>CVSS 7.5 · CVE-2026-90104 — kernel: NFSv4.1: zero referring call lists before decoding</li>
-<li>CVSS 7.5 · CVE-2026-98175 — kernel: smb: client: cancel reconnect work in clean_demultiplex_info()</li>
-<li>CVSS 7.5 · CVE-2026-143254 — kernel: kernel: Denial of Service via socket memory leak in CALIPSO</li>
-<li>CVSS 7.5 · CVE-2026-143273 — kernel: kernel: Denial of Service via race condition in Realtek 8139cp network driver</li>
-<li>CVSS 7.5 · CVE-2026-143514 — kernel: kernel: Denial of Service in NVMe over TCP target via improper inline data validation</li>
-<li>CVSS 7.0 · CVE-2023-52935 — kernel: mm/khugepaged: fix -&gt;anon_vma race</li>
-<li>CVSS 7.0 · CVE-2026-80716 — kernel: ALSA: pcm: wake linked drain waiters on unlink</li>
-<li>CVSS 7.0 · CVE-2026-89548 — kernel: SUNRPC: always drain cache_cleaner before destroying a cache_detail</li>
-<li>CVSS 7.0 · CVE-2026-89580 — kernel: bpf: Disable preemption in __bpf_get_stack</li>
-<li>CVSS 7.0 · CVE-2026-89803 — kernel: drm/nouveau: unsubscribe the channel-kill event before the fence context</li>
-<li>CVSS 7.0 · CVE-2026-90151 — kernel: NFSv4: remove callback IDR entry on client allocation failure</li>
-<li>CVSS 7.0 · CVE-2026-97991 — kernel: vdpa_sim_blk: reject out-of-range sector starts</li>
-<li>CVSS 7.0 · CVE-2026-139788 — kernel: kernel: privilege escalation via race condition in CIPSO socket option handling</li>
-<li>CVSS 7.0 · CVE-2026-143528 — kernel: kernel: Denial of service via use-after-free in XArray iterator</li>
-<li>CVSS 5.5 · CVE-2026-80909 — kernel: drm/amdgpu: Reject UVD message with invalid number of h265 refs</li>
-<li>CVSS 5.3 · CVE-2026-90037 — kernel: NFSD: Prevent client use-after-free during close_lru reaping</li>
-<li>CVSS 5.3 · CVE-2026-98174 — kernel: smb: client: fix rlist race and missing initialization</li>
-<li>CVSS 4.7 · CVE-2026-89636 — kernel: smb: client: clear ce-&gt;tgthint in free_tgts()</li>
 </ul>
+<p class="cve-more">…and 26 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel-rt 4.18.0-553.200.1.rt7.541.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1287,40 +954,8 @@
 <li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
 <li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
 <li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116309 — postgresql: postgresql: Arbitrary code execution via type confusion in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116315 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()</li>
-<li>CVSS 8.8 · CVE-2026-116316 — postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema</li>
-<li>CVSS 8.8 · CVE-2026-116317 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()</li>
-<li>CVSS 8.8 · CVE-2026-116318 — postgresql: postgresql: Arbitrary SQL execution via improper constraint quoting in pg_dump</li>
-<li>CVSS 8.8 · CVE-2026-116319 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116320 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116323 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl</li>
-<li>CVSS 8.8 · CVE-2026-116326 — postgresql: postgresql: Arbitrary code execution via uncaught exceptions in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116328 — postgresql: postgresql: Arbitrary code execution via integer wraparound in memory contexts</li>
-<li>CVSS 8.8 · CVE-2026-116329 — postgresql: postgresql: arbitrary code execution via nested SET DATA TYPE during statistics import</li>
-<li>CVSS 8.8 · CVE-2026-116330 — postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script</li>
-<li>CVSS 8.8 · CVE-2026-116331 — postgresql: postgresql: Arbitrary code execution via aggregate optimization type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116332 — postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup</li>
-<li>CVSS 8.8 · CVE-2026-116335 — postgresql: PostgreSQL: Arbitrary code execution via operator link type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116336 — postgresql: postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY</li>
-<li>CVSS 8.8 · CVE-2026-120139 — postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations</li>
-<li>CVSS 8.8 · CVE-2026-120141 — postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions</li>
-<li>CVSS 8.8 · CVE-2026-120142 — postgresql: postgresql: Arbitrary code execution via type confusion in anonymous RECORD types</li>
-<li>CVSS 8.8 · CVE-2026-120143 — postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions</li>
-<li>CVSS 8.8 · CVE-2026-120144 — postgresql: PostgreSQL: Arbitrary code execution via incomplete type-cache invalidation</li>
-<li>CVSS 8.8 · CVE-2026-120145 — postgresql: postgresql: Arbitrary code execution via system catalog replication target</li>
-<li>CVSS 8.8 · CVE-2026-120147 — postgresql: postgresql: Arbitrary code execution via use-after-free in dblink extension</li>
-<li>CVSS 8.8 · CVE-2026-120149 — postgresql: postgresql: Arbitrary code execution via foreign batch inserts</li>
-<li>CVSS 8.8 · CVE-2026-120150 — postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks</li>
-<li>CVSS 8.8 · CVE-2026-120151 — postgresql: postgresql: Arbitrary code execution via PL/pgSQL type confusion</li>
-<li>CVSS 8.1 · CVE-2026-14661 — postgresql: postgresql: Persistent Denial of Service via arbitrary file append in sslkeylogfile parameter</li>
-<li>CVSS 8.1 · CVE-2026-120148 — postgresql: postgresql: Arbitrary code execution via type confusion in extended statistics</li>
-<li>CVSS 8.0 · CVE-2026-116325 — postgresql: postgresql: Arbitrary SQL execution in reindexdb via crafted index name</li>
-<li>CVSS 7.8 · CVE-2026-116314 — postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore</li>
-<li>CVSS 7.2 · CVE-2026-6467 — postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management</li>
-<li>CVSS 7.2 · CVE-2026-116313 — postgresql: postgresql: Privilege escalation via untrusted search path in vacuumdb</li>
-<li>CVSS 7.2 · CVE-2026-120153 — postgresql: postgresql: arbitrary code execution via SQL injection in extension-script substitutions</li>
 </ul>
+<p class="cve-more">…and 33 more CVEs</p>
 <p><strong>Fixed packages:</strong> postgresql18 18.7-1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1451,33 +1086,8 @@
 <li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
 <li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
 <li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116309 — postgresql: postgresql: Arbitrary code execution via type confusion in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116315 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()</li>
-<li>CVSS 8.8 · CVE-2026-116316 — postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema</li>
-<li>CVSS 8.8 · CVE-2026-116317 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()</li>
-<li>CVSS 8.8 · CVE-2026-116319 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116320 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116323 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl</li>
-<li>CVSS 8.8 · CVE-2026-116326 — postgresql: postgresql: Arbitrary code execution via uncaught exceptions in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116328 — postgresql: postgresql: Arbitrary code execution via integer wraparound in memory contexts</li>
-<li>CVSS 8.8 · CVE-2026-116330 — postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script</li>
-<li>CVSS 8.8 · CVE-2026-116331 — postgresql: postgresql: Arbitrary code execution via aggregate optimization type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116332 — postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup</li>
-<li>CVSS 8.8 · CVE-2026-116335 — postgresql: PostgreSQL: Arbitrary code execution via operator link type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116336 — postgresql: postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY</li>
-<li>CVSS 8.8 · CVE-2026-120139 — postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations</li>
-<li>CVSS 8.8 · CVE-2026-120141 — postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions</li>
-<li>CVSS 8.8 · CVE-2026-120143 — postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions</li>
-<li>CVSS 8.8 · CVE-2026-120145 — postgresql: postgresql: Arbitrary code execution via system catalog replication target</li>
-<li>CVSS 8.8 · CVE-2026-120147 — postgresql: postgresql: Arbitrary code execution via use-after-free in dblink extension</li>
-<li>CVSS 8.8 · CVE-2026-120149 — postgresql: postgresql: Arbitrary code execution via foreign batch inserts</li>
-<li>CVSS 8.8 · CVE-2026-120150 — postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks</li>
-<li>CVSS 8.8 · CVE-2026-120151 — postgresql: postgresql: Arbitrary code execution via PL/pgSQL type confusion</li>
-<li>CVSS 8.1 · CVE-2026-120148 — postgresql: postgresql: Arbitrary code execution via type confusion in extended statistics</li>
-<li>CVSS 7.8 · CVE-2026-116314 — postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore</li>
-<li>CVSS 7.2 · CVE-2026-6467 — postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management</li>
-<li>CVSS 7.2 · CVE-2026-120153 — postgresql: postgresql: arbitrary code execution via SQL injection in extension-script substitutions</li>
 </ul>
+<p class="cve-more">…and 26 more CVEs</p>
 <p><strong>Fixed packages:</strong> postgresql16 16.16-1.el10_0</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1496,25 +1106,8 @@
 <li>CVSS 8.8 · CVE-2026-143069 — kernel: kernel: Use-after-free in mac80211 via MLO link setup rollback</li>
 <li>CVSS 8.8 · CVE-2026-143070 — kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames</li>
 <li>CVSS 8.1 · CVE-2026-99590 — kernel: kernel: Ceph: out-of-bounds write via oversized inline data</li>
-<li>CVSS 8.1 · CVE-2026-139159 — kernel: kernel: Denial of service via double-free in NVMe target subsystem</li>
-<li>CVSS 8.0 · CVE-2026-90369 — kernel: wifi: mt76: fix out-of-bounds access in mmio copy helpers</li>
-<li>CVSS 7.8 · CVE-2026-72066 — kernel: cpu: hotplug: Bound hotplug states sysfs output</li>
-<li>CVSS 7.8 · CVE-2026-139706 — kernel: kernel: Denial of Service via integer underflow in rsassa_pkcs1_sign</li>
-<li>CVSS 7.8 · CVE-2026-143532 — kernel: kernel: unauthorized port binding via SO_REUSEPORT cache validation flaw</li>
-<li>CVSS 7.5 · CVE-2026-74616 — kernel: xdp: reject clones that overrun skb_shared_info tailroom</li>
-<li>CVSS 7.5 · CVE-2026-99304 — kernel: kernel: Denial of Service via integer overflow in Ceph snap trace bounds check</li>
-<li>CVSS 7.5 · CVE-2026-139149 — kernel: kernel: Denial of Service via improper error handling in NVMe target queue installation</li>
-<li>CVSS 7.5 · CVE-2026-139738 — kernel: kernel: ath12k: Denial of Service via improper DMA unmapping</li>
-<li>CVSS 7.5 · CVE-2026-139739 — kernel: kernel: ath11k: Denial of Service via race condition during receive queue cleanup</li>
-<li>CVSS 7.5 · CVE-2026-143284 — kernel: kernel: Denial of Service via unbounded connection processing in nvmet-tcp</li>
-<li>CVSS 7.5 · CVE-2026-143507 — kernel: kernel: Denial of Service via unauthenticated session termination in iSCSI target</li>
-<li>CVSS 7.4 · CVE-2026-80558 — kernel: libceph: Avoid using invalid osd indices from primary_temp</li>
-<li>CVSS 7.1 · CVE-2026-143020 — kernel: kernel: Data corruption via unaligned Device Mapper snapshot discard requests</li>
-<li>CVSS 7.0 · CVE-2026-139786 — kernel: kernel: Privilege escalation via sequence counter overflow in per-VMA lock tracking</li>
-<li>CVSS 5.9 · CVE-2026-89654 — kernel: ceph: fix UAF in check_new_map() on session freed during unlock</li>
-<li>CVSS 5.5 · CVE-2026-46052 — kernel: ceph: only d_add() negative dentries when they are unhashed</li>
-<li>CVSS 5.5 · CVE-2026-74481 — kernel: mm/page_reporting: use system_freezable_wq to fix UAF during suspend</li>
 </ul>
+<p class="cve-more">…and 18 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 5.14.0-741.36.1.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1565,53 +1158,8 @@
 <li>CVSS 8.1 · CVE-2026-143286 — kernel: kernel: Authentication bypass in NVMe target via host key update failure</li>
 <li>CVSS 7.8 · CVE-2026-52910 — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
 <li>CVSS 7.8 · CVE-2026-53262 — kernel: l2tp: pppol2tp: hold reference to session in pppol2tp_ioctl()</li>
-<li>CVSS 7.8 · CVE-2026-72066 — kernel: cpu: hotplug: Bound hotplug states sysfs output</li>
-<li>CVSS 7.8 · CVE-2026-72135 — kernel: tpm: Make the TPM character devices non-seekable</li>
-<li>CVSS 7.8 · CVE-2026-74630 — kernel: ipv6: prevent in6_dev_get() from resurrecting inet6_dev</li>
-<li>CVSS 7.8 · CVE-2026-89563 — kernel: ip6_tunnel: use skb_cow_head() in ip6_tnl_xmit()</li>
-<li>CVSS 7.8 · CVE-2026-89960 — kernel: s390/vfio-ap: fix stale pqap_hook pointer on error in vfio_ap_mdev_set_kvm()</li>
-<li>CVSS 7.8 · CVE-2026-97575 — kernel: media: v4l2-ctrls: validate AV1 tile counts</li>
-<li>CVSS 7.8 · CVE-2026-99233 — kernel: kernel: Privilege escalation via use-after-free in tracing subsystem</li>
-<li>CVSS 7.8 · CVE-2026-138867 — kernel: kernel: Unauthorized memory access via improper page boundary validation in generic_access_phys()</li>
-<li>CVSS 7.8 · CVE-2026-139280 — kernel: kernel: privilege escalation via use-after-free in netfilter nft_set_rbtree</li>
-<li>CVSS 7.8 · CVE-2026-139735 — kernel: kernel: mpi3mr: privilege escalation via BSG passthrough buffer overflow</li>
-<li>CVSS 7.8 · CVE-2026-143526 — kernel: kernel: Data corruption in XFS via race condition during extent swapping</li>
-<li>CVSS 7.8 · CVE-2026-143527 — kernel: kernel: Data corruption via unrevoked pNFS file layouts during XFS extent swapping</li>
-<li>CVSS 7.8 · CVE-2026-143568 — kernel: kernel: memory corruption via out-of-bounds page table entry access</li>
-<li>CVSS 7.8 · CVE-2026-143587 — kernel: kernel: Denial of Service via out-of-bounds memory access in w83792d driver</li>
-<li>CVSS 7.8 · CVE-2026-143774 — kernel: kernel: Use-after-free in s390 certificate store via premature reference count decrement</li>
-<li>CVSS 7.5 · CVE-2026-64125 — kernel: net: bcmgenet: keep RBUF EEE/PM disabled</li>
-<li>CVSS 7.5 · CVE-2026-72065 — kernel: net: mana: Validate the packet length reported by the NIC</li>
-<li>CVSS 7.5 · CVE-2026-89968 — kernel: nvmet-tcp: reject unsolicited H2CData PDUs</li>
-<li>CVSS 7.5 · CVE-2026-98853 — kernel: net: gso: limit recursive IP-in-IP segmentation</li>
-<li>CVSS 7.5 · CVE-2026-99935 — kernel: kernel: Denial of service via integer overflow in iSCSI TCP subsystem</li>
-<li>CVSS 7.5 · CVE-2026-139149 — kernel: kernel: Denial of Service via improper error handling in NVMe target queue installation</li>
-<li>CVSS 7.5 · CVE-2026-139155 — kernel: kernel: Denial of Service via improper authentication message handling in NVMe target</li>
-<li>CVSS 7.5 · CVE-2026-139401 — kernel: kernel: Denial of Service via undersized NVMe target authentication payload</li>
-<li>CVSS 7.5 · CVE-2026-139795 — kernel: kernel: mana: Denial of Service via unhandled throttled event notifications</li>
-<li>CVSS 7.5 · CVE-2026-143140 — kernel: kernel: hv_netvsc: Denial of Service via malformed packet metadata</li>
-<li>CVSS 7.5 · CVE-2026-143159 — kernel: kernel: Denial of Service (DoS) via improper link group cleanup during SMC handshake abort</li>
-<li>CVSS 7.5 · CVE-2026-143287 — kernel: kernel: Denial of service via improper TLS record buffer handling in nvmet-tcp</li>
-<li>CVSS 7.5 · CVE-2026-143507 — kernel: kernel: Denial of Service via unauthenticated session termination in iSCSI target</li>
-<li>CVSS 7.3 · CVE-2026-89602 — kernel: erofs: skip sufficiently large global buffers when resizing</li>
-<li>CVSS 7.1 · CVE-2026-52960 — kernel: ceph: put folios not suitable for writeback</li>
-<li>CVSS 7.1 · CVE-2026-99677 — kernel: kernel: XFS: information disclosure via improper pNFS layout range validation</li>
-<li>CVSS 7.1 · CVE-2026-99679 — kernel: kernel: xfs: Denial of Service via invalid pNFS LAYOUTCOMMIT range</li>
-<li>CVSS 7.1 · CVE-2026-143010 — kernel: kernel: Data corruption in dm-thin via race condition during discard operations</li>
-<li>CVSS 7.0 · CVE-2026-72338 — kernel: net/sched: act_pedit: fix TOCTOU heap OOB write in tc offload</li>
-<li>CVSS 7.0 · CVE-2026-74578 — kernel: crypto: algif_skcipher - force synchronous processing on trees without ctx-&gt;state</li>
-<li>CVSS 7.0 · CVE-2026-97611 — kernel: net: openvswitch: fix use-after-free of the flow table mask array</li>
-<li>CVSS 7.0 · CVE-2026-98258 — kernel: posix-cpu-timers: Prevent freeing a timer which is queued on the expiry list</li>
-<li>CVSS 7.0 · CVE-2026-139786 — kernel: kernel: Privilege escalation via sequence counter overflow in per-VMA lock tracking</li>
-<li>CVSS 7.0 · CVE-2026-139788 — kernel: kernel: privilege escalation via race condition in CIPSO socket option handling</li>
-<li>CVSS 6.6 · CVE-2026-72051 — kernel: net: ip6_tunnel: require CAP_NET_ADMIN in the device netns for changelink</li>
-<li>CVSS 6.5 · CVE-2026-53221 — kernel: ip6_vti: fix incorrect tunnel matching in vti6_tnl_lookup()</li>
-<li>CVSS 6.1 · CVE-2026-72055 — kernel: net: ip6_vti: require CAP_NET_ADMIN in the device netns for changelink</li>
-<li>CVSS 6.1 · CVE-2026-89786 — kernel: ext4: fix out-of-bounds read in ext4_read_inline_dir()</li>
-<li>CVSS 5.5 · CVE-2026-52909 — kernel: ip6_vti: set netns_immutable on the fallback device</li>
-<li>CVSS 5.5 · CVE-2026-80971 — kernel: ALSA: bcd2000: clear the URB pointers on disconnect</li>
-<li>CVSS 5.5 · CVE-2026-90013 — kernel: tracing: Take trace_array reference when opening options file</li>
 </ul>
+<p class="cve-more">…and 46 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-264.27.1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1630,21 +1178,8 @@
 <li>CVSS 8.8 · CVE-2026-143070 — kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames</li>
 <li>CVSS 8.1 · CVE-2026-43304 — kernel: libceph: define and enforce CEPH_MAX_KEY_LEN</li>
 <li>CVSS 8.1 · CVE-2026-68160 — kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps()</li>
-<li>CVSS 8.1 · CVE-2026-139159 — kernel: kernel: Denial of service via double-free in NVMe target subsystem</li>
-<li>CVSS 7.5 · CVE-2026-52956 — kernel: libceph: Fix potential out-of-bounds access in __ceph_x_decrypt()</li>
-<li>CVSS 7.5 · CVE-2026-52957 — kernel: libceph: Fix potential null-ptr-deref in decode_choose_args()</li>
-<li>CVSS 7.5 · CVE-2026-68131 — kernel: rbd: Reset positive result codes to zero in object map update path</li>
-<li>CVSS 7.5 · CVE-2026-139149 — kernel: kernel: Denial of Service via improper error handling in NVMe target queue installation</li>
-<li>CVSS 7.5 · CVE-2026-139739 — kernel: kernel: ath11k: Denial of Service via race condition during receive queue cleanup</li>
-<li>CVSS 7.5 · CVE-2026-143284 — kernel: kernel: Denial of Service via unbounded connection processing in nvmet-tcp</li>
-<li>CVSS 7.5 · CVE-2026-143507 — kernel: kernel: Denial of Service via unauthenticated session termination in iSCSI target</li>
-<li>CVSS 7.4 · CVE-2026-80558 — kernel: libceph: Avoid using invalid osd indices from primary_temp</li>
-<li>CVSS 7.1 · CVE-2026-143020 — kernel: kernel: Data corruption via unaligned Device Mapper snapshot discard requests</li>
-<li>CVSS 6.5 · CVE-2023-53785 — kernel: mt76: mt7921: don&#x27;t assume adequate headroom for SDIO headers</li>
-<li>CVSS 6.5 · CVE-2026-80561 — kernel: libceph: fix multiple unsafe decodes in decode_locker()</li>
-<li>CVSS 5.9 · CVE-2026-89654 — kernel: ceph: fix UAF in check_new_map() on session freed during unlock</li>
-<li>CVSS 5.5 · CVE-2026-46052 — kernel: ceph: only d_add() negative dentries when they are unhashed</li>
 </ul>
+<p class="cve-more">…and 14 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel-rt 4.18.0-553.199.1.rt7.540.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1678,32 +1213,8 @@
 <li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
 <li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
 <li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116309 — postgresql: postgresql: Arbitrary code execution via type confusion in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116315 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()</li>
-<li>CVSS 8.8 · CVE-2026-116316 — postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema</li>
-<li>CVSS 8.8 · CVE-2026-116317 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()</li>
-<li>CVSS 8.8 · CVE-2026-116319 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116320 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116323 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl</li>
-<li>CVSS 8.8 · CVE-2026-116326 — postgresql: postgresql: Arbitrary code execution via uncaught exceptions in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116330 — postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script</li>
-<li>CVSS 8.8 · CVE-2026-116331 — postgresql: postgresql: Arbitrary code execution via aggregate optimization type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116332 — postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup</li>
-<li>CVSS 8.8 · CVE-2026-116335 — postgresql: PostgreSQL: Arbitrary code execution via operator link type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116336 — postgresql: postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY</li>
-<li>CVSS 8.8 · CVE-2026-120139 — postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations</li>
-<li>CVSS 8.8 · CVE-2026-120141 — postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions</li>
-<li>CVSS 8.8 · CVE-2026-120143 — postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions</li>
-<li>CVSS 8.8 · CVE-2026-120145 — postgresql: postgresql: Arbitrary code execution via system catalog replication target</li>
-<li>CVSS 8.8 · CVE-2026-120147 — postgresql: postgresql: Arbitrary code execution via use-after-free in dblink extension</li>
-<li>CVSS 8.8 · CVE-2026-120149 — postgresql: postgresql: Arbitrary code execution via foreign batch inserts</li>
-<li>CVSS 8.8 · CVE-2026-120150 — postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks</li>
-<li>CVSS 8.8 · CVE-2026-120151 — postgresql: postgresql: Arbitrary code execution via PL/pgSQL type confusion</li>
-<li>CVSS 8.1 · CVE-2026-120148 — postgresql: postgresql: Arbitrary code execution via type confusion in extended statistics</li>
-<li>CVSS 7.8 · CVE-2026-116314 — postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore</li>
-<li>CVSS 7.2 · CVE-2026-6467 — postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management</li>
-<li>CVSS 7.2 · CVE-2026-120153 — postgresql: postgresql: arbitrary code execution via SQL injection in extension-script substitutions</li>
 </ul>
+<p class="cve-more">…and 25 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -1736,30 +1247,8 @@
 <li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
 <li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
 <li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116309 — postgresql: postgresql: Arbitrary code execution via type confusion in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116315 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()</li>
-<li>CVSS 8.8 · CVE-2026-116316 — postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema</li>
-<li>CVSS 8.8 · CVE-2026-116317 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()</li>
-<li>CVSS 8.8 · CVE-2026-116319 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116320 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116323 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl</li>
-<li>CVSS 8.8 · CVE-2026-116326 — postgresql: postgresql: Arbitrary code execution via uncaught exceptions in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116330 — postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script</li>
-<li>CVSS 8.8 · CVE-2026-116331 — postgresql: postgresql: Arbitrary code execution via aggregate optimization type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116332 — postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup</li>
-<li>CVSS 8.8 · CVE-2026-116335 — postgresql: PostgreSQL: Arbitrary code execution via operator link type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116336 — postgresql: postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY</li>
-<li>CVSS 8.8 · CVE-2026-120139 — postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations</li>
-<li>CVSS 8.8 · CVE-2026-120141 — postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions</li>
-<li>CVSS 8.8 · CVE-2026-120143 — postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions</li>
-<li>CVSS 8.8 · CVE-2026-120145 — postgresql: postgresql: Arbitrary code execution via system catalog replication target</li>
-<li>CVSS 8.8 · CVE-2026-120147 — postgresql: postgresql: Arbitrary code execution via use-after-free in dblink extension</li>
-<li>CVSS 8.8 · CVE-2026-120150 — postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks</li>
-<li>CVSS 8.8 · CVE-2026-120151 — postgresql: postgresql: Arbitrary code execution via PL/pgSQL type confusion</li>
-<li>CVSS 7.8 · CVE-2026-116314 — postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore</li>
-<li>CVSS 7.2 · CVE-2026-6467 — postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management</li>
-<li>CVSS 7.2 · CVE-2026-120153 — postgresql: postgresql: arbitrary code execution via SQL injection in extension-script substitutions</li>
 </ul>
+<p class="cve-more">…and 23 more CVEs</p>
 <p><strong>Fixed packages:</strong> postgresql 13.23-6.el9_8.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1792,15 +1281,8 @@
 <li>CVSS 7.8 · CVE-2026-119379 — sqlite: sqlite: Arbitrary code execution via crafted session changesets</li>
 <li>CVSS 7.5 · CVE-2026-87018 — undici: undici: Denial of Service via TLS renegotiation with mismatched certificate</li>
 <li>CVSS 7.5 · CVE-2026-109869 — undici: undici: Denial of Service via unhandled stream error on excessive content encodings</li>
-<li>CVSS 7.5 · CVE-2026-123865 — nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown</li>
-<li>CVSS 7.5 · CVE-2026-123866 — nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown</li>
-<li>CVSS 7.4 · CVE-2026-105482 — nodejs: nodejs: dns.resolve truncates hostnames containing a NUL character</li>
-<li>CVSS 7.4 · CVE-2026-106069 — nodejs: nodejs: TLS certificate hostname bypass via non-canonical IP hostnames</li>
-<li>CVSS 7.4 · CVE-2026-109383 — undici: undici: Certificate validation bypass via dropped TLS options in Agent</li>
-<li>CVSS 7.4 · CVE-2026-123864 — nodejs: nodejs: Information disclosure via HTTPS parser re-entrancy</li>
-<li>CVSS 7.0 · CVE-2026-119373 — sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5</li>
-<li>CVSS 6.5 · CVE-2026-102278 — brace-expansion: brace-expansion: Denial of Service via uncontrolled recursion in nested brace patterns</li>
 </ul>
+<p class="cve-more">…and 8 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -1848,41 +1330,8 @@
 <li>CVSS 8.8 · CVE-2026-74476 — kernel: veth: convert frag_list skbs before running XDP</li>
 <li>CVSS 8.6 · CVE-2026-80725 — kernel: net: gro: properly validate BIG TCP aggregation criteria</li>
 <li>CVSS 8.4 · CVE-2026-90399 — kernel: wifi: ath12k: fix stride mismatch in mac_phy_caps_parse()</li>
-<li>CVSS 8.1 · CVE-2025-68192 — kernel: net: usb: qmi_wwan: initialize MAC header offset in qmimux_rx_fixup</li>
-<li>CVSS 8.1 · CVE-2026-68160 — kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps()</li>
-<li>CVSS 7.8 · CVE-2026-52910 — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
-<li>CVSS 7.8 · CVE-2026-80613 — kernel: veth: fix NAPI leak in XDP enable error path</li>
-<li>CVSS 7.8 · CVE-2026-80755 — kernel: selinux: reject a permission value exceeding the class permission count</li>
-<li>CVSS 7.8 · CVE-2026-80837 — kernel: netfilter: nf_tables: don&#x27;t queue packet path object notifications</li>
-<li>CVSS 7.8 · CVE-2026-90049 — kernel: net: skbuff: don&#x27;t skb_tx_error() the source skb in skb_zerocopy()</li>
-<li>CVSS 7.8 · CVE-2026-99235 — kernel: kernel: Privilege escalation via use-after-free in event tracing subsystem</li>
-<li>CVSS 7.8 · CVE-2026-99567 — kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node()</li>
-<li>CVSS 7.8 · CVE-2026-143638 — kernel: ZDI-CAN-31271:Linux vmwgfx DRM Driver Improper Update of Reference Count Local Privilege Escalation Vulnerability</li>
-<li>CVSS 7.5 · CVE-2025-68284 — kernel: libceph: prevent potential out-of-bounds writes in handle_auth_session_key()</li>
-<li>CVSS 7.5 · CVE-2026-52956 — kernel: libceph: Fix potential out-of-bounds access in __ceph_x_decrypt()</li>
-<li>CVSS 7.5 · CVE-2026-52957 — kernel: libceph: Fix potential null-ptr-deref in decode_choose_args()</li>
-<li>CVSS 7.5 · CVE-2026-74616 — kernel: xdp: reject clones that overrun skb_shared_info tailroom</li>
-<li>CVSS 7.5 · CVE-2026-90371 — kernel: wifi: mt76: fix RXDMAD_C buffer recycling race</li>
-<li>CVSS 7.4 · CVE-2026-46119 — kernel: libceph: Fix slab-out-of-bounds access in auth message processing</li>
-<li>CVSS 7.4 · CVE-2026-80558 — kernel: libceph: Avoid using invalid osd indices from primary_temp</li>
-<li>CVSS 7.0 · CVE-2026-64025 — kernel: bpf, skmsg: fix verdict sk_data_ready racing with ktls rx</li>
-<li>CVSS 7.0 · CVE-2026-64217 — kernel: Linux kernel netfs: Memory corruption leading to denial of service and potential privilege escalation</li>
-<li>CVSS 7.0 · CVE-2026-64355 — kernel: bpf: Reject fragmented frames in devmap</li>
-<li>CVSS 7.0 · CVE-2026-72367 — kernel: iomap: guard io_size EOF trim against concurrent truncate underflow</li>
-<li>CVSS 7.0 · CVE-2026-74578 — kernel: crypto: algif_skcipher - force synchronous processing on trees without ctx-&gt;state</li>
-<li>CVSS 7.0 · CVE-2026-80841 — kernel: net/packet: defer vmalloc TX_RING free until skbs finish</li>
-<li>CVSS 7.0 · CVE-2026-89487 — kernel: openvswitch: only skb_tx_error() a packet we are about to drop</li>
-<li>CVSS 7.0 · CVE-2026-97931 — kernel: ALSA: us122l: Prevent write upgrades for read mappings</li>
-<li>CVSS 6.5 · CVE-2026-80561 — kernel: libceph: fix multiple unsafe decodes in decode_locker()</li>
-<li>CVSS 6.5 · CVE-2026-90380 — kernel: wifi: mt76: mt792x: fix use-after-free in mt76_rx_poll_complete</li>
-<li>CVSS 6.2 · CVE-2026-90398 — kernel: wifi: ath11k: fix stride mismatch in mac_phy_caps_parse()</li>
-<li>CVSS 5.5 · CVE-2025-21737 — kernel: ceph: fix memory leak in ceph_mds_auth_match()</li>
-<li>CVSS 5.5 · CVE-2026-46052 — kernel: ceph: only d_add() negative dentries when they are unhashed</li>
-<li>CVSS 5.5 · CVE-2026-68442 — kernel: btrfs: don&#x27;t propagate EXTENT_FLAG_LOGGING to split extent maps</li>
-<li>CVSS 5.5 · CVE-2026-93154 — kernel: RDMA/irdma: Add refcounting to user ring MRs</li>
-<li>CVSS 5.1 · CVE-2026-98264 — kernel: ALSA: virtio: reset device before deleting virtqueues</li>
-<li>CVSS 4.7 · CVE-2026-74479 — kernel: net: pktgen: fix proc entry use-after-free</li>
 </ul>
+<p class="cve-more">…and 34 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-211.82.1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1901,21 +1350,8 @@
 <li>CVSS 8.8 · CVE-2026-143070 — kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames</li>
 <li>CVSS 8.1 · CVE-2026-43304 — kernel: libceph: define and enforce CEPH_MAX_KEY_LEN</li>
 <li>CVSS 8.1 · CVE-2026-68160 — kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps()</li>
-<li>CVSS 8.1 · CVE-2026-139159 — kernel: kernel: Denial of service via double-free in NVMe target subsystem</li>
-<li>CVSS 7.5 · CVE-2026-52956 — kernel: libceph: Fix potential out-of-bounds access in __ceph_x_decrypt()</li>
-<li>CVSS 7.5 · CVE-2026-52957 — kernel: libceph: Fix potential null-ptr-deref in decode_choose_args()</li>
-<li>CVSS 7.5 · CVE-2026-68131 — kernel: rbd: Reset positive result codes to zero in object map update path</li>
-<li>CVSS 7.5 · CVE-2026-139149 — kernel: kernel: Denial of Service via improper error handling in NVMe target queue installation</li>
-<li>CVSS 7.5 · CVE-2026-139739 — kernel: kernel: ath11k: Denial of Service via race condition during receive queue cleanup</li>
-<li>CVSS 7.5 · CVE-2026-143284 — kernel: kernel: Denial of Service via unbounded connection processing in nvmet-tcp</li>
-<li>CVSS 7.5 · CVE-2026-143507 — kernel: kernel: Denial of Service via unauthenticated session termination in iSCSI target</li>
-<li>CVSS 7.4 · CVE-2026-80558 — kernel: libceph: Avoid using invalid osd indices from primary_temp</li>
-<li>CVSS 7.1 · CVE-2026-143020 — kernel: kernel: Data corruption via unaligned Device Mapper snapshot discard requests</li>
-<li>CVSS 6.5 · CVE-2023-53785 — kernel: mt76: mt7921: don&#x27;t assume adequate headroom for SDIO headers</li>
-<li>CVSS 6.5 · CVE-2026-80561 — kernel: libceph: fix multiple unsafe decodes in decode_locker()</li>
-<li>CVSS 5.9 · CVE-2026-89654 — kernel: ceph: fix UAF in check_new_map() on session freed during unlock</li>
-<li>CVSS 5.5 · CVE-2026-46052 — kernel: ceph: only d_add() negative dentries when they are unhashed</li>
 </ul>
+<p class="cve-more">…and 14 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 4.18.0-553.199.1.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -1950,46 +1386,8 @@
 <li>CVSS 9.6 · CVE-2026-141877 — chromium-browser: skia: Integer overflow in Skia</li>
 <li>CVSS 9.6 · CVE-2026-141885 — chromium-browser: angle: Buffer overflow in ANGLE</li>
 <li>CVSS 9.6 · CVE-2026-147913 — chromium-browser: angle: Use after free in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141699 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141704 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141706 — chromium-browser: skia: Information leak in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141732 — chromium-browser: skia: Use after free in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141736 — chromium-browser: angle: Buffer overflow in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141737 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141738 — chromium-browser: angle: Use after free in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141771 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141775 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141779 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141833 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141834 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141835 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141871 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141880 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141892 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147863 — chromium-browser: skia: Incorrect type conversion or cast in Skia</li>
-<li>CVSS 8.8 · CVE-2026-147864 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147884 — chromium-browser: angle: Out of bounds read in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147894 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147903 — chromium-browser: skia: Use of released resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-147907 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147915 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147916 — chromium-browser: angle: Out of bounds read in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147922 — chromium-browser: angle: Use of uninitialized variable in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147941 — chromium-browser: angle: Out of bounds write in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147945 — chromium-browser: angle: Incorrect reference resolution in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147987 — chromium-browser: angle: Memory corruption in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148016 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-148037 — chromium-browser: angle: Use after free in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148038 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-148106 — chromium-browser: angle: Buffer overflow in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148112 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148116 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 6.5 · CVE-2026-141759 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 6.5 · CVE-2026-147865 — chromium-browser: skia: Improper control of a resource through its lifetime in Skia</li>
-<li>CVSS 6.5 · CVE-2026-147971 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 6.5 · CVE-2026-147999 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 6.5 · CVE-2026-148076 — chromium-browser: skia: Out of bounds read in Skia</li>
 </ul>
+<p class="cve-more">…and 39 more CVEs</p>
 <p><strong>Fixed packages:</strong> webkit2gtk3 2.54.4-1.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -2052,32 +1450,8 @@
 <li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
 <li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
 <li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116309 — postgresql: postgresql: Arbitrary code execution via type confusion in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116315 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()</li>
-<li>CVSS 8.8 · CVE-2026-116316 — postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema</li>
-<li>CVSS 8.8 · CVE-2026-116317 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()</li>
-<li>CVSS 8.8 · CVE-2026-116319 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116320 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116323 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl</li>
-<li>CVSS 8.8 · CVE-2026-116326 — postgresql: postgresql: Arbitrary code execution via uncaught exceptions in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116330 — postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script</li>
-<li>CVSS 8.8 · CVE-2026-116331 — postgresql: postgresql: Arbitrary code execution via aggregate optimization type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116332 — postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup</li>
-<li>CVSS 8.8 · CVE-2026-116335 — postgresql: PostgreSQL: Arbitrary code execution via operator link type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116336 — postgresql: postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY</li>
-<li>CVSS 8.8 · CVE-2026-120139 — postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations</li>
-<li>CVSS 8.8 · CVE-2026-120141 — postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions</li>
-<li>CVSS 8.8 · CVE-2026-120143 — postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions</li>
-<li>CVSS 8.8 · CVE-2026-120145 — postgresql: postgresql: Arbitrary code execution via system catalog replication target</li>
-<li>CVSS 8.8 · CVE-2026-120147 — postgresql: postgresql: Arbitrary code execution via use-after-free in dblink extension</li>
-<li>CVSS 8.8 · CVE-2026-120149 — postgresql: postgresql: Arbitrary code execution via foreign batch inserts</li>
-<li>CVSS 8.8 · CVE-2026-120150 — postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks</li>
-<li>CVSS 8.8 · CVE-2026-120151 — postgresql: postgresql: Arbitrary code execution via PL/pgSQL type confusion</li>
-<li>CVSS 8.1 · CVE-2026-120148 — postgresql: postgresql: Arbitrary code execution via type confusion in extended statistics</li>
-<li>CVSS 7.8 · CVE-2026-116314 — postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore</li>
-<li>CVSS 7.2 · CVE-2026-6467 — postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management</li>
-<li>CVSS 7.2 · CVE-2026-120153 — postgresql: postgresql: arbitrary code execution via SQL injection in extension-script substitutions</li>
 </ul>
+<p class="cve-more">…and 25 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -2111,46 +1485,8 @@
 <li>CVSS 9.6 · CVE-2026-141877 — chromium-browser: skia: Integer overflow in Skia</li>
 <li>CVSS 9.6 · CVE-2026-141885 — chromium-browser: angle: Buffer overflow in ANGLE</li>
 <li>CVSS 9.6 · CVE-2026-147913 — chromium-browser: angle: Use after free in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141699 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141704 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141706 — chromium-browser: skia: Information leak in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141732 — chromium-browser: skia: Use after free in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141736 — chromium-browser: angle: Buffer overflow in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141737 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141738 — chromium-browser: angle: Use after free in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141771 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141775 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141779 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141833 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-141834 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141835 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141871 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141880 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-141892 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147863 — chromium-browser: skia: Incorrect type conversion or cast in Skia</li>
-<li>CVSS 8.8 · CVE-2026-147864 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147884 — chromium-browser: angle: Out of bounds read in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147894 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147903 — chromium-browser: skia: Use of released resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-147907 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147915 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147916 — chromium-browser: angle: Out of bounds read in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147922 — chromium-browser: angle: Use of uninitialized variable in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147941 — chromium-browser: angle: Out of bounds write in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147945 — chromium-browser: angle: Incorrect reference resolution in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-147987 — chromium-browser: angle: Memory corruption in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148016 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 8.8 · CVE-2026-148037 — chromium-browser: angle: Use after free in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148038 — chromium-browser: skia: Out of bounds read in Skia</li>
-<li>CVSS 8.8 · CVE-2026-148106 — chromium-browser: angle: Buffer overflow in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148112 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 8.8 · CVE-2026-148116 — chromium-browser: angle: Uninitialized resource in ANGLE</li>
-<li>CVSS 6.5 · CVE-2026-141759 — chromium-browser: skia: Buffer overflow in Skia</li>
-<li>CVSS 6.5 · CVE-2026-147865 — chromium-browser: skia: Improper control of a resource through its lifetime in Skia</li>
-<li>CVSS 6.5 · CVE-2026-147971 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 6.5 · CVE-2026-147999 — chromium-browser: skia: Uninitialized resource in Skia</li>
-<li>CVSS 6.5 · CVE-2026-148076 — chromium-browser: skia: Out of bounds read in Skia</li>
 </ul>
+<p class="cve-more">…and 39 more CVEs</p>
 <p><strong>Fixed packages:</strong> webkit2gtk3 2.54.4-1.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -2364,40 +1700,8 @@
 <li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
 <li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
 <li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116309 — postgresql: postgresql: Arbitrary code execution via type confusion in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116315 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete()</li>
-<li>CVSS 8.8 · CVE-2026-116316 — postgresql: PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema</li>
-<li>CVSS 8.8 · CVE-2026-116317 — postgresql: postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd()</li>
-<li>CVSS 8.8 · CVE-2026-116318 — postgresql: postgresql: Arbitrary SQL execution via improper constraint quoting in pg_dump</li>
-<li>CVSS 8.8 · CVE-2026-116319 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-<li>CVSS 8.8 · CVE-2026-116320 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116323 — postgresql: postgresql: Arbitrary code execution via use-after-free in PL/Tcl</li>
-<li>CVSS 8.8 · CVE-2026-116326 — postgresql: postgresql: Arbitrary code execution via uncaught exceptions in PL/Perl</li>
-<li>CVSS 8.8 · CVE-2026-116328 — postgresql: postgresql: Arbitrary code execution via integer wraparound in memory contexts</li>
-<li>CVSS 8.8 · CVE-2026-116329 — postgresql: postgresql: arbitrary code execution via nested SET DATA TYPE during statistics import</li>
-<li>CVSS 8.8 · CVE-2026-116330 — postgresql: postgresql: Arbitrary code execution via predictable restriction key in pg_dump restore script</li>
-<li>CVSS 8.8 · CVE-2026-116331 — postgresql: postgresql: Arbitrary code execution via aggregate optimization type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116332 — postgresql: postgresql: Arbitrary code execution via use-after-free during portal setup</li>
-<li>CVSS 8.8 · CVE-2026-116335 — postgresql: PostgreSQL: Arbitrary code execution via operator link type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116336 — postgresql: postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY</li>
-<li>CVSS 8.8 · CVE-2026-120139 — postgresql: postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations</li>
-<li>CVSS 8.8 · CVE-2026-120141 — postgresql: postgresql: Arbitrary code execution via type confusion in materialized set-returning functions</li>
-<li>CVSS 8.8 · CVE-2026-120142 — postgresql: postgresql: Arbitrary code execution via type confusion in anonymous RECORD types</li>
-<li>CVSS 8.8 · CVE-2026-120143 — postgresql: postgresql: Arbitrary code execution via use-after-free in trigger functions</li>
-<li>CVSS 8.8 · CVE-2026-120144 — postgresql: PostgreSQL: Arbitrary code execution via incomplete type-cache invalidation</li>
-<li>CVSS 8.8 · CVE-2026-120145 — postgresql: postgresql: Arbitrary code execution via system catalog replication target</li>
-<li>CVSS 8.8 · CVE-2026-120147 — postgresql: postgresql: Arbitrary code execution via use-after-free in dblink extension</li>
-<li>CVSS 8.8 · CVE-2026-120149 — postgresql: postgresql: Arbitrary code execution via foreign batch inserts</li>
-<li>CVSS 8.8 · CVE-2026-120150 — postgresql: postgresql: Arbitrary code execution via use-after-free in expanded-record domain checks</li>
-<li>CVSS 8.8 · CVE-2026-120151 — postgresql: postgresql: Arbitrary code execution via PL/pgSQL type confusion</li>
-<li>CVSS 8.1 · CVE-2026-14661 — postgresql: postgresql: Persistent Denial of Service via arbitrary file append in sslkeylogfile parameter</li>
-<li>CVSS 8.1 · CVE-2026-120148 — postgresql: postgresql: Arbitrary code execution via type confusion in extended statistics</li>
-<li>CVSS 8.0 · CVE-2026-116325 — postgresql: postgresql: Arbitrary SQL execution in reindexdb via crafted index name</li>
-<li>CVSS 7.8 · CVE-2026-116314 — postgresql: postgresql: Arbitrary code execution via crafted archive in pg_restore</li>
-<li>CVSS 7.2 · CVE-2026-6467 — postgresql: postgresql: Privilege escalation via uncontrolled search path in extension management</li>
-<li>CVSS 7.2 · CVE-2026-116313 — postgresql: postgresql: Privilege escalation via untrusted search path in vacuumdb</li>
-<li>CVSS 7.2 · CVE-2026-120153 — postgresql: postgresql: arbitrary code execution via SQL injection in extension-script substitutions</li>
 </ul>
+<p class="cve-more">…and 33 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -2462,10 +1766,8 @@
 <li>CVSS 7.8 · CVE-2026-109093 — xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write</li>
 <li>CVSS 7.8 · CVE-2026-109094 — xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow</li>
 <li>CVSS 7.8 · CVE-2026-109096 — xorg: X.Org Server XvPutImage Negative Image Size Length Bypass</li>
-<li>CVSS 7.1 · CVE-2026-109095 — xorg: glamor: prevent overflow in Xv image size</li>
-<li>CVSS 6.1 · CVE-2026-109904 — xorg: X.Org Server XRes QueryClientIds Request Size Overflow</li>
-<li>CVSS 5.5 · CVE-2026-109903 — xorg: X.Org Server XvQueryImageAttributes Negative Size Reply</li>
 </ul>
+<p class="cve-more">…and 3 more CVEs</p>
 <p><strong>Fixed packages:</strong> xorg-x11-server 1.20.11-34.el9_6.10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -2499,10 +1801,8 @@
 <li>CVSS 8.8 · CVE-2026-97380 — mariadb: mariadb: Privilege escalation via empty password in GRANT PROXY statement</li>
 <li>CVSS 8.4 · CVE-2026-107814 — mariadb: mariadb: Arbitrary code execution via insecure service account home directory</li>
 <li>CVSS 8.4 · CVE-2026-107818 — mariadb: mariadb: Privilege escalation via environment variable injection during service restart</li>
-<li>CVSS 7.7 · CVE-2026-86047 — mariadb: mariadb: SQL injection via improper identifier quoting</li>
-<li>CVSS 7.2 · CVE-2026-107823 — mariadb: mariadb: Privilege escalation via unescaped newlines in view parser</li>
-<li>CVSS 6.7 · CVE-2026-107821 — mariadb: mariadb: Arbitrary code execution via crafted FRM metadata</li>
 </ul>
+<p class="cve-more">…and 3 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -2550,13 +1850,8 @@
 <li>CVSS 5.9 · CVE-2026-109125 — unbound: unbound: DNS cache poisoning via cache side-channel leakage</li>
 <li>CVSS 5.9 · CVE-2026-129554 — unbound: unbound: Denial of Service via access to freed memory during stream connection handling</li>
 <li>CVSS 5.9 · CVE-2026-134904 — unbound: Unbound: Denial of service via stale configuration reference during fast reload</li>
-<li>CVSS 5.9 · CVE-2026-134909 — unbound: unbound: Denial of Service via race condition in TCP connection handling</li>
-<li>CVSS 5.9 · CVE-2026-134918 — unbound: Unbound: Denial of Service via invalid memory access during configuration reload</li>
-<li>CVSS 5.3 · CVE-2026-96405 — unbound: unbound: Aggregate DNS name chained pointer decompression work leads to degradation of service</li>
-<li>CVSS 5.3 · CVE-2026-137154 — unbound: unbound: Denial of Service via use-after-free during service reload</li>
-<li>CVSS 4.8 · CVE-2026-50106 — unbound: unbound: Possible insecure NXDOMAIN for non-existing records under a configured island trust anchor underneath an insecure parent</li>
-<li>CVSS 3.7 · CVE-2026-134912 — unbound: Unbound: Denial of service in DNS64 synthesis via case-sensitive domain lookups</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> unbound 1.26.3-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -2621,13 +1916,8 @@
 <li>CVSS 5.9 · CVE-2026-109125 — unbound: unbound: DNS cache poisoning via cache side-channel leakage</li>
 <li>CVSS 5.9 · CVE-2026-129554 — unbound: unbound: Denial of Service via access to freed memory during stream connection handling</li>
 <li>CVSS 5.9 · CVE-2026-134904 — unbound: Unbound: Denial of service via stale configuration reference during fast reload</li>
-<li>CVSS 5.9 · CVE-2026-134909 — unbound: unbound: Denial of Service via race condition in TCP connection handling</li>
-<li>CVSS 5.9 · CVE-2026-134918 — unbound: Unbound: Denial of Service via invalid memory access during configuration reload</li>
-<li>CVSS 5.3 · CVE-2026-96405 — unbound: unbound: Aggregate DNS name chained pointer decompression work leads to degradation of service</li>
-<li>CVSS 5.3 · CVE-2026-137154 — unbound: unbound: Denial of Service via use-after-free during service reload</li>
-<li>CVSS 4.8 · CVE-2026-50106 — unbound: unbound: Possible insecure NXDOMAIN for non-existing records under a configured island trust anchor underneath an insecure parent</li>
-<li>CVSS 3.7 · CVE-2026-134912 — unbound: Unbound: Denial of service in DNS64 synthesis via case-sensitive domain lookups</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> unbound 1.26.3-1.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -2646,10 +1936,8 @@
 <li>CVSS 7.8 · CVE-2026-109093 — xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write</li>
 <li>CVSS 7.8 · CVE-2026-109094 — xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow</li>
 <li>CVSS 7.8 · CVE-2026-109096 — xorg: X.Org Server XvPutImage Negative Image Size Length Bypass</li>
-<li>CVSS 7.1 · CVE-2026-109095 — xorg: glamor: prevent overflow in Xv image size</li>
-<li>CVSS 6.1 · CVE-2026-109904 — xorg: X.Org Server XRes QueryClientIds Request Size Overflow</li>
-<li>CVSS 5.5 · CVE-2026-109903 — xorg: X.Org Server XvQueryImageAttributes Negative Size Reply</li>
 </ul>
+<p class="cve-more">…and 3 more CVEs</p>
 <p><strong>Fixed packages:</strong> xorg-x11-server 1.20.11-34.el9_8.14</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>

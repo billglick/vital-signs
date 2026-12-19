@@ -26,6 +26,7 @@
   "worst_cvss": 6.2,
   "max_priority": "negligible",
   "severity": "Negligible",
-  "summary": "LibBPF could be made to crash or run programs if it opened a specially crafted file."
+  "summary": "LibBPF could be made to crash or run programs if it opened a specially crafted file.",
+  "cve_total": 1
  }
 ]

@@ -4,7 +4,7 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:00:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:23:34 +0000</lastBuildDate>
 <item>
 <title>Moderate · libreswan · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117143</link>
@@ -100,9 +100,8 @@
 <li>CVSS 6.5 · CVE-2026-92388 — curl: curl: FTP wildcard write callback mixup</li>
 <li>CVSS 5.9 · CVE-2024-11053 — curl: curl netrc password leak</li>
 <li>CVSS 3.7 · CVE-2026-6276 — curl: libcurl: Information disclosure due to cookie leak when reusing connections with custom Host headers</li>
-<li>CVSS 3.7 · CVE-2026-18924 — curl: libcurl: Use-after-free in HTTP/2 Server Push with shared connections</li>
-<li>CVSS 3.7 · CVE-2026-80230 — curl: curl: Public key pinning bypass allows unauthenticated connections</li>
 </ul>
+<p class="cve-more">…and 2 more CVEs</p>
 <p><strong>Fixed packages:</strong> curl 7.76.1-40.el9_8.12</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>

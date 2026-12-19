@@ -22,7 +22,8 @@
   ],
   "summary": "An update for gnupg2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
-  "package": "gnupg2"
+  "package": "gnupg2",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 dhcp \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
@@ -47,7 +48,8 @@
   ],
   "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.8 Extended Update Support",
-  "package": "dhcp"
+  "package": "dhcp",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 dhcp \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
@@ -72,7 +74,8 @@
   ],
   "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
-  "package": "dhcp"
+  "package": "dhcp",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 openscap \u00b7 RHEL 10.0 EUS, RHEL 8.10, RHEL 9.6 EUS, RHEL 10.2 EUS, RHEL 10.3, RHEL 9.8 EUS, RHEL 9.9 \u00b7 CVSS 6.1",
@@ -97,7 +100,8 @@
   ],
   "summary": "An update for openscap is now available for Red Hat Enterprise Linux.",
   "product_short": "RHEL 10.0 Extended Update Support, RHEL 8, RHEL 9.6 Extended Update Support, RHEL 10.2 Extended Update Support, RHEL 10, RHEL 9.8 Extended Update Support, RHEL 9",
-  "package": "openscap"
+  "package": "openscap",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 edk2 \u00b7 RHEL 9.9 \u00b7 CVSS 8.8",
@@ -128,7 +132,8 @@
   ],
   "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
-  "package": "edk2"
+  "package": "edk2",
+  "cve_total": 2
  },
  {
   "title": "Low \u00b7 curl \u00b7 RHEL 10.2 EUS \u00b7 CVSS 3.7",
@@ -153,7 +158,8 @@
   ],
   "summary": "An update for curl is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10.2 Extended Update Support",
-  "package": "curl"
+  "package": "curl",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 dotnet11.0 \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
@@ -178,7 +184,8 @@
   ],
   "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
-  "package": "dotnet11.0"
+  "package": "dotnet11.0",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 dhcp \u00b7 RHEL 9.9 \u00b7 CVSS 4.9",
@@ -203,7 +210,8 @@
   ],
   "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
-  "package": "dhcp"
+  "package": "dhcp",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 edk2 \u00b7 RHEL 10.3 \u00b7 CVSS 5.6",
@@ -228,7 +236,8 @@
   ],
   "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10",
-  "package": "edk2"
+  "package": "edk2",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 libxml2 \u00b7 RHEL 9.6 EUS \u00b7 CVSS 2.5",
@@ -253,7 +262,8 @@
   ],
   "summary": "An update for libxml2 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.6 Extended Update Support",
-  "package": "libxml2"
+  "package": "libxml2",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 libxml2 \u00b7 RHEL 10.0 EUS \u00b7 CVSS 2.5",
@@ -278,7 +288,8 @@
   ],
   "summary": "An update for libxml2 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10.0 Extended Update Support",
-  "package": "libxml2"
+  "package": "libxml2",
+  "cve_total": 1
  },
  {
   "title": "Low \u00b7 libarchive \u00b7 RHEL 10.3 \u00b7 CVSS 3.9",
@@ -309,6 +320,7 @@
   ],
   "summary": "An update for libarchive is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10",
-  "package": "libarchive"
+  "package": "libarchive",
+  "cve_total": 2
  }
 ]

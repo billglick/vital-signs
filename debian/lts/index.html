@@ -308,83 +308,12 @@ trademark of Software in the Public Interest, Inc.</p>
   }
   function pageSize() { return parseInt(sizeSel.value, 10) || 25; }
   function pageCount() { return Math.max(1, Math.ceil(records.length / pageSize())); }
-  // Display truncation (Bill, 2026-12-19): each alert on a list page
-  // shows only its opening prose — the header line plus the first
-  // summary paragraph, shortened to about PROSE_CHARS characters at a
-  // sentence or word boundary, with any later summary paragraphs
-  // dropped — and only its first MAX_CVES CVEs, followed by a plain
-  // "…and X more CVEs" line when the alert addresses more. This trims
-  // the RENDERED copy only: feed.json and the RSS feed always carry
-  // the full body and the complete CVE list, and the alert title
-  // still links out to the vendor advisory for the full detail.
-  var MAX_CVES = 5;
-  var PROSE_CHARS = 300;
-  function shortenProse(el) {
-    var text = el.textContent;
-    if (text.length <= PROSE_CHARS) return;
-    var slice = text.slice(0, PROSE_CHARS);
-    var cut = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('! '),
-                       slice.lastIndexOf('? '));
-    if (cut >= PROSE_CHARS * 0.4) {
-      cut += 1;
-    } else {
-      var sp = slice.lastIndexOf(' ');
-      cut = sp > 0 ? sp : PROSE_CHARS;
-    }
-    var remaining = cut;
-    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-    var nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(function (n) {
-      if (remaining <= 0) { n.textContent = ''; return; }
-      if (n.textContent.length > remaining) {
-        n.textContent = n.textContent.slice(0, remaining);
-      }
-      remaining -= n.textContent.length;
-    });
-    Array.prototype.slice.call(el.querySelectorAll('*')).forEach(function (sub) {
-      if (!sub.textContent && sub.parentNode) sub.parentNode.removeChild(sub);
-    });
-    if (!/[.!?]$/.test(text.slice(0, cut))) {
-      el.appendChild(document.createTextNode('…'));
-    }
-  }
-  function trimBody(div) {
-    var ul = div.querySelector('ul');
-    var label = null;
-    if (ul) {
-      var prev = ul.previousElementSibling;
-      if (prev && prev.tagName === 'P' &&
-          prev.textContent.indexOf('What it fixes') === 0) label = prev;
-    }
-    var anchor = label || ul;
-    var headerSeen = false;
-    var proseSeen = false;
-    Array.prototype.slice.call(div.children).forEach(function (el) {
-      if (anchor && (el === anchor || el === ul)) return;
-      if (ul && (ul.compareDocumentPosition(el) &
-                 Node.DOCUMENT_POSITION_FOLLOWING)) return;
-      if (el.tagName !== 'P') return;
-      if (!headerSeen) { headerSeen = true; return; }
-      if (el.textContent.indexOf('Fixed packages:') === 0) return;
-      if (!proseSeen) { proseSeen = true; shortenProse(el); }
-      else if (el.parentNode === div) div.removeChild(el);
-    });
-    if (!ul) return;
-    var items = Array.prototype.filter.call(ul.children, function (c) {
-      return c.tagName === 'LI';
-    });
-    if (items.length <= MAX_CVES) return;
-    for (var i = items.length - 1; i >= MAX_CVES; i--) {
-      items[i].parentNode.removeChild(items[i]);
-    }
-    var more = items.length - MAX_CVES;
-    var p = document.createElement('p');
-    p.className = 'cve-more';
-    p.textContent = '…and ' + more +
-      (more === 1 ? ' more CVE' : ' more CVEs');
-    div.insertBefore(p, ul.nextSibling);
-  }
+  // Bodies arrive already trimmed from the builder (Bill,
+  // 2026-12-19): the top-5 CVE presentation — opening prose only,
+  // first five CVEs, a "…and X more CVEs" line — is applied at emit
+  // time to the web, RSS, and JSON alike (trim_emitted_body in the
+  // builder), so the page renders each record's body_html exactly
+  // as it stands.
   function render() {
     var n = pageCount();
     if (page > n - 1) page = n - 1;
@@ -407,7 +336,6 @@ trademark of Software in the Public Interest, Inc.</p>
       var div = document.createElement('div');
       div.className = 'alert-body';
       div.innerHTML = rec.body_html || '';
-      trimBody(div);
       li.appendChild(h);
       li.appendChild(div);
       listEl.appendChild(li);

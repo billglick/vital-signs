@@ -62,6 +62,15 @@ Run by .github/workflows/verify-and-promote.yml on every push to the
     best-effort with zero CVE references and enriched on a later run —
     incomplete data is included, never held back.
   * Item count >= 1 per feed.
+  * Top-5 CVE presentation (Bill, 2026-12-19 — across the board:
+    web, RSS, and JSON alike). Each item body lists at most 5 CVEs;
+    when the advisory addresses more, a "…and X more CVEs" line
+    follows the list. The JSON record's cves array likewise carries
+    only the first 5 entries, its body_html shows the same five, and
+    a cve_total field carries the full count — which must agree with
+    the total the XML twin's body implies (listed + "more"). The
+    builder's internal store keeps the complete lists; only the
+    emitted presentation is trimmed.
   * The channel lastBuildDate is fresh: within 3 hours of the run.
     (Each JSON file is a bare array of records with no generated-timestamp
     field; it is written by the same builder run as its XML twin, so the
@@ -236,24 +245,26 @@ def check_cve_order(where, scores):
 
 
 def validate_xml(path, severity, kind="rhel"):
-    """Returns (ids, last_build_date, newest_id)."""
+    """Returns (ids, last_build_date, newest_id, cve_totals), where
+    cve_totals maps each advisory ID to the total CVE count its body
+    implies (listed entries + the "…and X more CVEs" line)."""
     label = path  # full relative path: both feeds are named feed.xml
     try:
         tree = ET.parse(path)
     except ET.ParseError as e:
         err(f"{label}: not well-formed XML: {e}")
-        return set(), None, None
+        return set(), None, None, {}
     except OSError as e:
         err(f"{label}: cannot read {path}: {e}")
-        return set(), None, None
+        return set(), None, None, {}
     root = tree.getroot()
     if root.tag != "rss":
         err(f"{label}: root element is <{root.tag}>, expected <rss>")
-        return set(), None, None
+        return set(), None, None, {}
     channel = root.find("channel")
     if channel is None:
         err(f"{label}: no <channel> element")
-        return set(), None, None
+        return set(), None, None, {}
 
     lbd_raw = channel.findtext("lastBuildDate")
     last_build = parse_date(lbd_raw, f"{label} channel lastBuildDate")
@@ -268,6 +279,7 @@ def validate_xml(path, severity, kind="rhel"):
     if len(items) < 1:
         err(f"{label}: item count is 0")
     ids = set()
+    totals = {}
     newest_id, newest_pub = None, None
     for i, item in enumerate(items):
         guid = (item.findtext("guid") or "").strip()
@@ -326,30 +338,43 @@ def validate_xml(path, severity, kind="rhel"):
             m = LI_CVSS_RE.match(li.strip())
             li_scores.append(float(m.group(1)) if m else None)
         check_cve_order(where, li_scores)
+        # Top-5 presentation (Bill, 2026-12-19): the body lists at
+        # most five CVEs; the implied total (listed + "more") is
+        # cross-checked against the JSON twin's cve_total in
+        # validate_pair.
+        more_m = re.search(
+            r'<p class="cve-more">…and (\d+) more CVEs?</p>', content)
+        if len(li_scores) > 5:
+            err(f"{where}: body lists {len(li_scores)} CVEs; the "
+                f"top-5 presentation allows at most 5")
+        if guid:
+            totals[guid] = len(li_scores) + \
+                (int(more_m.group(1)) if more_m else 0)
         if guid:
             if guid in ids:
                 err(f"{where}: duplicate advisory ID in {label}")
             ids.add(guid)
         if pub is not None and (newest_pub is None or pub > newest_pub):
             newest_pub, newest_id = pub, guid
-    return ids, last_build, newest_id
+    return ids, last_build, newest_id, totals
 
 
 def validate_json(path, severity, kind="rhel"):
-    """Returns set of advisory IDs."""
+    """Returns (set of advisory IDs, cve_totals by advisory ID)."""
     label = path  # full relative path: both feeds are named feed.json
     try:
         with open(path, encoding="utf-8") as f:
             records = json.load(f)
     except (OSError, json.JSONDecodeError) as e:
         err(f"{label}: cannot parse: {e}")
-        return set()
+        return set(), {}
     if not isinstance(records, list):
         err(f"{label}: top level is not a JSON array")
-        return set()
+        return set(), {}
     if len(records) < 1:
         err(f"{label}: item count is 0")
     ids = set()
+    totals = {}
     for i, rec in enumerate(records):
         if not isinstance(rec, dict):
             err(f"{label} record {i}: not an object")
@@ -386,11 +411,45 @@ def validate_json(path, severity, kind="rhel"):
         check_cve_order(where, [c.get("cvss") if isinstance(c, dict)
                                 else None
                                 for c in rec.get("cves") or []])
+        # Top-5 presentation (Bill, 2026-12-19): the cves array
+        # carries only the first five entries, cve_total carries the
+        # full count, and body_html shows the same five plus the
+        # matching "…and X more CVEs" line when the total exceeds 5.
+        cves_arr = rec.get("cves") or []
+        total = rec.get("cve_total")
+        if isinstance(total, bool) or not isinstance(total, int):
+            err(f"{where}: cve_total {total!r} missing or not an "
+                f"integer")
+            total = None
+        if len(cves_arr) > 5:
+            err(f"{where}: cves array has {len(cves_arr)} entries; "
+                f"the top-5 presentation allows at most 5")
+        body_html = rec.get("body_html") or ""
+        body_lis = body_html.count("<li>")
+        if body_lis != len(cves_arr):
+            err(f"{where}: body_html lists {body_lis} CVEs but the "
+                f"cves array has {len(cves_arr)}")
+        if total is not None:
+            if adv_id:
+                totals[adv_id] = total
+            if total < len(cves_arr):
+                err(f"{where}: cve_total {total} is less than the "
+                    f"{len(cves_arr)} cves the record carries")
+            if total > 5:
+                more = total - 5
+                noun = "CVE" if more == 1 else "CVEs"
+                if f"…and {more} more {noun}" not in body_html:
+                    err(f"{where}: body_html lacks the '…and {more} "
+                        f"more {noun}' line its cve_total {total} "
+                        f"requires")
+            elif " more CVE" in body_html:
+                err(f"{where}: body_html has a 'more CVE' line but "
+                    f"cve_total is {total} (not above 5)")
         if adv_id:
             if adv_id in ids:
                 err(f"{where}: duplicate advisory ID in {label}")
             ids.add(adv_id)
-    return ids
+    return ids, totals
 
 
 def validate_pair(xml_path, json_path, severity, kind="rhel"):
@@ -402,14 +461,23 @@ def validate_pair(xml_path, json_path, severity, kind="rhel"):
     subset of the JSON full set — an RSS advisory missing from the
     JSON fails; JSON advisories beyond the RSS window are expected
     and are not an error."""
-    xml_ids, last_build, newest_id = validate_xml(xml_path, severity, kind)
-    json_ids = validate_json(json_path, severity, kind)
+    xml_ids, last_build, newest_id, xml_totals = validate_xml(
+        xml_path, severity, kind)
+    json_ids, json_totals = validate_json(json_path, severity, kind)
 
     if xml_ids and json_ids and not xml_ids <= json_ids:
         only_xml = sorted(xml_ids - json_ids)
         err(f"RSS advisory IDs are not a subset of the JSON set "
             f"between {xml_path} and {json_path}: "
             f"only in XML: {only_xml}")
+    # Top-5 presentation (Bill, 2026-12-19): the total CVE count the
+    # XML body implies (listed + "more") must equal the JSON record's
+    # cve_total for the same advisory.
+    for adv_id in sorted(xml_ids & json_ids):
+        xt, jt = xml_totals.get(adv_id), json_totals.get(adv_id)
+        if xt is not None and jt is not None and xt != jt:
+            err(f"{adv_id}: XML body implies {xt} CVEs but the JSON "
+                f"cve_total is {jt} between {xml_path} and {json_path}")
     return len(xml_ids), last_build, newest_id
 
 

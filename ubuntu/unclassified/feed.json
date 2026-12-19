@@ -20,7 +20,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-8101-1 introduced a regression in Vim."
+  "summary": "USN-8101-1 introduced a regression in Vim.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 rsync \u00b7 noble, jammy",
@@ -43,7 +44,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-9222-1 introduced a regression in rsync"
+  "summary": "USN-9222-1 introduced a regression in rsync",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 hplip \u00b7 stonking, resolute, noble, jammy",
@@ -70,7 +72,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-9037-1 introduced a regression in HPLIP"
+  "summary": "USN-9037-1 introduced a regression in HPLIP",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 python-certbot \u00b7 stonking",
@@ -91,7 +94,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "The default ECDSA curve type was changed to P-384."
+  "summary": "The default ECDSA curve type was changed to P-384.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 varnish \u00b7 noble",
@@ -112,7 +116,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-9709-1 introduced a regression in Varnish"
+  "summary": "USN-9709-1 introduced a regression in Varnish",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 python-certbot \u00b7 resolute, noble",
@@ -135,7 +140,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "The default ECDSA curve type was changed to P-384."
+  "summary": "The default ECDSA curve type was changed to P-384.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 cups \u00b7 stonking, resolute, noble, jammy",
@@ -162,7 +168,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-9753-1 introduced a regression in CUPS."
+  "summary": "USN-9753-1 introduced a regression in CUPS.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 rust-sudo-rs \u00b7 stonking, resolute",
@@ -185,7 +192,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "sudo-rs could be made to expose sensitive information."
+  "summary": "sudo-rs could be made to expose sensitive information.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 opensaml \u00b7 stonking, resolute, noble, jammy",
@@ -212,7 +220,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "Several security issues were fixed in OpenSAML."
+  "summary": "Several security issues were fixed in OpenSAML.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 nghttp2 \u00b7 resolute, noble, jammy",
@@ -237,7 +246,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-8495-1 introduced a regression in nghttp2"
+  "summary": "USN-8495-1 introduced a regression in nghttp2",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 exim4 \u00b7 stonking, resolute, noble, jammy",
@@ -264,7 +274,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-8228-1 introduced a regression in Exim."
+  "summary": "USN-8228-1 introduced a regression in Exim.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 ca-certificates \u00b7 stonking, resolute, noble, jammy",
@@ -291,7 +302,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "The CA certificates in the ca-certificates package were updated."
+  "summary": "The CA certificates in the ca-certificates package were updated.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 apache2 \u00b7 resolute, noble, jammy",
@@ -316,7 +328,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-9016-1 introduced a regression in Apache HTTP Server"
+  "summary": "USN-9016-1 introduced a regression in Apache HTTP Server",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 ruby3.3, ruby3.2, ruby3.0 \u00b7 stonking, resolute, noble, jammy",
@@ -343,7 +356,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "Several security issues were fixed in Ruby."
+  "summary": "Several security issues were fixed in Ruby.",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 hplip \u00b7 stonking, resolute, noble, jammy",
@@ -370,7 +384,8 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "USN-9037-1 introduced a regression in HPLIP"
+  "summary": "USN-9037-1 introduced a regression in HPLIP",
+  "cve_total": 0
  },
  {
   "title": "Unclassified \u00b7 cloud-init \u00b7 stonking, resolute",
@@ -393,6 +408,7 @@
   "worst_cvss": null,
   "max_priority": null,
   "severity": "Unclassified",
-  "summary": "cloud-init would allow unauthorized access to user accounts under certain circumstances."
+  "summary": "cloud-init would allow unauthorized access to user accounts under certain circumstances.",
+  "cve_total": 0
  }
 ]

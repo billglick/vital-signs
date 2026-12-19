@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:00:14 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:23:43 +0000</lastBuildDate>
 <item>
 <title>Latest · dropbear · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
@@ -56,17 +56,8 @@
 <li>CVSS 9.2 · CVE-2026-150630</li>
 <li>CVSS 9.2 · CVE-2026-150691</li>
 <li>CVSS 9.2 · CVE-2026-151113</li>
-<li>CVSS 8.7 · CVE-2024-8928</li>
-<li>CVSS 8.7 · CVE-2026-150185</li>
-<li>CVSS 8.2 · CVE-2026-150739</li>
-<li>CVSS 6.9 · CVE-2026-151055</li>
-<li>CVSS 6.9 · CVE-2026-151056</li>
-<li>CVSS 6.9 · CVE-2026-151083</li>
-<li>CVSS 6.9 · CVE-2026-151112</li>
-<li>CVSS 6.3 · CVE-2026-150690</li>
-<li>CVSS 6.3 · CVE-2026-150728</li>
-<li>CVSS 5.3 · CVE-2026-150387</li>
 </ul>
+<p class="cve-more">…and 10 more CVEs</p>
 <p><strong>Fixed packages:</strong> php8.4 8.4.29-1~deb13u1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -81,27 +72,14 @@
 <category>pkg:samba</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>samba</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6719-1 · Issued: December 17, 2026</p>
 <p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
-<p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.1 · CVE-2026-151236</li>
 <li>CVSS 7.5 · CVE-2026-125628</li>
 <li>CVSS 6.5 · CVE-2026-125627</li>
 <li>CVSS 4.3 · CVE-2026-125635</li>
 <li>CVE-2026-120375</li>
-<li>CVE-2026-125632</li>
-<li>CVE-2026-125636</li>
-<li>CVE-2026-135112</li>
-<li>CVE-2026-135113</li>
-<li>CVE-2026-135115</li>
-<li>CVE-2026-142144</li>
-<li>CVE-2026-142145</li>
-<li>CVE-2026-142146</li>
-<li>CVE-2026-142147</li>
-<li>CVE-2026-142149</li>
-<li>CVE-2026-154252</li>
-<li>CVE-2026-154253</li>
-<li>CVE-2026-154254</li>
 </ul>
+<p class="cve-more">…and 13 more CVEs</p>
 <p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -156,123 +134,8 @@
 <li>CVSS 8.8 · CVE-2026-145925</li>
 <li>CVSS 8.8 · CVE-2026-145927</li>
 <li>CVSS 8.4 · CVE-2026-145924</li>
-<li>CVSS 8.1 · CVE-2026-143230</li>
-<li>CVSS 8.1 · CVE-2026-143289</li>
-<li>CVSS 7.8 · CVE-2026-98364</li>
-<li>CVSS 7.8 · CVE-2026-143223</li>
-<li>CVSS 7.8 · CVE-2026-143471</li>
-<li>CVSS 7.8 · CVE-2026-143483</li>
-<li>CVSS 7.8 · CVE-2026-143633</li>
-<li>CVSS 7.8 · CVE-2026-143650</li>
-<li>CVSS 7.8 · CVE-2026-143661</li>
-<li>CVSS 7.5 · CVE-2026-143188</li>
-<li>CVSS 7.5 · CVE-2026-143231</li>
-<li>CVSS 7.5 · CVE-2026-143240</li>
-<li>CVSS 7.5 · CVE-2026-143510</li>
-<li>CVSS 7.3 · CVE-2026-143546</li>
-<li>CVE-2026-99522</li>
-<li>CVE-2026-143053</li>
-<li>CVE-2026-143094</li>
-<li>CVE-2026-143166</li>
-<li>CVE-2026-143187</li>
-<li>CVE-2026-143194</li>
-<li>CVE-2026-143206</li>
-<li>CVE-2026-143207</li>
-<li>CVE-2026-143208</li>
-<li>CVE-2026-143214</li>
-<li>CVE-2026-143225</li>
-<li>CVE-2026-143227</li>
-<li>CVE-2026-143232</li>
-<li>CVE-2026-143242</li>
-<li>CVE-2026-143245</li>
-<li>CVE-2026-143246</li>
-<li>CVE-2026-143250</li>
-<li>CVE-2026-143251</li>
-<li>CVE-2026-143259</li>
-<li>CVE-2026-143268</li>
-<li>CVE-2026-143271</li>
-<li>CVE-2026-143278</li>
-<li>CVE-2026-143286</li>
-<li>CVE-2026-143288</li>
-<li>CVE-2026-143291</li>
-<li>CVE-2026-143293</li>
-<li>CVE-2026-143297</li>
-<li>CVE-2026-143302</li>
-<li>CVE-2026-143311</li>
-<li>CVE-2026-143312</li>
-<li>CVE-2026-143316</li>
-<li>CVE-2026-143323</li>
-<li>CVE-2026-143324</li>
-<li>CVE-2026-143329</li>
-<li>CVE-2026-143339</li>
-<li>CVE-2026-143341</li>
-<li>CVE-2026-143342</li>
-<li>CVE-2026-143344</li>
-<li>CVE-2026-143346</li>
-<li>CVE-2026-143353</li>
-<li>CVE-2026-143358</li>
-<li>CVE-2026-143363</li>
-<li>CVE-2026-143377</li>
-<li>CVE-2026-143470</li>
-<li>CVE-2026-143472</li>
-<li>CVE-2026-143484</li>
-<li>CVE-2026-143490</li>
-<li>CVE-2026-143502</li>
-<li>CVE-2026-143503</li>
-<li>CVE-2026-143504</li>
-<li>CVE-2026-143505</li>
-<li>CVE-2026-143521</li>
-<li>CVE-2026-143530</li>
-<li>CVE-2026-143545</li>
-<li>CVE-2026-143560</li>
-<li>CVE-2026-143566</li>
-<li>CVE-2026-143576</li>
-<li>CVE-2026-143579</li>
-<li>CVE-2026-143594</li>
-<li>CVE-2026-143599</li>
-<li>CVE-2026-143605</li>
-<li>CVE-2026-143612</li>
-<li>CVE-2026-143614</li>
-<li>CVE-2026-143616</li>
-<li>CVE-2026-143618</li>
-<li>CVE-2026-143626</li>
-<li>CVE-2026-143640</li>
-<li>CVE-2026-143641</li>
-<li>CVE-2026-143643</li>
-<li>CVE-2026-143652</li>
-<li>CVE-2026-143653</li>
-<li>CVE-2026-143660</li>
-<li>CVE-2026-143664</li>
-<li>CVE-2026-143676</li>
-<li>CVE-2026-143679</li>
-<li>CVE-2026-143683</li>
-<li>CVE-2026-143686</li>
-<li>CVE-2026-143687</li>
-<li>CVE-2026-143689</li>
-<li>CVE-2026-143692</li>
-<li>CVE-2026-143697</li>
-<li>CVE-2026-143699</li>
-<li>CVE-2026-143700</li>
-<li>CVE-2026-143701</li>
-<li>CVE-2026-143702</li>
-<li>CVE-2026-143703</li>
-<li>CVE-2026-143715</li>
-<li>CVE-2026-143716</li>
-<li>CVE-2026-143720</li>
-<li>CVE-2026-143721</li>
-<li>CVE-2026-143738</li>
-<li>CVE-2026-143745</li>
-<li>CVE-2026-143752</li>
-<li>CVE-2026-143753</li>
-<li>CVE-2026-143759</li>
-<li>CVE-2026-143763</li>
-<li>CVE-2026-143766</li>
-<li>CVE-2026-143775</li>
-<li>CVE-2026-143783</li>
-<li>CVE-2026-143784</li>
-<li>CVE-2026-145915</li>
-<li>CVE-2026-145926</li>
 </ul>
+<p class="cve-more">…and 116 more CVEs</p>
 <p><strong>Fixed packages:</strong> linux 6.12.122-1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -327,16 +190,8 @@
 <li>CVSS 7.1 · CVE-2026-59691</li>
 <li>CVSS 7.1 · CVE-2026-125707</li>
 <li>CVSS 6.5 · CVE-2026-53702</li>
-<li>CVSS 6.5 · CVE-2026-119727</li>
-<li>CVSS 6.5 · CVE-2026-119728</li>
-<li>CVSS 6.5 · CVE-2026-119729</li>
-<li>CVSS 6.5 · CVE-2026-121259</li>
-<li>CVSS 6.5 · CVE-2026-121611</li>
-<li>CVSS 6.5 · CVE-2026-125706</li>
-<li>CVSS 6.5 · CVE-2026-125734</li>
-<li>CVSS 6.1 · CVE-2026-121601</li>
-<li>CVSS 3.7 · CVE-2026-14935</li>
 </ul>
+<p class="cve-more">…and 9 more CVEs</p>
 <p><strong>Fixed packages:</strong> gst-plugins-bad1.0 1.26.2-3+deb13u4 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -409,18 +264,8 @@
 <li>CVSS 7.8 · CVE-2026-18298</li>
 <li>CVSS 7.8 · CVE-2026-18299</li>
 <li>CVSS 7.6 · CVE-2026-53705</li>
-<li>CVSS 7.5 · CVE-2026-18649</li>
-<li>CVSS 7.5 · CVE-2026-121629</li>
-<li>CVSS 6.6 · CVE-2026-73433</li>
-<li>CVSS 6.1 · CVE-2026-73434</li>
-<li>CVSS 6.1 · CVE-2026-73471</li>
-<li>CVSS 6.1 · CVE-2026-73472</li>
-<li>CVSS 5.5 · CVE-2026-46471</li>
-<li>CVSS 5.5 · CVE-2026-73473</li>
-<li>CVSS 5.5 · CVE-2026-125041</li>
-<li>CVSS 4.4 · CVE-2026-88914</li>
-<li>CVSS 3.3 · CVE-2026-17072</li>
 </ul>
+<p class="cve-more">…and 11 more CVEs</p>
 <p><strong>Fixed packages:</strong> gst-plugins-good1.0 1.26.2-1+deb13u3 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>

@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:00:18 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:23:47 +0000</lastBuildDate>
 <item>
 <title>Medium · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
 <link>https://ubuntu.com/security/notices/USN-9886-1</link>
@@ -25,14 +25,8 @@
 <li>CVE-2026-124334 — Ubuntu priority: medium</li>
 <li>CVE-2026-111878 — Ubuntu priority: medium</li>
 <li>CVE-2026-124333 — Ubuntu priority: medium</li>
-<li>CVE-2026-111950 — Ubuntu priority: medium</li>
-<li>CVE-2026-125700 — Ubuntu priority: medium</li>
-<li>CVE-2026-111951 — Ubuntu priority: medium</li>
-<li>CVE-2026-111481 — Ubuntu priority: medium</li>
-<li>CVE-2026-111954 — Ubuntu priority: medium</li>
-<li>CVE-2026-111480 — Ubuntu priority: medium</li>
-<li>CVE-2026-111952 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 7 more CVEs</p>
 <p><strong>Fixed packages:</strong> curl 8.20.0-2ubuntu11.2 (stonking), curl 8.18.0-1ubuntu2.9 (resolute), curl 8.5.0-2ubuntu10.17 (noble), curl 7.81.0-1ubuntu1.32 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -55,47 +49,8 @@
 <li>CVSS 8.8 · CVE-2020-25722 — Ubuntu priority: medium</li>
 <li>CVSS 8.8 · CVE-2026-58222 — Ubuntu priority: medium</li>
 <li>CVSS 8.8 · CVE-2026-58221 — Ubuntu priority: medium</li>
-<li>CVSS 8.3 · CVE-2026-120972 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-151236 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-125628 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2023-4154 — Ubuntu priority: medium</li>
-<li>CVSS 7.4 · CVE-2026-126983 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2021-3671 — Ubuntu priority: low</li>
-<li>CVSS 6.5 · CVE-2023-4091 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2026-58224 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2021-3670 — Ubuntu priority: low</li>
-<li>CVSS 6.5 · CVE-2023-42669 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2026-125627 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2019-14907 — Ubuntu priority: low</li>
-<li>CVSS 6.1 · CVE-2026-15779 — Ubuntu priority: medium</li>
-<li>CVSS 5.9 · CVE-2026-135111 — Ubuntu priority: medium</li>
-<li>CVSS 5.9 · CVE-2022-2127 — Ubuntu priority: medium</li>
-<li>CVSS 5.9 · CVE-2016-2124 — Ubuntu priority: medium</li>
-<li>CVSS 5.9 · CVE-2023-0922 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2022-1615 — Ubuntu priority: low</li>
-<li>CVSS 5.4 · CVE-2019-14902 — Ubuntu priority: low</li>
-<li>CVSS 5.3 · CVE-2026-58216 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-58218 — Ubuntu priority: medium</li>
-<li>CVSS 4.9 · CVE-2026-120378 — Ubuntu priority: medium</li>
-<li>CVSS 4.3 · CVE-2018-14628 — Ubuntu priority: low</li>
-<li>CVSS 4.3 · CVE-2022-32742 — Ubuntu priority: low</li>
-<li>CVSS 2.5 · CVE-2021-43566 — Ubuntu priority: low</li>
-<li>CVE-2026-142146 — Ubuntu priority: medium</li>
-<li>CVE-2026-154254 — Ubuntu priority: medium</li>
-<li>CVE-2026-142147 — Ubuntu priority: medium</li>
-<li>CVE-2026-135112 — Ubuntu priority: medium</li>
-<li>CVE-2026-125636 — Ubuntu priority: medium</li>
-<li>CVE-2026-142144 — Ubuntu priority: medium</li>
-<li>CVE-2026-125632 — Ubuntu priority: medium</li>
-<li>CVE-2026-135113 — Ubuntu priority: medium</li>
-<li>CVE-2026-154253 — Ubuntu priority: medium</li>
-<li>CVE-2026-142149 — Ubuntu priority: medium</li>
-<li>CVE-2026-142145 — Ubuntu priority: medium</li>
-<li>CVE-2026-120375 — Ubuntu priority: medium</li>
-<li>CVE-2026-135115 — Ubuntu priority: medium</li>
-<li>CVE-2026-6949 — Ubuntu priority: medium</li>
-<li>CVE-2026-154252 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 40 more CVEs</p>
 <p><strong>Fixed packages:</strong> samba 2:4.23.6+dfsg-1ubuntu2.8 (resolute), samba 2:4.19.5+dfsg-4ubuntu9.12 (noble), samba 2:4.15.13+dfsg-0ubuntu1.17 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -119,13 +74,8 @@
 <li>CVSS 9.1 · CVE-2026-151129 — Ubuntu priority: medium</li>
 <li>CVSS 7.5 · CVE-2026-148636 — Ubuntu priority: medium</li>
 <li>CVSS 6.2 · CVE-2026-139842 — Ubuntu priority: medium</li>
-<li>CVSS 5.9 · CVE-2025-40909 — Ubuntu priority: medium</li>
-<li>CVSS 5.7 · CVE-2026-15534 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-139843 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-139845 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-139841 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-40558 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> perl 5.42.3-1ubuntu0.2 (stonking), perl 5.40.1-7ubuntu0.7 (resolute), perl 5.38.2-3.2ubuntu0.9 (noble), perl 5.34.0-3ubuntu1.13 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -184,14 +134,8 @@
 <li>CVE-2026-105946 — Ubuntu priority: medium</li>
 <li>CVE-2026-15037 — Ubuntu priority: medium</li>
 <li>CVE-2026-131915 — Ubuntu priority: medium</li>
-<li>CVE-2026-116337 — Ubuntu priority: medium</li>
-<li>CVE-2026-78253 — Ubuntu priority: medium</li>
-<li>CVE-2026-19248 — Ubuntu priority: medium</li>
-<li>CVE-2026-9499 — Ubuntu priority: medium</li>
-<li>CVE-2026-107479 — Ubuntu priority: medium</li>
-<li>CVE-2026-103645 — Ubuntu priority: medium</li>
-<li>CVE-2026-82292 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 7 more CVEs</p>
 <p><strong>Fixed packages:</strong> qtbase-opensource-src 5.15.18+dfsg-1ubuntu1+esm3 (resolute), qtbase-opensource-src 5.15.13+dfsg-1ubuntu1+esm4 (noble), qtbase-opensource-src 5.15.3+dfsg-2ubuntu0.2+esm6 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -521,13 +465,8 @@
 <li>CVSS 6.5 · CVE-2026-13346 — Ubuntu priority: medium</li>
 <li>CVSS 5.3 · CVE-2026-44431 — Ubuntu priority: medium</li>
 <li>CVSS 5.3 · CVE-2026-97688 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-45409 — Ubuntu priority: medium</li>
-<li>CVSS 4.4 · CVE-2026-25645 — Ubuntu priority: low</li>
-<li>CVE-2026-1703 — Ubuntu priority: low</li>
-<li>CVE-2026-6357 — Ubuntu priority: medium</li>
-<li>CVE-2026-3219 — Ubuntu priority: medium</li>
-<li>CVE-2025-8869 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> python-pip 25.1.1+dfsg-1ubuntu2+esm6 (resolute), python-pip 24.0+dfsg-1ubuntu1.3+esm6 (noble), python-pip 22.0.2+dfsg-1ubuntu0.7+esm6 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -548,20 +487,8 @@
 <li>CVE-2026-114583 — Ubuntu priority: medium</li>
 <li>CVE-2026-19672 — Ubuntu priority: medium</li>
 <li>CVE-2026-124249 — Ubuntu priority: medium</li>
-<li>CVE-2026-116566 — Ubuntu priority: medium</li>
-<li>CVE-2026-115559 — Ubuntu priority: medium</li>
-<li>CVE-2026-19552 — Ubuntu priority: medium</li>
-<li>CVE-2026-87910 — Ubuntu priority: medium</li>
-<li>CVE-2026-17084 — Ubuntu priority: medium</li>
-<li>CVE-2026-12345 — Ubuntu priority: medium</li>
-<li>CVE-2026-16052 — Ubuntu priority: medium</li>
-<li>CVE-2026-147483 — Ubuntu priority: medium</li>
-<li>CVE-2026-6879 — Ubuntu priority: medium</li>
-<li>CVE-2026-115791 — Ubuntu priority: medium</li>
-<li>CVE-2026-18503 — Ubuntu priority: medium</li>
-<li>CVE-2026-15806 — Ubuntu priority: medium</li>
-<li>CVE-2026-103995 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 13 more CVEs</p>
 <p><strong>Fixed packages:</strong> python3.12 3.12.3-1ubuntu0.19 (noble)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -622,32 +549,8 @@
 <li>CVSS 5.9 · CVE-2026-104038 — Ubuntu priority: medium</li>
 <li>CVSS 5.8 · CVE-2026-104036 — Ubuntu priority: medium</li>
 <li>CVSS 5.5 · CVE-2026-104043 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-146566 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-90995 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104031 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104032 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-68742 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104041 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104035 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104030 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-80048 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-149757 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104037 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104042 — Ubuntu priority: medium</li>
-<li>CVSS 5.4 · CVE-2026-104033 — Ubuntu priority: medium</li>
-<li>CVSS 5.4 · CVE-2026-90462 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-104047 — Ubuntu priority: medium</li>
-<li>CVSS 4.7 · CVE-2026-104034 — Ubuntu priority: medium</li>
-<li>CVSS 4.7 · CVE-2026-104045 — Ubuntu priority: medium</li>
-<li>CVSS 4.7 · CVE-2026-104039 — Ubuntu priority: medium</li>
-<li>CVSS 4.7 · CVE-2026-88252 — Ubuntu priority: medium</li>
-<li>CVSS 4.0 · CVE-2026-90463 — Ubuntu priority: medium</li>
-<li>CVSS 4.0 · CVE-2026-90996 — Ubuntu priority: medium</li>
-<li>CVSS 4.0 · CVE-2026-90994 — Ubuntu priority: medium</li>
-<li>CVSS 3.3 · CVE-2026-68744 — Ubuntu priority: medium</li>
-<li>CVSS 3.3 · CVE-2026-104029 — Ubuntu priority: medium</li>
-<li>CVSS 3.3 · CVE-2026-149758 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 25 more CVEs</p>
 <p><strong>Fixed packages:</strong> sssd 2.12.0-1ubuntu5.8 (resolute), sssd 2.9.4-1.1ubuntu6.12 (noble), sssd 2.6.3-1ubuntu3.11 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -879,64 +782,8 @@
 <li>CVSS 9.8 · CVE-2026-65637 — Ubuntu priority: medium</li>
 <li>CVSS 9.8 · CVE-2026-133325 — Ubuntu priority: medium</li>
 <li>CVSS 9.8 · CVE-2026-138046 — Ubuntu priority: medium</li>
-<li>CVSS 9.8 · CVE-2026-136989 — Ubuntu priority: medium</li>
-<li>CVSS 9.8 · CVE-2026-94232 — Ubuntu priority: medium</li>
-<li>CVSS 9.8 · CVE-2026-76183 — Ubuntu priority: medium</li>
-<li>CVSS 9.8 · CVE-2026-135902 — Ubuntu priority: medium</li>
-<li>CVSS 9.8 · CVE-2026-136767 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-101356 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-59084 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-116561 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-68525 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-59083 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-53434 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-135329 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-65182 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-137115 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-55276 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-135281 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-86350 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-118028 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-118580 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-95517 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-66422 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-80353 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-101296 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-65183 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-68569 — Ubuntu priority: medium</li>
-<li>CVSS 8.1 · CVE-2026-77762 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-88041 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-118233 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-65927 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-118436 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-68763 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-79677 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-87022 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-77791 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-135103 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-132614 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-93446 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-116600 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-78383 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-133868 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-136450 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-137918 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-116830 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-137599 — Ubuntu priority: medium</li>
-<li>CVSS 7.3 · CVE-2026-75973 — Ubuntu priority: medium</li>
-<li>CVSS 7.3 · CVE-2026-78437 — Ubuntu priority: medium</li>
-<li>CVSS 7.3 · CVE-2026-53404 — Ubuntu priority: medium</li>
-<li>CVSS 7.3 · CVE-2026-117517 — Ubuntu priority: medium</li>
-<li>CVSS 7.3 · CVE-2026-106012 — Ubuntu priority: medium</li>
-<li>CVSS 6.8 · CVE-2026-73180 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2026-74048 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2026-73581 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2026-55956 — Ubuntu priority: medium</li>
-<li>CVSS 6.1 · CVE-2026-74049 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-121649 — Ubuntu priority: medium</li>
-<li>CVSS 3.7 · CVE-2026-77756 — Ubuntu priority: medium</li>
-<li>CVE-2026-136824 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 57 more CVEs</p>
 <p><strong>Fixed packages:</strong> tomcat10 10.1.63~us1-0ubuntu1~26.10.1 (stonking), tomcat11 11.0.30~us1-0ubuntu1~26.10.1 (stonking), tomcat9 9.0.125~us1-0ubuntu2~26.10.1 (stonking), tomcat10 10.1.63~us1-0ubuntu1~26.04.1 (resolute), tomcat11 11.0.30~us1-0ubuntu1~26.04.1 (resolute), tomcat9 9.0.125~us1-0ubuntu2~26.04.1 (resolute), tomcat10 10.1.63~us1-0ubuntu1~24.04.1 (noble), tomcat9 9.0.125~us1-0ubuntu2~24.04.1 (noble)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -1219,8 +1066,8 @@
 <li>CVSS 5.3 · CVE-2026-141133 — Ubuntu priority: medium</li>
 <li>CVSS 5.3 · CVE-2026-141132 — Ubuntu priority: medium</li>
 <li>CVSS 5.3 · CVE-2026-137663 — Ubuntu priority: medium</li>
-<li>CVSS 4.4 · CVE-2026-141138 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 1 more CVE</p>
 <p><strong>Fixed packages:</strong> nginx 1.28.3-2ubuntu1.16 (resolute), nginx 1.24.0-2ubuntu7.23 (noble), nginx 1.18.0-6ubuntu14.25 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
@@ -1261,10 +1108,8 @@
 <li>CVE-2026-93777 — Ubuntu priority: medium</li>
 <li>CVE-2026-90470 — Ubuntu priority: medium</li>
 <li>CVE-2026-50582 — Ubuntu priority: medium</li>
-<li>CVE-2026-93842 — Ubuntu priority: medium</li>
-<li>CVE-2026-93835 — Ubuntu priority: medium</li>
-<li>CVE-2026-93831 — Ubuntu priority: medium</li>
 </ul>
+<p class="cve-more">…and 3 more CVEs</p>
 <p><strong>Fixed packages:</strong> mbedtls 3.6.5-0.1ubuntu2+esm3 (resolute), mbedtls 2.28.8-1ubuntu0.1~esm4 (noble), mbedtls 2.28.0-1ubuntu0.1~esm4 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
