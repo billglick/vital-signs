@@ -1,5 +1,49 @@
 [
  {
+  "title": "LTS \u00b7 wordpress \u00b7 bookworm \u00b7 CVSS 8.9",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>wordpress</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4996-1 \u00b7 Issued: December 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-64638\">CVE-2026-64638</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-65640\">CVE-2026-65640</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87902\">CVE-2026-87902</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119977\">CVE-2026-119977</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93485\">CVE-2026-93485</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> wordpress 6.1.17+dfsg1-0+deb12u1 (bookworm)</p>",
+  "id": "DLA-4996-1",
+  "stream": "DLA",
+  "package": "wordpress",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "6.1.17+dfsg1-0+deb12u1"
+  },
+  "fixed_packages": [
+   "wordpress 6.1.17+dfsg1-0+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-19",
+  "pubDate": "Sat, 19 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-4996-1",
+  "cves": [
+   {
+    "id": "CVE-2026-64638",
+    "cvss": 8.9
+   },
+   {
+    "id": "CVE-2026-65640",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-87902",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-119977",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-93485",
+    "cvss": 7.1
+   }
+  ],
+  "worst_cvss": 8.9,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 7
+ },
+ {
   "title": "LTS \u00b7 expat \u00b7 bookworm \u00b7 CVSS 8.2",
   "body_html": "<p><strong>LTS</strong> security update for <strong>expat</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4995-1 \u00b7 Issued: December 19, 2026</p>\n<p>expat is an XML parsing C library. An attacker who can supply a document can crash the process that parses it, and, according to upstream, possibly corrupt its heap, or make that process spend far more time and memory than the document size suggests.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-118370\">CVE-2026-118370</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-113351\">CVE-2026-113351</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115506\">CVE-2026-115506</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117610\">CVE-2026-117610</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137992\">CVE-2026-137992</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 6 more CVEs</p>\n<p><strong>Fixed packages:</strong> expat 2.5.0-1+deb12u6 (bookworm)</p>",
   "id": "DLA-4995-1",
