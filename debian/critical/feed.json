@@ -1,7 +1,7 @@
 [
  {
   "title": "Critical \u00b7 ruby-graphql \u00b7 bookworm \u00b7 CVSS 9.0",
-  "body_html": "<p><strong>Critical</strong> security update for <strong>ruby-graphql</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4994-1 \u00b7 Issued: December 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-27407\">CVE-2025-27407</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-graphql 1.13.15-1+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>ruby-graphql</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4994-1 \u00b7 Issued: December 19, 2026</p>\n<p>ruby-graphql is GraphQL language and runtime for Ruby. It was discovered that loading a malicious schema definition in GraphQL::Schema.from_introspection (or GraphQL::Schema::Loader.load) can result in remote code execution. Any system which loads a schema by JSON from an untrusted source is vulnerable, including those that use GraphQL::Client to load external schemas via GraphQL introspection.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-27407\">CVE-2025-27407</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-graphql 1.13.15-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4994-1",
   "stream": "DLA",
   "package": "ruby-graphql",
@@ -24,7 +24,7 @@
   ],
   "worst_cvss": 9.0,
   "severity": "Critical",
-  "summary": ""
+  "summary": "ruby-graphql is GraphQL language and runtime for Ruby. It was discovered that loading a malicious schema definition in GraphQL::Schema.from_introspection (or GraphQL::Schema::Loader.load) can result in remote code execution. Any system which loads a schema by JSON from an untrusted source is vulnerable, including those that use GraphQL::Client to load external schemas via GraphQL introspection."
  },
  {
   "title": "Critical \u00b7 php8.4 \u00b7 trixie \u00b7 CVSS 9.3",
