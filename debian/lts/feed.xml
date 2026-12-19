@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:47:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:47:41 +0000</lastBuildDate>
 <item>
 <title>LTS · expat · bookworm · CVSS 8.2</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4995-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:expat</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>expat</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4995-1 · Issued: December 19, 2026</p>
+<p>expat is an XML parsing C library. An attacker who can supply a document can crash the process that parses it, and, according to upstream, possibly corrupt its heap, or make that process spend far more time and memory than the document size suggests.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.2 · CVE-2026-118370</li>
 <li>CVSS 7.5 · CVE-2026-113351</li>
