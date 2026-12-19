@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vital Signs — search alerts</title>
+<meta name="description" content="Search every Vital Signs alert across RHEL, Debian, and Ubuntu by package name, CVE id, or title text.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vital Signs — search alerts">
+<meta property="og:description" content="Search every Vital Signs alert across RHEL, Debian, and Ubuntu by package name, CVE id, or title text.">
+<meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1712" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../branding/concept-a_icon.svg">
+<link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Night Monitor — light presentation: Paper / Ink / Trace Deep */
+    --bg: #F7F2E7;
+    --panel: #FFFDF6;
+    --text: #14231B;
+    --muted: #4C5B52;
+    --accent: #0B7A55;          /* Trace Deep — links & trace accents on light */
+    --accent-hover-text: #F7F2E7;
+    --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
+    --critical-hover-text: #F7F2E7;
+    --border: rgba(20, 35, 27, .18);
+    --code-bg: rgba(20, 35, 27, .07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Night Monitor — dark presentation: Monitor / Paper / Phosphor */
+      --bg: #0B1712;
+      --panel: #132219;
+      --text: #F7F2E7;
+      --muted: #9DB4A8;
+      --accent: #2FE6A7;        /* Phosphor — never on Paper (1.45:1) */
+      --accent-hover-text: #0B1712;
+      --critical: #FF5147;      /* Critical — Critical severity ONLY */
+      --critical-hover-text: #0B1712;
+      --border: rgba(247, 242, 231, .18);
+      --code-bg: rgba(247, 242, 231, .09);
+    }
+  }
+  body { font-family: Archivo, Montserrat, "Noto Sans", "Liberation Sans", "DejaVu Sans",
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 44rem; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.55;
+         background: var(--bg); color: var(--text); }
+  a { color: var(--accent); }
+  a:focus-visible, .brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Header — Concept A badge + real-text wordmark; the banner links home. */
+  .site-header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.2rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); }
+  .brand-icon { width: 48px; height: 48px; flex: none; }
+  .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: .6rem 0 0; }
+
+  /* Header menu + search (site package, Bill 2026-12-18): a simple
+     top-right menu with one link per product, the current section
+     highlighted, and one search entry point offered at every level.
+     The search submits to the search page, pre-filtered to the
+     reader's current product / alert set where the page has one. */
+  .site-header-top { display: flex; justify-content: space-between;
+                     align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+  .site-menu { display: flex; gap: 1.1rem; flex-wrap: wrap; padding-top: .8rem; }
+  .site-menu a { text-decoration: none; font-weight: 600; }
+  .site-menu a:hover { text-decoration: underline; }
+  .site-menu a[aria-current="page"] { color: var(--text); text-decoration: underline;
+                                      text-underline-offset: .25em; }
+  .site-search { display: flex; gap: .5rem; margin-top: .9rem; flex-wrap: wrap; }
+  .site-search input[type="search"], .search-form input[type="search"],
+  .search-form select, .pager select {
+    font: inherit; color: var(--text); background: var(--panel);
+    border: 1px solid var(--border); border-radius: .4rem; padding: .45rem .6rem; }
+  .site-search input[type="search"] { flex: 1 1 12rem; }
+  .site-search button, .search-form button, .pager button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .site-search button:hover, .search-form button:hover, .pager button:hover {
+    background: var(--accent); color: var(--accent-hover-text); }
+  .pager button:disabled { opacity: .45; cursor: default; }
+  .pager button:disabled:hover { background: none; color: var(--accent); }
+  input:focus-visible, select:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* Pagination controls on the alert-list pages (site package). */
+  .pager { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin: .9rem 0; }
+  .pager-info { color: var(--muted); font-size: .9rem; }
+  .alert-highlight { background: var(--code-bg); border-radius: .4rem; }
+
+  /* Search page form + results (site package). */
+  .search-form { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: 1rem 0; }
+  .search-form input[type="search"] { flex: 1 1 12rem; }
+  .search-meta { color: var(--muted); font-size: .9rem; margin-top: .15rem; }
+
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
+
+  /* Feed sections as panels; the top rule carries the severity accent. */
+  section.feed { background: var(--panel); border: 1px solid var(--border);
+                 border-top: 3px solid var(--accent); border-radius: .6rem;
+                 margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+  section.feed.critical { border-top-color: var(--critical); }
+
+  .note { font-size: .85rem; color: var(--muted); }
+  code { background: var(--code-bg); padding: .1em .35em; border-radius: .25em;
+         font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: .92em; }
+  a.button { display: inline-block; margin: .4rem .4rem .4rem 0; padding: .5rem .9rem;
+             border: 1px solid var(--accent); color: var(--accent); border-radius: .4rem;
+             text-decoration: none; font-weight: 600; }
+  a.button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  section.feed.critical a.button { border-color: var(--critical); color: var(--critical); }
+  section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
+  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
+           border-top: 1px solid var(--border); padding-top: 1rem; }
+
+  /* Alert lists (Phase 2 list pages): title links out, date rides along. */
+  ul.alerts { list-style: none; padding: 0; margin: .6rem 0 .4rem; }
+  ul.alerts li { padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  ul.alerts li:last-child { border-bottom: none; }
+  .alert-date { color: var(--muted); font-size: .88rem; white-space: nowrap; margin-left: .5rem; }
+
+  /* Per-item feed description under each alert title (refinement, 2026-12-18). */
+  .alert-body { font-size: .95rem; margin: .35rem 0 .2rem; }
+  .alert-body p { margin: .45rem 0; }
+  .alert-body ul { margin: .3rem 0 .45rem; padding-left: 1.3rem; }
+  .alert-body li { padding: .15rem 0; border-bottom: none; }
+
+  /* Shared collection-detail block: identical on product + alert pages. */
+  section.collection-detail { background: var(--panel); border: 1px solid var(--border);
+                 border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-top">
+    <a class="brand" href="../" aria-label="Vital Signs — home">
+      <img class="brand-icon" src="../branding/concept-a_icon.svg" alt="" width="48" height="48">
+      <h1>Vital Signs</h1>
+    </a>
+    <nav class="site-menu" aria-label="Products">
+      <a href="../rhel/">RHEL</a>
+      <a href="../debian/">Debian</a>
+      <a href="../ubuntu/">Ubuntu</a>
+      <a href="../search/" aria-current="page">Search</a>
+    </nav>
+  </div>
+  <form class="site-search" action="../search/" method="get" role="search">
+    <label class="visually-hidden" for="site-search-q">Search alerts</label>
+    <input id="site-search-q" name="q" type="search" placeholder="Search by package, CVE, or title">
+    <button type="submit">Search</button>
+  </form>
+</header>
+
+<h2>Search alerts</h2>
+
+<p>One search across every product's alerts — package name, CVE id, or
+title text. The product and alert-set filters arrive set from the page
+you came from; change them to widen or narrow the search.</p>
+
+<form class="search-form" id="search-form" role="search">
+  <label class="visually-hidden" for="search-q">Search text</label>
+  <input id="search-q" name="q" type="search" placeholder="Package, CVE, or title">
+  <label>Product
+    <select id="search-product" name="product">
+      <option value="">All products</option>
+      <option value="rhel">RHEL</option>
+      <option value="debian">Debian</option>
+      <option value="ubuntu">Ubuntu</option>
+    </select>
+  </label>
+  <label>Alert set
+    <select id="search-set" name="set">
+      <option value="">All alerts</option>
+      <option value="critical">Critical</option>
+      <option value="important">Important</option>
+    </select>
+  </label>
+  <button type="submit">Search</button>
+</form>
+
+<p id="search-status" aria-live="polite">Loading the search index&hellip;</p>
+
+<ul class="alerts" id="search-results"></ul>
+
+<script>
+(function () {
+  var form = document.getElementById('search-form');
+  var qEl = document.getElementById('search-q');
+  var productEl = document.getElementById('search-product');
+  var setEl = document.getElementById('search-set');
+  var statusEl = document.getElementById('search-status');
+  var resultsEl = document.getElementById('search-results');
+  var index = [];
+  var PRODUCT_LABELS = { rhel: 'RHEL', debian: 'Debian', ubuntu: 'Ubuntu' };
+  var SET_LABELS = { critical: 'Critical', important: 'Important' };
+  function fmtDate(iso) {
+    var d = new Date(iso + 'T00:00:00Z');
+    if (isNaN(d)) return iso;
+    return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  }
+  function run() {
+    var q = qEl.value.trim().toLowerCase();
+    var tokens = q ? q.split(/\s+/) : [];
+    var product = productEl.value;
+    var set = setEl.value;
+    var matches = index.filter(function (rec) {
+      if (product && rec.product !== product) return false;
+      if (set && rec.set !== set) return false;
+      if (!tokens.length) return true;
+      var hay = (rec.title + ' ' + rec.package + ' ' + rec.id + ' ' + rec.cves.join(' ')).toLowerCase();
+      return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+    });
+    resultsEl.textContent = '';
+    matches.slice(0, 200).forEach(function (rec) {
+      var li = document.createElement('li');
+      var h = document.createElement('h3');
+      h.className = 'alert-title';
+      var a = document.createElement('a');
+      a.href = rec.link;
+      a.textContent = rec.title;
+      var span = document.createElement('span');
+      span.className = 'alert-date';
+      span.textContent = fmtDate(rec.date);
+      h.appendChild(a);
+      h.appendChild(span);
+      var meta = document.createElement('div');
+      meta.className = 'search-meta';
+      meta.textContent = (PRODUCT_LABELS[rec.product] || rec.product) + ' \u00b7 '
+        + (SET_LABELS[rec.set] || rec.set) + ' alerts \u00b7 ' + rec.package
+        + (rec.cves.length
+           ? ' \u00b7 ' + rec.cves.slice(0, 6).join(', ') + (rec.cves.length > 6 ? ' \u2026' : '')
+           : '');
+      var inList = document.createElement('div');
+      inList.className = 'search-meta';
+      var la = document.createElement('a');
+      la.href = '../' + rec.list;
+      la.textContent = 'View in the ' + (SET_LABELS[rec.set] || rec.set) + ' alerts list';
+      inList.appendChild(la);
+      li.appendChild(h);
+      li.appendChild(meta);
+      li.appendChild(inList);
+      resultsEl.appendChild(li);
+    });
+    statusEl.textContent = matches.length + (matches.length === 1 ? ' alert matches' : ' alerts match')
+      + (matches.length > 200 ? ' \u2014 showing the first 200' : '') + '.';
+  }
+  var params = new URLSearchParams(location.search);
+  if (params.get('q')) qEl.value = params.get('q');
+  if (params.get('product')) productEl.value = params.get('product');
+  if (params.get('set')) setEl.value = params.get('set');
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var p = new URLSearchParams();
+    if (qEl.value.trim()) p.set('q', qEl.value.trim());
+    if (productEl.value) p.set('product', productEl.value);
+    if (setEl.value) p.set('set', setEl.value);
+    history.replaceState(null, '', p.toString() ? '?' + p.toString() : location.pathname);
+    run();
+  });
+  qEl.addEventListener('input', run);
+  productEl.addEventListener('change', run);
+  setEl.addEventListener('change', run);
+  fetch('../search-index.json').then(function (r) { return r.json(); }).then(function (data) {
+    index = data || [];
+    run();
+  }).catch(function () {
+    statusEl.textContent = 'The search index could not be loaded.';
+  });
+})();
+</script>
+
+<footer>
+  <p>Vital Signs is an unofficial, personal project: a filtered view of the
+  vendors' own published advisories, not a product of any vendor named here.</p>
+</footer>
+</body>
+</html>

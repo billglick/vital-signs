@@ -1,6 +1,7 @@
 [
  {
   "title": "Important \u00b7 dropbear \u00b7 trixie \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dropbear</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6722-1 \u00b7 Issued: December 17, 2026</p>\n<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146431\">CVE-2026-146431</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> dropbear 2025.89-1~deb13u2 (trixie)</p>",
   "id": "DSA-6722-1",
   "stream": "DSA",
   "package": "dropbear",
@@ -27,6 +28,7 @@
  },
  {
   "title": "Important \u00b7 libtomcrypt \u00b7 trixie \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libtomcrypt</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6721-1 \u00b7 Issued: December 17, 2026</p>\n<p>Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit library, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146431\">CVE-2026-146431</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libtomcrypt 1.18.2+dfsg-7+deb13u1 (trixie)</p>",
   "id": "DSA-6721-1",
   "stream": "DSA",
   "package": "libtomcrypt",
@@ -53,6 +55,7 @@
  },
  {
   "title": "Important \u00b7 samba \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6719-1 \u00b7 Issued: December 17, 2026</p>\n<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>\n<p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120375\">CVE-2026-120375</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125632\">CVE-2026-125632</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125636\">CVE-2026-125636</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135112\">CVE-2026-135112</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135113\">CVE-2026-135113</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135115\">CVE-2026-135115</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142144\">CVE-2026-142144</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142145\">CVE-2026-142145</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142146\">CVE-2026-142146</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142147\">CVE-2026-142147</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142149\">CVE-2026-142149</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154252\">CVE-2026-154252</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154253\">CVE-2026-154253</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154254\">CVE-2026-154254</a>.html</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125628\">CVE-2026-125628</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125627\">CVE-2026-125627</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125635\">CVE-2026-125635</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120375\">CVE-2026-120375</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125632\">CVE-2026-125632</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125636\">CVE-2026-125636</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135112\">CVE-2026-135112</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135113\">CVE-2026-135113</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135115\">CVE-2026-135115</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142144\">CVE-2026-142144</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142145\">CVE-2026-142145</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142146\">CVE-2026-142146</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142147\">CVE-2026-142147</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142149\">CVE-2026-142149</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154252\">CVE-2026-154252</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154253\">CVE-2026-154253</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154254\">CVE-2026-154254</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>",
   "id": "DSA-6719-1",
   "stream": "DSA",
   "package": "samba",
@@ -147,6 +150,7 @@
  },
  {
   "title": "Important \u00b7 ark \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ark</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6718-1 \u00b7 Issued: December 16, 2026</p>\n<p>Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131961\">CVE-2026-131961</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ark 4:25.04.3-1+deb13u1 (trixie)</p>",
   "id": "DSA-6718-1",
   "stream": "DSA",
   "package": "ark",
@@ -173,6 +177,7 @@
  },
  {
   "title": "Important \u00b7 puppetserver \u00b7 trixie \u00b7 CVSS 7.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>puppetserver</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6717-1 \u00b7 Issued: December 16, 2026</p>\n<p>It was discovered that the CA service of the Puppet configuration management system performed incomplete validation of certificate names, which could result in spoofing.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137807\">CVE-2026-137807</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> puppetserver 8.7.0-5+deb13u1 (trixie)</p>",
   "id": "DSA-6717-1",
   "stream": "DSA",
   "package": "puppetserver",
@@ -199,6 +204,7 @@
  },
  {
   "title": "Important \u00b7 strongswan \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>strongswan</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4992-1 \u00b7 Issued: December 16, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p>Three fixes change existing behavior. Certificate revocation lists sent by the peer are no longer accepted unless charon.accept_crls is enabled. Fetching a certificate via hash and URL now requires the URL to match the new charon.hash_and_url.allowed_urls whitelist. The high availability sync protocol version is bumped from 3 to 4, so cluster nodes must be upgraded together.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a></p>\n<p>When EAP authentication is in use, an omitted AUTH payload was treated as permission to continue with EAP-only authentication even when the remote configuration required something else. A rogue server, or an attacker in the middle, could obtain the client&#x27;s password or password hash before authenticating itself.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132812\">CVE-2026-132812</a></p>\n<p>A certificate revocation list received from the peer was preferred over a locally cached list and could suppress a fetch of a newer one. A peer could prolong its own revocation by sending a list that was still valid and omitted its certificate. Cached lists and OCSP responses are checked so a newer result wins over an older one.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a></p>\n<p>The PT-TLS reader took the 32-bit length from an incoming message and allocated a buffer of that size without an upper bound. A peer that has completed the TLS handshake can announce a huge length. The allocation then fails and the daemon crashes, or it consumes a large amount of memory.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a></p>\n<p>Certificates encoded as hash and URL were fetched from whatever URL the peer supplied.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132812\">CVE-2026-132812</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132816\">CVE-2026-132816</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132817\">CVE-2026-132817</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132818\">CVE-2026-132818</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132819\">CVE-2026-132819</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132820\">CVE-2026-132820</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132821\">CVE-2026-132821</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> strongswan 5.9.8-5+deb12u7 (bookworm)</p>",
   "id": "DLA-4992-1",
   "stream": "DLA",
   "package": "strongswan",
@@ -261,6 +267,7 @@
  },
  {
   "title": "Important \u00b7 wpa \u00b7 trixie \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>wpa</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6715-1 \u00b7 Issued: December 15, 2026</p>\n<p>Several vulnerabilities were discovered in wpasupplicant, a userspace daemon handling connection and authentication in wireless and wired networks, which could result in local privilege escalation or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149800\">CVE-2026-149800</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> wpa 2:2.10-24+deb13u2 (trixie)</p>",
   "id": "DSA-6715-1",
   "stream": "DSA",
   "package": "wpa",
@@ -287,6 +294,7 @@
  },
  {
   "title": "Important \u00b7 shadow \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shadow</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6714-1 \u00b7 Issued: December 15, 2026</p>\n<p>Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150246\">CVE-2026-150246</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> shadow 1:4.17.5-0+deb13u1 (trixie)</p>",
   "id": "DSA-6714-1",
   "stream": "DSA",
   "package": "shadow",
@@ -313,6 +321,7 @@
  },
  {
   "title": "Important \u00b7 shadow \u00b7 bookworm \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shadow</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4990-1 \u00b7 Issued: December 15, 2026</p>\n<p>Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1:4.13.1+dfsg1-0+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150246\">CVE-2026-150246</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> shadow 1:4.13.1+dfsg1-0+deb12u1 (bookworm)</p>",
   "id": "DLA-4990-1",
   "stream": "DLA",
   "package": "shadow",
@@ -339,6 +348,7 @@
  },
  {
   "title": "Important \u00b7 bluez \u00b7 bookworm \u00b7 CVSS 7.6",
+  "body_html": "<p><strong>Important</strong> security update for <strong>bluez</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4988-1 \u00b7 Issued: December 15, 2026</p>\n<p>Several memory-safety flaws were found in BlueZ, the Linux Bluetooth stack. A nearby device can overflow a stack buffer while a codec capability is stored and while a remote name is parsed, and it can drive an out-of-bounds write or an out-of-bounds read in AVRCP. A local user can crash bluetoothd by registering a profile over D-Bus with a crafted SDP XML record, and a short HCI capture can make btmon read past the end of an event.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19774\">CVE-2026-19774</a></p>\n<p>The A2DP codec capability is stored as two hex characters per byte. The cache buffer was too small for a full capability, and the following load of a cached endpoint could write past the end of the capability array. The store buffer is now large enough for a full capability, and the load is bounded.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-75032\">CVE-2026-75032</a></p>\n<p>The AVRCP GetFolderItems parser copied a displayable name using the length in the item without also limiting that copy to the bytes still left in the item. The copy is now clamped to those remaining bytes and to the name buffer, and the name stays NUL-terminated.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-80185\">CVE-2026-80185</a></p>\n<p>A local user could crash bluetoothd by registering a profile over D-Bus with a crafted SDP XML record, which could make the parser treat a scalar value as a sequence when a nested attribute was closed. It also leaked the XML parse stack on malformed input. A nested attribute and a sequence close that does not match a sequence are rejected, and the leftover stack is freed.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-80186\">CVE-2026-80186</a></p>\n<p>Parsing a remote name copied the name into a stack buffer of HCI_MAX_NAME_LENGTH plus two bytes without first limiting the length.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-80186\">CVE-2026-80186</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19774\">CVE-2026-19774</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-75032\">CVE-2026-75032</a></li>\n<li>CVSS 5.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-80185\">CVE-2026-80185</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105460\">CVE-2026-105460</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85218\">CVE-2026-85218</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> bluez 5.66-1+deb12u3 (bookworm)</p>",
   "id": "DLA-4988-1",
   "stream": "DLA",
   "package": "bluez",
@@ -385,6 +395,7 @@
  },
  {
   "title": "Important \u00b7 gst-plugins-bad1.0 \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gst-plugins-bad1.0</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6713-1 \u00b7 Issued: December 14, 2026</p>\n<p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119777\">CVE-2026-119777</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-59692\">CVE-2026-59692</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-59691\">CVE-2026-59691</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125707\">CVE-2026-125707</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53702\">CVE-2026-53702</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119727\">CVE-2026-119727</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119728\">CVE-2026-119728</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119729\">CVE-2026-119729</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121259\">CVE-2026-121259</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121611\">CVE-2026-121611</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125706\">CVE-2026-125706</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125734\">CVE-2026-125734</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121601\">CVE-2026-121601</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-14935\">CVE-2026-14935</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> gst-plugins-bad1.0 1.26.2-3+deb13u4 (trixie)</p>",
   "id": "DSA-6713-1",
   "stream": "DSA",
   "package": "gst-plugins-bad1.0",
@@ -463,6 +474,7 @@
  },
  {
   "title": "Important \u00b7 network-manager-sstp \u00b7 trixie \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>network-manager-sstp</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6712-1 \u00b7 Issued: December 14, 2026</p>\n<p>Andres Berbescu discovered a vulnerability in the SSTP connection plugin of Network Manager which allows a local user permitted to create / activate personal VPN connections to escalate their privileges to root.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-91838\">CVE-2026-91838</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> network-manager-sstp 1.3.2-1+deb13u1 (trixie)</p>",
   "id": "DSA-6712-1",
   "stream": "DSA",
   "package": "network-manager-sstp",
@@ -489,6 +501,7 @@
  },
  {
   "title": "Important \u00b7 jcodings \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>jcodings</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6711-1 \u00b7 Issued: December 13, 2026</p>\n<p>It was discovered that missing validation of multibyte Emacs-Mule sequences in Jcodings, a Java library for handling JRuby string encodings, could result in denial of service by triggering an infinite loop.</p>\n<p><strong>Fixed packages:</strong> jcodings 1.0.58-1+deb13u1 (trixie)</p>",
   "id": "DSA-6711-1",
   "stream": "DSA",
   "package": "jcodings",
@@ -510,6 +523,7 @@
  },
  {
   "title": "Important \u00b7 openvpn \u00b7 trixie \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>openvpn</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6710-1 \u00b7 Issued: December 13, 2026</p>\n<p>Multiple security vulnerabilities were discovered in OpenVPN, which could result in denial of service or authentication bypass.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84732\">CVE-2026-84732</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135412\">CVE-2026-135412</a></li>\n<li>CVSS 7.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84790\">CVE-2026-84790</a></li>\n<li>CVSS 7.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84471\">CVE-2026-84471</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142094\">CVE-2026-142094</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> openvpn 2.6.14-1+deb13u4 (trixie)</p>",
   "id": "DSA-6710-1",
   "stream": "DSA",
   "package": "openvpn",
@@ -552,6 +566,7 @@
  },
  {
   "title": "Important \u00b7 gst-plugins-base1.0 \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gst-plugins-base1.0</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6708-1 \u00b7 Issued: December 13, 2026</p>\n<p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85150\">CVE-2026-85150</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125712\">CVE-2026-125712</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119729\">CVE-2026-119729</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119842\">CVE-2026-119842</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125040\">CVE-2026-125040</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> gst-plugins-base1.0 1.26.2-1+deb13u3 (trixie)</p>",
   "id": "DSA-6708-1",
   "stream": "DSA",
   "package": "gst-plugins-base1.0",
@@ -594,6 +609,7 @@
  },
  {
   "title": "Important \u00b7 dropbear \u00b7 bookworm \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dropbear</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4986-1 \u00b7 Issued: December 13, 2026</p>\n<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, was prone to network-visible timing variation in ECDSA signing, which could leak private host keys via repeated handshakes.</p>\n<p>Upgrading dropbear is not enough to fix this issue: The full fix requires a patched libtomcrypt as well. For Debian 12 bookworm, libtomcrypt was fixed in version 1.18.2-6+deb12u1, see DLA-4985-1.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 2022.83-1+deb12u4.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146431\">CVE-2026-146431</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> dropbear 2022.83-1+deb12u4 (bookworm)</p>",
   "id": "DLA-4986-1",
   "stream": "DLA",
   "package": "dropbear",
@@ -620,6 +636,7 @@
  },
  {
   "title": "Important \u00b7 libtomcrypt \u00b7 bookworm \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libtomcrypt</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4985-1 \u00b7 Issued: December 13, 2026</p>\n<p>Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit, was prone to network-visible timing variation in ECDSA signing, which could leak private key material in application code via repeated handshake.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.18.2-6+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146431\">CVE-2026-146431</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libtomcrypt 1.18.2-6+deb12u1 (bookworm)</p>",
   "id": "DLA-4985-1",
   "stream": "DLA",
   "package": "libtomcrypt",
@@ -646,6 +663,7 @@
  },
  {
   "title": "Important \u00b7 unbound \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>unbound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6707-1 \u00b7 Issued: December 12, 2026</p>\n<p>Several vulnerabilities were discovered in unbound, a validating, recursive, caching DNS resolver, which could result in denial of service or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129515\">CVE-2026-129515</a></li>\n<li>CVSS 6.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134909\">CVE-2026-134909</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129554\">CVE-2026-129554</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133572\">CVE-2026-133572</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134904\">CVE-2026-134904</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134918\">CVE-2026-134918</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137154\">CVE-2026-137154</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134912\">CVE-2026-134912</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> unbound 1.26.3-0+deb13u1 (trixie)</p>",
   "id": "DSA-6707-1",
   "stream": "DSA",
   "package": "unbound",
@@ -700,6 +718,7 @@
  },
  {
   "title": "Important \u00b7 python-oauthlib \u00b7 bookworm \u00b7 CVSS 8.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>python-oauthlib</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4984-1 \u00b7 Issued: December 12, 2026</p>\n<p>Multiple security vulnerabilities were discovered in python-oauthlib, a generic, spec-compliant implementation of the OAuth request-signing logic for Python. These issues could result in cross-site scripting (XSS), recovery of PKCE code verifiers through a timing side channel, or the issuing of tokens with unauthorized grants or scopes.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49264\">CVE-2026-49264</a></p>\n<p>OAuthLib&#x27;s RevocationEndpoint reflects an unvalidated callback request parameter into success and error response bodies when enable_jsonp=True. The callback can come from the query string or request body and is used without restricting it to a legal JavaScript function name. A browser application that loads the revocation response as trusted JSONP can execute attacker-controlled JavaScript in the including application&#x27;s origin, with access to its DOM and script-accessible data.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49265\">CVE-2026-49265</a></p>\n<p>PKCE checks compare attacker-supplied code_verifier values with stored challenges using ordinary string equality.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-118669\">CVE-2026-118669</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49265\">CVE-2026-49265</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49264\">CVE-2026-49264</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> python-oauthlib 3.2.2-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4984-1",
   "stream": "DLA",
   "package": "python-oauthlib",
@@ -734,6 +753,7 @@
  },
  {
   "title": "Important \u00b7 libheif \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libheif</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6706-1 \u00b7 Issued: December 11, 2026</p>\n<p>Package : libheif</p>\n<p>Several vulnerabilities were discovered in libheif, a library for reading and writing HEIF and AVIF images. A specially crafted image or image sequence could cause an application using libheif to crash, hang or consume excessive CPU time. The fixes include a use-after-free when decoding image tiles in parallel and a heap buffer overflow when padding an image.</p>\n<p><strong>Fixed packages:</strong> libheif 1.23.7-2~deb13u1 (trixie)</p>",
   "id": "DSA-6706-1",
   "stream": "DSA",
   "package": "libheif",
@@ -755,6 +775,7 @@
  },
  {
   "title": "Important \u00b7 tryton-server \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>tryton-server</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4983-1 \u00b7 Issued: December 11, 2026</p>\n<p>Two security vulnerabilities were discovered in the server of the Tryton application platform, which could lead to arbitrary command execution via malformed email/report templates, and information disclosure when rendering HTML reports to PDF.</p>\n<p>The vulnerable template feature is not used by modules shipped in bookworm. However, with these fixes, custom reports could fail if they use the now forbidden template functions. Additionally, email templates in Tryton modules are not protected against template functions execution.</p>\n<p>Starting from this version, due to the complexity of backporting fixes, and to the low user base, the tryton-server package is no longer covered by security support in bookworm. Please upgrade to the stable release (trixie) to continue receiving tryton-server updates.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 6.0.29-2+deb12u5.</p>\n<p><strong>Fixed packages:</strong> tryton-server 6.0.29-2+deb12u5 (bookworm)</p>",
   "id": "DLA-4983-1",
   "stream": "DLA",
   "package": "tryton-server",
@@ -776,6 +797,7 @@
  },
  {
   "title": "Important \u00b7 emacs \u00b7 trixie \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>emacs</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6703-1 \u00b7 Issued: December 10, 2026</p>\n<p>Two security vulnerabilities were discovered in GNU Emacs, which could result in local command execution in TRAMP or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-79992\">CVE-2026-79992</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77219\">CVE-2026-77219</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> emacs 1:30.1+1-6+deb13u2 (trixie)</p>",
   "id": "DSA-6703-1",
   "stream": "DSA",
   "package": "emacs",
@@ -806,6 +828,7 @@
  },
  {
   "title": "Important \u00b7 tryton-server \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>tryton-server</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6702-1 \u00b7 Issued: December 10, 2026</p>\n<p>Multiple security vulnerabilities were discovered in the server of the Tryton application platform, which could result in bypass of access restrictions, denial of service, information disclosure or cross-site scripting.</p>\n<p><strong>Fixed packages:</strong> tryton-server 7.0.30-1+deb13u3 (trixie)</p>",
   "id": "DSA-6702-1",
   "stream": "DSA",
   "package": "tryton-server",
@@ -827,6 +850,7 @@
  },
  {
   "title": "Important \u00b7 samba \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6701-1 \u00b7 Issued: December 10, 2026</p>\n<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>\n<p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-110538\">CVE-2026-110538</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a>.html https://www.samba.org/samba/security/<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a>.html</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-110538\">CVE-2026-110538</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135111\">CVE-2026-135111</a></li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u2 (trixie)</p>",
   "id": "DSA-6701-1",
   "stream": "DSA",
   "package": "samba",
@@ -869,6 +893,7 @@
  },
  {
   "title": "Important \u00b7 containerd \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>containerd</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6700-1 \u00b7 Issued: December 10, 2026</p>\n<p>Multiple vulnerabilities were discovered in containerd, a container runtime, which could result in security restriction bypass, denial of service, or propagation of untrusted image metadata.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53488\">CVE-2026-53488</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-46680\">CVE-2026-46680</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53493\">CVE-2026-53493</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53495\">CVE-2026-53495</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-47262\">CVE-2026-47262</a></li>\n<li>CVSS 4.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95838\">CVE-2026-95838</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> containerd 1.7.24~ds1-6+deb13u2 (trixie)</p>",
   "id": "DSA-6700-1",
   "stream": "DSA",
   "package": "containerd",
@@ -915,6 +940,7 @@
  },
  {
   "title": "Important \u00b7 imagemagick \u00b7 trixie \u00b7 CVSS 6.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>imagemagick</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6698-1 \u00b7 Issued: December 10, 2026</p>\n<p>Several vulnerabilities were discovered in ImageMagick, an image processing suite. Processing crafted images could lead to denial of service, memory corruption, disclosure of sensitive information, or bypass of file access and resource limits. In addition, a crafted output filename could inject code into source files generated by certain image encoders.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130663\">CVE-2026-130663</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123273\">CVE-2026-123273</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119124\">CVE-2026-119124</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130655\">CVE-2026-130655</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130659\">CVE-2026-130659</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130661\">CVE-2026-130661</a></li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130657\">CVE-2026-130657</a></li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130667\">CVE-2026-130667</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130656\">CVE-2026-130656</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130658\">CVE-2026-130658</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130665\">CVE-2026-130665</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130651\">CVE-2026-130651</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130652\">CVE-2026-130652</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130653\">CVE-2026-130653</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130660\">CVE-2026-130660</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130669\">CVE-2026-130669</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130670\">CVE-2026-130670</a></li>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130664\">CVE-2026-130664</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> imagemagick 8:7.1.1.43+dfsg1-1+deb13u15 (trixie)</p>",
   "id": "DSA-6698-1",
   "stream": "DSA",
   "package": "imagemagick",
@@ -1009,6 +1035,7 @@
  },
  {
   "title": "Important \u00b7 exim4 \u00b7 bookworm \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>exim4</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4980-1 \u00b7 Issued: December 10, 2026</p>\n<p>It was discovered that incorrect header parsing in the Exim mail transport agent could potentially result in the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 4.96-15+deb12u12.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-141382\">CVE-2026-141382</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.96-15+deb12u12 (bookworm)</p>",
   "id": "DLA-4980-1",
   "stream": "DLA",
   "package": "exim4",
@@ -1035,6 +1062,7 @@
  },
  {
   "title": "Important \u00b7 exim4 \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>exim4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6697-1 \u00b7 Issued: December 9, 2026</p>\n<p>It was discovered that incorrect header parsing in the Exim mail transport agent could potentially result in the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-141382\">CVE-2026-141382</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u7 (trixie)</p>",
   "id": "DSA-6697-1",
   "stream": "DSA",
   "package": "exim4",
@@ -1061,6 +1089,7 @@
  },
  {
   "title": "Important \u00b7 pgbouncer \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>pgbouncer</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6694-1 \u00b7 Issued: December 9, 2026</p>\n<p>Multiple security issues were found in PgBouncer, a lightweight connection pooler for PostgreSQL, which could result in denial of service or information disclosure.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-6668\">CVE-2026-6668</a></p>\n<p>It has been discovered that integer overflow in the packet buffer growth logic allows an unauthenticated remote attacker to cause a denial of service. Sufficiently large input makes the buffer size computation overflow, leaving the growth loop unable to terminate.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-6669\">CVE-2026-6669</a></p>\n<p>Haruto Kimura discovered that missing upper bound on the key derivation iteration count accepted during SCRAM authentication to a backend server allows a malicious or compromised PostgreSQL backend to cause uncontrolled CPU consumption in PgBouncer.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19888\">CVE-2026-19888</a></p>\n<p>It has been discovered that missing validation of a mandatory attribute in the SCRAM client-final-message parser allows an unauthenticated remote attacker to crash the process. A malformed message can make the parser report success while leaving a required value unset, which is then dereferenced as a NULL pointer.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107348\">CVE-2026-107348</a></p>\n<p>Brian Cosgrove discovered that integer overflow in the message buffer growth logic (mbuf_make_room) allows a remote attacker to cause a denial of service when max_packet_size is configured above 2147483648. A packet header declaring a length above 2^31 makes the buffer size computation overflow, leaving the growth loop unable to terminate.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107349\">CVE-2026-107349</a></p>\n<p>Jackds Security discovered that an infinite loop allows an unauthenticated remote attacker to cause a denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107350\">CVE-2026-107350</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-6668\">CVE-2026-6668</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19888\">CVE-2026-19888</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107349\">CVE-2026-107349</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-6669\">CVE-2026-6669</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107348\">CVE-2026-107348</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> pgbouncer 1.24.1-1+deb13u3 (trixie)</p>",
   "id": "DSA-6694-1",
   "stream": "DSA",
   "package": "pgbouncer",
@@ -1107,6 +1136,7 @@
  },
  {
   "title": "Important \u00b7 glibc \u00b7 trixie \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>glibc</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6693-1 \u00b7 Issued: December 8, 2026</p>\n<p>Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136270\">CVE-2026-136270</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84243\">CVE-2026-84243</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121757\">CVE-2026-121757</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121758\">CVE-2026-121758</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124024\">CVE-2026-124024</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115819\">CVE-2026-115819</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100290\">CVE-2026-100290</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126765\">CVE-2026-126765</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> glibc 2.41-12+deb13u6 (trixie)</p>",
   "id": "DSA-6693-1",
   "stream": "DSA",
   "package": "glibc",
@@ -1161,6 +1191,7 @@
  },
  {
   "title": "Important \u00b7 dbus \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dbus</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6692-1 \u00b7 Issued: December 8, 2026</p>\n<p>Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143951\">CVE-2026-143951</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120749\">CVE-2026-120749</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128886\">CVE-2026-128886</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128987\">CVE-2026-128987</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143952\">CVE-2026-143952</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.16.6-0+deb13u1 (trixie)</p>",
   "id": "DSA-6692-1",
   "stream": "DSA",
   "package": "dbus",
@@ -1203,6 +1234,7 @@
  },
  {
   "title": "Important \u00b7 strongswan \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>strongswan</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6689-2 \u00b7 Issued: December 8, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a> EAP Credentials Sent Without Server Authentication</p>\n<p>A vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in the disclosure of the client&#x27;s password or password hash to an unauthenticated server.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132812\">CVE-2026-132812</a> Revocation Bypass Using Stale CRLs</p>\n<p>A vulnerability in libcharon, libstrongswan and the revocation plugin related to the handling of CRLs received in CERT payloads can prevent a revoked peer&#x27;s certificate from being rejected.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a> Unbounded PT-TLS Message Length</p>\n<p>A vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a> Unrestricted Fetching of Hash-and-URL Certificates</p>\n<p>A vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery or a denial of service.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132816\">CVE-2026-132816</a> IKEv1 SAs Created for Incomplete Fragments Are Never Deleted</p>\n<p>A vulnerability in libcharon related to the handling of fragmented initial IKEv1 messages can result in resource exhaustion due to the unlimited creation of IKE SA objects.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132817\">CVE-2026-132817</a> Crash When Handling INFORMATIONAL Requests on Unestablished IKE SAs</p>\n<p>A vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132818\">CVE-2026-132818</a> Missing Limits for RSA Public Key Parameters</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132821\">CVE-2026-132821</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> strongswan 6.0.1-6+deb13u9 (trixie)</p>",
   "id": "DSA-6689-2",
   "stream": "DSA",
   "package": "strongswan",
@@ -1229,6 +1261,7 @@
  },
  {
   "title": "Important \u00b7 util-linux \u00b7 bookworm \u00b7 CVSS 8.0",
+  "body_html": "<p><strong>Important</strong> security update for <strong>util-linux</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4976-1 \u00b7 Issued: December 8, 2026</p>\n<p>Multiple vulnerabilities have been found in util-linux, a collection of miscellaneous system utilities, which could result in denial of service when processing crafted disk images, or allow local users to perform symlink attacks during mount operations.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-13595\">CVE-2026-13595</a></p>\n<p>A use-after-free was found in libblkid when probing nested partitions. When the internal list of partitions was reallocated, pointers to previously added partitions were left dangling. A crafted disk image could trigger this issue.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27456\">CVE-2026-27456</a></p>\n<p>A race condition (TOCTOU) was found in the loop device setup done by mount. When a non-root user mounted a loop device listed in /etc/fstab, the backing file path was resolved and opened as root following symlinks. An attacker could replace the backing file with a symlink to an arbitrary root-owned file. The fix prevents symlinks from being followed for these restricted mounts.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53613\">CVE-2026-53613</a></p>\n<p>A race condition (TOCTOU) was found in libmount, where the mount target could be replaced with a symlink between the moment it was checked and the moment it was used. The fix opens and pins the mount target in advance, rejecting symlinks in any component of the path.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53615\">CVE-2026-53615</a></p>\n<p>Missing validation of Extended Boot Records (EBR) was found in the DOS partition table parser of libblkid. A crafted disk image could cause an integer overflow when computing partition offsets and register partitions outside the extended partition, or use EBR links pointing backwards that could cause a loop.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 2.38.1-5+deb12u4.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53615\">CVE-2026-53615</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53613\">CVE-2026-53613</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-13595\">CVE-2026-13595</a></li>\n<li>CVSS 4.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27456\">CVE-2026-27456</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> util-linux 2.38.1-5+deb12u4 (bookworm)</p>",
   "id": "DLA-4976-1",
   "stream": "DLA",
   "package": "util-linux",
@@ -1267,6 +1300,7 @@
  },
  {
   "title": "Important \u00b7 glibc \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>glibc</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4975-1 \u00b7 Issued: December 8, 2026</p>\n<p>Several vulnerabilities were discovered in the GNU C library, which could result in denial of service, execution of arbitrary code or local privilege escalation to root.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 2.36-9+deb12u15.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136270\">CVE-2026-136270</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121758\">CVE-2026-121758</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115819\">CVE-2026-115819</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126765\">CVE-2026-126765</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> glibc 2.36-9+deb12u15 (bookworm)</p>",
   "id": "DLA-4975-1",
   "stream": "DLA",
   "package": "glibc",
@@ -1305,6 +1339,7 @@
  },
  {
   "title": "Important \u00b7 corosync-qdevice \u00b7 bookworm \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>corosync-qdevice</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4973-1 \u00b7 Issued: December 8, 2026</p>\n<p>It was discovered that incorrect message validation in corosync-qnetd, a cluster engine quorum device daemon for Corosync, could result in denial of service.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.0.3-1+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137818\">CVE-2026-137818</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> corosync-qdevice 3.0.3-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4973-1",
   "stream": "DLA",
   "package": "corosync-qdevice",
@@ -1331,6 +1366,7 @@
  },
  {
   "title": "Important \u00b7 dbus \u00b7 bookworm \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dbus</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4972-1 \u00b7 Issued: December 8, 2026</p>\n<p>Several vulnerabilities were discovered in dbus, an asynchronous inter-process communication system, which could result in denial of service or privilege escalation to root.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1.14.10-1~deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143951\">CVE-2026-143951</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120749\">CVE-2026-120749</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128886\">CVE-2026-128886</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128987\">CVE-2026-128987</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143952\">CVE-2026-143952</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.14.10-1~deb12u2 (bookworm)</p>",
   "id": "DLA-4972-1",
   "stream": "DLA",
   "package": "dbus",
@@ -1373,6 +1409,7 @@
  },
  {
   "title": "Important \u00b7 wpa \u00b7 trixie \u00b7 CVSS 7.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>wpa</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6690-1 \u00b7 Issued: December 7, 2026</p>\n<p>Several vulnerabilities were discovered in wpasupplicant, a userspace daemon handling connection and authentication in wireless and wired networks, which could result in local privilege escalation or bypass of authentication steps.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78807\">CVE-2026-78807</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> wpa 2:2.10-24+deb13u1 (trixie)</p>",
   "id": "DSA-6690-1",
   "stream": "DSA",
   "package": "wpa",
@@ -1399,6 +1436,7 @@
  },
  {
   "title": "Important \u00b7 strongswan \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>strongswan</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6689-1 \u00b7 Issued: December 7, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a> EAP Credentials Sent Without Server Authentication</p>\n<p>A vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in the disclosure of the client&#x27;s password or password hash to an unauthenticated server.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132812\">CVE-2026-132812</a> Revocation Bypass Using Stale CRLs</p>\n<p>A vulnerability in libcharon, libstrongswan and the revocation plugin related to the handling of CRLs received in CERT payloads can prevent a revoked peer&#x27;s certificate from being rejected.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a> Unbounded PT-TLS Message Length</p>\n<p>A vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a> Unrestricted Fetching of Hash-and-URL Certificates</p>\n<p>A vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery or a denial of service.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132816\">CVE-2026-132816</a> IKEv1 SAs Created for Incomplete Fragments Are Never Deleted</p>\n<p>A vulnerability in libcharon related to the handling of fragmented initial IKEv1 messages can result in resource exhaustion due to the unlimited creation of IKE SA objects.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132817\">CVE-2026-132817</a> Crash When Handling INFORMATIONAL Requests on Unestablished IKE SAs</p>\n<p>A vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132818\">CVE-2026-132818</a> Missing Limits for RSA Public Key Parameters</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132812\">CVE-2026-132812</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132816\">CVE-2026-132816</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132817\">CVE-2026-132817</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132818\">CVE-2026-132818</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132819\">CVE-2026-132819</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132820\">CVE-2026-132820</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> strongswan 6.0.1-6+deb13u8 (trixie)</p>",
   "id": "DSA-6689-1",
   "stream": "DSA",
   "package": "strongswan",
@@ -1457,6 +1495,7 @@
  },
  {
   "title": "Important \u00b7 aegisub \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>aegisub</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4971-1 \u00b7 Issued: December 7, 2026</p>\n<p>A vulnerability was discovered in Aegisub, a subtitle editor. An attacker could execute arbitrary code through a malicious .ass subtitles file referencing or embedding Automation scripts.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.2.2+dfsg-7+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92705\">CVE-2026-92705</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> aegisub 3.2.2+dfsg-7+deb12u1 (bookworm)</p>",
   "id": "DLA-4971-1",
   "stream": "DLA",
   "package": "aegisub",
@@ -1483,6 +1522,7 @@
  },
  {
   "title": "Important \u00b7 corosync-qdevice \u00b7 trixie \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>corosync-qdevice</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6687-1 \u00b7 Issued: December 6, 2026</p>\n<p>It was discovered that incorrect message validation in corosync-qnetd, a cluster engine quorum device daemon for Corosync, could result in denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137818\">CVE-2026-137818</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> corosync-qdevice 3.0.3-2+deb13u1 (trixie)</p>",
   "id": "DSA-6687-1",
   "stream": "DSA",
   "package": "corosync-qdevice",
@@ -1509,6 +1549,7 @@
  },
  {
   "title": "Important \u00b7 prosody \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>prosody</strong> \u2014 Debian 131 (trixie).<br/>Advisory: DSA-6686-1 \u00b7 Issued: December 6, 2026</p>\n<p>It was discovered that Prosody, a lightweight Jabber/XMPP server, performed incorrect filtering of the muc#user namespace in multi-user chats.</p>\n<p><strong>Fixed packages:</strong> prosody 13.0.1-1+deb131u3 (trixie)</p>",
   "id": "DSA-6686-1",
   "stream": "DSA",
   "package": "prosody",
@@ -1530,6 +1571,7 @@
  },
  {
   "title": "Important \u00b7 libde265 \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libde265</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6685-1 \u00b7 Issued: December 6, 2026</p>\n<p>Multiple security issues were discovered in libde265, an implementation of the H.265 video codec which may result in denial of service.</p>\n<p><strong>Fixed packages:</strong> libde265 1.1.3-0+deb13u1 (trixie)</p>",
   "id": "DSA-6685-1",
   "stream": "DSA",
   "package": "libde265",
@@ -1551,6 +1593,7 @@
  },
  {
   "title": "Important \u00b7 openvpn \u00b7 bookworm \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>openvpn</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4970-1 \u00b7 Issued: December 6, 2026</p>\n<p>OpenVPN is a VPN daemon. It authenticates peers with TLS and runs a reliability layer so the control channel can ride on UDP.</p>\n<p>An authenticated peer can crash the process by retiring a TLS key while the packet being sent still points into that key&#x27;s buffer. A remote attacker can stall the reliability layer until the VPN session drops. An authenticated client can also satisfy a certificate name check as a shorter name when the certificate subject contains an embedded null byte. A host on the same link can end the process with one UDP datagram whose source address is unspecified, before any authentication.</p>\n<p>During verification this upload also rejects a certificate whose serial number is longer than 40 bytes. That is hardening on Debian&#x27;s OpenSSL build; the reported denial of service is in the Mbed TLS backend only.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84471\">CVE-2026-84471</a></p>\n<p>The check for a buffer that still belongs to a TLS session ran when the whole session was freed. Retiring one key frees that key on its own. The packet being sent can still point into that key&#x27;s buffer, so the process keeps using the buffer after the key has freed it. An authenticated peer that sends control-channel packets during that retirement can crash the process or disclose memory from the buffer.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84732\">CVE-2026-84732</a></p>\n<p>The reliable control channel doubled its retransmit timeout on every retry until that calculation overflowed. It also counted an acknowledgment for a packet ID outside the send window toward an early retransmit. A remote attacker can send those acknowledgments on UDP before the TLS handshake authenticates the peer.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84732\">CVE-2026-84732</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135412\">CVE-2026-135412</a></li>\n<li>CVSS 7.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84790\">CVE-2026-84790</a></li>\n<li>CVSS 7.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84471\">CVE-2026-84471</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142094\">CVE-2026-142094</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> openvpn 2.6.14-0+deb12u3 (bookworm)</p>",
   "id": "DLA-4970-1",
   "stream": "DLA",
   "package": "openvpn",
@@ -1593,6 +1636,7 @@
  },
  {
   "title": "Important \u00b7 shibboleth-sp \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shibboleth-sp</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4967-1 \u00b7 Issued: December 5, 2026</p>\n<p>Timothy Dudley and Matz Hilven discovered SQL injection vulnerabilities in the ODBC plugin of the Shibboleth Service Provider.</p>\n<p>For additional information please refer to the upstream advisory at https://shibboleth.net/community/advisories/secadv_20261130a.txt.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.4.1+dfsg-2+deb12u2.</p>\n<p><strong>Fixed packages:</strong> shibboleth-sp 3.4.1+dfsg-2+deb12u2 (bookworm)</p>",
   "id": "DLA-4967-1",
   "stream": "DLA",
   "package": "shibboleth-sp",
@@ -1614,6 +1658,7 @@
  },
  {
   "title": "Important \u00b7 rtpengine \u00b7 trixie \u00b7 CVSS 6.9",
+  "body_html": "<p><strong>Important</strong> security update for <strong>rtpengine</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6683-1 \u00b7 Issued: December 4, 2026</p>\n<p>It was discovered that incorrect origin validation in the rtpengine RTP/media proxy could result in the interception of RTP streams.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-53399\">CVE-2025-53399</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> rtpengine 12.5.1.31-1+deb13u1 (trixie)</p>",
   "id": "DSA-6683-1",
   "stream": "DSA",
   "package": "rtpengine",
@@ -1640,6 +1685,7 @@
  },
  {
   "title": "Important \u00b7 openssl \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>openssl</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6682-1 \u00b7 Issued: December 4, 2026</p>\n<p>Several vulnerabilities have been discovered in OpenSSL, a Secure Sockets Layer toolkit, which could result in denial of service or information disclosure.</p>\n<p>Additional details can be found in the upstream advisories: https://openssl-library.org/news/secadv/20261110.txt https://openssl-library.org/news/secadv/20261117.txt https://openssl-library.org/news/secadv/20261124.txt https://openssl-library.org/news/secadv/20261201.txt</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95691\">CVE-2026-95691</a></li>\n<li>CVSS 7.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107493\">CVE-2026-107493</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84786\">CVE-2026-84786</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-88823\">CVE-2026-88823</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95692\">CVE-2026-95692</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107494\">CVE-2026-107494</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107496\">CVE-2026-107496</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121482\">CVE-2026-121482</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124709\">CVE-2026-124709</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84785\">CVE-2026-84785</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-88822\">CVE-2026-88822</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120666\">CVE-2026-120666</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-35190\">CVE-2026-35190</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> openssl 3.5.10-1~deb13u1 (trixie)</p>",
   "id": "DSA-6682-1",
   "stream": "DSA",
   "package": "openssl",
@@ -1714,6 +1760,7 @@
  },
  {
   "title": "Important \u00b7 libheif \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libheif</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4966-1 \u00b7 Issued: December 4, 2026</p>\n<p>Package : libheif Version : 1.15.1-1+deb12u3</p>\n<p>libheif decodes and encodes HEIF and AVIF images. An attacker who can supply a crafted file, or who can choose the dimensions of a padding call, can crash the process, force a very large allocation, or keep a worker busy for a long time.</p>\n<p>The CVE identifiers for these issues are not yet available.</p>\n<p>GHSA-jx54-6rm6-2cgj</p>\n<p>The check that reads an AV1 sequence header for its coded size stopped when it met an Open Bitstream Unit (OBU) that carried no size field. libaom skipped that unit and decoded a later sequence header. That header named a coded frame much larger than the size the check had accepted, and libaom allocated the frame. A file of about 700 bytes was enough to drive the allocation into the hundreds of megabytes. This affects applications that decode AV1 with libaom; dav1d is the default AV1 decoder in this package.</p>\n<p>GHSA-fpr5-xpfr-vcq3</p>\n<p>The same check read num_ticks_per_picture_minus_1 with a shared unsigned variable-length reader that stops after 20 leading zero bits. An AV1 sequence header may use up to 31 leading zero bits for that field, and the check continued after the reader stopped. With 21 leading zeros, the check skipped the sequence header and missed the real coded size. With 31 leading zeros, the check could read a small decoy size. libaom then allocates the frame the sequence header actually declares.</p>\n<p><strong>Fixed packages:</strong> libheif 1.15.1-1+deb12u3 (bookworm)</p>",
   "id": "DLA-4966-1",
   "stream": "DLA",
   "package": "libheif",
@@ -1735,6 +1782,7 @@
  },
  {
   "title": "Important \u00b7 opensc \u00b7 bookworm \u00b7 CVSS 6.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>opensc</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4965-1 \u00b7 Issued: December 4, 2026</p>\n<p>Several vulnerabilities have been discovered in OpenSC, an open-source smart card tools and middleware package.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-13763\">CVE-2025-13763</a></p>\n<p>Multiple uses of uninitialized variables were found in libopensc. A specially crafted USB device or smart card could trigger these issues, potentially resulting in information disclosure or an application crash. Thanks to Matteo Marini and Aldo Ristori for reporting these issues.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-49010\">CVE-2025-49010</a></p>\n<p>A stack-based buffer overflow was discovered in the handling of GET RESPONSE APDUs. A specially crafted USB device or smart card could trigger this issue when a user or administrator accesses a token, potentially resulting in memory corruption. Thanks to the OSS-Fuzz project for reporting this issue.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-66037\">CVE-2025-66037</a></p>\n<p>An out-of-bounds heap read was discovered in the handling of Subject Public Key Info (SPKI) data. A specially crafted input could trigger an out-of-bounds read, potentially resulting in an application crash or unexpected behaviour. Thanks to Aldo Ristori for reporting this issue via OSS-Fuzz.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-66215\">CVE-2025-66215</a></p>\n<p>A stack-based buffer overflow was discovered in the Oberthur card driver. A specially crafted smart card could trigger an out-of-bounds write, potentially resulting in memory corruption or an application crash. Thanks to the OSS-Fuzz project for reporting this issue.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-10275\">CVE-2026-10275</a></p>\n<p>A buffer overflow was discovered in the pkcs11-tool utility, in the test_kpgen_certwrite function. Processing specially crafted input could trigger this issue, potentially resulting in memory corruption.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-49010\">CVE-2025-49010</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-66037\">CVE-2025-66037</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-66215\">CVE-2025-66215</a></li>\n<li>CVSS 5.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-13763\">CVE-2025-13763</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-103531\">CVE-2026-103531</a></li>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-10275\">CVE-2026-10275</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> opensc 0.23.0-0.3+deb12u3 (bookworm)</p>",
   "id": "DLA-4965-1",
   "stream": "DLA",
   "package": "opensc",
@@ -1781,6 +1829,7 @@
  },
  {
   "title": "Important \u00b7 freeradius \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>freeradius</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6680-1 \u00b7 Issued: December 3, 2026</p>\n<p>Multiple security vulnerabilities were discovered in the EAP implementation of the FreeRadius RADIUS server, which could result in denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127029\">CVE-2026-127029</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127030\">CVE-2026-127030</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> freeradius 3.2.7+dfsg-1+deb13u3 (trixie)</p>",
   "id": "DSA-6680-1",
   "stream": "DSA",
   "package": "freeradius",
@@ -1811,6 +1860,7 @@
  },
  {
   "title": "Important \u00b7 mercurial \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>mercurial</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6679-1 \u00b7 Issued: December 3, 2026</p>\n<p>Several vulnerabilities were discovered in Mercurial, a distributed version control system, which could result arbitrary code execution on clients and remote code execution on servers.</p>\n<p><strong>Fixed packages:</strong> mercurial 7.0.1-2+deb13u2 (trixie)</p>",
   "id": "DSA-6679-1",
   "stream": "DSA",
   "package": "mercurial",
@@ -1832,6 +1882,7 @@
  },
  {
   "title": "Important \u00b7 libvisio \u00b7 bookworm \u00b7 CVSS 5.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libvisio</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4963-1 \u00b7 Issued: December 3, 2026</p>\n<p>It was discovered that missing input sanitising in libvisio, a library to read drawings in the VSD/VSDX formats, could result in denial of service or potentially the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 0.1.7-1+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-106535\">CVE-2026-106535</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libvisio 0.1.7-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4963-1",
   "stream": "DLA",
   "package": "libvisio",
@@ -1858,6 +1909,7 @@
  },
  {
   "title": "Important \u00b7 nginx \u00b7 bookworm \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nginx</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4962-1 \u00b7 Issued: December 3, 2026</p>\n<p>A vulnerability has been discovered in Nginx, a high-performance web and reverse proxy server: If the &quot;ssl_early_data&quot; directive is used, incorrect request handling could lead to a stalled worker, resulting in denial of service.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.22.1-9+deb12u12.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132779\">CVE-2026-132779</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> nginx 1.22.1-9+deb12u12 (bookworm)</p>",
   "id": "DLA-4962-1",
   "stream": "DLA",
   "package": "nginx",
@@ -1884,6 +1936,7 @@
  },
  {
   "title": "Important \u00b7 prosody \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>prosody</strong> \u2014 Debian 131 (trixie).<br/>Advisory: DSA-6678-1 \u00b7 Issued: December 2, 2026</p>\n<p>Multiple security issues were found in Prosody, a lightweight Jabber / XMPP server, which could result in denial of service, incomplete access controls, incomplete enforcement of configuration settings, information disclosure or incorrect password validation via LDAP/Oauth.</p>\n<p>More details can be found in the upstream advisory at https://prosody.im/security/advisory_2026_8112eaa9/</p>\n<p><strong>Fixed packages:</strong> prosody 13.0.1-1+deb131u2 (trixie)</p>",
   "id": "DSA-6678-1",
   "stream": "DSA",
   "package": "prosody",
@@ -1905,6 +1958,7 @@
  },
  {
   "title": "Important \u00b7 nginx \u00b7 trixie \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nginx</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6677-1 \u00b7 Issued: December 2, 2026</p>\n<p>A vulnerability has been discovered in Nginx, a high-performance web and reverse proxy server: If the &quot;ssl_early_data&quot; directive is used, incorrect request handling could lead to a stalled worker, resulting in denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132779\">CVE-2026-132779</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> nginx 1.26.3-3+deb13u12 (trixie)</p>",
   "id": "DSA-6677-1",
   "stream": "DSA",
   "package": "nginx",
@@ -1931,6 +1985,7 @@
  },
  {
   "title": "Important \u00b7 wireless-regdb \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>wireless-regdb</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4960-1 \u00b7 Issued: December 2, 2026</p>\n<p>Package : wireless-regdb Version : 2026.09.03-1~deb12u1</p>\n<p>This update includes the changes in wireless-regdb 2026.09.03, reflecting changes to radio regulations in several countries.</p>\n<p>For Debian 12 bookworm, this update is available as version 2026.09.03-1~deb12u1.</p>\n<p><strong>Fixed packages:</strong> wireless-regdb 2026.09.03-1~deb12u1 (bookworm)</p>",
   "id": "DLA-4960-1",
   "stream": "DLA",
   "package": "wireless-regdb",
@@ -1952,6 +2007,7 @@
  },
  {
   "title": "Important \u00b7 cups \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>cups</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4952-2 \u00b7 Issued: December 2, 2026</p>\n<p><strong>Fixed packages:</strong> cups 2.4.2-3+deb12u11 (bookworm)</p>",
   "id": "DLA-4952-2",
   "stream": "DLA",
   "package": "cups",
@@ -1973,6 +2029,7 @@
  },
  {
   "title": "Important \u00b7 okular \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>okular</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6676-1 \u00b7 Issued: December 1, 2026</p>\n<p>It was discovered that incorrect memory management in the JavaScript support of the Okular document viewer could potentially result in the execution of arbitrary code if a malformed PDF is opened.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124454\">CVE-2026-124454</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> okular 4:25.04.2-1+deb13u2 (trixie)</p>",
   "id": "DSA-6676-1",
   "stream": "DSA",
   "package": "okular",
@@ -1999,6 +2056,7 @@
  },
  {
   "title": "Important \u00b7 libheif \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libheif</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4959-1 \u00b7 Issued: December 1, 2026</p>\n<p>libheif decodes and encodes HEIF and AVIF images. An attacker who can supply a file can crash an application linked to the library, return image data taken from adjacent memory, or make the process hold hundreds of megabytes for one small metadata item.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-32882\">CVE-2026-32882</a></p>\n<p>The overlay compositor indexed the alpha plane with the color plane&#x27;s row stride. When that stride is longer than the alpha plane, the blend reads past the alpha allocation. The output pixel then contains adjacent memory, and the process can crash.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-47247\">CVE-2026-47247</a></p>\n<p>A newly allocated image plane left the padding at the end of each row uninitialized. Anything that reads that padding sees leftover heap contents.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84384\">CVE-2026-84384</a></p>\n<p>Metadata stored with content encoding &quot;deflate&quot; was inflated with no size cap. A small compressed item can expand until the process runs out of memory.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84447\">CVE-2026-84447</a></p>\n<p>An overlay, a grid, or an identity reference chain can decode the same images again with no bound on how many times, and a cycle in that chain recurses until the stack is exhausted. The process crashes.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84449\">CVE-2026-84449</a></p>\n<p>The row stride and the row index of an interleaved image were computed in a 32-bit integer. When the stride overflows, the plane is shorter than the image and a later write walks off that buffer. When the stride still fits but the row index does not, color conversion and scaling walk off the full-size plane.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-47247\">CVE-2026-47247</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84384\">CVE-2026-84384</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84447\">CVE-2026-84447</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-32882\">CVE-2026-32882</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142504\">CVE-2026-142504</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84449\">CVE-2026-84449</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libheif 1.15.1-1+deb12u2 (bookworm)</p>",
   "id": "DLA-4959-1",
   "stream": "DLA",
   "package": "libheif",
@@ -2045,6 +2103,7 @@
  },
  {
   "title": "Important \u00b7 imagemagick \u00b7 bookworm \u00b7 CVSS 6.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>imagemagick</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4958-1 \u00b7 Issued: December 1, 2026</p>\n<p>Multiple security vulnerabilities were discovered in imagemagick, a software suite used for editing and manipulating digital images, which could lead to denial of service, information disclosure or potentially arbitrary code execution if malformed images are processed.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 8:6.9.11.60+dfsg-1.6+deb12u16.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130663\">CVE-2026-130663</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123273\">CVE-2026-123273</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130655\">CVE-2026-130655</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130659\">CVE-2026-130659</a></li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130657\">CVE-2026-130657</a></li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130667\">CVE-2026-130667</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130656\">CVE-2026-130656</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130658\">CVE-2026-130658</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130662\">CVE-2026-130662</a></li>\n<li>CVSS 3.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130654\">CVE-2026-130654</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130651\">CVE-2026-130651</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130652\">CVE-2026-130652</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130653\">CVE-2026-130653</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130660\">CVE-2026-130660</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130670\">CVE-2026-130670</a></li>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-109282\">CVE-2026-109282</a></li>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130664\">CVE-2026-130664</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> imagemagick 8:6.9.11.60+dfsg-1.6+deb12u16 (bookworm)</p>",
   "id": "DLA-4958-1",
   "stream": "DLA",
   "package": "imagemagick",
@@ -2135,6 +2194,7 @@
  },
  {
   "title": "Important \u00b7 libreoffice \u00b7 trixie \u00b7 CVSS 6.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libreoffice</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6675-1 \u00b7 Issued: November 30, 2026</p>\n<p>Multiple security vulnerabilities were discovered in LibreOffice, which could result in information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-5202\">CVE-2026-5202</a></li>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-63271\">CVE-2026-63271</a></li>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104815\">CVE-2026-104815</a></li>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126796\">CVE-2026-126796</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libreoffice 4:26.8.3.1-0+deb13u1 (trixie)</p>",
   "id": "DSA-6675-1",
   "stream": "DSA",
   "package": "libreoffice",
@@ -2173,6 +2233,7 @@
  },
  {
   "title": "Important \u00b7 libapache2-mod-perl2 \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libapache2-mod-perl2</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6674-1 \u00b7 Issued: November 30, 2026</p>\n<p>Several vulnerabilities were discovered in libapache2-mod-perl2, a module for the integration of perl with the Apache HTTP server, which could result in information disclosure or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116001\">CVE-2026-116001</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116005\">CVE-2026-116005</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116032\">CVE-2026-116032</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116043\">CVE-2026-116043</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116772\">CVE-2026-116772</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116799\">CVE-2026-116799</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libapache2-mod-perl2 2.0.14-1~deb13u1 (trixie)</p>",
   "id": "DSA-6674-1",
   "stream": "DSA",
   "package": "libapache2-mod-perl2",
@@ -2219,6 +2280,7 @@
  },
  {
   "title": "Important \u00b7 wordpress \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>wordpress</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6673-1 \u00b7 Issued: November 30, 2026</p>\n<p>Several vulnerabilities were discovered in wordpress, a web blogging tool, which could result in denial of service, cross-site scripting, SQL injection, information disclosure, privilege escalation or remote code execution.</p>\n<p><strong>Fixed packages:</strong> wordpress 6.8.13+dfsg1-0+deb13u1 (trixie)</p>",
   "id": "DSA-6673-1",
   "stream": "DSA",
   "package": "wordpress",
@@ -2240,6 +2302,7 @@
  },
  {
   "title": "Important \u00b7 pdns \u00b7 trixie \u00b7 CVSS 7.6",
+  "body_html": "<p><strong>Important</strong> security update for <strong>pdns</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6672-1 \u00b7 Issued: November 30, 2026</p>\n<p>Multiple vulnerabiliites have been discovered in the PowerDNS DNS server, which could result in denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123762\">CVE-2026-123762</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123764\">CVE-2026-123764</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124728\">CVE-2026-124728</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123757\">CVE-2026-123757</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124727\">CVE-2026-124727</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123759\">CVE-2026-123759</a></li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123758\">CVE-2026-123758</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123756\">CVE-2026-123756</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> pdns 4.9.20-0+deb13u1 (trixie)</p>",
   "id": "DSA-6672-1",
   "stream": "DSA",
   "package": "pdns",
@@ -2294,6 +2357,7 @@
  },
  {
   "title": "Important \u00b7 shibboleth-sp \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shibboleth-sp</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6671-1 \u00b7 Issued: November 30, 2026</p>\n<p>Timothy Dudley and Matz Hilven discovered SQL injection vulnerabilities in the ODBC plugin of the Shibboleth Service Provider.</p>\n<p>For additional information please refer to the upstream advisory at https://shibboleth.net/community/advisories/secadv_20261130a.txt</p>\n<p><strong>Fixed packages:</strong> shibboleth-sp 3.5.0+dfsg-2+deb13u2 (trixie)</p>",
   "id": "DSA-6671-1",
   "stream": "DSA",
   "package": "shibboleth-sp",
@@ -2315,6 +2379,7 @@
  },
  {
   "title": "Important \u00b7 cifs-utils \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>cifs-utils</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4957-1 \u00b7 Issued: November 30, 2026</p>\n<p>Two security vulnerabilities were discovered in cifs-utils, a package providing utilities for mounting and managing SMB/CIFS network file shares, these vulnerabilities could let an unprivileged local user to achieve privilege escalation.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 2:7.0-2+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-12505\">CVE-2026-12505</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104715\">CVE-2026-104715</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> cifs-utils 2:7.0-2+deb12u1 (bookworm)</p>",
   "id": "DLA-4957-1",
   "stream": "DLA",
   "package": "cifs-utils",
@@ -2345,6 +2410,7 @@
  },
  {
   "title": "Important \u00b7 symfony \u00b7 trixie \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>symfony</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6668-1 \u00b7 Issued: November 29, 2026</p>\n<p>Multiple vulnerabilities have been found in the Symfony PHP framework which could lead to a bypass of access restrictions, information disclosure or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133760\">CVE-2026-133760</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133761\">CVE-2026-133761</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134792\">CVE-2026-134792</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133757\">CVE-2026-133757</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133743\">CVE-2026-133743</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133748\">CVE-2026-133748</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133752\">CVE-2026-133752</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133758\">CVE-2026-133758</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133759\">CVE-2026-133759</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133745\">CVE-2026-133745</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133746\">CVE-2026-133746</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133753\">CVE-2026-133753</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133754\">CVE-2026-133754</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133756\">CVE-2026-133756</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134790\">CVE-2026-134790</a></li>\n<li>CVSS 2.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133749\">CVE-2026-133749</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> symfony 6.4.51+dfsg-0+deb13u1 (trixie)</p>",
   "id": "DSA-6668-1",
   "stream": "DSA",
   "package": "symfony",
@@ -2431,6 +2497,7 @@
  },
  {
   "title": "Important \u00b7 ironic \u00b7 bookworm \u00b7 CVSS 5.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ironic</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4956-1 \u00b7 Issued: November 29, 2026</p>\n<p>Multiple security vulnerabilities were discovered in Ironic, the OpenStack component to manage and provision baremetal servers, which could result in information disclosure or denial of service.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1:21.4.4-0+deb12u3.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-90458\">CVE-2026-90458</a></li>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89419\">CVE-2026-89419</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115638\">CVE-2026-115638</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ironic 1:21.4.4-0+deb12u3 (bookworm)</p>",
   "id": "DLA-4956-1",
   "stream": "DLA",
   "package": "ironic",
@@ -2465,6 +2532,7 @@
  },
  {
   "title": "Important \u00b7 libdbi-perl \u00b7 bookworm \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libdbi-perl</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4955-1 \u00b7 Issued: November 29, 2026</p>\n<p>Vulnerabilities were discovered in libdbi-perl, the Perl Database Interface (DBI), which may lead to denial of service.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108518\">CVE-2026-108518</a></p>\n<p>Henrik Teichmann discovered that DBI was prone to crash via type confusion in `dbi_profile` when a database handle is destroyed under a Profile Path with an `{attr}` element.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111879\">CVE-2026-111879</a></p>\n<p>It was discovered that DBI did not release DBD::DBM table locks upon failed `open_data`, thereby causing a subsequent open to hang indefinitely and leading to denial of service.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1.643-4+deb12u4.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111879\">CVE-2026-111879</a></li>\n<li>CVSS 2.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108518\">CVE-2026-108518</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libdbi-perl 1.643-4+deb12u4 (bookworm)</p>",
   "id": "DLA-4955-1",
   "stream": "DLA",
   "package": "libdbi-perl",
@@ -2495,6 +2563,7 @@
  },
  {
   "title": "Important \u00b7 libde265 \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libde265</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4954-1 \u00b7 Issued: November 29, 2026</p>\n<p>An issue has been found in libde265, an open source implementation of the H.265 video codec, which may result in denial of service.</p>\n<p>Additionally, a regression in DLA-4789-1 has been fixed: The upstream fix for <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49337\">CVE-2026-49337</a> was incomplete and could cause a heap-use-after-free.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-88373\">CVE-2026-88373</a></p>\n<p>libde265 had a NULL pointer dereference in the NAL parsing path. Processing a zero-length NAL unit could result in an invalid buffer pointer being passed to memcpy(), causing undefined behavior and potentially process termination and denial of service.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1.0.11-1+deb12u4.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-88373\">CVE-2026-88373</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libde265 1.0.11-1+deb12u4 (bookworm)</p>",
   "id": "DLA-4954-1",
   "stream": "DLA",
   "package": "libde265",
@@ -2521,6 +2590,7 @@
  },
  {
   "title": "Important \u00b7 hsqldb1.8.0 \u00b7 bookworm \u00b7 CVSS 8.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>hsqldb1.8.0</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4953-1 \u00b7 Issued: November 29, 2026</p>\n<p>Two issues have been found in hsqldb1.8.0, a HSQLDB database enginge. They are related to information disclosure or the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1.8.0.10+dfsg-11+deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104692\">CVE-2026-104692</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101353\">CVE-2026-101353</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> hsqldb1.8.0 1.8.0.10+dfsg-11+deb12u2 (bookworm)</p>",
   "id": "DLA-4953-1",
   "stream": "DLA",
   "package": "hsqldb1.8.0",
@@ -2551,6 +2621,7 @@
  },
  {
   "title": "Important \u00b7 cups \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>cups</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4952-1 \u00b7 Issued: November 29, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-34980\">CVE-2026-34980</a></li>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-61915\">CVE-2025-61915</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-34978\">CVE-2026-34978</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107886\">CVE-2026-107886</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27447\">CVE-2026-27447</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-39314\">CVE-2026-39314</a></li>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-39316\">CVE-2026-39316</a></li>\n<li>CVSS 5.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-55480\">CVE-2026-55480</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-58436\">CVE-2025-58436</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107885\">CVE-2026-107885</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107888\">CVE-2026-107888</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107890\">CVE-2026-107890</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-41079\">CVE-2026-41079</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-34979\">CVE-2026-34979</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-61702\">CVE-2026-61702</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87875\">CVE-2026-87875</a></li>\n<li>CVSS 4.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107655\">CVE-2026-107655</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-55453\">CVE-2026-55453</a></li>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105326\">CVE-2026-105326</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> cups 2.4.2-3+deb12u10 (bookworm)</p>",
   "id": "DLA-4952-1",
   "stream": "DLA",
   "package": "cups",
@@ -2649,6 +2720,7 @@
  },
  {
   "title": "Important \u00b7 zlib \u00b7 bookworm \u00b7 CVSS 7.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>zlib</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4951-1 \u00b7 Issued: November 29, 2026</p>\n<p>Several vulnerabilities were discovered in the zlib compression library, which could result in denial of service or potentially the execution of arbitrary code if specially crafted input is processed.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27171\">CVE-2026-27171</a></p>\n<p>CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85091\">CVE-2026-85091</a></p>\n<p>a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller&#x27;s buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1:1.2.13.dfsg-1+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85091\">CVE-2026-85091</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27171\">CVE-2026-27171</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> zlib 1:1.2.13.dfsg-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4951-1",
   "stream": "DLA",
   "package": "zlib",
@@ -2679,6 +2751,7 @@
  },
  {
   "title": "Important \u00b7 ruby-rmagick \u00b7 bookworm \u00b7 CVSS 3.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ruby-rmagick</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4950-1 \u00b7 Issued: November 29, 2026</p>\n<p>ruby-rmagick a ruby wrapper arround imagemagick was affected by a vulnerability. A memory leak flaw was found. This issue can lead to a denial of service (DOS) by memory exhaustion.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 4.2.3-2+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2023-5349\">CVE-2023-5349</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-rmagick 4.2.3-2+deb12u1 (bookworm)</p>",
   "id": "DLA-4950-1",
   "stream": "DLA",
   "package": "ruby-rmagick",
@@ -2705,6 +2778,7 @@
  },
  {
   "title": "Important \u00b7 roundcube \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>roundcube</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4948-1 \u00b7 Issued: November 28, 2026</p>\n<p>Multiple vulnerabilities were discovered in Roundcube, a skinnable AJAX based webmail solution for IMAP servers, which could result in cross-site scripting, information disclosure, HTTP request injection, CSS-scoping bypass, remote content blocking bypass, sieve script injection, denial of service, or potentially remote code execution.</p>\n<p>Ankesh Singh discovered that spellcheck ATD backend is prone to HTTP request injection.</p>\n<p>The CSS sanitizer is prone to scoping bypass via HTML comments in inline style.</p>\n<p>Insufficient HTML/CSS sanitization may lead to remote image blocking bypass or XSS via CSS comments in FuncIRI attributes.</p>\n<p>Wahab &quot;NeoX&quot; Khadir discovered that the CSS sanitizer is prone to scoping bypass via direct access to CSS proxy and multiple style links.</p>\n<p>Mohamed Elgzouli discovered that the CSS proxy is prone to response disclosure via leading whitespace/BOM.</p>\n<p>The HTML sanitizer is prone to namespace-prefixed attribute bypass on PHP &lt;8.4 and libxml2 &lt;2.14.</p>\n<p>Insecure attachment content (such as PDF, PostScript or SVG) may be passed to ImageMagick, which in turn could be used to chain an exploit.</p>\n<p>The managesieve plugin is prone to script injection via crafted comparator name.</p>\n<p>Sourabh Singh discovered that `rcube_tnef_decoder()` is prone to denial of service via uncapped MAPI multi-value loop.</p>\n<p>Mohammed Fathy discovered that the XIMSS driver of the password plugin is prone to XML injection.</p>\n<p>Dickson Wu discovered that the IMAP, SMTP and Managesieve connections fallback to insecure plaintext mode when TLS is configured and no STARTTLS capability is advertised.</p>\n<p>Shu Jie</p>\n<p><strong>Fixed packages:</strong> roundcube 1.6.5+dfsg-1+deb12u14 (bookworm)</p>",
   "id": "DLA-4948-1",
   "stream": "DLA",
   "package": "roundcube",
@@ -2726,6 +2800,7 @@
  },
  {
   "title": "Important \u00b7 libzstd \u00b7 bookworm \u00b7 CVSS 3.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libzstd</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4946-1 \u00b7 Issued: November 28, 2026</p>\n<p>It was discovered that incorrect buffer management in the implementation of the Zstandard compression algorithm could result in information disclosure.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.5.4+dfsg2-5+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124851\">CVE-2026-124851</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libzstd 1.5.4+dfsg2-5+deb12u1 (bookworm)</p>",
   "id": "DLA-4946-1",
   "stream": "DLA",
   "package": "libzstd",
@@ -2752,6 +2827,7 @@
  },
  {
   "title": "Important \u00b7 postfixadmin \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>postfixadmin</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6666-1 \u00b7 Issued: November 27, 2026</p>\n<p>A cross-site scripting vulnerability was discovered in Postfixadmin, a web interface to manage virtual users and domains for a Postfix mail transport agent.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127178\">CVE-2026-127178</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> postfixadmin 3.3.15+ds-2+deb13u1 (trixie)</p>",
   "id": "DSA-6666-1",
   "stream": "DSA",
   "package": "postfixadmin",
@@ -2778,6 +2854,7 @@
  },
  {
   "title": "Important \u00b7 ironic \u00b7 trixie \u00b7 CVSS 6.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ironic</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6665-1 \u00b7 Issued: November 27, 2026</p>\n<p>Multiple security vulnerabilities were discovered in Ironic, the OpenStack component to manage and provision baremetal servers, which could result in information disclosure or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-90461\">CVE-2026-90461</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-90458\">CVE-2026-90458</a></li>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89419\">CVE-2026-89419</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115638\">CVE-2026-115638</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ironic 1:29.0.5-0+deb13u4 (trixie)</p>",
   "id": "DSA-6665-1",
   "stream": "DSA",
   "package": "ironic",
@@ -2816,6 +2893,7 @@
  },
  {
   "title": "Important \u00b7 dnsdist \u00b7 trixie \u00b7 CVSS 5.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dnsdist</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6664-1 \u00b7 Issued: November 27, 2026</p>\n<p>Multiple security vulnerabilities were discovered in the dnsdist DNS loadbalancer, which could result in denial of service, spoofing, cache pollution or authentication bypass.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85561\">CVE-2026-85561</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85562\">CVE-2026-85562</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85566\">CVE-2026-85566</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85564\">CVE-2026-85564</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123755\">CVE-2026-123755</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123756\">CVE-2026-123756</a></li>\n<li>CVSS 4.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85563\">CVE-2026-85563</a></li>\n<li>CVSS 3.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85565\">CVE-2026-85565</a></li>\n<li>CVSS 3.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85567\">CVE-2026-85567</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> dnsdist 2.1.4-1~deb13u1 (trixie)</p>",
   "id": "DSA-6664-1",
   "stream": "DSA",
   "package": "dnsdist",
@@ -2874,6 +2952,7 @@
  },
  {
   "title": "Important \u00b7 poetry \u00b7 bookworm \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>poetry</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4947-1 \u00b7 Issued: November 27, 2026</p>\n<p>A path traversal vulnerability was discovered in poetry, a dependency manager and packaging tool for Python.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-41140\">CVE-2026-41140</a></p>\n<p>When extracting a source distribution (sdist) to inspect its metadata, poetry did not validate the member paths and link targets contained in the archive. A maliciously crafted sdist could write files outside the intended target directory, potentially overwriting arbitrary files on the system of a user resolving or installing the package.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.3.2+dfsg-3+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-41140\">CVE-2026-41140</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> poetry 1.3.2+dfsg-3+deb12u1 (bookworm)</p>",
   "id": "DLA-4947-1",
   "stream": "DLA",
   "package": "poetry",
@@ -2900,6 +2979,7 @@
  },
  {
   "title": "Important \u00b7 patch \u00b7 bookworm \u00b7 CVSS 5.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>patch</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4945-1 \u00b7 Issued: November 27, 2026</p>\n<p>GNU patch applies a diff to a set of files. An attacker who can get a user or an automated job to apply a crafted patch with patch&#x27;s -p0 option could create a new file at an arbitrary absolute path, with attacker-chosen contents and the privileges of that user.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115207\">CVE-2026-115207</a></p>\n<p>When patch reversed a hunk automatically, either in batch mode (-t) or after the user answered yes to &quot;Assume -R?&quot;, or when -R was used on a patch that creates a file, it did not check the file name first. A crafted patch could name an absolute path, and patch would create the file there. A git-style header could also make the new file executable or a symbolic link.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 2.7.6-7+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115207\">CVE-2026-115207</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> patch 2.7.6-7+deb12u1 (bookworm)</p>",
   "id": "DLA-4945-1",
   "stream": "DLA",
   "package": "patch",
@@ -2926,6 +3006,7 @@
  },
  {
   "title": "Important \u00b7 request-tracker5 \u00b7 bookworm \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>request-tracker5</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4944-1 \u00b7 Issued: November 27, 2026</p>\n<p>Several vulnerabilities have been discovered in Request Tracker, an extensible trouble-ticket tracking system, which could result in privilege escalation, authorization bypass, information disclosure, cross-site scripting, forged cryptographic signature status shown in tickets, denial of service and remote code execution.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 5.0.3+dfsg-3~deb12u7.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105454\">CVE-2026-105454</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108270\">CVE-2026-108270</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108271\">CVE-2026-108271</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108272\">CVE-2026-108272</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108273\">CVE-2026-108273</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108274\">CVE-2026-108274</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108275\">CVE-2026-108275</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108276\">CVE-2026-108276</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108277\">CVE-2026-108277</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108278\">CVE-2026-108278</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108280\">CVE-2026-108280</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108281\">CVE-2026-108281</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108282\">CVE-2026-108282</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108342\">CVE-2026-108342</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108343\">CVE-2026-108343</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108344\">CVE-2026-108344</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108346\">CVE-2026-108346</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108347\">CVE-2026-108347</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108348\">CVE-2026-108348</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108349\">CVE-2026-108349</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108350\">CVE-2026-108350</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108351\">CVE-2026-108351</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108352\">CVE-2026-108352</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108353\">CVE-2026-108353</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108363\">CVE-2026-108363</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108365\">CVE-2026-108365</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108371\">CVE-2026-108371</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> request-tracker5 5.0.3+dfsg-3~deb12u7 (bookworm)</p>",
   "id": "DLA-4944-1",
   "stream": "DLA",
   "package": "request-tracker5",
@@ -3056,6 +3137,7 @@
  },
  {
   "title": "Important \u00b7 node-dompurify \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>node-dompurify</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4943-1 \u00b7 Issued: November 27, 2026</p>\n<p>DOMPurify is a DOM-only XSS sanitizer for HTML, MathML and SVG.</p>\n<p>The fix for <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-45801\">CVE-2024-45801</a> shipped in version 2.4.1+dfsg+~2.4.0-2+deb12u1 was applied to the wrong code path. The extra check meant to catch a tampered nesting depth landed in the FORCE_BODY handling of sanitize() instead of the shadow DOM depth check. As a result, sanitize() raised a ReferenceError on any markup, and the shadow DOM path was still exposed to the depth-check bypass (prototype pollution leading to mXSS) described in <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-45801\">CVE-2024-45801</a>.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 2.4.1+dfsg+~2.4.0-2+deb12u2.</p>\n<p><strong>Fixed packages:</strong> node-dompurify 2.4.1+dfsg+~2.4.0-2+deb12u2 (bookworm)</p>",
   "id": "DLA-4943-1",
   "stream": "DLA",
   "package": "node-dompurify",
@@ -3077,6 +3159,7 @@
  },
  {
   "title": "Important \u00b7 pam \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>pam</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4941-1 \u00b7 Issued: November 27, 2026</p>\n<p>PAM (Pluggable Authentication Modules) a Linux framework that handles user authentication and access control by allowing system administrators to choose and stack how applications verify users&#x27; identities without modifying the applications themselves was affected by two vulnerabilities.</p>\n<p>Previous fixes of PAM were not applied correctly during build.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2024-22365\">CVE-2024-22365</a></p>\n<p>A denial of service vulnerability (blocking login processes) via mkfifo because an openat call lacks O_DIRECTORY.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-6020\">CVE-2025-6020</a></p>\n<p>A privilege escalation flaw where pam_namespace accesses user-controlled paths without proper protection, allowing local users to elevate privileges to root via symlink attacks and race conditions.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 1.5.2-6+deb12u3.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-6020\">CVE-2025-6020</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-22365\">CVE-2024-22365</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> pam 1.5.2-6+deb12u3 (bookworm)</p>",
   "id": "DLA-4941-1",
   "stream": "DLA",
   "package": "pam",
@@ -3107,6 +3190,7 @@
  },
  {
   "title": "Important \u00b7 exim4 \u00b7 bookworm \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>exim4</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4940-1 \u00b7 Issued: November 26, 2026</p>\n<p>Several vulnerabilities were discovered in the Exim mail transport agent, which could result in SMTP smuggling, information disclosure, denial of service, privilege escalation or the execution of arbitrary code.</p>\n<p>This update also fixes GCVE-25-2026-11-82-1, for which a CVE has not been assigned yet.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 4.96-15+deb12u11.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137702\">CVE-2026-137702</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-66140\">CVE-2026-66140</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-66141\">CVE-2026-66141</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-94056\">CVE-2026-94056</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-94054\">CVE-2026-94054</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-94057\">CVE-2026-94057</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.96-15+deb12u11 (bookworm)</p>",
   "id": "DLA-4940-1",
   "stream": "DLA",
   "package": "exim4",
@@ -3153,6 +3237,7 @@
  },
  {
   "title": "Important \u00b7 lrzsz \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>lrzsz</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4937-1 \u00b7 Issued: November 26, 2026</p>\n<p>Two vulnerabilities were found in lrzsz, a tool for zmodem/xmodem/ymodem file transfer.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105840\">CVE-2026-105840</a></p>\n<p>a path traversal vulnerability in the lrz receive utility&#x27;s restricted mode that allows malicious ZMODEM senders to write files outside the current directory using absolute pathnames. Because checkpath() in src/lrz.c only rejects &#x27;../&#x27; sequences unless built with --enable-pubdir, attackers can send files named with absolute paths to overwrite any file writable by the receiving user.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105842\">CVE-2026-105842</a></p>\n<p>a heap-based buffer overflow vulnerability in procheader() of the lrz receive utility when copying overlong sender-supplied filenames into Pathname. Malicious ZMODEM senders can supply filenames up to 8192 bytes, overflowing the buffer via sprintf() in pipe mode or strcpy() to corrupt heap memory and crash lrz</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 0.12.21-10+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105840\">CVE-2026-105840</a></li>\n<li>CVSS 6.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105842\">CVE-2026-105842</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> lrzsz 0.12.21-10+deb12u1 (bookworm)</p>",
   "id": "DLA-4937-1",
   "stream": "DLA",
   "package": "lrzsz",
@@ -3183,6 +3268,7 @@
  },
  {
   "title": "Important \u00b7 shadow \u00b7 trixie \u00b7 CVSS 4.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shadow</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6661-1 \u00b7 Issued: November 25, 2026</p>\n<p>It was discovered that the newuidmap and newgidmap tools, helping unprivileged users create uid and gid mappings in user namespaces, do not properly validate a file descriptor location, which could result in local denial of service via file corruption.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135901\">CVE-2026-135901</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> shadow 1:4.17.4-2+deb13u1 (trixie)</p>",
   "id": "DSA-6661-1",
   "stream": "DSA",
   "package": "shadow",
@@ -3209,6 +3295,7 @@
  },
  {
   "title": "Important \u00b7 roundcube \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>roundcube</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6660-1 \u00b7 Issued: November 25, 2026</p>\n<p>Multiple vulnerabilities were discovered in roundcube, a skinnable AJAX based webmail solution for IMAP servers, which could result in HTTP request injection, CSS-scoping bypass, remote content blocking bypass, sieve script injection, information disclosure, denial of service or remote code execution.</p>\n<p><strong>Fixed packages:</strong> roundcube 1.6.22+dfsg-0+deb13u1 (trixie)</p>",
   "id": "DSA-6660-1",
   "stream": "DSA",
   "package": "roundcube",
@@ -3230,6 +3317,7 @@
  },
  {
   "title": "Important \u00b7 exim4 \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>exim4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6659-1 \u00b7 Issued: November 25, 2026</p>\n<p>An out-of-bounds write vulnerability when decoding headers was discovered in the Exim mail transport agent, which could result in the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137702\">CVE-2026-137702</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u6 (trixie)</p>",
   "id": "DSA-6659-1",
   "stream": "DSA",
   "package": "exim4",
@@ -3256,6 +3344,7 @@
  },
  {
   "title": "Important \u00b7 request-tracker5 \u00b7 trixie \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>request-tracker5</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6658-1 \u00b7 Issued: November 25, 2026</p>\n<p>Several vulnerabilities have been discovered in Request Tracker, an extensible trouble-ticket tracking system, which could result in privilege escalation, authorization bypass, information disclosure, cross-site scripting, forged cryptographic signature status shown in tickets, denial of service and remote code execution.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105454\">CVE-2026-105454</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108270\">CVE-2026-108270</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108271\">CVE-2026-108271</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108272\">CVE-2026-108272</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108273\">CVE-2026-108273</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108274\">CVE-2026-108274</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108275\">CVE-2026-108275</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108276\">CVE-2026-108276</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108277\">CVE-2026-108277</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108278\">CVE-2026-108278</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108279\">CVE-2026-108279</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108280\">CVE-2026-108280</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108281\">CVE-2026-108281</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108282\">CVE-2026-108282</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108342\">CVE-2026-108342</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108343\">CVE-2026-108343</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108344\">CVE-2026-108344</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108346\">CVE-2026-108346</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108347\">CVE-2026-108347</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108348\">CVE-2026-108348</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108349\">CVE-2026-108349</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108350\">CVE-2026-108350</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108351\">CVE-2026-108351</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108352\">CVE-2026-108352</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108353\">CVE-2026-108353</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108363\">CVE-2026-108363</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108365\">CVE-2026-108365</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108371\">CVE-2026-108371</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> request-tracker5 5.0.7+dfsg-4+deb13u4 (trixie)</p>",
   "id": "DSA-6658-1",
   "stream": "DSA",
   "package": "request-tracker5",
@@ -3390,6 +3479,7 @@
  },
  {
   "title": "Important \u00b7 runc \u00b7 trixie \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>runc</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6656-1 \u00b7 Issued: November 25, 2026</p>\n<p>Several vulnerabilities were discovered in runc, the Open Container Initiative runtime. Depending on the configuration, exploitation could expose host resources, cause a denial of service, or permit container escape.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-31133\">CVE-2025-31133</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-52565\">CVE-2025-52565</a></li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-41579\">CVE-2026-41579</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> runc 1.1.15+ds1-2+deb13u1 (trixie)</p>",
   "id": "DSA-6656-1",
   "stream": "DSA",
   "package": "runc",
@@ -3424,6 +3514,7 @@
  },
  {
   "title": "Important \u00b7 librsvg \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>librsvg</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4936-1 \u00b7 Issued: November 25, 2026</p>\n<p>A vulnerability was discovered in librsvg, a renderer for Scalable Vector Graphics (SVG) pictures. librsvg uses libxml2, a C library, to parse XML. When librsvg parses an SVG document which has a nested Xinclude, an XML entity declaration with a duplicate name as an existing one can cause a use-after-free error.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 2.54.7+dfsg-1~deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96889\">CVE-2026-96889</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> librsvg 2.54.7+dfsg-1~deb12u2 (bookworm)</p>",
   "id": "DLA-4936-1",
   "stream": "DLA",
   "package": "librsvg",
@@ -3450,6 +3541,7 @@
  },
  {
   "title": "Important \u00b7 mapserver \u00b7 bookworm \u00b7 CVSS 8.6",
+  "body_html": "<p><strong>Important</strong> security update for <strong>mapserver</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4935-1 \u00b7 Issued: November 25, 2026</p>\n<p>Several vulnerabilities were discovered in mapserver, a CGI-based framework for Internet map services</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42030\">CVE-2026-42030</a></p>\n<p>reflected XSS vulnerability in MapServer&#x27;s WMS server allows an unauthenticated attacker to inject arbitrary HTML/JavaScript into the browser of any user who opens a crafted WMS URL. The vulnerability is triggered via FORMAT=application/openlayers combined with an unsanitized SRS parameter</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-45104\">CVE-2026-45104</a></p>\n<p>NULL pointer dereference in SLD `&lt;ElseFilter&gt;` rule parsing reachable via WMS `SLD_BODY`</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-54355\">CVE-2026-54355</a></p>\n<p>Reflected XSS in OpenLayers HTML Output via `HTTP_X_FORWARDED_HOST`</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77323\">CVE-2026-77323</a></p>\n<p>Reflected XSS via unescaped offset/limit query params injected into &lt;script&gt; in OGC API Features HTML output</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77324\">CVE-2026-77324</a></p>\n<p>WCS POST: NULL-Dereference Denial of Service When `BoundingBox` Omits `crs`</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77325\">CVE-2026-77325</a></p>\n<p>Reflected XSS in WMS OpenLayers output via the `X-Forwarded-Host` header</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77326\">CVE-2026-77326</a></p>\n<p>Heap buffer overflow in WMS GetLegendGraphic via repeated LAYER parameters</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77327\">CVE-2026-77327</a></p>\n<p>MySQL JOIN second-order SQL injection in src/mapjoin.c</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77328\">CVE-2026-77328</a></p>\n<p>PostgreSQL JOIN second-order SQL injection in src/mappostgresql.c</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 8.0.0-3+deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77326\">CVE-2026-77326</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-45104\">CVE-2026-45104</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77324\">CVE-2026-77324</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77327\">CVE-2026-77327</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77328\">CVE-2026-77328</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42030\">CVE-2026-42030</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77325\">CVE-2026-77325</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-54355\">CVE-2026-54355</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-77323\">CVE-2026-77323</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> mapserver 8.0.0-3+deb12u2 (bookworm)</p>",
   "id": "DLA-4935-1",
   "stream": "DLA",
   "package": "mapserver",
@@ -3508,6 +3600,7 @@
  },
  {
   "title": "Important \u00b7 libzstd \u00b7 trixie \u00b7 CVSS 3.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libzstd</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6657-1 \u00b7 Issued: November 24, 2026</p>\n<p>It was discovered that incorrect buffer management in the implementation of the Zstandard compression algorithm could result in information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124851\">CVE-2026-124851</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libzstd 1.5.7+dfsg-1+deb13u1 (trixie)</p>",
   "id": "DSA-6657-1",
   "stream": "DSA",
   "package": "libzstd",
@@ -3534,6 +3627,7 @@
  },
  {
   "title": "Important \u00b7 flatpak \u00b7 trixie \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Important</strong> security update for <strong>flatpak</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6655-1 \u00b7 Issued: November 24, 2026</p>\n<p>The following security vulnerabilities were discovered in Flatpak, an application deployment framework for desktop apps:</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133842\">CVE-2026-133842</a></p>\n<p>A compromised or malicious app/runtime/extension with extra-data can create setuid root files on the host system when installed.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133845\">CVE-2026-133845</a></p>\n<p>A compromised or malicious app can escape the sandbox by manipulating file descriptor passing via flatpak-portal.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133842\">CVE-2026-133842</a></li>\n<li>CVSS 7.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133845\">CVE-2026-133845</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> flatpak 1.16.6-1~deb13u4 (trixie)</p>",
   "id": "DSA-6655-1",
   "stream": "DSA",
   "package": "flatpak",
@@ -3564,6 +3658,7 @@
  },
  {
   "title": "Important \u00b7 libeot \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libeot</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4933-1 \u00b7 Issued: November 24, 2026</p>\n<p>Multiple security vulnerabilities were discovered in Libeot, a library for parsing Embedded OpenType files and converting them to other formats, which could result in denial of service or potentially the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 0.01-5+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132998\">CVE-2026-132998</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132999\">CVE-2026-132999</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libeot 0.01-5+deb12u1 (bookworm)</p>",
   "id": "DLA-4933-1",
   "stream": "DLA",
   "package": "libeot",
@@ -3594,6 +3689,7 @@
  },
  {
   "title": "Important \u00b7 mediawiki \u00b7 trixie \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Important</strong> security update for <strong>mediawiki</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6654-1 \u00b7 Issued: November 23, 2026</p>\n<p>Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in authorisation bypass, information disclosure, open redirects, denial of service or cross-site scripting.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132670\">CVE-2026-132670</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132736\">CVE-2026-132736</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132706\">CVE-2026-132706</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132714\">CVE-2026-132714</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132720\">CVE-2026-132720</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132730\">CVE-2026-132730</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132672\">CVE-2026-132672</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132674\">CVE-2026-132674</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132693\">CVE-2026-132693</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132708\">CVE-2026-132708</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132709\">CVE-2026-132709</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132712\">CVE-2026-132712</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132713\">CVE-2026-132713</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132719\">CVE-2026-132719</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132732\">CVE-2026-132732</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132657\">CVE-2026-132657</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132681\">CVE-2026-132681</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132682\">CVE-2026-132682</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132707\">CVE-2026-132707</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132728\">CVE-2026-132728</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132733\">CVE-2026-132733</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132718\">CVE-2026-132718</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132673\">CVE-2026-132673</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102966\">CVE-2026-102966</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102967\">CVE-2026-102967</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102968\">CVE-2026-102968</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102970\">CVE-2026-102970</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102971\">CVE-2026-102971</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102972\">CVE-2026-102972</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102973\">CVE-2026-102973</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102974\">CVE-2026-102974</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-102975\">CVE-2026-102975</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132680\">CVE-2026-132680</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> mediawiki 1:1.43.12+dfsg-1~deb13u1 (trixie)</p>",
   "id": "DSA-6654-1",
   "stream": "DSA",
   "package": "mediawiki",
@@ -3748,6 +3844,7 @@
  },
  {
   "title": "Important \u00b7 radsecproxy \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>radsecproxy</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4931-1 \u00b7 Issued: November 23, 2026</p>\n<p>Two vulnerabilities were discovered in radsecproxy, a RADIUS protocol proxy supporting RadSec, which could result in denial of service or potentially the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.9.2-2+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104201\">CVE-2026-104201</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> radsecproxy 1.9.2-2+deb12u1 (bookworm)</p>",
   "id": "DLA-4931-1",
   "stream": "DLA",
   "package": "radsecproxy",
@@ -3774,6 +3871,7 @@
  },
  {
   "title": "Important \u00b7 pymongo \u00b7 bookworm \u00b7 CVSS 8.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>pymongo</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4930-1 \u00b7 Issued: November 23, 2026</p>\n<p>Multiple vulnerabilities were discovered in pymongo, a Python3 interface to the MongoDB document-oriented database. An attacker may cause memory corruption, denial-of-service, target server confusion or information leak.</p>\n<p>For Debian 12 bookworm, these problems have been fixed in version 3.11.0-1+deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96749\">CVE-2026-96749</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-88029\">CVE-2026-88029</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96748\">CVE-2026-96748</a></li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129927\">CVE-2026-129927</a></li>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96747\">CVE-2026-96747</a></li>\n<li>CVSS 4.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-106435\">CVE-2026-106435</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129926\">CVE-2026-129926</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> pymongo 3.11.0-1+deb12u2 (bookworm)</p>",
   "id": "DLA-4930-1",
   "stream": "DLA",
   "package": "pymongo",
@@ -3824,6 +3922,7 @@
  },
  {
   "title": "Important \u00b7 anope \u00b7 bookworm \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>anope</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4929-1 \u00b7 Issued: November 23, 2026</p>\n<p>Several vulnerabilities were discovered in anope, a set of IRC services designed for flexibility and ease of use, which could result in nickname impersonation/takeover, account takeovers, information leaks, email confirmation bypass, SQL injections, LDAP injections and denial of service.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 2.0.12-1+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-30187\">CVE-2024-30187</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> anope 2.0.12-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4929-1",
   "stream": "DLA",
   "package": "anope",
@@ -3850,6 +3949,7 @@
  },
  {
   "title": "Important \u00b7 libeot \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libeot</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6651-1 \u00b7 Issued: November 22, 2026</p>\n<p>Multiple security vulnerabilities were discovered in Libeot, a library for parsing Embedded OpenType files and converting them to other formats, which could result in denial of service or potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132998\">CVE-2026-132998</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132999\">CVE-2026-132999</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libeot 0.01-5+deb13u1 (trixie)</p>",
   "id": "DSA-6651-1",
   "stream": "DSA",
   "package": "libeot",
@@ -3880,6 +3980,7 @@
  },
  {
   "title": "Important \u00b7 krb5 \u00b7 trixie \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Important</strong> security update for <strong>krb5</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6650-1 \u00b7 Issued: November 22, 2026</p>\n<p>Multiple security vulnerabilities were discovered in the MIT reference implementation of Kerberos, which could result in authorisation bypass, denial of service or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111423\">CVE-2026-111423</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112314\">CVE-2026-112314</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112320\">CVE-2026-112320</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112321\">CVE-2026-112321</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112322\">CVE-2026-112322</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112323\">CVE-2026-112323</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119079\">CVE-2026-119079</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107364\">CVE-2026-107364</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112316\">CVE-2026-112316</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112318\">CVE-2026-112318</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112319\">CVE-2026-112319</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-71200\">CVE-2026-71200</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-71199\">CVE-2026-71199</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112315\">CVE-2026-112315</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112317\">CVE-2026-112317</a></li>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-11850\">CVE-2026-11850</a></li>\n<li>CVSS 4.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-118380\">CVE-2026-118380</a></li>\n<li>CVSS 4.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107884\">CVE-2026-107884</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> krb5 1.21.3-5+deb13u2 (trixie)</p>",
   "id": "DSA-6650-1",
   "stream": "DSA",
   "package": "krb5",
@@ -3974,6 +4075,7 @@
  },
  {
   "title": "Important \u00b7 anope \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>anope</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6649-1 \u00b7 Issued: November 22, 2026</p>\n<p>Several vulnerabilities were discovered in anope, a set of IRC services designed for flexibility and ease of use, which could result in nickname impersonation/takeover, account takeovers, information leaks, email confirmation bypass, SQL injections, LDAP injections and denial of service.</p>\n<p><strong>Fixed packages:</strong> anope 2.0.17-1+deb13u1 (trixie)</p>",
   "id": "DSA-6649-1",
   "stream": "DSA",
   "package": "anope",
@@ -3995,6 +4097,7 @@
  },
  {
   "title": "Important \u00b7 ruby3.1 \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ruby3.1</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4926-2 \u00b7 Issued: November 22, 2026</p>\n<p>Several vulnerabilities have been discovered in the interpreter for the Ruby language, which may result in the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.1.7-1~deb12u2.</p>\n<p><strong>Fixed packages:</strong> ruby3.1 3.1.7+really3.1.2-0+deb12u1 (bookworm)</p>",
   "id": "DLA-4926-2",
   "stream": "DLA",
   "package": "ruby3.1",
@@ -4016,6 +4119,7 @@
  },
  {
   "title": "Important \u00b7 gpgme1.0 \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gpgme1.0</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6646-1 \u00b7 Issued: November 20, 2026</p>\n<p>Johan Carlsson discovered that GPGME, a library designed to make access to GnuPG easier for applications, does not properly handle OpenPGP keys containing a crafted very long user id, which could result in information disclosure, denial of service and potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129975\">CVE-2026-129975</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> gpgme1.0 1.24.2-3+deb13u1 (trixie)</p>",
   "id": "DSA-6646-1",
   "stream": "DSA",
   "package": "gpgme1.0",
@@ -4042,6 +4146,7 @@
  },
  {
   "title": "Important \u00b7 libgd2 \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libgd2</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6645-1 \u00b7 Issued: November 20, 2026</p>\n<p>Multiple vulnerabilities were discovered in libgd2, a library for programmatic graphics creation and manipulation, which could result in denial of service or information leaks.</p>\n<p><strong>Fixed packages:</strong> libgd2 2.3.3-14~deb13u3 (trixie)</p>",
   "id": "DSA-6645-1",
   "stream": "DSA",
   "package": "libgd2",
@@ -4063,6 +4168,7 @@
  },
  {
   "title": "Important \u00b7 ruby3.3 \u00b7 trixie \u00b7 CVSS 7.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ruby3.3</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6644-1 \u00b7 Issued: November 20, 2026</p>\n<p>Several vulnerabilities have been discovered in the interpreter for the Ruby language, which may result in the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132825\">CVE-2026-132825</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby3.3 3.3.14-0+deb13u1 (trixie)</p>",
   "id": "DSA-6644-1",
   "stream": "DSA",
   "package": "ruby3.3",
@@ -4089,6 +4195,7 @@
  },
  {
   "title": "Important \u00b7 ruby3.1 \u00b7 bookworm \u00b7 CVSS 7.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>ruby3.1</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4926-1 \u00b7 Issued: November 20, 2026</p>\n<p>Several vulnerabilities have been discovered in the interpreter for the Ruby language, which may result in the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.1.7-1~deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132825\">CVE-2026-132825</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby3.1 3.1.7-1~deb12u2 (bookworm)</p>",
   "id": "DLA-4926-1",
   "stream": "DLA",
   "package": "ruby3.1",
@@ -4115,6 +4222,7 @@
  },
  {
   "title": "Important \u00b7 postfixadmin \u00b7 bookworm \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>postfixadmin</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4925-1 \u00b7 Issued: November 20, 2026</p>\n<p>Mirko Vogt discovered that postfixadmin, a virtual mail hosting interface for Postfix, did not properly validate new aliases or escape quotes when listing aliases. A malicious logged in admin may inject crafted aliases to hijack other admin sessions.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.3.13-1+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127178\">CVE-2026-127178</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> postfixadmin 3.3.13-1+deb12u1 (bookworm)</p>",
   "id": "DLA-4925-1",
   "stream": "DLA",
   "package": "postfixadmin",
@@ -4141,6 +4249,7 @@
  },
  {
   "title": "Important \u00b7 gpgme1.0 \u00b7 bookworm \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gpgme1.0</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4924-1 \u00b7 Issued: November 20, 2026</p>\n<p>Johan Carlsson discovered that GPGME, a library designed to make access to GnuPG easier for applications, does not properly handle OpenPGP keys containing a crafted very long user id, which could result in information disclosure, denial of service and potentially the execution of arbitrary code.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.18.0-3+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129975\">CVE-2026-129975</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> gpgme1.0 1.18.0-3+deb12u1 (bookworm)</p>",
   "id": "DLA-4924-1",
   "stream": "DLA",
   "package": "gpgme1.0",
@@ -4167,6 +4276,7 @@
  },
  {
   "title": "Important \u00b7 sympa \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>sympa</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4923-1 \u00b7 Issued: November 20, 2026</p>\n<p>It was discovered that Sympa, a mailing list manager, is prone to a path traversal and an unauthorized access bypass, which could result in access to deleted or raw archive files.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 6.2.70~dfsg-2+deb12u2.</p>\n<p><strong>Fixed packages:</strong> sympa 6.2.70~dfsg-2+deb12u2 (bookworm)</p>",
   "id": "DLA-4923-1",
   "stream": "DLA",
   "package": "sympa",
@@ -4188,6 +4298,7 @@
  },
  {
   "title": "Important \u00b7 network-manager-iodine \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>network-manager-iodine</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4922-1 \u00b7 Issued: November 20, 2026</p>\n<p>network-manager-iodine is the iodine VPN plugin for NetworkManager. A local user with network privileges can run a command as root when this plugin is installed.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-91837\">CVE-2026-91837</a></p>\n<p>The nameserver and the top domain are appended to iodine&#x27;s command. iodine reads a value that begins with a dash as an option. On Linux the device name is copied into a shell command that runs before iodine drops root privileges.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 1.2.0-3.2+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-91837\">CVE-2026-91837</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> network-manager-iodine 1.2.0-3.2+deb12u1 (bookworm)</p>",
   "id": "DLA-4922-1",
   "stream": "DLA",
   "package": "network-manager-iodine",
@@ -4214,6 +4325,7 @@
  },
  {
   "title": "Important \u00b7 needrestart \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>needrestart</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4921-1 \u00b7 Issued: November 20, 2026</p>\n<p>Armaan Sandhu discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, did not validate process names and session cgroup paths, which could allow a local attacker to gain root privileges.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 3.6-4+deb12u4.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124757\">CVE-2026-124757</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> needrestart 3.6-4+deb12u4 (bookworm)</p>",
   "id": "DLA-4921-1",
   "stream": "DLA",
   "package": "needrestart",
@@ -4240,6 +4352,7 @@
  },
  {
   "title": "Important \u00b7 pam-mysql \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>pam-mysql</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6643-1 \u00b7 Issued: November 19, 2026</p>\n<p>Andrey Vasilevsky discovered that pam-mysql, a PAM module interfacing with MySQL databases, did not properly handle PAM_DISALLOW_NULL_AUTHTOK. Users with a NULL password were authenticated by the pam_mysql module, contrary to the PAM specification.</p>\n<p>This update introduces the &quot;nullok&quot; option. If enabled in the configuration or on the module command line, it allows users with a NULL password to get authenticated unless the caller forbids this via the PAM_DISALLOW_NULL_AUTHTOK flag.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124749\">CVE-2026-124749</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> pam-mysql 0.8.2-2.1+deb13u1 (trixie)</p>",
   "id": "DSA-6643-1",
   "stream": "DSA",
   "package": "pam-mysql",
@@ -4266,6 +4379,7 @@
  },
  {
   "title": "Important \u00b7 nginx \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nginx</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6642-1 \u00b7 Issued: November 19, 2026</p>\n<p>Multiple vulnerabilities were discovered in Nginx, a high-performance web and reverse proxy server, which could result in remote code execution, denial of service, information disclosure or bypassing verification of client certificates.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-113425\">CVE-2026-113425</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121810\">CVE-2026-121810</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123007\">CVE-2026-123007</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123633\">CVE-2026-123633</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123634\">CVE-2026-123634</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-118899\">CVE-2026-118899</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-123640\">CVE-2026-123640</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125283\">CVE-2026-125283</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120967\">CVE-2026-120967</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> nginx 1.26.3-3+deb13u11 (trixie)</p>",
   "id": "DSA-6642-1",
   "stream": "DSA",
   "package": "nginx",
@@ -4324,6 +4438,7 @@
  },
  {
   "title": "Important \u00b7 needrestart \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>needrestart</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6637-2 \u00b7 Issued: November 19, 2026</p>\n<p>Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root.</p>\n<p><strong>Fixed packages:</strong> needrestart 3.11-1.1~deb13u2 (trixie)</p>",
   "id": "DSA-6637-2",
   "stream": "DSA",
   "package": "needrestart",
@@ -4345,6 +4460,7 @@
  },
  {
   "title": "Important \u00b7 electrum \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>electrum</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4920-1 \u00b7 Issued: November 19, 2026</p>\n<p>A vulnerability was discovered in Electrum, a lightweight Bitcoin wallet. An attacker who controls the server the wallet connects to can cause the user to sign a replacement of a transaction the user just broadcast, paying the funds to an address the attacker controls.</p>\n<p>Electrum trusts that server for information about unconfirmed transactions and accepts wallet-owned inputs in those transactions with their signatures unchecked. The server can withhold a transaction the user has just broadcast and replace it in the wallet history with a conflicting transaction whose signatures are invalid. If the user then raises the fee of that transaction (replace-by-fee), Electrum signs the replacement. This has been observed in the wild (GHSA-6jp4-8v48-cc5v).</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 4.3.4+dfsg1-1+deb12u2.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117601\">CVE-2026-117601</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> electrum 4.3.4+dfsg1-1+deb12u2 (bookworm)</p>",
   "id": "DLA-4920-1",
   "stream": "DLA",
   "package": "electrum",
@@ -4371,6 +4487,7 @@
  },
  {
   "title": "Important \u00b7 pam-mysql \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>pam-mysql</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4919-1 \u00b7 Issued: November 19, 2026</p>\n<p>Andrey Vasilevsky discovered that pam-mysql, a PAM module interfacing with MySQL databases, did not properly handle PAM_DISALLOW_NULL_AUTHTOK. Users with a NULL password were authenticated by the pam_mysql module, contrary to the PAM specification.</p>\n<p>This update introduces the &quot;nullok&quot; option. If enabled in the configuration or on the module command line, it allows users with a NULL password to get authenticated unless the caller forbids this via the PAM_DISALLOW_NULL_AUTHTOK flag.</p>\n<p>For Debian 12 bookworm, this problem has been fixed in version 0.8.2-2+deb12u1.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124749\">CVE-2026-124749</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> pam-mysql 0.8.2-2+deb12u1 (bookworm)</p>",
   "id": "DLA-4919-1",
   "stream": "DLA",
   "package": "pam-mysql",
@@ -4397,6 +4514,7 @@
  },
  {
   "title": "Important \u00b7 needrestart \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>needrestart</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6637-1 \u00b7 Issued: November 18, 2026</p>\n<p>Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124757\">CVE-2026-124757</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> needrestart 3.11-1.1~deb13u1 (trixie)</p>",
   "id": "DSA-6637-1",
   "stream": "DSA",
   "package": "needrestart",
@@ -4423,6 +4541,7 @@
  },
  {
   "title": "Important \u00b7 libvisio \u00b7 trixie \u00b7 CVSS 5.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libvisio</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6636-1 \u00b7 Issued: November 18, 2026</p>\n<p>It was discovered that missing input sanitising in libvisio, a library to read drawings in the VSD/VSDX formats, could result in denial of service or potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-106535\">CVE-2026-106535</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libvisio 0.1.7-1+deb13u1 (trixie)</p>",
   "id": "DSA-6636-1",
   "stream": "DSA",
   "package": "libvisio",
@@ -4449,6 +4568,7 @@
  },
  {
   "title": "Important \u00b7 libreoffice \u00b7 trixie \u00b7 CVSS 8.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libreoffice</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6635-1 \u00b7 Issued: November 18, 2026</p>\n<p>Multiple security vulnerabilities were discovered in LibreOffice, which could result in denial of service, information disclosure or the execution of arbitrary code if malformed document files or hsqldb databases are opened.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-63277\">CVE-2026-63277</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84443\">CVE-2026-84443</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101352\">CVE-2026-101352</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101892\">CVE-2026-101892</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101930\">CVE-2026-101930</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104007\">CVE-2026-104007</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104692\">CVE-2026-104692</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104920\">CVE-2026-104920</a></li>\n<li>CVSS 7.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-108169\">CVE-2026-108169</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18564\">CVE-2026-18564</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87932\">CVE-2026-87932</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101353\">CVE-2026-101353</a></li>\n<li>CVSS 6.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-104933\">CVE-2026-104933</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18563\">CVE-2026-18563</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18566\">CVE-2026-18566</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84234\">CVE-2026-84234</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-97892\">CVE-2026-97892</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-97894\">CVE-2026-97894</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-97999\">CVE-2026-97999</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-98100\">CVE-2026-98100</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101929\">CVE-2026-101929</a></li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101933\">CVE-2026-101933</a></li>\n<li>CVSS 1.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101351\">CVE-2026-101351</a></li>\n<li>CVSS 1.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18565\">CVE-2026-18565</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libreoffice 4:25.2.3-2+deb13u12 (trixie)</p>",
   "id": "DSA-6635-1",
   "stream": "DSA",
   "package": "libreoffice",
@@ -4567,6 +4687,7 @@
  },
  {
   "title": "Important \u00b7 roundcube \u00b7 trixie \u00b7 CVSS 6.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>roundcube</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6634-1 \u00b7 Issued: November 17, 2026</p>\n<p>Multiple vulnerabilities were discovered in roundcube, a skinnable AJAX based webmail solution for IMAP servers, which could result in IMAP command injection, cross-site scripting, SSRF bypass, email header injection, information disclosure, denial of service or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126813\">CVE-2026-126813</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> roundcube 1.6.21+dfsg-0+deb13u1 (trixie)</p>",
   "id": "DSA-6634-1",
   "stream": "DSA",
   "package": "roundcube",
@@ -4593,6 +4714,7 @@
  },
  {
   "title": "Important \u00b7 openexr \u00b7 trixie",
+  "body_html": "<p><strong>Important</strong> security update for <strong>openexr</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6618-2 \u00b7 Issued: November 17, 2026</p>\n<p>Multiple vulnerabilities were discovered in OpenEXR, a library for handling high dynamic range images. Processing malformed image files could cause denial of service or out-of-bounds memory reads and writes.</p>\n<p>This update moves to OpenEXR 3.2 series while retaining compatibility with the existing Debian trixie library ABI.</p>\n<p><strong>Fixed packages:</strong> openexr 3.2.12-1~deb13u2 (trixie)</p>",
   "id": "DSA-6618-2",
   "stream": "DSA",
   "package": "openexr",
@@ -4614,6 +4736,7 @@
  },
  {
   "title": "Important \u00b7 librest \u00b7 bookworm \u00b7 CVSS 6.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>librest</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4915-1 \u00b7 Issued: November 17, 2026</p>\n<p>It was discovered that librest, a HTTP REST access library, used a weak source of random numbers.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-16615\">CVE-2026-16615</a></p>\n<p>Fix insufficient entropy in OAuth PKCE code verifier generation caused by using GLib&#x27;s non-cryptographic GRand PRNG, which could allow attackers to predict verifiers and bypass PKCE protections.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-16615\">CVE-2026-16615</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> librest 0.9.1-6+deb12u1 (bookworm)</p>",
   "id": "DLA-4915-1",
   "stream": "DLA",
   "package": "librest",
@@ -4640,6 +4763,7 @@
  },
  {
   "title": "Important \u00b7 znc \u00b7 bookworm",
+  "body_html": "<p><strong>Important</strong> security update for <strong>znc</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4913-1 \u00b7 Issued: November 17, 2026</p>\n<p>Two vulnerabilities were discovered in znc, an IRC bouncer.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-82373\">CVE-2026-82373</a></p>\n<p>Use-after-free when unloading modules, triggered by unprivileged users.</p>\n<p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-82374\">CVE-2026-82374</a></p>\n<p>Null pointer dereference in crypt module, triggered by IRC server.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-82373\">CVE-2026-82373</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-82374\">CVE-2026-82374</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> znc 1.8.2-3.1+deb12u2 (bookworm)</p>",
   "id": "DLA-4913-1",
   "stream": "DLA",
   "package": "znc",

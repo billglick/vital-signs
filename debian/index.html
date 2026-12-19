@@ -57,6 +57,47 @@
   .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
   .sub { color: var(--muted); margin: .6rem 0 0; }
 
+  /* Header menu + search (site package, Bill 2026-12-18): a simple
+     top-right menu with one link per product, the current section
+     highlighted, and one search entry point offered at every level.
+     The search submits to the search page, pre-filtered to the
+     reader's current product / alert set where the page has one. */
+  .site-header-top { display: flex; justify-content: space-between;
+                     align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+  .site-menu { display: flex; gap: 1.1rem; flex-wrap: wrap; padding-top: .8rem; }
+  .site-menu a { text-decoration: none; font-weight: 600; }
+  .site-menu a:hover { text-decoration: underline; }
+  .site-menu a[aria-current="page"] { color: var(--text); text-decoration: underline;
+                                      text-underline-offset: .25em; }
+  .site-search { display: flex; gap: .5rem; margin-top: .9rem; flex-wrap: wrap; }
+  .site-search input[type="search"], .search-form input[type="search"],
+  .search-form select, .pager select {
+    font: inherit; color: var(--text); background: var(--panel);
+    border: 1px solid var(--border); border-radius: .4rem; padding: .45rem .6rem; }
+  .site-search input[type="search"] { flex: 1 1 12rem; }
+  .site-search button, .search-form button, .pager button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .site-search button:hover, .search-form button:hover, .pager button:hover {
+    background: var(--accent); color: var(--accent-hover-text); }
+  .pager button:disabled { opacity: .45; cursor: default; }
+  .pager button:disabled:hover { background: none; color: var(--accent); }
+  input:focus-visible, select:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* Pagination controls on the alert-list pages (site package). */
+  .pager { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin: .9rem 0; }
+  .pager-info { color: var(--muted); font-size: .9rem; }
+  .alert-highlight { background: var(--code-bg); border-radius: .4rem; }
+
+  /* Search page form + results (site package). */
+  .search-form { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: 1rem 0; }
+  .search-form input[type="search"] { flex: 1 1 12rem; }
+  .search-meta { color: var(--muted); font-size: .9rem; margin-top: .15rem; }
+
   h2 { font-size: 1.2rem; margin-top: 2.2rem; }
   h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
 
@@ -97,10 +138,24 @@
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="../" aria-label="Vital Signs — home">
-    <img class="brand-icon" src="../branding/concept-a_icon.svg" alt="" width="48" height="48">
-    <h1>Vital Signs</h1>
-  </a>
+  <div class="site-header-top">
+    <a class="brand" href="../" aria-label="Vital Signs — home">
+      <img class="brand-icon" src="../branding/concept-a_icon.svg" alt="" width="48" height="48">
+      <h1>Vital Signs</h1>
+    </a>
+    <nav class="site-menu" aria-label="Products">
+      <a href="../rhel/">RHEL</a>
+      <a href="../debian/" aria-current="page">Debian</a>
+      <a href="../ubuntu/">Ubuntu</a>
+      <a href="../search/">Search</a>
+    </nav>
+  </div>
+  <form class="site-search" action="../search/" method="get" role="search">
+    <label class="visually-hidden" for="site-search-q">Search alerts</label>
+    <input id="site-search-q" name="q" type="search" placeholder="Search by package, CVE, or title">
+    <input type="hidden" name="product" value="debian">
+    <button type="submit">Search</button>
+  </form>
 </header>
 
 <h2>Debian</h2>

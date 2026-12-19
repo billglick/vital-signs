@@ -41,7 +41,13 @@ Run by .github/workflows/verify-and-promote.yml on every push to the
 `feed-update` staging branch. Exits 0 only if EVERY feed passes every check:
 
   * The XML is well-formed / parseable RSS; the JSON parses as JSON.
-  * The advisory ID set (RHSA-YYYY:NNNNNN) is identical in XML and JSON.
+  * Feeds split (site package, 2026-12-18; data-policy.md): the JSON
+    carries the FULL retained set (rolling 12 months) and the RSS
+    carries only the recent window (roughly the last 7 days, with a
+    floor of the newest 5 items). The XML/JSON advisory-ID identity
+    check therefore becomes: every RSS advisory ID must appear in the
+    JSON set (RSS ⊆ JSON). Severity purity is still checked in both
+    formats, and both formats must be non-empty.
   * Every item carries the feed's own severity (XML: the severity
     <category>; JSON: the "severity" field). An item of any other severity
     fails — e.g. an Important item in the Critical feed, or vice versa.
@@ -374,16 +380,22 @@ def validate_json(path, severity, kind="rhel"):
 
 
 def validate_pair(xml_path, json_path, severity, kind="rhel"):
-    """Validate one feed pair. Returns (count, last_build, newest_id)."""
+    """Validate one feed pair. Returns (count, last_build, newest_id).
+
+    The count is the RSS item count (the tag-info line and the OK
+    summary keep their pre-split meaning: they describe the RSS
+    feed). Since the feeds split (2026-12-18), the RSS set must be a
+    subset of the JSON full set — an RSS advisory missing from the
+    JSON fails; JSON advisories beyond the RSS window are expected
+    and are not an error."""
     xml_ids, last_build, newest_id = validate_xml(xml_path, severity, kind)
     json_ids = validate_json(json_path, severity, kind)
 
-    if xml_ids and json_ids and xml_ids != json_ids:
+    if xml_ids and json_ids and not xml_ids <= json_ids:
         only_xml = sorted(xml_ids - json_ids)
-        only_json = sorted(json_ids - xml_ids)
-        err(f"advisory ID sets differ between {xml_path} and "
-            f"{json_path}: "
-            f"only in XML: {only_xml}; only in JSON: {only_json}")
+        err(f"RSS advisory IDs are not a subset of the JSON set "
+            f"between {xml_path} and {json_path}: "
+            f"only in XML: {only_xml}")
     return len(xml_ids), last_build, newest_id
 
 
@@ -422,9 +434,14 @@ def main(argv):
                      "debian/important/index.html",
                      "ubuntu/index.html",
                      "ubuntu/critical/index.html",
-                     "ubuntu/important/index.html"):
+                     "ubuntu/important/index.html",
+                     "search/index.html"):
             if not os.path.isfile(page):
                 err(f"missing generated page: {page}")
+        # The search index (site package, 2026-12-18): emitted by the
+        # builder at the site root on every run.
+        if not os.path.isfile("search-index.json"):
+            err("missing generated file: search-index.json")
 
     if errors:
         for e in errors:
@@ -432,8 +449,9 @@ def main(argv):
         return 1
 
     for sev, count, _lb, _newest, kind in results:
-        print(f"OK: {kind} {sev} feed — {count} items, all {sev}, "
-              f"XML/JSON advisory sets identical, lastBuildDate fresh.")
+        print(f"OK: {kind} {sev} feed — {count} RSS items, all {sev}, "
+              f"RSS advisory set is a subset of the JSON full set, "
+              f"lastBuildDate fresh.")
     if tag_info:
         # The tag line keeps its original RHEL-only shape (the promote
         # workflow parses exactly: tag, RHEL Critical count/newest, RHEL
