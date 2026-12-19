@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Ubuntu Unclassified Security Advisories</title>
+<link>https://ubuntu.com/security/notices</link>
+<description>Ubuntu Security Notices (USNs) whose CVEs carry no Ubuntu Security Team priority yet; a notice leaves this set for its priority set as soon as a priority is published for any of its CVEs — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:45 +0000</lastBuildDate>
+<item>
+<title>Unclassified · vim · noble, jammy</title>
+<link>https://ubuntu.com/security/notices/USN-8101-2</link>
+<guid isPermaLink="false">USN-8101-2</guid>
+<pubDate>Wed, 16 Dec 2026 15:26:57 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:vim</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>vim</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8101-2 · Issued: December 16, 2026</p>
+<p>USN-8101-1 introduced a regression in Vim.</p>
+<p><strong>Fixed packages:</strong> vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Unclassified · rsync · noble, jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9222-2</link>
+<guid isPermaLink="false">USN-9222-2</guid>
+<pubDate>Wed, 16 Dec 2026 13:55:47 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:rsync</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>rsync</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9222-2 · Issued: December 16, 2026</p>
+<p>USN-9222-1 introduced a regression in rsync</p>
+<p><strong>Fixed packages:</strong> rsync 3.2.8-0ubuntu0.24.04.2 (noble), rsync 3.2.8-0ubuntu0.22.04.2 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Unclassified · hplip · stonking, resolute, noble, jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9037-3</link>
+<guid isPermaLink="false">USN-9037-3</guid>
+<pubDate>Wed, 16 Dec 2026 12:48:39 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:hplip</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>hplip</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9037-3 · Issued: December 16, 2026</p>
+<p>USN-9037-1 introduced a regression in HPLIP</p>
+<p><strong>Fixed packages:</strong> hplip 3.24.4+dfsg0-0ubuntu10.4 (stonking), hplip 3.24.4+dfsg0-0ubuntu8.5 (resolute), hplip 3.23.12+dfsg0-0ubuntu5.5 (noble), hplip 3.21.12+dfsg0-1ubuntu0.5 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Unclassified · python-certbot · stonking</title>
+<link>https://ubuntu.com/security/notices/USN-9809-2</link>
+<guid isPermaLink="false">USN-9809-2</guid>
+<pubDate>Wed, 16 Dec 2026 12:41:11 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>stonking</category>
+<category>pkg:python-certbot</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>python-certbot</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-9809-2 · Issued: December 16, 2026</p>
+<p>The default ECDSA curve type was changed to P-384.</p>
+<p><strong>Fixed packages:</strong> python-certbot 5.5.0-2ubuntu0.1 (stonking)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Unclassified · varnish · noble</title>
+<link>https://ubuntu.com/security/notices/USN-9709-2</link>
+<guid isPermaLink="false">USN-9709-2</guid>
+<pubDate>Tue, 15 Dec 2026 19:42:06 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>noble</category>
+<category>pkg:varnish</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>varnish</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9709-2 · Issued: December 15, 2026</p>
+<p>USN-9709-1 introduced a regression in Varnish</p>
+<p><strong>Fixed packages:</strong> varnish 7.1.1-1.1ubuntu1+esm2 (noble)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Unclassified · python-certbot · resolute, noble</title>
+<link>https://ubuntu.com/security/notices/USN-9809-1</link>
+<guid isPermaLink="false">USN-9809-1</guid>
+<pubDate>Tue, 15 Dec 2026 19:40:36 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>resolute</category>
+<category>noble</category>
+<category>pkg:python-certbot</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>python-certbot</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9809-1 · Issued: December 15, 2026</p>
+<p>The default ECDSA curve type was changed to P-384.</p>
+<p><strong>Fixed packages:</strong> python-certbot 4.0.0-4ubuntu0.1 (resolute), python-certbot 2.9.0-1ubuntu0.1 (noble)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>

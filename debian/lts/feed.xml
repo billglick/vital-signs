@@ -1,68 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<title>Debian Critical Security Advisories</title>
+<title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
-<description>Debian security advisories (DSA for the current stable release, DLA for the current LTS release) whose highest CVE score in the U.S. National Vulnerability Database (NVD) is 9.0 or above. Debian assigns no severity ratings; the Critical/Important split is defined by Vital Signs on NVD scores. Unofficial filtered view. Source data: Debian Security Advisories (Debian Security Team / Debian LTS Team) via the Debian Security Tracker; CVE scores from the NVD; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 13:47:44 +0000</lastBuildDate>
+<description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:41 +0000</lastBuildDate>
 <item>
-<title>Critical · ruby-graphql · bookworm · CVSS 9.0</title>
+<title>LTS · expat · bookworm · CVSS 8.2</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4995-1</link>
+<guid isPermaLink="false">DLA-4995-1</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:expat</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>expat</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4995-1 · Issued: December 19, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.2 · CVE-2026-118370</li>
+<li>CVSS 7.5 · CVE-2026-113351</li>
+<li>CVSS 7.5 · CVE-2026-115506</li>
+<li>CVSS 7.5 · CVE-2026-117610</li>
+<li>CVSS 7.5 · CVE-2026-137992</li>
+<li>CVSS 7.5 · CVE-2026-141595</li>
+<li>CVSS 5.9 · CVE-2026-141596</li>
+<li>CVSS 4.8 · CVE-2026-124317</li>
+<li>CVSS 4.4 · CVE-2026-128241</li>
+<li>CVSS 3.7 · CVE-2026-134703</li>
+<li>CVSS 2.9 · CVE-2026-41080</li>
+</ul>
+<p><strong>Fixed packages:</strong> expat 2.5.0-1+deb12u6 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>LTS · ruby-graphql · bookworm · CVSS 9.0</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4994-1</link>
 <guid isPermaLink="false">DLA-4994-1</guid>
 <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
+<category>LTS</category>
 <category>DLA</category>
 <category>bookworm</category>
 <category>pkg:ruby-graphql</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>ruby-graphql</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4994-1 · Issued: December 19, 2026</p>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>ruby-graphql</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4994-1 · Issued: December 19, 2026</p>
 <p>ruby-graphql is GraphQL language and runtime for Ruby. It was discovered that loading a malicious schema definition in GraphQL::Schema.from_introspection (or GraphQL::Schema::Loader.load) can result in remote code execution. Any system which loads a schema by JSON from an untrusted source is vulnerable, including those that use GraphQL::Client to load external schemas via GraphQL introspection.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.0 · CVE-2025-27407</li>
 </ul>
 <p><strong>Fixed packages:</strong> ruby-graphql 1.13.15-1+deb12u1 (bookworm)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.0 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Critical · php8.4 · trixie · CVSS 9.3</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6720-1</link>
-<guid isPermaLink="false">DSA-6720-1</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:php8.4</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>php8.4</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6720-1 · Issued: December 17, 2026</p>
-<p>Multiple security issues were found in PHP, a widely-used open source general purpose scripting language which could result in denial of service, information disclosure, SQL injection, cross-site scripting or potentially the execution of arbitrary code.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.3 · CVE-2026-151070</li>
-<li>CVSS 9.2 · CVE-2026-128988</li>
-<li>CVSS 9.2 · CVE-2026-150630</li>
-<li>CVSS 9.2 · CVE-2026-150691</li>
-<li>CVSS 9.2 · CVE-2026-151113</li>
-<li>CVSS 8.7 · CVE-2024-8928</li>
-<li>CVSS 8.7 · CVE-2026-150185</li>
-<li>CVSS 8.2 · CVE-2026-150739</li>
-<li>CVSS 6.9 · CVE-2026-151055</li>
-<li>CVSS 6.9 · CVE-2026-151056</li>
-<li>CVSS 6.9 · CVE-2026-151083</li>
-<li>CVSS 6.9 · CVE-2026-151112</li>
-<li>CVSS 6.3 · CVE-2026-150690</li>
-<li>CVSS 6.3 · CVE-2026-150728</li>
-<li>CVSS 5.3 · CVE-2026-150387</li>
-</ul>
-<p><strong>Fixed packages:</strong> php8.4 8.4.29-1~deb13u1 (trixie)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.3 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Critical · php8.2 · bookworm · CVSS 9.3</title>
+<title>LTS · php8.2 · bookworm · CVSS 9.3</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4993-1</link>
 <guid isPermaLink="false">DLA-4993-1</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
+<category>LTS</category>
 <category>DLA</category>
 <category>bookworm</category>
 <category>pkg:php8.2</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>php8.2</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4993-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>php8.2</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4993-1 · Issued: December 17, 2026</p>
 <p>Multiple security vulnerabilities were found in PHP, a widely-used open source general purpose scripting language, which could result in denial of service, information disclosure, SQL injection, cross-site scripting or potentially the execution of arbitrary code.</p>
 <p>CVE-2024-8928</p>
 <p>Mihail Kirov discovered that some abnormal request-termination paths leave PHP temporary files on disk. In the CGI, FPM and LiteSpeed SAPIs, an unauthenticated remote attacker can make request startup fail after PHP has stored uploaded files or buffered a request body. Repeating the request can exhaust disk space or available inodes.</p>
@@ -93,155 +88,53 @@
 <li>CVSS 5.3 · CVE-2026-150387</li>
 </ul>
 <p><strong>Fixed packages:</strong> php8.2 8.2.37-1~deb12u1 (bookworm)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.3 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Critical · linux · trixie · CVSS 9.3</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6716-1</link>
-<guid isPermaLink="false">DSA-6716-1</guid>
+<title>LTS · strongswan · bookworm</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4992-1</link>
+<guid isPermaLink="false">DLA-4992-1</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:linux</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>linux</strong> — Debian (trixie).<br/>Advisory: DSA-6716-1 · Issued: December 16, 2026</p>
-<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:strongswan</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>strongswan</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4992-1 · Issued: December 16, 2026</p>
+<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>
+<p>Three fixes change existing behavior. Certificate revocation lists sent by the peer are no longer accepted unless charon.accept_crls is enabled. Fetching a certificate via hash and URL now requires the URL to match the new charon.hash_and_url.allowed_urls whitelist. The high availability sync protocol version is bumped from 3 to 4, so cluster nodes must be upgraded together.</p>
+<p>CVE-2026-132811</p>
+<p>When EAP authentication is in use, an omitted AUTH payload was treated as permission to continue with EAP-only authentication even when the remote configuration required something else. A rogue server, or an attacker in the middle, could obtain the client&#x27;s password or password hash before authenticating itself.</p>
+<p>CVE-2026-132812</p>
+<p>A certificate revocation list received from the peer was preferred over a locally cached list and could suppress a fetch of a newer one. A peer could prolong its own revocation by sending a list that was still valid and omitted its certificate. Cached lists and OCSP responses are checked so a newer result wins over an older one.</p>
+<p>CVE-2026-132813</p>
+<p>The PT-TLS reader took the 32-bit length from an incoming message and allocated a buffer of that size without an upper bound. A peer that has completed the TLS handshake can announce a huge length. The allocation then fails and the daemon crashes, or it consumes a large amount of memory.</p>
+<p>CVE-2026-132815</p>
+<p>Certificates encoded as hash and URL were fetched from whatever URL the peer supplied.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.3 · CVE-2026-145923</li>
-<li>CVSS 8.8 · CVE-2026-143506</li>
-<li>CVSS 8.8 · CVE-2026-145925</li>
-<li>CVSS 8.8 · CVE-2026-145927</li>
-<li>CVSS 8.4 · CVE-2026-145924</li>
-<li>CVSS 8.1 · CVE-2026-143230</li>
-<li>CVSS 8.1 · CVE-2026-143289</li>
-<li>CVSS 7.8 · CVE-2026-98364</li>
-<li>CVSS 7.8 · CVE-2026-143223</li>
-<li>CVSS 7.8 · CVE-2026-143471</li>
-<li>CVSS 7.8 · CVE-2026-143483</li>
-<li>CVSS 7.8 · CVE-2026-143633</li>
-<li>CVSS 7.8 · CVE-2026-143650</li>
-<li>CVSS 7.8 · CVE-2026-143661</li>
-<li>CVSS 7.5 · CVE-2026-143188</li>
-<li>CVSS 7.5 · CVE-2026-143231</li>
-<li>CVSS 7.5 · CVE-2026-143240</li>
-<li>CVSS 7.5 · CVE-2026-143510</li>
-<li>CVSS 7.3 · CVE-2026-143546</li>
-<li>CVE-2026-99522</li>
-<li>CVE-2026-143053</li>
-<li>CVE-2026-143094</li>
-<li>CVE-2026-143166</li>
-<li>CVE-2026-143187</li>
-<li>CVE-2026-143194</li>
-<li>CVE-2026-143206</li>
-<li>CVE-2026-143207</li>
-<li>CVE-2026-143208</li>
-<li>CVE-2026-143214</li>
-<li>CVE-2026-143225</li>
-<li>CVE-2026-143227</li>
-<li>CVE-2026-143232</li>
-<li>CVE-2026-143242</li>
-<li>CVE-2026-143245</li>
-<li>CVE-2026-143246</li>
-<li>CVE-2026-143250</li>
-<li>CVE-2026-143251</li>
-<li>CVE-2026-143259</li>
-<li>CVE-2026-143268</li>
-<li>CVE-2026-143271</li>
-<li>CVE-2026-143278</li>
-<li>CVE-2026-143286</li>
-<li>CVE-2026-143288</li>
-<li>CVE-2026-143291</li>
-<li>CVE-2026-143293</li>
-<li>CVE-2026-143297</li>
-<li>CVE-2026-143302</li>
-<li>CVE-2026-143311</li>
-<li>CVE-2026-143312</li>
-<li>CVE-2026-143316</li>
-<li>CVE-2026-143323</li>
-<li>CVE-2026-143324</li>
-<li>CVE-2026-143329</li>
-<li>CVE-2026-143339</li>
-<li>CVE-2026-143341</li>
-<li>CVE-2026-143342</li>
-<li>CVE-2026-143344</li>
-<li>CVE-2026-143346</li>
-<li>CVE-2026-143353</li>
-<li>CVE-2026-143358</li>
-<li>CVE-2026-143363</li>
-<li>CVE-2026-143377</li>
-<li>CVE-2026-143470</li>
-<li>CVE-2026-143472</li>
-<li>CVE-2026-143484</li>
-<li>CVE-2026-143490</li>
-<li>CVE-2026-143502</li>
-<li>CVE-2026-143503</li>
-<li>CVE-2026-143504</li>
-<li>CVE-2026-143505</li>
-<li>CVE-2026-143521</li>
-<li>CVE-2026-143530</li>
-<li>CVE-2026-143545</li>
-<li>CVE-2026-143560</li>
-<li>CVE-2026-143566</li>
-<li>CVE-2026-143576</li>
-<li>CVE-2026-143579</li>
-<li>CVE-2026-143594</li>
-<li>CVE-2026-143599</li>
-<li>CVE-2026-143605</li>
-<li>CVE-2026-143612</li>
-<li>CVE-2026-143614</li>
-<li>CVE-2026-143616</li>
-<li>CVE-2026-143618</li>
-<li>CVE-2026-143626</li>
-<li>CVE-2026-143640</li>
-<li>CVE-2026-143641</li>
-<li>CVE-2026-143643</li>
-<li>CVE-2026-143652</li>
-<li>CVE-2026-143653</li>
-<li>CVE-2026-143660</li>
-<li>CVE-2026-143664</li>
-<li>CVE-2026-143676</li>
-<li>CVE-2026-143679</li>
-<li>CVE-2026-143683</li>
-<li>CVE-2026-143686</li>
-<li>CVE-2026-143687</li>
-<li>CVE-2026-143689</li>
-<li>CVE-2026-143692</li>
-<li>CVE-2026-143697</li>
-<li>CVE-2026-143699</li>
-<li>CVE-2026-143700</li>
-<li>CVE-2026-143701</li>
-<li>CVE-2026-143702</li>
-<li>CVE-2026-143703</li>
-<li>CVE-2026-143715</li>
-<li>CVE-2026-143716</li>
-<li>CVE-2026-143720</li>
-<li>CVE-2026-143721</li>
-<li>CVE-2026-143738</li>
-<li>CVE-2026-143745</li>
-<li>CVE-2026-143752</li>
-<li>CVE-2026-143753</li>
-<li>CVE-2026-143759</li>
-<li>CVE-2026-143763</li>
-<li>CVE-2026-143766</li>
-<li>CVE-2026-143775</li>
-<li>CVE-2026-143783</li>
-<li>CVE-2026-143784</li>
-<li>CVE-2026-145915</li>
-<li>CVE-2026-145926</li>
+<li>CVE-2026-132811</li>
+<li>CVE-2026-132812</li>
+<li>CVE-2026-132813</li>
+<li>CVE-2026-132815</li>
+<li>CVE-2026-132816</li>
+<li>CVE-2026-132817</li>
+<li>CVE-2026-132818</li>
+<li>CVE-2026-132819</li>
+<li>CVE-2026-132820</li>
+<li>CVE-2026-132821</li>
 </ul>
-<p><strong>Fixed packages:</strong> linux 6.12.122-1 (trixie)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.3 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><strong>Fixed packages:</strong> strongswan 5.9.8-5+deb12u7 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Critical · linux · bookworm · CVSS 9.8</title>
+<title>LTS · linux · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4991-1</link>
 <guid isPermaLink="false">DLA-4991-1</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
+<category>LTS</category>
 <category>DLA</category>
 <category>bookworm</category>
 <category>pkg:linux</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>linux</strong> — Debian (bookworm).<br/>Advisory: DLA-4991-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>linux</strong> — Debian (bookworm).<br/>Advisory: DLA-4991-1 · Issued: December 16, 2026</p>
 <p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 6.1.195-1.</p>
 <p><strong>What it fixes:</strong></p><ul>
@@ -481,18 +374,36 @@
 <li>CVE-2026-146225</li>
 </ul>
 <p><strong>Fixed packages:</strong> linux 6.1.195-1 (bookworm)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.8 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Critical · linux-6.12 · bookworm · CVSS 9.8</title>
+<title>LTS · shadow · bookworm · CVSS 8.8</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4990-1</link>
+<guid isPermaLink="false">DLA-4990-1</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:shadow</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>shadow</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4990-1 · Issued: December 15, 2026</p>
+<p>Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.</p>
+<p>For Debian 12 bookworm, this problem has been fixed in version 1:4.13.1+dfsg1-0+deb12u1.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-150246</li>
+</ul>
+<p><strong>Fixed packages:</strong> shadow 1:4.13.1+dfsg1-0+deb12u1 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>LTS · linux-6.12 · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4989-1</link>
 <guid isPermaLink="false">DLA-4989-1</guid>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
+<category>LTS</category>
 <category>DLA</category>
 <category>bookworm</category>
 <category>pkg:linux-6.12</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>linux-6.12</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4989-1 · Issued: December 15, 2026</p>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>linux-6.12</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4989-1 · Issued: December 15, 2026</p>
 <p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
 <p>For Debian 12 bookworm, these problems have been fixed in version 6.12.121-1~deb12u1.</p>
 <p><strong>What it fixes:</strong></p><ul>
@@ -1657,50 +1568,48 @@
 <li>CVE-2026-145928</li>
 </ul>
 <p><strong>Fixed packages:</strong> linux-6.12 6.12.121-1~deb12u1 (bookworm)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.8 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Critical · gst-plugins-good1.0 · trixie · CVSS 9.8</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6709-1</link>
-<guid isPermaLink="false">DSA-6709-1</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:gst-plugins-good1.0</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>gst-plugins-good1.0</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6709-1 · Issued: December 13, 2026</p>
-<p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>
+<title>LTS · bluez · bookworm · CVSS 7.6</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4988-1</link>
+<guid isPermaLink="false">DLA-4988-1</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:bluez</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>bluez</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4988-1 · Issued: December 15, 2026</p>
+<p>Several memory-safety flaws were found in BlueZ, the Linux Bluetooth stack. A nearby device can overflow a stack buffer while a codec capability is stored and while a remote name is parsed, and it can drive an out-of-bounds write or an out-of-bounds read in AVRCP. A local user can crash bluetoothd by registering a profile over D-Bus with a crafted SDP XML record, and a short HCI capture can make btmon read past the end of an event.</p>
+<p>CVE-2026-19774</p>
+<p>The A2DP codec capability is stored as two hex characters per byte. The cache buffer was too small for a full capability, and the following load of a cached endpoint could write past the end of the capability array. The store buffer is now large enough for a full capability, and the load is bounded.</p>
+<p>CVE-2026-75032</p>
+<p>The AVRCP GetFolderItems parser copied a displayable name using the length in the item without also limiting that copy to the bytes still left in the item. The copy is now clamped to those remaining bytes and to the name buffer, and the name stays NUL-terminated.</p>
+<p>CVE-2026-80185</p>
+<p>A local user could crash bluetoothd by registering a profile over D-Bus with a crafted SDP XML record, which could make the parser treat a scalar value as a sequence when a nested attribute was closed. It also leaked the XML parse stack on malformed input. A nested attribute and a sequence close that does not match a sequence are rejected, and the leftover stack is freed.</p>
+<p>CVE-2026-80186</p>
+<p>Parsing a remote name copied the name into a stack buffer of HCI_MAX_NAME_LENGTH plus two bytes without first limiting the length.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-111183</li>
-<li>CVSS 8.2 · CVE-2026-119610</li>
-<li>CVSS 7.8 · CVE-2026-18298</li>
-<li>CVSS 7.8 · CVE-2026-18299</li>
-<li>CVSS 7.6 · CVE-2026-53705</li>
-<li>CVSS 7.5 · CVE-2026-18649</li>
-<li>CVSS 7.5 · CVE-2026-121629</li>
-<li>CVSS 6.6 · CVE-2026-73433</li>
-<li>CVSS 6.1 · CVE-2026-73434</li>
-<li>CVSS 6.1 · CVE-2026-73471</li>
-<li>CVSS 6.1 · CVE-2026-73472</li>
-<li>CVSS 5.5 · CVE-2026-46471</li>
-<li>CVSS 5.5 · CVE-2026-73473</li>
-<li>CVSS 5.5 · CVE-2026-125041</li>
-<li>CVSS 4.4 · CVE-2026-88914</li>
-<li>CVSS 3.3 · CVE-2026-17072</li>
+<li>CVSS 7.6 · CVE-2026-80186</li>
+<li>CVSS 7.1 · CVE-2026-19774</li>
+<li>CVSS 6.3 · CVE-2026-75032</li>
+<li>CVSS 5.7 · CVE-2026-80185</li>
+<li>CVSS 5.5 · CVE-2026-105460</li>
+<li>CVE-2026-85218</li>
 </ul>
-<p><strong>Fixed packages:</strong> gst-plugins-good1.0 1.26.2-1+deb13u3 (trixie)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.8 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian Security Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><strong>Fixed packages:</strong> bluez 5.66-1+deb12u3 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Critical · pgbouncer · bookworm · CVSS 9.8</title>
+<title>LTS · pgbouncer · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4987-1</link>
 <guid isPermaLink="false">DLA-4987-1</guid>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<category>Critical</category>
+<category>LTS</category>
 <category>DLA</category>
 <category>bookworm</category>
 <category>pkg:pgbouncer</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>pgbouncer</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4987-1 · Issued: December 13, 2026</p>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>pgbouncer</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4987-1 · Issued: December 13, 2026</p>
 <p>Multiple security issues were found in PgBouncer, a lightweight connection pooler for PostgreSQL, which could result in a denial of service or authentication bypass.</p>
 <p>CVE-2026-6664</p>
 <p>An integer overflow in network packet parsing code in PgBouncer before 1.25.2 bypasses a boundary check and can lead to a crash. An unauthenticated remote attacker can crash PgBouncer with a malformed SCRAM authentication packet.</p>
@@ -1721,6 +1630,43 @@
 <li>CVSS 5.9 · CVE-2026-6669</li>
 </ul>
 <p><strong>Fixed packages:</strong> pgbouncer 1.18.0-1+deb12u2 (bookworm)</p>
-<p><em>Severity: Critical (Vital Signs definition: highest CVE score 9.8 (9.0 or above) — Debian assigns no severity ratings). Data: Debian Security Tracker (Debian LTS Team); CVE scores: U.S. National Vulnerability Database (NVD) — original advisory linked above.</em></p>]]></content:encoded>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>LTS · dropbear · bookworm · CVSS 8.7</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4986-1</link>
+<guid isPermaLink="false">DLA-4986-1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:dropbear</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>dropbear</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4986-1 · Issued: December 13, 2026</p>
+<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, was prone to network-visible timing variation in ECDSA signing, which could leak private host keys via repeated handshakes.</p>
+<p>Upgrading dropbear is not enough to fix this issue: The full fix requires a patched libtomcrypt as well. For Debian 12 bookworm, libtomcrypt was fixed in version 1.18.2-6+deb12u1, see DLA-4985-1.</p>
+<p>For Debian 12 bookworm, this problem has been fixed in version 2022.83-1+deb12u4.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-146431</li>
+</ul>
+<p><strong>Fixed packages:</strong> dropbear 2022.83-1+deb12u4 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>LTS · libtomcrypt · bookworm · CVSS 8.7</title>
+<link>https://security-tracker.debian.org/tracker/DLA-4985-1</link>
+<guid isPermaLink="false">DLA-4985-1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:libtomcrypt</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>libtomcrypt</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4985-1 · Issued: December 13, 2026</p>
+<p>Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit, was prone to network-visible timing variation in ECDSA signing, which could leak private key material in application code via repeated handshake.</p>
+<p>For Debian 12 bookworm, this problem has been fixed in version 1.18.2-6+deb12u1.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-146431</li>
+</ul>
+<p><strong>Fixed packages:</strong> libtomcrypt 1.18.2-6+deb12u1 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

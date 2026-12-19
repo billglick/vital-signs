@@ -1,0 +1,398 @@
+[
+ {
+  "title": "Unclassified \u00b7 vim \u00b7 noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>vim</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8101-2 \u00b7 Issued: December 16, 2026</p>\n<p>USN-8101-1 introduced a regression in Vim.</p>\n<p><strong>Fixed packages:</strong> vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>",
+  "id": "USN-8101-2",
+  "package": "vim",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "vim 2:9.1.0016-1ubuntu7.22 (noble)",
+   "vim 2:8.2.3995-1ubuntu2.37 (jammy)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 15:26:57 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-8101-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-8101-1 introduced a regression in Vim."
+ },
+ {
+  "title": "Unclassified \u00b7 rsync \u00b7 noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>rsync</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9222-2 \u00b7 Issued: December 16, 2026</p>\n<p>USN-9222-1 introduced a regression in rsync</p>\n<p><strong>Fixed packages:</strong> rsync 3.2.8-0ubuntu0.24.04.2 (noble), rsync 3.2.8-0ubuntu0.22.04.2 (jammy)</p>",
+  "id": "USN-9222-2",
+  "package": "rsync",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "rsync 3.2.8-0ubuntu0.24.04.2 (noble)",
+   "rsync 3.2.8-0ubuntu0.22.04.2 (jammy)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 13:55:47 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9222-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9222-1 introduced a regression in rsync"
+ },
+ {
+  "title": "Unclassified \u00b7 hplip \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>hplip</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9037-3 \u00b7 Issued: December 16, 2026</p>\n<p>USN-9037-1 introduced a regression in HPLIP</p>\n<p><strong>Fixed packages:</strong> hplip 3.24.4+dfsg0-0ubuntu10.4 (stonking), hplip 3.24.4+dfsg0-0ubuntu8.5 (resolute), hplip 3.23.12+dfsg0-0ubuntu5.5 (noble), hplip 3.21.12+dfsg0-1ubuntu0.5 (jammy)</p>",
+  "id": "USN-9037-3",
+  "package": "hplip",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "hplip 3.24.4+dfsg0-0ubuntu10.4 (stonking)",
+   "hplip 3.24.4+dfsg0-0ubuntu8.5 (resolute)",
+   "hplip 3.23.12+dfsg0-0ubuntu5.5 (noble)",
+   "hplip 3.21.12+dfsg0-1ubuntu0.5 (jammy)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 12:48:39 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9037-3",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9037-1 introduced a regression in HPLIP"
+ },
+ {
+  "title": "Unclassified \u00b7 python-certbot \u00b7 stonking",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>python-certbot</strong> \u2014 Ubuntu 26.10 (stonking).<br/>Advisory: USN-9809-2 \u00b7 Issued: December 16, 2026</p>\n<p>The default ECDSA curve type was changed to P-384.</p>\n<p><strong>Fixed packages:</strong> python-certbot 5.5.0-2ubuntu0.1 (stonking)</p>",
+  "id": "USN-9809-2",
+  "package": "python-certbot",
+  "releases": [
+   "stonking"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking)",
+  "fixed_packages": [
+   "python-certbot 5.5.0-2ubuntu0.1 (stonking)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 12:41:11 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9809-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "The default ECDSA curve type was changed to P-384."
+ },
+ {
+  "title": "Unclassified \u00b7 varnish \u00b7 noble",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>varnish</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9709-2 \u00b7 Issued: December 15, 2026</p>\n<p>USN-9709-1 introduced a regression in Varnish</p>\n<p><strong>Fixed packages:</strong> varnish 7.1.1-1.1ubuntu1+esm2 (noble)</p>",
+  "id": "USN-9709-2",
+  "package": "varnish",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "varnish 7.1.1-1.1ubuntu1+esm2 (noble)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 19:42:06 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9709-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9709-1 introduced a regression in Varnish"
+ },
+ {
+  "title": "Unclassified \u00b7 python-certbot \u00b7 resolute, noble",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>python-certbot</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9809-1 \u00b7 Issued: December 15, 2026</p>\n<p>The default ECDSA curve type was changed to P-384.</p>\n<p><strong>Fixed packages:</strong> python-certbot 4.0.0-4ubuntu0.1 (resolute), python-certbot 2.9.0-1ubuntu0.1 (noble)</p>",
+  "id": "USN-9809-1",
+  "package": "python-certbot",
+  "releases": [
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "python-certbot 4.0.0-4ubuntu0.1 (resolute)",
+   "python-certbot 2.9.0-1ubuntu0.1 (noble)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 19:40:36 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9809-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "The default ECDSA curve type was changed to P-384."
+ },
+ {
+  "title": "Unclassified \u00b7 cups \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>cups</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9753-2 \u00b7 Issued: December 10, 2026</p>\n<p>USN-9753-1 introduced a regression in CUPS.</p>\n<p><strong>Fixed packages:</strong> cups 2.4.16-1ubuntu3.3 (stonking), cups 2.4.16-1ubuntu1.6 (resolute), cups 2.4.7-1.2ubuntu7.17 (noble), cups 2.4.1op1-1ubuntu4.24 (jammy)</p>",
+  "id": "USN-9753-2",
+  "package": "cups",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "cups 2.4.16-1ubuntu3.3 (stonking)",
+   "cups 2.4.16-1ubuntu1.6 (resolute)",
+   "cups 2.4.7-1.2ubuntu7.17 (noble)",
+   "cups 2.4.1op1-1ubuntu4.24 (jammy)"
+  ],
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 19:37:44 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9753-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9753-1 introduced a regression in CUPS."
+ },
+ {
+  "title": "Unclassified \u00b7 rust-sudo-rs \u00b7 stonking, resolute",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>rust-sudo-rs</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute).<br/>Advisory: USN-9731-1 \u00b7 Issued: December 8, 2026</p>\n<p>sudo-rs could be made to expose sensitive information.</p>\n<p><strong>Fixed packages:</strong> rust-sudo-rs 0.2.14-1ubuntu4.2 (stonking), rust-sudo-rs 0.2.13-0ubuntu1.3 (resolute)</p>",
+  "id": "USN-9731-1",
+  "package": "rust-sudo-rs",
+  "releases": [
+   "stonking",
+   "resolute"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute)",
+  "fixed_packages": [
+   "rust-sudo-rs 0.2.14-1ubuntu4.2 (stonking)",
+   "rust-sudo-rs 0.2.13-0ubuntu1.3 (resolute)"
+  ],
+  "date": "2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 18:22:08 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9731-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "sudo-rs could be made to expose sensitive information."
+ },
+ {
+  "title": "Unclassified \u00b7 opensaml \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>opensaml</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9477-1 \u00b7 Issued: December 3, 2026</p>\n<p>Several security issues were fixed in OpenSAML.</p>\n<p><strong>Fixed packages:</strong> opensaml 3.3.1-4ubuntu0.26.10.1 (stonking), opensaml 3.3.1-4ubuntu0.26.04.1 (resolute), opensaml 3.2.1-4.1ubuntu0.24.04.2 (noble), opensaml 3.2.1-1ubuntu0.2 (jammy)</p>",
+  "id": "USN-9477-1",
+  "package": "opensaml",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "opensaml 3.3.1-4ubuntu0.26.10.1 (stonking)",
+   "opensaml 3.3.1-4ubuntu0.26.04.1 (resolute)",
+   "opensaml 3.2.1-4.1ubuntu0.24.04.2 (noble)",
+   "opensaml 3.2.1-1ubuntu0.2 (jammy)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 21:13:48 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9477-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "Several security issues were fixed in OpenSAML."
+ },
+ {
+  "title": "Unclassified \u00b7 nghttp2 \u00b7 resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>nghttp2</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8495-2 \u00b7 Issued: December 2, 2026</p>\n<p>USN-8495-1 introduced a regression in nghttp2</p>\n<p><strong>Fixed packages:</strong> nghttp2 1.68.0-2ubuntu0.3 (resolute), nghttp2 1.59.0-1ubuntu0.5 (noble), nghttp2 1.43.0-1ubuntu0.5 (jammy)</p>",
+  "id": "USN-8495-2",
+  "package": "nghttp2",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "nghttp2 1.68.0-2ubuntu0.3 (resolute)",
+   "nghttp2 1.59.0-1ubuntu0.5 (noble)",
+   "nghttp2 1.43.0-1ubuntu0.5 (jammy)"
+  ],
+  "date": "2026-12-02",
+  "pubDate": "Wed, 02 Dec 2026 15:21:22 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-8495-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-8495-1 introduced a regression in nghttp2"
+ },
+ {
+  "title": "Unclassified \u00b7 exim4 \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>exim4</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8228-2 \u00b7 Issued: December 1, 2026</p>\n<p>USN-8228-1 introduced a regression in Exim.</p>\n<p><strong>Fixed packages:</strong> exim4 4.99.4-1ubuntu5.1 (stonking), exim4 4.99.1-1ubuntu1.7 (resolute), exim4 4.97-4ubuntu4.10 (noble), exim4 4.95-4ubuntu2.13 (jammy)</p>",
+  "id": "USN-8228-2",
+  "package": "exim4",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "exim4 4.99.4-1ubuntu5.1 (stonking)",
+   "exim4 4.99.1-1ubuntu1.7 (resolute)",
+   "exim4 4.97-4ubuntu4.10 (noble)",
+   "exim4 4.95-4ubuntu2.13 (jammy)"
+  ],
+  "date": "2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 00:37:00 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-8228-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-8228-1 introduced a regression in Exim."
+ },
+ {
+  "title": "Unclassified \u00b7 ca-certificates \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>ca-certificates</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9225-1 \u00b7 Issued: November 30, 2026</p>\n<p>The CA certificates in the ca-certificates package were updated.</p>\n<p><strong>Fixed packages:</strong> ca-certificates 20261130ubuntu0.26.10.1 (stonking), ca-certificates 20261130ubuntu0.26.04.1 (resolute), ca-certificates 20261130ubuntu0.24.04.1 (noble), ca-certificates 20261130ubuntu0.22.04.1 (jammy)</p>",
+  "id": "USN-9225-1",
+  "package": "ca-certificates",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "ca-certificates 20261130ubuntu0.26.10.1 (stonking)",
+   "ca-certificates 20261130ubuntu0.26.04.1 (resolute)",
+   "ca-certificates 20261130ubuntu0.24.04.1 (noble)",
+   "ca-certificates 20261130ubuntu0.22.04.1 (jammy)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 18:02:20 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9225-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "The CA certificates in the ca-certificates package were updated."
+ },
+ {
+  "title": "Unclassified \u00b7 apache2 \u00b7 resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>apache2</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9016-2 \u00b7 Issued: November 26, 2026</p>\n<p>USN-9016-1 introduced a regression in Apache HTTP Server</p>\n<p><strong>Fixed packages:</strong> apache2 2.4.66-2ubuntu2.9 (resolute), apache2 2.4.58-1ubuntu8.20 (noble), apache2 2.4.52-1ubuntu4.28 (jammy)</p>",
+  "id": "USN-9016-2",
+  "package": "apache2",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "apache2 2.4.66-2ubuntu2.9 (resolute)",
+   "apache2 2.4.58-1ubuntu8.20 (noble)",
+   "apache2 2.4.52-1ubuntu4.28 (jammy)"
+  ],
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 22:34:55 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9016-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9016-1 introduced a regression in Apache HTTP Server"
+ },
+ {
+  "title": "Unclassified \u00b7 ruby3.3, ruby3.2, ruby3.0 \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>ruby3.3, ruby3.2, ruby3.0</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9176-1 \u00b7 Issued: November 19, 2026</p>\n<p>Several security issues were fixed in Ruby.</p>\n<p><strong>Fixed packages:</strong> ruby3.3 3.3.8-2.2ubuntu4.1 (stonking), ruby3.3 3.3.8-2ubuntu3.2 (resolute), ruby3.2 3.2.3-1ubuntu0.24.04.9 (noble), ruby3.0 3.0.2-7ubuntu2.14 (jammy)</p>",
+  "id": "USN-9176-1",
+  "package": "ruby3.3, ruby3.2, ruby3.0",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "ruby3.3 3.3.8-2.2ubuntu4.1 (stonking)",
+   "ruby3.3 3.3.8-2ubuntu3.2 (resolute)",
+   "ruby3.2 3.2.3-1ubuntu0.24.04.9 (noble)",
+   "ruby3.0 3.0.2-7ubuntu2.14 (jammy)"
+  ],
+  "date": "2026-11-19",
+  "pubDate": "Thu, 19 Nov 2026 20:07:34 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9176-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "Several security issues were fixed in Ruby."
+ },
+ {
+  "title": "Unclassified \u00b7 hplip \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>hplip</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9037-2 \u00b7 Issued: November 18, 2026</p>\n<p>USN-9037-1 introduced a regression in HPLIP</p>\n<p><strong>Fixed packages:</strong> hplip 3.24.4+dfsg0-0ubuntu10.3 (stonking), hplip 3.24.4+dfsg0-0ubuntu8.4 (resolute), hplip 3.23.12+dfsg0-0ubuntu5.4 (noble), hplip 3.21.12+dfsg0-1ubuntu0.4 (jammy)</p>",
+  "id": "USN-9037-2",
+  "package": "hplip",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "hplip 3.24.4+dfsg0-0ubuntu10.3 (stonking)",
+   "hplip 3.24.4+dfsg0-0ubuntu8.4 (resolute)",
+   "hplip 3.23.12+dfsg0-0ubuntu5.4 (noble)",
+   "hplip 3.21.12+dfsg0-1ubuntu0.4 (jammy)"
+  ],
+  "date": "2026-11-18",
+  "pubDate": "Wed, 18 Nov 2026 20:58:04 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9037-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9037-1 introduced a regression in HPLIP"
+ },
+ {
+  "title": "Unclassified \u00b7 cloud-init \u00b7 stonking, resolute",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>cloud-init</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute).<br/>Advisory: USN-9153-1 \u00b7 Issued: November 18, 2026</p>\n<p>cloud-init would allow unauthorized access to user accounts under certain circumstances.</p>\n<p><strong>Fixed packages:</strong> cloud-init 26.2-0ubuntu3~26.10.1 (stonking), cloud-init 26.2-0ubuntu1~26.04.2 (resolute)</p>",
+  "id": "USN-9153-1",
+  "package": "cloud-init",
+  "releases": [
+   "stonking",
+   "resolute"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute)",
+  "fixed_packages": [
+   "cloud-init 26.2-0ubuntu3~26.10.1 (stonking)",
+   "cloud-init 26.2-0ubuntu1~26.04.2 (resolute)"
+  ],
+  "date": "2026-11-18",
+  "pubDate": "Wed, 18 Nov 2026 19:07:16 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9153-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "cloud-init would allow unauthorized access to user accounts under certain circumstances."
+ }
+]

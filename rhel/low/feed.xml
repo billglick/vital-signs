@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>RHEL Low Security Advisories</title>
+<link>https://access.redhat.com/errata/</link>
+<description>Red Hat Enterprise Linux security advisories rated Low (Red Hat's lowest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:30 +0000</lastBuildDate>
+<item>
+<title>Low · gnupg2 · RHEL 9.9 · CVSS 3.6</title>
+<link>https://access.redhat.com/errata/RHSA-2026:113965</link>
+<guid isPermaLink="false">RHSA-2026:113965</guid>
+<pubDate>Mon, 14 Dec 2026 05:51:17 +0000</pubDate>
+<category>Low</category>
+<category>RHEL 9.9</category>
+<category>pkg:gnupg2</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>gnupg2</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113965 · Issued: December 14, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 3.6 · CVE-2026-105712 — gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar</li>
+</ul>
+<p><strong>Fixed packages:</strong> gnupg2 2.3.3-6.el9_9</p>
+<p><em>Severity: Low (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · dhcp · RHEL 9.8 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:102933</link>
+<guid isPermaLink="false">RHSA-2026:102933</guid>
+<pubDate>Wed, 25 Nov 2026 09:10:49 +0000</pubDate>
+<category>Low</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:dhcp</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>dhcp</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:102933 · Issued: November 25, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-19630 — bind: BIND: Denial of Service via unbounded processing of crafted DNS messages</li>
+</ul>
+<p><strong>Fixed packages:</strong> dhcp 4.4.2-20.b1.el9_8.2</p>
+<p><em>Severity: Low (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · dhcp · RHEL 9.9 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:103290</link>
+<guid isPermaLink="false">RHSA-2026:103290</guid>
+<pubDate>Tue, 24 Nov 2026 18:58:50 +0000</pubDate>
+<category>Low</category>
+<category>RHEL 9.9</category>
+<category>pkg:dhcp</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>dhcp</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:103290 · Issued: November 24, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-19630 — bind: BIND: Denial of Service via unbounded processing of crafted DNS messages</li>
+</ul>
+<p><strong>Fixed packages:</strong> dhcp 4.4.2-22.b1.el9_9.1</p>
+<p><em>Severity: Low (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · openscap · RHEL 10.0 EUS, RHEL 8.10, RHEL 9.6 EUS, RHEL 10.2 EUS, RHEL 10.3, RHEL 9.8 EUS, RHEL 9.9 · CVSS 6.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:102890</link>
+<guid isPermaLink="false">RHSA-2026:102890</guid>
+<pubDate>Tue, 24 Nov 2026 16:25:31 +0000</pubDate>
+<category>Low</category>
+<category>RHEL 10.0 EUS</category>
+<category>RHEL 8.10</category>
+<category>RHEL 9.6 EUS</category>
+<category>RHEL 10.2 EUS</category>
+<category>RHEL 10.3</category>
+<category>RHEL 9.8 EUS</category>
+<category>RHEL 9.9</category>
+<category>pkg:openscap</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>openscap</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support, Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9.6 Extended Update Support, Red Hat Enterprise Linux 10.2 Extended Update Support, Red Hat Enterprise Linux 10, Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:102890 · Issued: November 24, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 6.1 · CVE-2026-85518 — openscap: openscap: Arbitrary file write via path traversal in Source DataStream decomposition</li>
+</ul>
+<p><strong>Fixed packages:</strong> openscap 1.4.6-1.el10_0</p>
+<p><em>Severity: Low (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · edk2 · RHEL 9.9 · CVSS 8.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:100717</link>
+<guid isPermaLink="false">RHSA-2026:100717</guid>
+<pubDate>Thu, 19 Nov 2026 20:03:41 +0000</pubDate>
+<category>Low</category>
+<category>RHEL 9.9</category>
+<category>pkg:edk2</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>edk2</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:100717 · Issued: November 19, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-97631 — edk2: Pre-boot RCE in EDK II PXE driver</li>
+<li>CVSS 7.5 · CVE-2026-28390 — openssl: OpenSSL: Denial of Service due to NULL pointer dereference in CMS EnvelopedData processing</li>
+</ul>
+<p><strong>Fixed packages:</strong> edk2 20241117-9.el9_9.2</p>
+<p><em>Severity: Low (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>

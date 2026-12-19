@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Ubuntu High Security Advisories</title>
+<link>https://ubuntu.com/security/notices</link>
+<description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is high — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:45 +0000</lastBuildDate>
+<item>
+<title>High · shadow · stonking, resolute, noble · CVSS 8.8</title>
+<link>https://ubuntu.com/security/notices/USN-9867-1</link>
+<guid isPermaLink="false">USN-9867-1</guid>
+<pubDate>Wed, 16 Dec 2026 23:36:49 +0000</pubDate>
+<category>High</category>
+<category>priority:high</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>pkg:shadow</category>
+<content:encoded><![CDATA[<p><strong>High</strong> security update for <strong>shadow</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9867-1 · Issued: December 16, 2026</p>
+<p>shadow could be made to run programs as an administrator.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-150246 — Ubuntu priority: high</li>
+</ul>
+<p><strong>Fixed packages:</strong> shadow 1:4.19.3-2ubuntu2.2 (stonking), shadow 1:4.17.4-2ubuntu3.2 (resolute), shadow 1:4.13+dfsg1-4ubuntu3.4 (noble)</p>
+<p><em>Severity: High (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: high). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>High · lua-bitop · noble · CVSS 7.0</title>
+<link>https://ubuntu.com/security/notices/USN-9824-1</link>
+<guid isPermaLink="false">USN-9824-1</guid>
+<pubDate>Wed, 16 Dec 2026 14:17:44 +0000</pubDate>
+<category>High</category>
+<category>priority:high</category>
+<category>noble</category>
+<category>pkg:lua-bitop</category>
+<content:encoded><![CDATA[<p><strong>High</strong> security update for <strong>lua-bitop</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9824-1 · Issued: December 16, 2026</p>
+<p>Lua BitOp could be made to crash or run programs if it received specially crafted input.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.0 · CVE-2024-31449 — Ubuntu priority: high</li>
+</ul>
+<p><strong>Fixed packages:</strong> lua-bitop 1.0.2-7ubuntu0.1~esm1 (noble)</p>
+<p><em>Severity: High (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: high). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>High · unrar-nonfree · resolute, noble, jammy · CVSS 9.8</title>
+<link>https://ubuntu.com/security/notices/USN-9805-1</link>
+<guid isPermaLink="false">USN-9805-1</guid>
+<pubDate>Tue, 15 Dec 2026 00:43:04 +0000</pubDate>
+<category>High</category>
+<category>priority:high</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:unrar-nonfree</category>
+<content:encoded><![CDATA[<p><strong>High</strong> security update for <strong>unrar-nonfree</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9805-1 · Issued: December 15, 2026</p>
+<p>Several security issues were fixed in UnRAR.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2022-30333 — Ubuntu priority: high</li>
+<li>CVSS 9.8 · CVE-2017-12942 — Ubuntu priority: medium</li>
+<li>CVSS 9.8 · CVE-2017-12940 — Ubuntu priority: low</li>
+<li>CVSS 9.8 · CVE-2017-12941 — Ubuntu priority: low</li>
+<li>CVSS 7.8 · CVE-2018-25018 — Ubuntu priority: medium</li>
+<li>CVSS 7.8 · CVE-2017-20006 — Ubuntu priority: medium</li>
+<li>CVSS 7.8 · CVE-2026-14191 — Ubuntu priority: medium</li>
+<li>CVSS 7.5 · CVE-2017-12938 — Ubuntu priority: medium</li>
+<li>CVSS 7.1 · CVE-2024-33899 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> unrar-nonfree 1:7.2.4-1ubuntu0.1~esm1 (resolute), unrar-nonfree 1:7.0.7-1ubuntu0.1~esm1 (noble), unrar-nonfree 1:6.1.5-1ubuntu0.1+esm1 (jammy)</p>
+<p><em>Severity: High (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: high). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>High · lua5.1 · resolute, noble · CVSS 9.9</title>
+<link>https://ubuntu.com/security/notices/USN-9803-1</link>
+<guid isPermaLink="false">USN-9803-1</guid>
+<pubDate>Mon, 14 Dec 2026 22:04:57 +0000</pubDate>
+<category>High</category>
+<category>priority:high</category>
+<category>resolute</category>
+<category>noble</category>
+<category>pkg:lua5.1</category>
+<content:encoded><![CDATA[<p><strong>High</strong> security update for <strong>lua5.1</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9803-1 · Issued: December 14, 2026</p>
+<p>Lua could be made to crash or run programs as your login if it opened a specially crafted file.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.9 · CVE-2025-49844 — Ubuntu priority: high</li>
+</ul>
+<p><strong>Fixed packages:</strong> lua5.1 5.1.5-12ubuntu0.26.04.1~esm1 (resolute), lua5.1 5.1.5-9ubuntu0.24.04.1~esm1 (noble)</p>
+<p><em>Severity: High (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: high). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>High · axis · resolute, noble, jammy · CVSS 9.8</title>
+<link>https://ubuntu.com/security/notices/USN-9802-1</link>
+<guid isPermaLink="false">USN-9802-1</guid>
+<pubDate>Mon, 14 Dec 2026 19:57:47 +0000</pubDate>
+<category>High</category>
+<category>priority:high</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:axis</category>
+<content:encoded><![CDATA[<p><strong>High</strong> security update for <strong>axis</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9802-1 · Issued: December 14, 2026</p>
+<p>Several security issues were fixed in Axis.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-90436 — Ubuntu priority: high</li>
+<li>CVSS 7.5 · CVE-2019-0227 — Ubuntu priority: low</li>
+<li>CVSS 7.2 · CVE-2023-51441 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> axis 1.4-29ubuntu0.26.04.1~esm1 (resolute), axis 1.4-29ubuntu0.24.04.1~esm1 (noble), axis 1.4-28+deb10u1ubuntu0.22.04.1~esm1 (jammy)</p>
+<p><em>Severity: High (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: high). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>High · puppet · jammy · CVSS 9.9</title>
+<link>https://ubuntu.com/security/notices/USN-9797-1</link>
+<guid isPermaLink="false">USN-9797-1</guid>
+<pubDate>Mon, 14 Dec 2026 14:23:56 +0000</pubDate>
+<category>High</category>
+<category>priority:high</category>
+<category>jammy</category>
+<category>pkg:puppet</category>
+<content:encoded><![CDATA[<p><strong>High</strong> security update for <strong>puppet</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9797-1 · Issued: December 14, 2026</p>
+<p>Several security issues were fixed in Puppet.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.9 · CVE-2026-115731 — Ubuntu priority: high</li>
+<li>CVSS 9.8 · CVE-2021-27023 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> puppet 5.5.22-4ubuntu0.2+esm1 (jammy)</p>
+<p><em>Severity: High (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: high). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>

@@ -57,30 +57,40 @@
   .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
   .sub { color: var(--muted); margin: .6rem 0 0; }
 
-  /* Header menu + search (site package, Bill 2026-12-18): a simple
-     top-right menu with one link per product, the current section
-     highlighted, and one search entry point offered at every level.
-     The search submits to the search page, pre-filtered to the
-     reader's current product / alert set where the page has one. */
+  /* Header navigation (Bill, 2026-12-19): ONE "Products" dropdown
+     in the top-right of the header on every page — a real button
+     (aria-haspopup / aria-expanded) opening a list of the three
+     product links, the current page's product marked aria-current.
+     The header script collapses the list; without JavaScript it
+     stays open as plain links. (This replaced the 2026-12-18 header
+     menu and search form; search was removed entirely.) */
   .site-header-top { display: flex; justify-content: space-between;
                      align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
-  .site-menu { display: flex; gap: 1.1rem; flex-wrap: wrap; padding-top: .8rem; }
-  .site-menu a { text-decoration: none; font-weight: 600; }
-  .site-menu a:hover { text-decoration: underline; }
-  .site-menu a[aria-current="page"] { color: var(--text); text-decoration: underline;
-                                      text-underline-offset: .25em; }
-  .site-search { display: flex; gap: .5rem; margin-top: .9rem; flex-wrap: wrap; }
-  .site-search input[type="search"], .search-form input[type="search"],
-  .search-form select, .pager select {
-    font: inherit; color: var(--text); background: var(--panel);
-    border: 1px solid var(--border); border-radius: .4rem; padding: .45rem .6rem; }
-  .site-search input[type="search"] { flex: 1 1 12rem; }
-  .site-search button, .search-form button, .pager button {
+  .products-menu { position: relative; padding-top: .8rem; }
+  .products-button {
     font: inherit; font-weight: 600; cursor: pointer;
     background: none; color: var(--accent);
     border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
-  .site-search button:hover, .search-form button:hover, .pager button:hover {
-    background: var(--accent); color: var(--accent-hover-text); }
+  .products-button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  .products-list { position: absolute; right: 0; top: 100%; z-index: 10;
+                   list-style: none; margin: .4rem 0 0; padding: .4rem;
+                   min-width: 11rem; background: var(--panel);
+                   border: 1px solid var(--border); border-radius: .6rem;
+                   box-shadow: 0 .4rem 1.2rem rgba(0, 0, 0, .18); }
+  .products-list[hidden] { display: none; }
+  .products-list a { display: block; padding: .45rem .6rem; font-weight: 600;
+                     text-decoration: none; border-radius: .4rem; }
+  .products-list a:hover { text-decoration: underline; }
+  .products-list a[aria-current="page"] { color: var(--text); text-decoration: underline;
+                                          text-underline-offset: .25em; }
+  .pager select {
+    font: inherit; color: var(--text); background: var(--panel);
+    border: 1px solid var(--border); border-radius: .4rem; padding: .45rem .6rem; }
+  .pager button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .pager button:hover { background: var(--accent); color: var(--accent-hover-text); }
   .pager button:disabled { opacity: .45; cursor: default; }
   .pager button:disabled:hover { background: none; color: var(--accent); }
   input:focus-visible, select:focus-visible, button:focus-visible {
@@ -92,11 +102,6 @@
   .pager { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin: .9rem 0; }
   .pager-info { color: var(--muted); font-size: .9rem; }
   .alert-highlight { background: var(--code-bg); border-radius: .4rem; }
-
-  /* Search page form + results (site package). */
-  .search-form { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: 1rem 0; }
-  .search-form input[type="search"] { flex: 1 1 12rem; }
-  .search-meta { color: var(--muted); font-size: .9rem; margin-top: .15rem; }
 
   h2 { font-size: 1.2rem; margin-top: 2.2rem; }
   h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
@@ -143,21 +148,44 @@
       <img class="brand-icon" src="../../branding/concept-a_icon.svg" alt="" width="48" height="48">
       <h1>Vital Signs</h1>
     </a>
-    <nav class="site-menu" aria-label="Products">
-      <a href="../../rhel/">RHEL</a>
-      <a href="../../debian/">Debian</a>
-      <a href="../../ubuntu/" aria-current="page">Ubuntu</a>
-      <a href="../../search/">Search</a>
-    </nav>
+    <div class="products-menu">
+      <button type="button" class="products-button" aria-haspopup="true"
+              aria-expanded="false" aria-controls="products-list">Products
+        <span aria-hidden="true">&#9662;</span></button>
+      <ul class="products-list" id="products-list">
+        <li><a href="../../rhel/">RHEL</a></li>
+        <li><a href="../../ubuntu/" aria-current="page">Ubuntu</a></li>
+        <li><a href="../../debian/">Debian</a></li>
+      </ul>
+    </div>
   </div>
-  <form class="site-search" action="../../search/" method="get" role="search">
-    <label class="visually-hidden" for="site-search-q">Search alerts</label>
-    <input id="site-search-q" name="q" type="search" placeholder="Search by package, CVE, or title">
-    <input type="hidden" name="product" value="ubuntu">
-    <input type="hidden" name="set" value="critical">
-    <button type="submit">Search</button>
-  </form>
 </header>
+<script>
+(function () {
+  var btn = document.querySelector('.products-button');
+  var list = document.getElementById('products-list');
+  if (!btn || !list) return;
+  list.hidden = true;
+  function close() {
+    list.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+  }
+  btn.addEventListener('click', function () {
+    if (list.hidden) {
+      list.hidden = false;
+      btn.setAttribute('aria-expanded', 'true');
+    } else {
+      close();
+    }
+  });
+  document.addEventListener('click', function (ev) {
+    if (!list.hidden && !ev.target.closest('.products-menu')) close();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !list.hidden) { close(); btn.focus(); }
+  });
+})();
+</script>
 
 <section class="feed critical">
   <h2>Ubuntu Critical alerts</h2>
@@ -178,25 +206,24 @@
   security maintenance, the analogue of Debian's paid ELTS stream)
   are outside this scope and are not collected.</p>
 
-  <p><strong>The sets are defined by Ubuntu's own priority
-  ratings.</strong> The Ubuntu Security Team assigns every CVE a
+  <p><strong>The sets mirror Ubuntu's own priority ratings
+  exactly.</strong> The Ubuntu Security Team assigns every CVE a
   priority — negligible, low, medium, high, critical — as a
-  fix-ordering judgement, explicitly distinct from CVSS. A notice's
-  severity here is the <strong>highest priority among its
-  CVEs</strong>: <strong>Critical alerts</strong> are the notices
-  whose highest CVE priority is <strong>critical or high</strong>;
-  <strong>Important alerts</strong> are everything else with a USN —
-  medium, low or negligible at the highest, including notices whose
-  CVEs carry no priority yet, which are never held back and re-sort
-  on their own when a priority is published. CVSS scores are shown
-  for detail only; they do not decide the set.</p>
+  fix-ordering judgement, explicitly distinct from CVSS. There is
+  one set per priority level: a notice's set is the <strong>highest
+  priority among its CVEs</strong>. Notices whose CVEs carry no
+  priority yet sit in <strong>Unclassified</strong> and move to
+  their priority set on their own when a priority is published.
+  CVSS scores are shown for detail only; they do not decide the
+  set.</p>
 
   <h3>Critical alerts</h3>
 
   <ul>
     <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Severity:</strong> Critical only, by the definition above —
-        stated in every title and as a filterable category on every item</li>
+    <li><strong>Priority:</strong> critical — the highest CVE priority among
+        the notice's CVEs, stated in every title and as a filterable
+        category on every item</li>
     <li><strong>Packages:</strong> all of them — no package filter; the
         priority does the narrowing</li>
     <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
@@ -204,16 +231,65 @@
         fixed package versions per release</li>
   </ul>
 
-  <h3>Important alerts</h3>
+  <h3>High alerts</h3>
 
   <ul>
     <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Severity:</strong> Important only, by the definition above —
-        highest CVE priority medium, low or negligible, or none published yet</li>
+    <li><strong>Priority:</strong> high — the highest CVE priority among
+        the notice's CVEs</li>
     <li><strong>Packages:</strong> all of them — no package filter</li>
     <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with per-CVE Ubuntu priorities and CVSS scores where
-        available, and the fixed package versions per release</li>
+        list with per-CVE Ubuntu priorities and CVSS scores, and the
+        fixed package versions per release</li>
+  </ul>
+
+  <h3>Medium alerts</h3>
+
+  <ul>
+    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
+    <li><strong>Priority:</strong> medium — the highest CVE priority among
+        the notice's CVEs</li>
+    <li><strong>Packages:</strong> all of them — no package filter</li>
+    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
+        list with per-CVE Ubuntu priorities and CVSS scores, and the
+        fixed package versions per release</li>
+  </ul>
+
+  <h3>Low alerts</h3>
+
+  <ul>
+    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
+    <li><strong>Priority:</strong> low — the highest CVE priority among
+        the notice's CVEs</li>
+    <li><strong>Packages:</strong> all of them — no package filter</li>
+    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
+        list with per-CVE Ubuntu priorities and CVSS scores, and the
+        fixed package versions per release</li>
+  </ul>
+
+  <h3>Negligible alerts</h3>
+
+  <ul>
+    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
+    <li><strong>Priority:</strong> negligible — the highest CVE priority
+        among the notice's CVEs</li>
+    <li><strong>Packages:</strong> all of them — no package filter</li>
+    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
+        list with per-CVE Ubuntu priorities and CVSS scores, and the
+        fixed package versions per release</li>
+  </ul>
+
+  <h3>Unclassified alerts</h3>
+
+  <ul>
+    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
+    <li><strong>Priority:</strong> none published yet — no CVE of the
+        notice carries an Ubuntu priority; the notice moves to its
+        priority set when one is published</li>
+    <li><strong>Packages:</strong> all of them — no package filter</li>
+    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
+        list with CVSS scores where available, and the fixed package
+        versions per release</li>
   </ul>
 </section>
 
@@ -250,7 +326,7 @@
   full.</p></noscript>
 </section>
 
-<p class="note">Source data for both sets of Ubuntu alerts: Ubuntu Security
+<p class="note">Source data for the Ubuntu alert sets: Ubuntu Security
 Notices and CVE records published by Canonical, via the
 <a href="https://github.com/canonical/ubuntu-security-notices">canonical/ubuntu-security-notices</a>
 data mirror, licensed under the

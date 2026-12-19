@@ -1,0 +1,314 @@
+[
+ {
+  "title": "Low \u00b7 gnupg2 \u00b7 RHEL 9.9 \u00b7 CVSS 3.6",
+  "body_html": "<p><strong>Low</strong> security update for <strong>gnupg2</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113965 \u00b7 Issued: December 14, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-105712\">CVE-2026-105712</a> \u2014 gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar</li>\n</ul>\n<p><strong>Fixed packages:</strong> gnupg2 2.3.3-6.el9_9</p>",
+  "id": "RHSA-2026:113965",
+  "severity": "Low",
+  "synopsis": "gnupg2 security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:113965",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Mon, 14 Dec 2026 05:51:17 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-105712",
+    "title": "gnupg2: gnupg: Arbitrary file overwrite via symlink traversal in gpgtar",
+    "cvss": 3.6,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-105712"
+   }
+  ],
+  "worst_cvss": 3.6,
+  "fixed_packages": [
+   "gnupg2 2.3.3-6.el9_9"
+  ],
+  "summary": "An update for gnupg2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "gnupg2"
+ },
+ {
+  "title": "Low \u00b7 dhcp \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>dhcp</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:102933 \u00b7 Issued: November 25, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19630\">CVE-2026-19630</a> \u2014 bind: BIND: Denial of Service via unbounded processing of crafted DNS messages</li>\n</ul>\n<p><strong>Fixed packages:</strong> dhcp 4.4.2-20.b1.el9_8.2</p>",
+  "id": "RHSA-2026:102933",
+  "severity": "Low",
+  "synopsis": "dhcp security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:102933",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Wed, 25 Nov 2026 09:10:49 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-19630",
+    "title": "bind: BIND: Denial of Service via unbounded processing of crafted DNS messages",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-19630"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "dhcp 4.4.2-20.b1.el9_8.2"
+  ],
+  "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "dhcp"
+ },
+ {
+  "title": "Low \u00b7 dhcp \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>dhcp</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:103290 \u00b7 Issued: November 24, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19630\">CVE-2026-19630</a> \u2014 bind: BIND: Denial of Service via unbounded processing of crafted DNS messages</li>\n</ul>\n<p><strong>Fixed packages:</strong> dhcp 4.4.2-22.b1.el9_9.1</p>",
+  "id": "RHSA-2026:103290",
+  "severity": "Low",
+  "synopsis": "dhcp security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:103290",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 24 Nov 2026 18:58:50 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-19630",
+    "title": "bind: BIND: Denial of Service via unbounded processing of crafted DNS messages",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-19630"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "dhcp 4.4.2-22.b1.el9_9.1"
+  ],
+  "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "dhcp"
+ },
+ {
+  "title": "Low \u00b7 openscap \u00b7 RHEL 10.0 EUS, RHEL 8.10, RHEL 9.6 EUS, RHEL 10.2 EUS, RHEL 10.3, RHEL 9.8 EUS, RHEL 9.9 \u00b7 CVSS 6.1",
+  "body_html": "<p><strong>Low</strong> security update for <strong>openscap</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support, Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9.6 Extended Update Support, Red Hat Enterprise Linux 10.2 Extended Update Support, Red Hat Enterprise Linux 10, Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:102890 \u00b7 Issued: November 24, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85518\">CVE-2026-85518</a> \u2014 openscap: openscap: Arbitrary file write via path traversal in Source DataStream decomposition</li>\n</ul>\n<p><strong>Fixed packages:</strong> openscap 1.4.6-1.el10_0</p>",
+  "id": "RHSA-2026:102890",
+  "severity": "Low",
+  "synopsis": "openscap security, bug fix and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:102890",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support, Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9.6 Extended Update Support, Red Hat Enterprise Linux 10.2 Extended Update Support, Red Hat Enterprise Linux 10, Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 24 Nov 2026 16:25:31 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-85518",
+    "title": "openscap: openscap: Arbitrary file write via path traversal in Source DataStream decomposition",
+    "cvss": 6.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-85518"
+   }
+  ],
+  "worst_cvss": 6.1,
+  "fixed_packages": [
+   "openscap 1.4.6-1.el10_0"
+  ],
+  "summary": "An update for openscap is now available for Red Hat Enterprise Linux.",
+  "product_short": "RHEL 10.0 Extended Update Support, RHEL 8, RHEL 9.6 Extended Update Support, RHEL 10.2 Extended Update Support, RHEL 10, RHEL 9.8 Extended Update Support, RHEL 9",
+  "package": "openscap"
+ },
+ {
+  "title": "Low \u00b7 edk2 \u00b7 RHEL 9.9 \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Low</strong> security update for <strong>edk2</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:100717 \u00b7 Issued: November 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-97631\">CVE-2026-97631</a> \u2014 edk2: Pre-boot RCE in EDK II PXE driver</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-28390\">CVE-2026-28390</a> \u2014 openssl: OpenSSL: Denial of Service due to NULL pointer dereference in CMS EnvelopedData processing</li>\n</ul>\n<p><strong>Fixed packages:</strong> edk2 20241117-9.el9_9.2</p>",
+  "id": "RHSA-2026:100717",
+  "severity": "Low",
+  "synopsis": "edk2 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:100717",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Thu, 19 Nov 2026 20:03:41 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-97631",
+    "title": "edk2: Pre-boot RCE in EDK II PXE driver",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-97631"
+   },
+   {
+    "id": "CVE-2026-28390",
+    "title": "openssl: OpenSSL: Denial of Service due to NULL pointer dereference in CMS EnvelopedData processing",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-28390"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "edk2 20241117-9.el9_9.2"
+  ],
+  "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "edk2"
+ },
+ {
+  "title": "Low \u00b7 curl \u00b7 RHEL 10.2 EUS \u00b7 CVSS 3.7",
+  "body_html": "<p><strong>Low</strong> security update for <strong>curl</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:99643 \u00b7 Issued: November 12, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-6276\">CVE-2026-6276</a> \u2014 curl: libcurl: Information disclosure due to cookie leak when reusing connections with custom Host headers</li>\n</ul>\n<p><strong>Fixed packages:</strong> curl 8.12.1-4.el10_2.9</p>",
+  "id": "RHSA-2026:99643",
+  "severity": "Low",
+  "synopsis": "curl security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:99643",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Thu, 12 Nov 2026 17:17:11 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-6276",
+    "title": "curl: libcurl: Information disclosure due to cookie leak when reusing connections with custom Host headers",
+    "cvss": 3.7,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-6276"
+   }
+  ],
+  "worst_cvss": 3.7,
+  "fixed_packages": [
+   "curl 8.12.1-4.el10_2.9"
+  ],
+  "summary": "An update for curl is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "curl"
+ },
+ {
+  "title": "Low \u00b7 dotnet11.0 \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Low</strong> security update for <strong>dotnet11.0</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:99173 \u00b7 Issued: November 12, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-62909\">CVE-2026-62909</a> \u2014 .NET: .NET Elevation of Privilege Vulnerability</li>\n</ul>\n<p><strong>Fixed packages:</strong> dotnet11.0 11.0.100~rc.2.26504.105-0.11.el9_9</p>",
+  "id": "RHSA-2026:99173",
+  "severity": "Low",
+  "synopsis": ".NET 11.0 security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:99173",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Thu, 12 Nov 2026 01:54:23 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-62909",
+    "title": ".NET: .NET Elevation of Privilege Vulnerability",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-62909"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "dotnet11.0 11.0.100~rc.2.26504.105-0.11.el9_9"
+  ],
+  "summary": "An update for .NET 11.0 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "dotnet11.0"
+ },
+ {
+  "title": "Low \u00b7 dhcp \u00b7 RHEL 9.9 \u00b7 CVSS 4.9",
+  "body_html": "<p><strong>Low</strong> security update for <strong>dhcp</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:97486 \u00b7 Issued: November 10, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18103\">CVE-2026-18103</a> \u2014 dhcp-server: dhcp-server: Persistent denial of service due to buffer overflow via OMAPI</li>\n</ul>\n<p><strong>Fixed packages:</strong> dhcp 4.4.2-22.b1.el9</p>",
+  "id": "RHSA-2026:97486",
+  "severity": "Low",
+  "synopsis": "dhcp security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:97486",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 10 Nov 2026 20:32:58 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-18103",
+    "title": "dhcp-server: dhcp-server: Persistent denial of service due to buffer overflow via OMAPI",
+    "cvss": 4.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-18103"
+   }
+  ],
+  "worst_cvss": 4.9,
+  "fixed_packages": [
+   "dhcp 4.4.2-22.b1.el9"
+  ],
+  "summary": "An update for dhcp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "dhcp"
+ },
+ {
+  "title": "Low \u00b7 edk2 \u00b7 RHEL 10.3 \u00b7 CVSS 5.6",
+  "body_html": "<p><strong>Low</strong> security update for <strong>edk2</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:97212 \u00b7 Issued: November 10, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-4741\">CVE-2024-4741</a> \u2014 openssl: Use After Free with SSL_free_buffers</li>\n</ul>\n<p><strong>Fixed packages:</strong> edk2 20260221-7.el10</p>",
+  "id": "RHSA-2026:97212",
+  "severity": "Low",
+  "synopsis": "edk2 security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:97212",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Tue, 10 Nov 2026 18:17:59 +0000",
+  "cves": [
+   {
+    "id": "CVE-2024-4741",
+    "title": "openssl: Use After Free with SSL_free_buffers",
+    "cvss": 5.6,
+    "url": "https://access.redhat.com/security/cve/CVE-2024-4741"
+   }
+  ],
+  "worst_cvss": 5.6,
+  "fixed_packages": [
+   "edk2 20260221-7.el10"
+  ],
+  "summary": "An update for edk2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "edk2"
+ },
+ {
+  "title": "Low \u00b7 libxml2 \u00b7 RHEL 9.6 EUS \u00b7 CVSS 2.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>libxml2</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:70639 \u00b7 Issued: September 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-6170\">CVE-2025-6170</a> \u2014 libxml2: Stack Buffer Overflow in xmllint Interactive Shell Command Handling</li>\n</ul>\n<p><strong>Fixed packages:</strong> libxml2 2.9.13-12.el9_6.3</p>",
+  "id": "RHSA-2026:70639",
+  "severity": "Low",
+  "synopsis": "libxml2 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:70639",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Wed, 23 Sep 2026 10:29:51 +0000",
+  "cves": [
+   {
+    "id": "CVE-2025-6170",
+    "title": "libxml2: Stack Buffer Overflow in xmllint Interactive Shell Command Handling",
+    "cvss": 2.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2025-6170"
+   }
+  ],
+  "worst_cvss": 2.5,
+  "fixed_packages": [
+   "libxml2 2.9.13-12.el9_6.3"
+  ],
+  "summary": "An update for libxml2 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "libxml2"
+ },
+ {
+  "title": "Low \u00b7 libxml2 \u00b7 RHEL 10.0 EUS \u00b7 CVSS 2.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>libxml2</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:70596 \u00b7 Issued: September 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-6170\">CVE-2025-6170</a> \u2014 libxml2: Stack Buffer Overflow in xmllint Interactive Shell Command Handling</li>\n</ul>\n<p><strong>Fixed packages:</strong> libxml2 2.12.5-9.el10_0.2</p>",
+  "id": "RHSA-2026:70596",
+  "severity": "Low",
+  "synopsis": "libxml2 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:70596",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Wed, 23 Sep 2026 08:15:46 +0000",
+  "cves": [
+   {
+    "id": "CVE-2025-6170",
+    "title": "libxml2: Stack Buffer Overflow in xmllint Interactive Shell Command Handling",
+    "cvss": 2.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2025-6170"
+   }
+  ],
+  "worst_cvss": 2.5,
+  "fixed_packages": [
+   "libxml2 2.12.5-9.el10_0.2"
+  ],
+  "summary": "An update for libxml2 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "libxml2"
+ },
+ {
+  "title": "Low \u00b7 libarchive \u00b7 RHEL 10.3 \u00b7 CVSS 3.9",
+  "body_html": "<p><strong>Low</strong> security update for <strong>libarchive</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:69553 \u00b7 Issued: September 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-15028\">CVE-2026-15028</a> \u2014 libarchive: heap overflow OOB read while parsing a tar archive contains a PAX extended header</li>\n<li>CVSS 2.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-16517\">CVE-2026-16517</a> \u2014 libarchive: libarchive: Signed Integer Overflow in archive_write_zip_header</li>\n</ul>\n<p><strong>Fixed packages:</strong> libarchive 3.7.7-11.el10_2</p>",
+  "id": "RHSA-2026:69553",
+  "severity": "Low",
+  "synopsis": "libarchive security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:69553",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Mon, 21 Sep 2026 23:38:41 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-15028",
+    "title": "libarchive: heap overflow OOB read while parsing a tar archive contains a PAX extended header",
+    "cvss": 3.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-15028"
+   },
+   {
+    "id": "CVE-2026-16517",
+    "title": "libarchive: libarchive: Signed Integer Overflow in archive_write_zip_header",
+    "cvss": 2.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-16517"
+   }
+  ],
+  "worst_cvss": 3.9,
+  "fixed_packages": [
+   "libarchive 3.7.7-11.el10_2"
+  ],
+  "summary": "An update for libarchive is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Low. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "libarchive"
+ }
+]

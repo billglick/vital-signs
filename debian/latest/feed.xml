@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Debian Latest Security Advisories</title>
+<link>https://security-tracker.debian.org/</link>
+<description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:41 +0000</lastBuildDate>
+<item>
+<title>Latest · dropbear · trixie · CVSS 8.7</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
+<guid isPermaLink="false">DSA-6722-1</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:dropbear</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>dropbear</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6722-1 · Issued: December 17, 2026</p>
+<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-146431</li>
+</ul>
+<p><strong>Fixed packages:</strong> dropbear 2025.89-1~deb13u2 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · libtomcrypt · trixie · CVSS 8.7</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6721-1</link>
+<guid isPermaLink="false">DSA-6721-1</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:libtomcrypt</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>libtomcrypt</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6721-1 · Issued: December 17, 2026</p>
+<p>Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit library, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-146431</li>
+</ul>
+<p><strong>Fixed packages:</strong> libtomcrypt 1.18.2+dfsg-7+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · php8.4 · trixie · CVSS 9.3</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6720-1</link>
+<guid isPermaLink="false">DSA-6720-1</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:php8.4</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>php8.4</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6720-1 · Issued: December 17, 2026</p>
+<p>Multiple security issues were found in PHP, a widely-used open source general purpose scripting language which could result in denial of service, information disclosure, SQL injection, cross-site scripting or potentially the execution of arbitrary code.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.3 · CVE-2026-151070</li>
+<li>CVSS 9.2 · CVE-2026-128988</li>
+<li>CVSS 9.2 · CVE-2026-150630</li>
+<li>CVSS 9.2 · CVE-2026-150691</li>
+<li>CVSS 9.2 · CVE-2026-151113</li>
+<li>CVSS 8.7 · CVE-2024-8928</li>
+<li>CVSS 8.7 · CVE-2026-150185</li>
+<li>CVSS 8.2 · CVE-2026-150739</li>
+<li>CVSS 6.9 · CVE-2026-151055</li>
+<li>CVSS 6.9 · CVE-2026-151056</li>
+<li>CVSS 6.9 · CVE-2026-151083</li>
+<li>CVSS 6.9 · CVE-2026-151112</li>
+<li>CVSS 6.3 · CVE-2026-150690</li>
+<li>CVSS 6.3 · CVE-2026-150728</li>
+<li>CVSS 5.3 · CVE-2026-150387</li>
+</ul>
+<p><strong>Fixed packages:</strong> php8.4 8.4.29-1~deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · samba · trixie · CVSS 8.1</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6719-1</link>
+<guid isPermaLink="false">DSA-6719-1</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:samba</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>samba</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6719-1 · Issued: December 17, 2026</p>
+<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
+<p>Details can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · CVE-2026-151236</li>
+<li>CVSS 7.5 · CVE-2026-125628</li>
+<li>CVSS 6.5 · CVE-2026-125627</li>
+<li>CVSS 4.3 · CVE-2026-125635</li>
+<li>CVE-2026-120375</li>
+<li>CVE-2026-125632</li>
+<li>CVE-2026-125636</li>
+<li>CVE-2026-135112</li>
+<li>CVE-2026-135113</li>
+<li>CVE-2026-135115</li>
+<li>CVE-2026-142144</li>
+<li>CVE-2026-142145</li>
+<li>CVE-2026-142146</li>
+<li>CVE-2026-142147</li>
+<li>CVE-2026-142149</li>
+<li>CVE-2026-154252</li>
+<li>CVE-2026-154253</li>
+<li>CVE-2026-154254</li>
+</ul>
+<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · ark · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6718-1</link>
+<guid isPermaLink="false">DSA-6718-1</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:ark</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>ark</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6718-1 · Issued: December 16, 2026</p>
+<p>Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-131961</li>
+</ul>
+<p><strong>Fixed packages:</strong> ark 4:25.04.3-1+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · puppetserver · trixie · CVSS 7.1</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6717-1</link>
+<guid isPermaLink="false">DSA-6717-1</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:puppetserver</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>puppetserver</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6717-1 · Issued: December 16, 2026</p>
+<p>It was discovered that the CA service of the Puppet configuration management system performed incomplete validation of certificate names, which could result in spoofing.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.1 · CVE-2026-137807</li>
+</ul>
+<p><strong>Fixed packages:</strong> puppetserver 8.7.0-5+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · linux · trixie · CVSS 9.3</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6716-1</link>
+<guid isPermaLink="false">DSA-6716-1</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:linux</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>linux</strong> — Debian (trixie).<br/>Advisory: DSA-6716-1 · Issued: December 16, 2026</p>
+<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.3 · CVE-2026-145923</li>
+<li>CVSS 8.8 · CVE-2026-143506</li>
+<li>CVSS 8.8 · CVE-2026-145925</li>
+<li>CVSS 8.8 · CVE-2026-145927</li>
+<li>CVSS 8.4 · CVE-2026-145924</li>
+<li>CVSS 8.1 · CVE-2026-143230</li>
+<li>CVSS 8.1 · CVE-2026-143289</li>
+<li>CVSS 7.8 · CVE-2026-98364</li>
+<li>CVSS 7.8 · CVE-2026-143223</li>
+<li>CVSS 7.8 · CVE-2026-143471</li>
+<li>CVSS 7.8 · CVE-2026-143483</li>
+<li>CVSS 7.8 · CVE-2026-143633</li>
+<li>CVSS 7.8 · CVE-2026-143650</li>
+<li>CVSS 7.8 · CVE-2026-143661</li>
+<li>CVSS 7.5 · CVE-2026-143188</li>
+<li>CVSS 7.5 · CVE-2026-143231</li>
+<li>CVSS 7.5 · CVE-2026-143240</li>
+<li>CVSS 7.5 · CVE-2026-143510</li>
+<li>CVSS 7.3 · CVE-2026-143546</li>
+<li>CVE-2026-99522</li>
+<li>CVE-2026-143053</li>
+<li>CVE-2026-143094</li>
+<li>CVE-2026-143166</li>
+<li>CVE-2026-143187</li>
+<li>CVE-2026-143194</li>
+<li>CVE-2026-143206</li>
+<li>CVE-2026-143207</li>
+<li>CVE-2026-143208</li>
+<li>CVE-2026-143214</li>
+<li>CVE-2026-143225</li>
+<li>CVE-2026-143227</li>
+<li>CVE-2026-143232</li>
+<li>CVE-2026-143242</li>
+<li>CVE-2026-143245</li>
+<li>CVE-2026-143246</li>
+<li>CVE-2026-143250</li>
+<li>CVE-2026-143251</li>
+<li>CVE-2026-143259</li>
+<li>CVE-2026-143268</li>
+<li>CVE-2026-143271</li>
+<li>CVE-2026-143278</li>
+<li>CVE-2026-143286</li>
+<li>CVE-2026-143288</li>
+<li>CVE-2026-143291</li>
+<li>CVE-2026-143293</li>
+<li>CVE-2026-143297</li>
+<li>CVE-2026-143302</li>
+<li>CVE-2026-143311</li>
+<li>CVE-2026-143312</li>
+<li>CVE-2026-143316</li>
+<li>CVE-2026-143323</li>
+<li>CVE-2026-143324</li>
+<li>CVE-2026-143329</li>
+<li>CVE-2026-143339</li>
+<li>CVE-2026-143341</li>
+<li>CVE-2026-143342</li>
+<li>CVE-2026-143344</li>
+<li>CVE-2026-143346</li>
+<li>CVE-2026-143353</li>
+<li>CVE-2026-143358</li>
+<li>CVE-2026-143363</li>
+<li>CVE-2026-143377</li>
+<li>CVE-2026-143470</li>
+<li>CVE-2026-143472</li>
+<li>CVE-2026-143484</li>
+<li>CVE-2026-143490</li>
+<li>CVE-2026-143502</li>
+<li>CVE-2026-143503</li>
+<li>CVE-2026-143504</li>
+<li>CVE-2026-143505</li>
+<li>CVE-2026-143521</li>
+<li>CVE-2026-143530</li>
+<li>CVE-2026-143545</li>
+<li>CVE-2026-143560</li>
+<li>CVE-2026-143566</li>
+<li>CVE-2026-143576</li>
+<li>CVE-2026-143579</li>
+<li>CVE-2026-143594</li>
+<li>CVE-2026-143599</li>
+<li>CVE-2026-143605</li>
+<li>CVE-2026-143612</li>
+<li>CVE-2026-143614</li>
+<li>CVE-2026-143616</li>
+<li>CVE-2026-143618</li>
+<li>CVE-2026-143626</li>
+<li>CVE-2026-143640</li>
+<li>CVE-2026-143641</li>
+<li>CVE-2026-143643</li>
+<li>CVE-2026-143652</li>
+<li>CVE-2026-143653</li>
+<li>CVE-2026-143660</li>
+<li>CVE-2026-143664</li>
+<li>CVE-2026-143676</li>
+<li>CVE-2026-143679</li>
+<li>CVE-2026-143683</li>
+<li>CVE-2026-143686</li>
+<li>CVE-2026-143687</li>
+<li>CVE-2026-143689</li>
+<li>CVE-2026-143692</li>
+<li>CVE-2026-143697</li>
+<li>CVE-2026-143699</li>
+<li>CVE-2026-143700</li>
+<li>CVE-2026-143701</li>
+<li>CVE-2026-143702</li>
+<li>CVE-2026-143703</li>
+<li>CVE-2026-143715</li>
+<li>CVE-2026-143716</li>
+<li>CVE-2026-143720</li>
+<li>CVE-2026-143721</li>
+<li>CVE-2026-143738</li>
+<li>CVE-2026-143745</li>
+<li>CVE-2026-143752</li>
+<li>CVE-2026-143753</li>
+<li>CVE-2026-143759</li>
+<li>CVE-2026-143763</li>
+<li>CVE-2026-143766</li>
+<li>CVE-2026-143775</li>
+<li>CVE-2026-143783</li>
+<li>CVE-2026-143784</li>
+<li>CVE-2026-145915</li>
+<li>CVE-2026-145926</li>
+</ul>
+<p><strong>Fixed packages:</strong> linux 6.12.122-1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · wpa · trixie · CVSS 6.5</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6715-1</link>
+<guid isPermaLink="false">DSA-6715-1</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:wpa</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>wpa</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6715-1 · Issued: December 15, 2026</p>
+<p>Several vulnerabilities were discovered in wpasupplicant, a userspace daemon handling connection and authentication in wireless and wired networks, which could result in local privilege escalation or denial of service.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 6.5 · CVE-2026-149800</li>
+</ul>
+<p><strong>Fixed packages:</strong> wpa 2:2.10-24+deb13u2 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · shadow · trixie · CVSS 8.8</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6714-1</link>
+<guid isPermaLink="false">DSA-6714-1</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:shadow</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>shadow</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6714-1 · Issued: December 15, 2026</p>
+<p>Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-150246</li>
+</ul>
+<p><strong>Fixed packages:</strong> shadow 1:4.17.5-0+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · gst-plugins-bad1.0 · trixie · CVSS 8.8</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6713-1</link>
+<guid isPermaLink="false">DSA-6713-1</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:gst-plugins-bad1.0</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>gst-plugins-bad1.0</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6713-1 · Issued: December 14, 2026</p>
+<p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-119777</li>
+<li>CVSS 7.5 · CVE-2026-59692</li>
+<li>CVSS 7.1 · CVE-2026-59691</li>
+<li>CVSS 7.1 · CVE-2026-125707</li>
+<li>CVSS 6.5 · CVE-2026-53702</li>
+<li>CVSS 6.5 · CVE-2026-119727</li>
+<li>CVSS 6.5 · CVE-2026-119728</li>
+<li>CVSS 6.5 · CVE-2026-119729</li>
+<li>CVSS 6.5 · CVE-2026-121259</li>
+<li>CVSS 6.5 · CVE-2026-121611</li>
+<li>CVSS 6.5 · CVE-2026-125706</li>
+<li>CVSS 6.5 · CVE-2026-125734</li>
+<li>CVSS 6.1 · CVE-2026-121601</li>
+<li>CVSS 3.7 · CVE-2026-14935</li>
+</ul>
+<p><strong>Fixed packages:</strong> gst-plugins-bad1.0 1.26.2-3+deb13u4 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · network-manager-sstp · trixie · CVSS 7.8</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6712-1</link>
+<guid isPermaLink="false">DSA-6712-1</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:network-manager-sstp</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>network-manager-sstp</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6712-1 · Issued: December 14, 2026</p>
+<p>Andres Berbescu discovered a vulnerability in the SSTP connection plugin of Network Manager which allows a local user permitted to create / activate personal VPN connections to escalate their privileges to root.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-91838</li>
+</ul>
+<p><strong>Fixed packages:</strong> network-manager-sstp 1.3.2-1+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · jcodings · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6711-1</link>
+<guid isPermaLink="false">DSA-6711-1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:jcodings</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>jcodings</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6711-1 · Issued: December 13, 2026</p>
+<p>It was discovered that missing validation of multibyte Emacs-Mule sequences in Jcodings, a Java library for handling JRuby string encodings, could result in denial of service by triggering an infinite loop.</p>
+<p><strong>Fixed packages:</strong> jcodings 1.0.58-1+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · openvpn · trixie · CVSS 8.7</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6710-1</link>
+<guid isPermaLink="false">DSA-6710-1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:openvpn</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>openvpn</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6710-1 · Issued: December 13, 2026</p>
+<p>Multiple security vulnerabilities were discovered in OpenVPN, which could result in denial of service or authentication bypass.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-84732</li>
+<li>CVSS 8.7 · CVE-2026-135412</li>
+<li>CVSS 7.6 · CVE-2026-84790</li>
+<li>CVSS 7.2 · CVE-2026-84471</li>
+<li>CVSS 7.1 · CVE-2026-142094</li>
+</ul>
+<p><strong>Fixed packages:</strong> openvpn 2.6.14-1+deb13u4 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · gst-plugins-good1.0 · trixie · CVSS 9.8</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6709-1</link>
+<guid isPermaLink="false">DSA-6709-1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:gst-plugins-good1.0</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>gst-plugins-good1.0</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6709-1 · Issued: December 13, 2026</p>
+<p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-111183</li>
+<li>CVSS 8.2 · CVE-2026-119610</li>
+<li>CVSS 7.8 · CVE-2026-18298</li>
+<li>CVSS 7.8 · CVE-2026-18299</li>
+<li>CVSS 7.6 · CVE-2026-53705</li>
+<li>CVSS 7.5 · CVE-2026-18649</li>
+<li>CVSS 7.5 · CVE-2026-121629</li>
+<li>CVSS 6.6 · CVE-2026-73433</li>
+<li>CVSS 6.1 · CVE-2026-73434</li>
+<li>CVSS 6.1 · CVE-2026-73471</li>
+<li>CVSS 6.1 · CVE-2026-73472</li>
+<li>CVSS 5.5 · CVE-2026-46471</li>
+<li>CVSS 5.5 · CVE-2026-73473</li>
+<li>CVSS 5.5 · CVE-2026-125041</li>
+<li>CVSS 4.4 · CVE-2026-88914</li>
+<li>CVSS 3.3 · CVE-2026-17072</li>
+</ul>
+<p><strong>Fixed packages:</strong> gst-plugins-good1.0 1.26.2-1+deb13u3 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · gst-plugins-base1.0 · trixie · CVSS 7.5</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6708-1</link>
+<guid isPermaLink="false">DSA-6708-1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:gst-plugins-base1.0</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>gst-plugins-base1.0</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6708-1 · Issued: December 13, 2026</p>
+<p>Multiple security vulnerabilities were discovered in plugins for the GStreamer media framework and its codecs and demuxers, which may result in denial of service or potentially the execution of arbitrary code if a malformed media file is opened.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-85150</li>
+<li>CVSS 7.5 · CVE-2026-125712</li>
+<li>CVSS 6.5 · CVE-2026-119729</li>
+<li>CVSS 6.5 · CVE-2026-119842</li>
+<li>CVSS 6.5 · CVE-2026-125040</li>
+</ul>
+<p><strong>Fixed packages:</strong> gst-plugins-base1.0 1.26.2-1+deb13u3 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>

@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<title>Ubuntu Important Security Advisories</title>
+<title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
-<description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium, low or negligible, including notices whose CVEs carry no priority yet — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's severity is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Sat, 19 Dec 2026 13:47:49 +0000</lastBuildDate>
+<description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:45 +0000</lastBuildDate>
 <item>
-<title>Important · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
+<title>Medium · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
 <link>https://ubuntu.com/security/notices/USN-9886-1</link>
 <guid isPermaLink="false">USN-9886-1</guid>
 <pubDate>Fri, 18 Dec 2026 02:25:54 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:curl</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>curl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9886-1 · Issued: December 18, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>curl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9886-1 · Issued: December 18, 2026</p>
 <p>Several security issues were fixed in curl.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.1 · CVE-2026-8926 — Ubuntu priority: low</li>
@@ -34,20 +34,20 @@
 <li>CVE-2026-111952 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> curl 8.20.0-2ubuntu11.2 (stonking), curl 8.18.0-1ubuntu2.9 (resolute), curl 8.5.0-2ubuntu10.17 (noble), curl 7.81.0-1ubuntu1.32 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · samba · resolute, noble, jammy · CVSS 8.8</title>
+<title>Medium · samba · resolute, noble, jammy · CVSS 8.8</title>
 <link>https://ubuntu.com/security/notices/USN-9885-1</link>
 <guid isPermaLink="false">USN-9885-1</guid>
 <pubDate>Fri, 18 Dec 2026 02:19:33 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:samba</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>samba</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9885-1 · Issued: December 18, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>samba</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9885-1 · Issued: December 18, 2026</p>
 <p>Several security issues were fixed in Samba.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2026-110538 — Ubuntu priority: medium</li>
@@ -97,21 +97,21 @@
 <li>CVE-2026-154252 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> samba 2:4.23.6+dfsg-1ubuntu2.8 (resolute), samba 2:4.19.5+dfsg-4ubuntu9.12 (noble), samba 2:4.15.13+dfsg-0ubuntu1.17 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · perl · stonking, resolute, noble, jammy · CVSS 10.0</title>
+<title>Medium · perl · stonking, resolute, noble, jammy · CVSS 10.0</title>
 <link>https://ubuntu.com/security/notices/USN-9884-1</link>
 <guid isPermaLink="false">USN-9884-1</guid>
 <pubDate>Fri, 18 Dec 2026 01:14:32 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:perl</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>perl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9884-1 · Issued: December 18, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>perl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9884-1 · Issued: December 18, 2026</p>
 <p>Several security issues were fixed in Perl.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 10.0 · CVE-2017-20230 — Ubuntu priority: medium</li>
@@ -127,56 +127,56 @@
 <li>CVSS 5.3 · CVE-2026-40558 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> perl 5.42.3-1ubuntu0.2 (stonking), perl 5.40.1-7ubuntu0.7 (resolute), perl 5.38.2-3.2ubuntu0.9 (noble), perl 5.34.0-3ubuntu1.13 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · openexr · noble, jammy · CVSS 3.3</title>
+<title>Medium · openexr · noble, jammy · CVSS 3.3</title>
 <link>https://ubuntu.com/security/notices/USN-9883-1</link>
 <guid isPermaLink="false">USN-9883-1</guid>
 <pubDate>Thu, 17 Dec 2026 23:57:56 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:openexr</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openexr</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9883-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>openexr</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9883-1 · Issued: December 17, 2026</p>
 <p>OpenEXR could be made to crash if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 3.3 · CVE-2024-31047 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> openexr 3.1.5-5.1ubuntu0.1~esm4 (noble), openexr 2.5.7-1ubuntu0.1~esm5 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · talloc · noble, jammy · CVSS 8.1</title>
+<title>Medium · talloc · noble, jammy · CVSS 8.1</title>
 <link>https://ubuntu.com/security/notices/USN-9881-1</link>
 <guid isPermaLink="false">USN-9881-1</guid>
 <pubDate>Thu, 17 Dec 2026 17:10:23 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:talloc</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>talloc</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9881-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>talloc</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9881-1 · Issued: December 17, 2026</p>
 <p>A security issue was fixed in talloc.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.1 · CVE-2026-151236 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> talloc 2.4.2-1ubuntu0.1 (noble), talloc 2.3.3-2ubuntu0.1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · qtbase-opensource-src · resolute, noble, jammy · CVSS 5.8</title>
+<title>Medium · qtbase-opensource-src · resolute, noble, jammy · CVSS 5.8</title>
 <link>https://ubuntu.com/security/notices/USN-9879-1</link>
 <guid isPermaLink="false">USN-9879-1</guid>
 <pubDate>Thu, 17 Dec 2026 14:51:54 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:qtbase-opensource-src</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>qtbase-opensource-src</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9879-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>qtbase-opensource-src</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9879-1 · Issued: December 17, 2026</p>
 <p>Several security issues were fixed in Qt.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.8 · CVE-2025-30348 — Ubuntu priority: medium</li>
@@ -193,20 +193,20 @@
 <li>CVE-2026-82292 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> qtbase-opensource-src 5.15.18+dfsg-1ubuntu1+esm3 (resolute), qtbase-opensource-src 5.15.13+dfsg-1ubuntu1+esm4 (noble), qtbase-opensource-src 5.15.3+dfsg-2ubuntu0.2+esm6 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · qt6-base · resolute, noble, jammy · CVSS 9.8</title>
+<title>Medium · qt6-base · resolute, noble, jammy · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9880-1</link>
 <guid isPermaLink="false">USN-9880-1</guid>
 <pubDate>Thu, 17 Dec 2026 14:30:55 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:qt6-base</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>qt6-base</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9880-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>qt6-base</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9880-1 · Issued: December 17, 2026</p>
 <p>Several security issues were fixed in Qt.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2023-51714 — Ubuntu priority: medium</li>
@@ -216,97 +216,97 @@
 <li>CVE-2026-131915 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> qt6-base 6.10.2+dfsg-7ubuntu0.1~esm3 (resolute), qt6-base 6.4.2+dfsg-21.1ubuntu0.1~esm3 (noble), qt6-base 6.2.4+dfsg-2ubuntu1.1+esm3 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · gstreamer1.0 · resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · gstreamer1.0 · resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9878-1</link>
 <guid isPermaLink="false">USN-9878-1</guid>
 <pubDate>Thu, 17 Dec 2026 02:34:09 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:gstreamer1.0</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1.0</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9878-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gstreamer1.0</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9878-1 · Issued: December 17, 2026</p>
 <p>GStreamer could be made to crash if it received specially crafted network traffic.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-145199 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> gstreamer1.0 1.28.2-1ubuntu0.2 (resolute), gstreamer1.0 1.24.2-1ubuntu0.3 (noble), gstreamer1.0 1.20.3-0ubuntu1.3 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-kdcproxy · resolute, noble, jammy · CVSS 8.6</title>
+<title>Medium · python-kdcproxy · resolute, noble, jammy · CVSS 8.6</title>
 <link>https://ubuntu.com/security/notices/USN-9877-1</link>
 <guid isPermaLink="false">USN-9877-1</guid>
 <pubDate>Thu, 17 Dec 2026 01:46:48 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:python-kdcproxy</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-kdcproxy</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9877-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-kdcproxy</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9877-1 · Issued: December 17, 2026</p>
 <p>Several security issues were fixed in kdcproxy.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.6 · CVE-2025-59088 — Ubuntu priority: medium</li>
 <li>CVSS 5.9 · CVE-2025-59089 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-kdcproxy 1.0.0-2ubuntu0.26.04.1~esm1 (resolute), python-kdcproxy 1.0.0-2ubuntu0.24.04.1~esm1 (noble), python-kdcproxy 1.0.0-1ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-keystonemiddleware · stonking, resolute, noble, jammy · CVSS 8.3</title>
+<title>Medium · python-keystonemiddleware · stonking, resolute, noble, jammy · CVSS 8.3</title>
 <link>https://ubuntu.com/security/notices/USN-9876-1</link>
 <guid isPermaLink="false">USN-9876-1</guid>
 <pubDate>Thu, 17 Dec 2026 01:37:33 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:python-keystonemiddleware</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-keystonemiddleware</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9876-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-keystonemiddleware</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9876-1 · Issued: December 17, 2026</p>
 <p>Several security issues were fixed in Keystone Middleware.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.3 · CVE-2026-115642 — Ubuntu priority: medium</li>
 <li>CVSS 4.3 · CVE-2026-131922 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-keystonemiddleware 13.0.1-0ubuntu1.1 (stonking), python-keystonemiddleware 12.0.0-1ubuntu0.1 (resolute), python-keystonemiddleware 10.6.0-0ubuntu1.2 (noble), python-keystonemiddleware 9.4.0-0ubuntu1.2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-pylxd · jammy</title>
+<title>Medium · python-pylxd · jammy</title>
 <link>https://ubuntu.com/security/notices/USN-9873-1</link>
 <guid isPermaLink="false">USN-9873-1</guid>
 <pubDate>Thu, 17 Dec 2026 00:14:06 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:python-pylxd</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-pylxd</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9873-1 · Issued: December 17, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-pylxd</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9873-1 · Issued: December 17, 2026</p>
 <p>pylxd could be made to expose sensitive information over the network.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVE-2026-127163 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-pylxd 2.2.10-1ubuntu0.22.04.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · game-music-emu · resolute, noble, jammy · CVSS 7.8</title>
+<title>Medium · game-music-emu · resolute, noble, jammy · CVSS 7.8</title>
 <link>https://ubuntu.com/security/notices/USN-9865-1</link>
 <guid isPermaLink="false">USN-9865-1</guid>
 <pubDate>Wed, 16 Dec 2026 23:37:47 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:game-music-emu</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>game-music-emu</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9865-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>game-music-emu</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9865-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in game-music-emu.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.8 · CVE-2026-151647 — Ubuntu priority: medium</li>
@@ -315,205 +315,205 @@
 <li>CVSS 5.5 · CVE-2026-111153 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> game-music-emu 0.6.4-1ubuntu0.26.04.1~esm2 (resolute), game-music-emu 0.6.3-7ubuntu0.1~esm2 (noble), game-music-emu 0.6.3-2ubuntu0.1~esm2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-kafka · resolute, jammy · CVSS 7.5</title>
+<title>Medium · python-kafka · resolute, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9872-1</link>
 <guid isPermaLink="false">USN-9872-1</guid>
 <pubDate>Wed, 16 Dec 2026 23:34:35 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>jammy</category>
 <category>pkg:python-kafka</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-kafka</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9872-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-kafka</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9872-1 · Issued: December 16, 2026</p>
 <p>kafka-python could be made to stop responding or consume excessive resources if it received specially crafted network traffic.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-10143 — Ubuntu priority: medium</li>
 <li>CVSS 7.5 · CVE-2026-10142 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-kafka 2.0.2-11ubuntu0.1~esm1 (resolute), python-kafka 2.0.2-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-sh · resolute, noble, jammy · CVSS 7.9</title>
+<title>Medium · python-sh · resolute, noble, jammy · CVSS 7.9</title>
 <link>https://ubuntu.com/security/notices/USN-9868-1</link>
 <guid isPermaLink="false">USN-9868-1</guid>
 <pubDate>Wed, 16 Dec 2026 23:18:14 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:python-sh</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-sh</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9868-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-sh</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9868-1 · Issued: December 16, 2026</p>
 <p>sh could allow unintended access to restricted files.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.9 · CVE-2026-54552 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-sh 2.2.1-1ubuntu0.1~esm1 (resolute), python-sh 1.14.2-1ubuntu0.24.04.1~esm1 (noble), python-sh 1.14.2-1ubuntu0.22.04.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · pydicom · resolute, noble, jammy · CVSS 7.8</title>
+<title>Medium · pydicom · resolute, noble, jammy · CVSS 7.8</title>
 <link>https://ubuntu.com/security/notices/USN-9866-1</link>
 <guid isPermaLink="false">USN-9866-1</guid>
 <pubDate>Wed, 16 Dec 2026 22:59:18 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:pydicom</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>pydicom</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9866-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pydicom</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9866-1 · Issued: December 16, 2026</p>
 <p>pydicom could be made to read, move, or delete arbitrary files if it processed a specially crafted DICOMDIR file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.8 · CVE-2026-32711 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> pydicom 2.4.3-3ubuntu0.26.04.1~esm1 (resolute), pydicom 2.4.3-1ubuntu0.24.04.1~esm1 (noble), pydicom 2.2.2-1ubuntu0.22.04.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-matrix-nio · jammy · CVSS 8.6</title>
+<title>Medium · python-matrix-nio · jammy · CVSS 8.6</title>
 <link>https://ubuntu.com/security/notices/USN-9864-1</link>
 <guid isPermaLink="false">USN-9864-1</guid>
 <pubDate>Wed, 16 Dec 2026 22:35:26 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:python-matrix-nio</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-matrix-nio</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9864-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-matrix-nio</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9864-1 · Issued: December 16, 2026</p>
 <p>matrix-nio could allow a malicious homeserver to impersonate other users.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.6 · CVE-2022-39254 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-matrix-nio 0.19.0-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · pydrive2 · noble · CVSS 3.3</title>
+<title>Medium · pydrive2 · noble · CVSS 3.3</title>
 <link>https://ubuntu.com/security/notices/USN-9862-1</link>
 <guid isPermaLink="false">USN-9862-1</guid>
 <pubDate>Wed, 16 Dec 2026 20:46:24 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>pkg:pydrive2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>pydrive2</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9862-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pydrive2</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9862-1 · Issued: December 16, 2026</p>
 <p>PyDrive2 could be made to run programs as your login if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 3.3 · CVE-2023-49297 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> pydrive2 1.15.0-3ubuntu0.1~esm1 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-wcmatch · resolute, noble · CVSS 5.9</title>
+<title>Medium · python-wcmatch · resolute, noble · CVSS 5.9</title>
 <link>https://ubuntu.com/security/notices/USN-9861-1</link>
 <guid isPermaLink="false">USN-9861-1</guid>
 <pubDate>Wed, 16 Dec 2026 19:57:30 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>pkg:python-wcmatch</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-wcmatch</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9861-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-wcmatch</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9861-1 · Issued: December 16, 2026</p>
 <p>wcmatch could be made to consume excessive resources if it received specially crafted input.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.9 · CVE-2026-132276 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-wcmatch 10.0-1ubuntu0.26.04.1~esm1 (resolute), python-wcmatch 8.4-2ubuntu0.1+esm1 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-semver · resolute, noble, jammy</title>
+<title>Medium · python-semver · resolute, noble, jammy</title>
 <link>https://ubuntu.com/security/notices/USN-9860-1</link>
 <guid isPermaLink="false">USN-9860-1</guid>
 <pubDate>Wed, 16 Dec 2026 19:56:26 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:python-semver</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-semver</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9860-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-semver</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9860-1 · Issued: December 16, 2026</p>
 <p>python-semver could be made to consume excessive resources if it received specially crafted input.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVE-2026-140095 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-semver 3.0.2-1ubuntu0.26.04.1 (resolute), python-semver 2.10.2-3ubuntu0.24.04.1~esm1 (noble), python-semver 2.10.2-3ubuntu0.22.04.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · ruby-commonmarker · jammy · CVSS 9.8</title>
+<title>Medium · ruby-commonmarker · jammy · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9856-1</link>
 <guid isPermaLink="false">USN-9856-1</guid>
 <pubDate>Wed, 16 Dec 2026 19:15:57 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:ruby-commonmarker</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>ruby-commonmarker</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9856-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>ruby-commonmarker</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9856-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in CommonMarker.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2024-22051 — Ubuntu priority: medium</li>
 <li>CVSS 6.5 · CVE-2020-5238 — Ubuntu priority: low</li>
 </ul>
 <p><strong>Fixed packages:</strong> ruby-commonmarker 0.23.2-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · rrdtool · resolute, noble, jammy · CVSS 7.8</title>
+<title>Medium · rrdtool · resolute, noble, jammy · CVSS 7.8</title>
 <link>https://ubuntu.com/security/notices/USN-9854-1</link>
 <guid isPermaLink="false">USN-9854-1</guid>
 <pubDate>Wed, 16 Dec 2026 18:33:35 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:rrdtool</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>rrdtool</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9854-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>rrdtool</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9854-1 · Issued: December 16, 2026</p>
 <p>RRDtool could be made to crash or run programs if it received specially crafted input.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.8 · CVE-2026-43958 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> rrdtool 1.9.0-2ubuntu0.2 (resolute), rrdtool 1.7.2-4.1ubuntu3.2 (noble), rrdtool 1.7.2-3ubuntu6.2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · neatvnc · resolute, noble, jammy · CVSS 9.8</title>
+<title>Medium · neatvnc · resolute, noble, jammy · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9853-1</link>
 <guid isPermaLink="false">USN-9853-1</guid>
 <pubDate>Wed, 16 Dec 2026 16:36:35 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:neatvnc</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>neatvnc</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9853-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>neatvnc</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9853-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Neat VNC.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2024-42458 — Ubuntu priority: medium</li>
 <li>CVE-2026-42859 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> neatvnc 0.9.1+dfsg-1ubuntu0.1~esm1 (resolute), neatvnc 0.7.1+dfsg-2ubuntu0.1~esm1 (noble), neatvnc 0.4.0+dfsg-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python-pip · resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · python-pip · resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9852-1</link>
 <guid isPermaLink="false">USN-9852-1</guid>
 <pubDate>Wed, 16 Dec 2026 15:54:47 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:python-pip</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-pip</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9852-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-pip</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9852-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in pip.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2019-20916 — Ubuntu priority: medium</li>
@@ -529,18 +529,18 @@
 <li>CVE-2025-8869 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-pip 25.1.1+dfsg-1ubuntu2+esm6 (resolute), python-pip 24.0+dfsg-1ubuntu1.3+esm6 (noble), python-pip 22.0.2+dfsg-1ubuntu0.7+esm6 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · python3.12 · noble · CVSS 5.5</title>
+<title>Medium · python3.12 · noble · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9851-1</link>
 <guid isPermaLink="false">USN-9851-1</guid>
 <pubDate>Wed, 16 Dec 2026 15:37:48 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>pkg:python3.12</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python3.12</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9851-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python3.12</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9851-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Python.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2026-0864 — Ubuntu priority: medium</li>
@@ -563,73 +563,58 @@
 <li>CVE-2026-103995 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python3.12 3.12.3-1ubuntu0.19 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · vim · noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-8101-2</link>
-<guid isPermaLink="false">USN-8101-2</guid>
-<pubDate>Wed, 16 Dec 2026 15:26:57 +0000</pubDate>
-<category>Important</category>
-<category>priority:none</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:vim</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>vim</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8101-2 · Issued: December 16, 2026</p>
-<p>USN-8101-1 introduced a regression in Vim.</p>
-<p><strong>Fixed packages:</strong> vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · vim · stonking, resolute, noble, jammy · CVSS 7.8</title>
+<title>Medium · vim · stonking, resolute, noble, jammy · CVSS 7.8</title>
 <link>https://ubuntu.com/security/notices/USN-9846-1</link>
 <guid isPermaLink="false">USN-9846-1</guid>
 <pubDate>Wed, 16 Dec 2026 15:21:36 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:vim</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>vim</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9846-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>vim</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9846-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Vim.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.8 · CVE-2026-151185 — Ubuntu priority: medium</li>
 <li>CVSS 3.3 · CVE-2026-134832 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> vim 2:9.2.0858-1ubuntu2.1 (stonking), vim 2:9.1.2141-1ubuntu4.12 (resolute), vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · pkgconf · jammy · CVSS 5.5</title>
+<title>Medium · pkgconf · jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9845-1</link>
 <guid isPermaLink="false">USN-9845-1</guid>
 <pubDate>Wed, 16 Dec 2026 15:03:30 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:pkgconf</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>pkgconf</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9845-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pkgconf</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9845-1 · Issued: December 16, 2026</p>
 <p>pkgconf could be made to crash or run programs as your login if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2023-24056 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> pkgconf 1.8.0-1ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · sssd · resolute, noble, jammy · CVSS 6.2</title>
+<title>Medium · sssd · resolute, noble, jammy · CVSS 6.2</title>
 <link>https://ubuntu.com/security/notices/USN-9844-1</link>
 <guid isPermaLink="false">USN-9844-1</guid>
 <pubDate>Wed, 16 Dec 2026 14:59:02 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:sssd</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sssd</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9844-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>sssd</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9844-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in SSSD.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.2 · CVE-2026-104044 — Ubuntu priority: medium</li>
@@ -664,151 +649,117 @@
 <li>CVSS 3.3 · CVE-2026-149758 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> sssd 2.12.0-1ubuntu5.8 (resolute), sssd 2.9.4-1.1ubuntu6.12 (noble), sssd 2.6.3-1ubuntu3.11 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · gdk-pixbuf · noble, jammy · CVSS 4.7</title>
+<title>Medium · gdk-pixbuf · noble, jammy · CVSS 4.7</title>
 <link>https://ubuntu.com/security/notices/USN-9842-1</link>
 <guid isPermaLink="false">USN-9842-1</guid>
 <pubDate>Wed, 16 Dec 2026 14:46:19 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:gdk-pixbuf</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdk-pixbuf</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9842-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gdk-pixbuf</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9842-1 · Issued: December 16, 2026</p>
 <p>GDK-PixBuf could be made to crash or run programs if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 4.7 · CVE-2026-81893 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> gdk-pixbuf 2.42.10+dfsg-3ubuntu3.4 (noble), gdk-pixbuf 2.42.8+dfsg-1ubuntu0.6 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · avahi · stonking, resolute, noble, jammy · CVSS 5.5</title>
+<title>Medium · avahi · stonking, resolute, noble, jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9841-1</link>
 <guid isPermaLink="false">USN-9841-1</guid>
 <pubDate>Wed, 16 Dec 2026 14:38:59 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:avahi</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>avahi</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9841-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>avahi</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9841-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Avahi.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2026-59987 — Ubuntu priority: medium</li>
 <li>CVSS 5.3 · CVE-2024-52616 — Ubuntu priority: low</li>
 </ul>
 <p><strong>Fixed packages:</strong> avahi 0.8-18ubuntu1.1.26.10.1 (stonking), avahi 0.8-18ubuntu1.1.26.04.1 (resolute), avahi 0.8-13ubuntu6.3 (noble), avahi 0.8-5ubuntu5.6 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · setuptools · stonking, resolute, noble, jammy · CVSS 6.1</title>
+<title>Medium · setuptools · stonking, resolute, noble, jammy · CVSS 6.1</title>
 <link>https://ubuntu.com/security/notices/USN-9840-1</link>
 <guid isPermaLink="false">USN-9840-1</guid>
 <pubDate>Wed, 16 Dec 2026 14:25:59 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:setuptools</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>setuptools</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9840-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>setuptools</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9840-1 · Issued: December 16, 2026</p>
 <p>Setuptools could be made to expose sensitive information.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.1 · CVE-2026-59890 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> setuptools 78.1.1-0.1ubuntu0.26.10.1 (stonking), setuptools 78.1.1-0.1ubuntu0.26.04.1 (resolute), setuptools 68.1.2-2ubuntu1.3 (noble), setuptools 59.6.0-1.2ubuntu0.22.04.4 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · jpeg-xl · stonking, resolute, noble · CVSS 5.4</title>
+<title>Medium · jpeg-xl · stonking, resolute, noble · CVSS 5.4</title>
 <link>https://ubuntu.com/security/notices/USN-9839-1</link>
 <guid isPermaLink="false">USN-9839-1</guid>
 <pubDate>Wed, 16 Dec 2026 14:15:06 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>pkg:jpeg-xl</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>jpeg-xl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9839-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>jpeg-xl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9839-1 · Issued: December 16, 2026</p>
 <p>A security issue was fixed in libjxl.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.4 · CVE-2026-82522 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> jpeg-xl 0.11.2-5.1ubuntu1.1 (stonking), jpeg-xl 0.11.1-6ubuntu4.4 (resolute), jpeg-xl 0.7.0-10.2ubuntu6.1+esm1 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · libgd2 · resolute, noble, jammy</title>
+<title>Medium · libgd2 · resolute, noble, jammy</title>
 <link>https://ubuntu.com/security/notices/USN-9838-1</link>
 <guid isPermaLink="false">USN-9838-1</guid>
 <pubDate>Wed, 16 Dec 2026 14:03:35 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:libgd2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libgd2</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9838-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libgd2</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9838-1 · Issued: December 16, 2026</p>
 <p>GD Graphics Library could be made to expose sensitive information if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVE-2026-9672 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> libgd2 2.3.3-13ubuntu2.1 (resolute), libgd2 2.3.3-9ubuntu5.1 (noble), libgd2 2.3.0-2ubuntu2.4 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · rsync · noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9222-2</link>
-<guid isPermaLink="false">USN-9222-2</guid>
-<pubDate>Wed, 16 Dec 2026 13:55:47 +0000</pubDate>
-<category>Important</category>
-<category>priority:none</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:rsync</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>rsync</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9222-2 · Issued: December 16, 2026</p>
-<p>USN-9222-1 introduced a regression in rsync</p>
-<p><strong>Fixed packages:</strong> rsync 3.2.8-0ubuntu0.24.04.2 (noble), rsync 3.2.8-0ubuntu0.22.04.2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · libgeotiff · resolute, noble, jammy · CVSS 3.3</title>
-<link>https://ubuntu.com/security/notices/USN-9837-1</link>
-<guid isPermaLink="false">USN-9837-1</guid>
-<pubDate>Wed, 16 Dec 2026 13:53:18 +0000</pubDate>
-<category>Important</category>
-<category>priority:low</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:libgeotiff</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libgeotiff</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9837-1 · Issued: December 16, 2026</p>
-<p>libgeotiff could be made to crash if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 3.3 · CVE-2023-6228 — Ubuntu priority: low</li>
-</ul>
-<p><strong>Fixed packages:</strong> libgeotiff 1.7.4-1ubuntu0.1~esm1 (resolute), libgeotiff 1.7.1-5ubuntu0.1~esm1 (noble), libgeotiff 1.7.0-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · redis · resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · redis · resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9828-1</link>
 <guid isPermaLink="false">USN-9828-1</guid>
 <pubDate>Wed, 16 Dec 2026 13:52:18 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:redis</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>redis</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9828-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>redis</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9828-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Redis.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2021-32628 — Ubuntu priority: medium</li>
@@ -816,111 +767,111 @@
 <li>CVSS 3.1 · CVE-2025-49112 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> redis 5:8.0.5-1ubuntu0.1+esm2 (resolute), redis 5:7.0.15-1ubuntu0.24.04.6+esm1 (noble), redis 5:6.0.16-1ubuntu1.2+esm3 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · libhtml-gumbo-perl · noble, jammy · CVSS 9.8</title>
+<title>Medium · libhtml-gumbo-perl · noble, jammy · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9825-1</link>
 <guid isPermaLink="false">USN-9825-1</guid>
 <pubDate>Wed, 16 Dec 2026 13:39:56 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:libhtml-gumbo-perl</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libhtml-gumbo-perl</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9825-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libhtml-gumbo-perl</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9825-1 · Issued: December 16, 2026</p>
 <p>HTML::Gumbo could be made to expose sensitive information if it received specially crafted input.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2025-15646 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> libhtml-gumbo-perl 0.18-3ubuntu0.1 (noble), libhtml-gumbo-perl 0.18-2ubuntu0.22.04.1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · deepdiff · resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · deepdiff · resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9821-1</link>
 <guid isPermaLink="false">USN-9821-1</guid>
 <pubDate>Wed, 16 Dec 2026 13:36:10 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:deepdiff</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>deepdiff</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9821-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>deepdiff</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9821-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in DeepDiff.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-33155 — Ubuntu priority: medium</li>
 <li>CVE-2025-58367 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> deepdiff 8.6.1-1ubuntu0.1~esm1 (resolute), deepdiff 6.7.1-1ubuntu0.1~esm1 (noble), deepdiff 5.6.0-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · node-ejs · noble, jammy · CVSS 9.8</title>
+<title>Medium · node-ejs · noble, jammy · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9819-1</link>
 <guid isPermaLink="false">USN-9819-1</guid>
 <pubDate>Wed, 16 Dec 2026 13:33:59 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:node-ejs</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>node-ejs</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9819-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>node-ejs</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9819-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in EJS.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2022-29078 — Ubuntu priority: medium</li>
 <li>CVSS 4.0 · CVE-2024-33883 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> node-ejs 3.1.9+~3.1.5-1ubuntu0.1~esm1 (noble), node-ejs 3.1.6-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · commons-text · jammy · CVSS 9.8</title>
+<title>Medium · commons-text · jammy · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9818-1</link>
 <guid isPermaLink="false">USN-9818-1</guid>
 <pubDate>Wed, 16 Dec 2026 13:29:31 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:commons-text</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>commons-text</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9818-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>commons-text</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9818-1 · Issued: December 16, 2026</p>
 <p>Apache Commons Text could be made to run programs if it received specially crafted input.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2022-42889 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> commons-text 1.9-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · ruby-asciidoctor-include-ext · jammy · CVSS 10.0</title>
+<title>Medium · ruby-asciidoctor-include-ext · jammy · CVSS 10.0</title>
 <link>https://ubuntu.com/security/notices/USN-9817-1</link>
 <guid isPermaLink="false">USN-9817-1</guid>
 <pubDate>Wed, 16 Dec 2026 13:28:06 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:ruby-asciidoctor-include-ext</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>ruby-asciidoctor-include-ext</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9817-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>ruby-asciidoctor-include-ext</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9817-1 · Issued: December 16, 2026</p>
 <p>asciidoctor-include-ext could be made to run programs if it received specially crafted input.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 10.0 · CVE-2022-24803 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> ruby-asciidoctor-include-ext 0.3.1-2ubuntu0.22.04.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · tomcat10, tomcat11, tomcat9 · stonking, resolute, noble · CVSS 9.8</title>
+<title>Medium · tomcat10, tomcat11, tomcat9 · stonking, resolute, noble · CVSS 9.8</title>
 <link>https://ubuntu.com/security/notices/USN-9816-1</link>
 <guid isPermaLink="false">USN-9816-1</guid>
 <pubDate>Wed, 16 Dec 2026 12:49:17 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>pkg:tomcat10, tomcat11, tomcat9</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>tomcat10, tomcat11, tomcat9</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9816-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>tomcat10, tomcat11, tomcat9</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9816-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Tomcat.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2026-86248 — Ubuntu priority: medium</li>
@@ -987,130 +938,99 @@
 <li>CVE-2026-136824 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> tomcat10 10.1.63~us1-0ubuntu1~26.10.1 (stonking), tomcat11 11.0.30~us1-0ubuntu1~26.10.1 (stonking), tomcat9 9.0.125~us1-0ubuntu2~26.10.1 (stonking), tomcat10 10.1.63~us1-0ubuntu1~26.04.1 (resolute), tomcat11 11.0.30~us1-0ubuntu1~26.04.1 (resolute), tomcat9 9.0.125~us1-0ubuntu2~26.04.1 (resolute), tomcat10 10.1.63~us1-0ubuntu1~24.04.1 (noble), tomcat9 9.0.125~us1-0ubuntu2~24.04.1 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · hplip · stonking, resolute, noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9037-3</link>
-<guid isPermaLink="false">USN-9037-3</guid>
-<pubDate>Wed, 16 Dec 2026 12:48:39 +0000</pubDate>
-<category>Important</category>
-<category>priority:none</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:hplip</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>hplip</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9037-3 · Issued: December 16, 2026</p>
-<p>USN-9037-1 introduced a regression in HPLIP</p>
-<p><strong>Fixed packages:</strong> hplip 3.24.4+dfsg0-0ubuntu10.4 (stonking), hplip 3.24.4+dfsg0-0ubuntu8.5 (resolute), hplip 3.23.12+dfsg0-0ubuntu5.5 (noble), hplip 3.21.12+dfsg0-1ubuntu0.5 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · python-certbot · stonking</title>
-<link>https://ubuntu.com/security/notices/USN-9809-2</link>
-<guid isPermaLink="false">USN-9809-2</guid>
-<pubDate>Wed, 16 Dec 2026 12:41:11 +0000</pubDate>
-<category>Important</category>
-<category>priority:none</category>
-<category>stonking</category>
-<category>pkg:python-certbot</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-certbot</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-9809-2 · Issued: December 16, 2026</p>
-<p>The default ECDSA curve type was changed to P-384.</p>
-<p><strong>Fixed packages:</strong> python-certbot 5.5.0-2ubuntu0.1 (stonking)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gst-plugins-base1.0 · resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · gst-plugins-base1.0 · resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9814-1</link>
 <guid isPermaLink="false">USN-9814-1</guid>
 <pubDate>Wed, 16 Dec 2026 09:00:58 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:gst-plugins-base1.0</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gst-plugins-base1.0</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9814-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gst-plugins-base1.0</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9814-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in GStreamer Base Plugins.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-145195 — Ubuntu priority: medium</li>
 <li>CVSS 7.5 · CVE-2026-145198 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> gst-plugins-base1.0 1.28.2-1ubuntu0.6 (resolute), gst-plugins-base1.0 1.24.2-1ubuntu0.9 (noble), gst-plugins-base1.0 1.20.1-1ubuntu0.11 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · dpkg · stonking, resolute, noble, jammy · CVSS 5.5</title>
+<title>Medium · dpkg · stonking, resolute, noble, jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9815-1</link>
 <guid isPermaLink="false">USN-9815-1</guid>
 <pubDate>Wed, 16 Dec 2026 08:42:05 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:dpkg</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dpkg</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9815-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>dpkg</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9815-1 · Issued: December 16, 2026</p>
 <p>dpkg could be made to overwrite or remove files.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2026-91094 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> dpkg 1.23.7ubuntu2.1 (stonking), dpkg 1.23.7ubuntu1.1 (resolute), dpkg 1.22.6ubuntu6.7 (noble), dpkg 1.21.1ubuntu2.7 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · uriparser · resolute, noble, jammy · CVSS 2.9</title>
+<title>Medium · uriparser · resolute, noble, jammy · CVSS 2.9</title>
 <link>https://ubuntu.com/security/notices/USN-9813-1</link>
 <guid isPermaLink="false">USN-9813-1</guid>
 <pubDate>Wed, 16 Dec 2026 04:24:23 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:uriparser</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>uriparser</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9813-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>uriparser</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9813-1 · Issued: December 16, 2026</p>
 <p>uriparser could produce incorrect results when processing very large URIs.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 2.9 · CVE-2026-44927 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> uriparser 0.9.8+dfsg-2ubuntu0.1~esm2 (resolute), uriparser 0.9.7+dfsg-2ubuntu0.1~esm4 (noble), uriparser 0.9.6+dfsg-1ubuntu0.1~esm4 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · gdcm · noble, jammy · CVSS 6.6</title>
+<title>Medium · gdcm · noble, jammy · CVSS 6.6</title>
 <link>https://ubuntu.com/security/notices/USN-9812-1</link>
 <guid isPermaLink="false">USN-9812-1</guid>
 <pubDate>Wed, 16 Dec 2026 00:48:20 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:gdcm</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdcm</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9812-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gdcm</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9812-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in GDCM.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.6 · CVE-2025-11266 — Ubuntu priority: medium</li>
 <li>CVSS 6.5 · CVE-2024-25569 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> gdcm 3.0.22-2.1ubuntu1+esm3 (noble), gdcm 3.0.10-1ubuntu0.1~esm3 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · wget · stonking, resolute, noble, jammy · CVSS 6.5</title>
+<title>Medium · wget · stonking, resolute, noble, jammy · CVSS 6.5</title>
 <link>https://ubuntu.com/security/notices/USN-9811-1</link>
 <guid isPermaLink="false">USN-9811-1</guid>
 <pubDate>Wed, 16 Dec 2026 00:24:40 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:wget</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>wget</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9811-1 · Issued: December 16, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>wget</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9811-1 · Issued: December 16, 2026</p>
 <p>Several security issues were fixed in Wget.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.5 · CVE-2024-10524 — Ubuntu priority: low</li>
@@ -1118,124 +1038,60 @@
 <li>CVE-2026-16599 — Ubuntu priority: low</li>
 </ul>
 <p><strong>Fixed packages:</strong> wget 1.25.0-3ubuntu1.1 (stonking), wget 1.25.0-2ubuntu4.5 (resolute), wget 1.21.4-1ubuntu4.6 (noble), wget 1.21.2-2ubuntu1.6 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · bzip2 · stonking</title>
-<link>https://ubuntu.com/security/notices/USN-8685-2</link>
-<guid isPermaLink="false">USN-8685-2</guid>
-<pubDate>Tue, 15 Dec 2026 20:20:47 +0000</pubDate>
-<category>Important</category>
-<category>priority:low</category>
-<category>stonking</category>
-<category>pkg:bzip2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>bzip2</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-8685-2 · Issued: December 15, 2026</p>
-<p>bzip2 could be made to crash if it processed a specially crafted archive.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-42250 — Ubuntu priority: low</li>
-</ul>
-<p><strong>Fixed packages:</strong> bzip2 1.0.8-6ubuntu0.26.10.1 (stonking)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · patch · stonking, resolute, noble, jammy · CVSS 5.5</title>
+<title>Medium · patch · stonking, resolute, noble, jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9810-1</link>
 <guid isPermaLink="false">USN-9810-1</guid>
 <pubDate>Tue, 15 Dec 2026 19:58:44 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:patch</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>patch</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9810-1 · Issued: December 15, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>patch</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9810-1 · Issued: December 15, 2026</p>
 <p>GNU patch could be made to create files outside of the working directory if it applied a specially crafted patch file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2026-115207 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> patch 2.8-2ubuntu0.26.10.2 (stonking), patch 2.8-2ubuntu0.26.04.2 (resolute), patch 2.7.6-7ubuntu0.24.04.2 (noble), patch 2.7.6-7ubuntu0.22.04.2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · varnish · noble</title>
-<link>https://ubuntu.com/security/notices/USN-9709-2</link>
-<guid isPermaLink="false">USN-9709-2</guid>
-<pubDate>Tue, 15 Dec 2026 19:42:06 +0000</pubDate>
-<category>Important</category>
-<category>priority:none</category>
-<category>noble</category>
-<category>pkg:varnish</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>varnish</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9709-2 · Issued: December 15, 2026</p>
-<p>USN-9709-1 introduced a regression in Varnish</p>
-<p><strong>Fixed packages:</strong> varnish 7.1.1-1.1ubuntu1+esm2 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · python-certbot · resolute, noble</title>
-<link>https://ubuntu.com/security/notices/USN-9809-1</link>
-<guid isPermaLink="false">USN-9809-1</guid>
-<pubDate>Tue, 15 Dec 2026 19:40:36 +0000</pubDate>
-<category>Important</category>
-<category>priority:none</category>
-<category>resolute</category>
-<category>noble</category>
-<category>pkg:python-certbot</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-certbot</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9809-1 · Issued: December 15, 2026</p>
-<p>The default ECDSA curve type was changed to P-384.</p>
-<p><strong>Fixed packages:</strong> python-certbot 4.0.0-4ubuntu0.1 (resolute), python-certbot 2.9.0-1ubuntu0.1 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · libbpf · noble, jammy · CVSS 6.2</title>
-<link>https://ubuntu.com/security/notices/USN-9808-1</link>
-<guid isPermaLink="false">USN-9808-1</guid>
-<pubDate>Tue, 15 Dec 2026 19:32:13 +0000</pubDate>
-<category>Important</category>
-<category>priority:negligible</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:libbpf</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libbpf</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9808-1 · Issued: December 15, 2026</p>
-<p>LibBPF could be made to crash or run programs if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.2 · CVE-2025-29481 — Ubuntu priority: negligible</li>
-</ul>
-<p><strong>Fixed packages:</strong> libbpf 1.3.0-2ubuntu0.1 (noble), libbpf 0.5.0-1ubuntu22.04.2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: negligible). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · xdg-dbus-proxy · resolute, noble, jammy · CVSS 8.8</title>
+<title>Medium · xdg-dbus-proxy · resolute, noble, jammy · CVSS 8.8</title>
 <link>https://ubuntu.com/security/notices/USN-9807-1</link>
 <guid isPermaLink="false">USN-9807-1</guid>
 <pubDate>Tue, 15 Dec 2026 15:26:06 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:xdg-dbus-proxy</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>xdg-dbus-proxy</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9807-1 · Issued: December 15, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>xdg-dbus-proxy</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9807-1 · Issued: December 15, 2026</p>
 <p>Several security issues were fixed in xdg-dbus-proxy.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2026-94422 — Ubuntu priority: medium</li>
 <li>CVSS 3.2 · CVE-2026-93676 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> xdg-dbus-proxy 0.1.7-1ubuntu0.1 (resolute), xdg-dbus-proxy 0.1.5-1ubuntu0.3 (noble), xdg-dbus-proxy 0.1.3-1ubuntu0.2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · perl · resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · perl · resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9806-1</link>
 <guid isPermaLink="false">USN-9806-1</guid>
 <pubDate>Tue, 15 Dec 2026 10:09:02 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:perl</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>perl</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9806-1 · Issued: December 15, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>perl</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9806-1 · Issued: December 15, 2026</p>
 <p>Several security issues were fixed in Perl.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-148636 — Ubuntu priority: medium</li>
@@ -1243,21 +1099,21 @@
 <li>CVSS 5.3 · CVE-2026-40558 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> perl 5.40.1-7ubuntu0.6 (resolute), perl 5.38.2-3.2ubuntu0.8 (noble), perl 5.34.0-3ubuntu1.12 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · sudo · stonking, resolute, noble, jammy · CVSS 7.5</title>
+<title>Medium · sudo · stonking, resolute, noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9804-1</link>
 <guid isPermaLink="false">USN-9804-1</guid>
 <pubDate>Tue, 15 Dec 2026 00:38:03 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:sudo</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sudo</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9804-1 · Issued: December 15, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>sudo</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9804-1 · Issued: December 15, 2026</p>
 <p>Several security issues were fixed in Sudo.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-150135 — Ubuntu priority: medium</li>
@@ -1265,115 +1121,97 @@
 <li>CVSS 7.0 · CVE-2015-8239 — Ubuntu priority: low</li>
 </ul>
 <p><strong>Fixed packages:</strong> sudo 1.9.17p2-7ubuntu5.1 (stonking), sudo 1.9.17p2-1ubuntu3.3 (resolute), sudo 1.9.15p5-3ubuntu5.24.04.5 (noble), sudo 1.9.9-1ubuntu2.8 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · rust-coreutils · resolute, noble · CVSS 4.4</title>
+<title>Medium · rust-coreutils · resolute, noble · CVSS 4.4</title>
 <link>https://ubuntu.com/security/notices/USN-9800-1</link>
 <guid isPermaLink="false">USN-9800-1</guid>
 <pubDate>Mon, 14 Dec 2026 19:42:05 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>pkg:rust-coreutils</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>rust-coreutils</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9800-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>rust-coreutils</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9800-1 · Issued: December 14, 2026</p>
 <p>uutils coreutils could provide incorrect identity information.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 4.4 · CVE-2026-35370 — Ubuntu priority: medium</li>
 <li>CVSS 3.3 · CVE-2026-35371 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> rust-coreutils 0.10.0-1ubuntu2~26.04.2 (resolute), rust-coreutils 0.0.24-2ubuntu0.1~esm1 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · openrefine · jammy · CVSS 6.5</title>
+<title>Medium · openrefine · jammy · CVSS 6.5</title>
 <link>https://ubuntu.com/security/notices/USN-9801-1</link>
 <guid isPermaLink="false">USN-9801-1</guid>
 <pubDate>Mon, 14 Dec 2026 19:27:40 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>jammy</category>
 <category>pkg:openrefine</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openrefine</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9801-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>openrefine</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9801-1 · Issued: December 14, 2026</p>
 <p>OpenRefine could be made to expose sensitive information over the network.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.5 · CVE-2022-41401 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> openrefine 3.5.2-1ubuntu0.1~esm2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · opencv · resolute, noble, jammy · CVSS 5.5</title>
+<title>Medium · opencv · resolute, noble, jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9799-1</link>
 <guid isPermaLink="false">USN-9799-1</guid>
 <pubDate>Mon, 14 Dec 2026 19:18:02 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:opencv</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>opencv</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9799-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>opencv</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9799-1 · Issued: December 14, 2026</p>
 <p>Several security issues were fixed in OpenCV.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2026-135290 — Ubuntu priority: medium</li>
 <li>CVSS 5.3 · CVE-2026-137083 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> opencv 4.10.0+dfsg-7ubuntu5+esm1 (resolute), opencv 4.6.0+dfsg-13.1ubuntu1+esm1 (noble), opencv 4.5.4+dfsg-9ubuntu4+esm2 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · pango1.0 · stonking, resolute, noble, jammy · CVSS 6.4</title>
+<title>Medium · pango1.0 · stonking, resolute, noble, jammy · CVSS 6.4</title>
 <link>https://ubuntu.com/security/notices/USN-9792-1</link>
 <guid isPermaLink="false">USN-9792-1</guid>
 <pubDate>Mon, 14 Dec 2026 14:50:13 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:pango1.0</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>pango1.0</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9792-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pango1.0</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9792-1 · Issued: December 14, 2026</p>
 <p>Pango could be made to crash if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.4 · CVE-2026-147323 — Ubuntu priority: medium</li>
 <li>CVSS 6.4 · CVE-2026-147322 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> pango1.0 1.58.0-1ubuntu0.1 (stonking), pango1.0 1.57.0-1ubuntu0.1 (resolute), pango1.0 1.52.1+ds-1ubuntu0.24.04.1 (noble), pango1.0 1.50.6+ds-2ubuntu1.1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · wavpack · jammy · CVSS 5.5</title>
-<link>https://ubuntu.com/security/notices/USN-9798-1</link>
-<guid isPermaLink="false">USN-9798-1</guid>
-<pubDate>Mon, 14 Dec 2026 14:24:43 +0000</pubDate>
-<category>Important</category>
-<category>priority:low</category>
-<category>jammy</category>
-<category>pkg:wavpack</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>wavpack</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9798-1 · Issued: December 14, 2026</p>
-<p>WavPack could be made to crash if it opened a specially crafted audio file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2022-2476 — Ubuntu priority: low</li>
-<li>CVSS 5.5 · CVE-2021-44269 — Ubuntu priority: negligible</li>
-</ul>
-<p><strong>Fixed packages:</strong> wavpack 5.4.0-1ubuntu0.1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nginx · resolute, noble, jammy · CVSS 6.5</title>
+<title>Medium · nginx · resolute, noble, jammy · CVSS 6.5</title>
 <link>https://ubuntu.com/security/notices/USN-9796-1</link>
 <guid isPermaLink="false">USN-9796-1</guid>
 <pubDate>Mon, 14 Dec 2026 14:24:27 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:nginx</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nginx</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9796-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>nginx</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9796-1 · Issued: December 14, 2026</p>
 <p>Several security issues were fixed in nginx.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.5 · CVE-2026-141128 — Ubuntu priority: medium</li>
@@ -1384,38 +1222,38 @@
 <li>CVSS 4.4 · CVE-2026-141138 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> nginx 1.28.3-2ubuntu1.16 (resolute), nginx 1.24.0-2ubuntu7.23 (noble), nginx 1.18.0-6ubuntu14.25 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · binutils · resolute, noble · CVSS 5.1</title>
+<title>Medium · binutils · resolute, noble · CVSS 5.1</title>
 <link>https://ubuntu.com/security/notices/USN-9794-1</link>
 <guid isPermaLink="false">USN-9794-1</guid>
 <pubDate>Mon, 14 Dec 2026 14:23:42 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>pkg:binutils</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>binutils</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9794-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>binutils</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9794-1 · Issued: December 14, 2026</p>
 <p>GNU binutils could be made to overwrite another user&#x27;s files.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.1 · CVE-2026-140038 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> binutils 2.46-3ubuntu2.2 (resolute), binutils 2.42-4ubuntu2.12 (noble)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · mbedtls · resolute, noble, jammy</title>
+<title>Medium · mbedtls · resolute, noble, jammy</title>
 <link>https://ubuntu.com/security/notices/USN-9795-1</link>
 <guid isPermaLink="false">USN-9795-1</guid>
 <pubDate>Mon, 14 Dec 2026 14:22:53 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:mbedtls</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>mbedtls</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9795-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>mbedtls</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9795-1 · Issued: December 14, 2026</p>
 <p>Several security issues were fixed in Mbed TLS.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVE-2026-93843 — Ubuntu priority: medium</li>
@@ -1428,103 +1266,103 @@
 <li>CVE-2026-93831 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> mbedtls 3.6.5-0.1ubuntu2+esm3 (resolute), mbedtls 2.28.8-1ubuntu0.1~esm4 (noble), mbedtls 2.28.0-1ubuntu0.1~esm4 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · gcc-11, gcc-12 · resolute, noble, jammy · CVSS 7.7</title>
+<title>Medium · gcc-11, gcc-12 · resolute, noble, jammy · CVSS 7.7</title>
 <link>https://ubuntu.com/security/notices/USN-9793-1</link>
 <guid isPermaLink="false">USN-9793-1</guid>
 <pubDate>Mon, 14 Dec 2026 14:03:06 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:gcc-11, gcc-12</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gcc-11, gcc-12</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9793-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gcc-11, gcc-12</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9793-1 · Issued: December 14, 2026</p>
 <p>GCC could be made to crash or run programs.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.7 · CVE-2026-95619 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> gcc-11 11.5.0-11ubuntu2.2 (resolute), gcc-11 11.5.0-1ubuntu1~24.04.3 (noble), gcc-11 11.4.0-1ubuntu1~22.04.5 (jammy), gcc-12 12.3.0-1ubuntu1~22.04.5 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · samba · noble, jammy · CVSS 7.5</title>
+<title>Medium · samba · noble, jammy · CVSS 7.5</title>
 <link>https://ubuntu.com/security/notices/USN-9791-1</link>
 <guid isPermaLink="false">USN-9791-1</guid>
 <pubDate>Mon, 14 Dec 2026 09:03:49 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:samba</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>samba</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9791-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>samba</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9791-1 · Issued: December 14, 2026</p>
 <p>Samba could be made to crash if it received specially crafted network traffic.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-125628 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> samba 2:4.19.5+dfsg-4ubuntu9.10 (noble), samba 2:4.15.13+dfsg-0ubuntu1.15 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · libva · resolute, noble, jammy · CVSS 6.7</title>
+<title>Medium · libva · resolute, noble, jammy · CVSS 6.7</title>
 <link>https://ubuntu.com/security/notices/USN-9790-1</link>
 <guid isPermaLink="false">USN-9790-1</guid>
 <pubDate>Mon, 14 Dec 2026 08:54:31 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:libva</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libva</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9790-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libva</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9790-1 · Issued: December 14, 2026</p>
 <p>Several security issues were fixed in libva.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 6.7 · CVE-2023-39929 — Ubuntu priority: medium</li>
 <li>CVE-2026-56438 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> libva 2.23.0-1ubuntu1.1 (resolute), libva 2.20.0-2ubuntu0.2+esm1 (noble), libva 2.14.0-1ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · uriparser · resolute, noble, jammy · CVSS 5.1</title>
+<title>Medium · uriparser · resolute, noble, jammy · CVSS 5.1</title>
 <link>https://ubuntu.com/security/notices/USN-9789-1</link>
 <guid isPermaLink="false">USN-9789-1</guid>
 <pubDate>Mon, 14 Dec 2026 08:53:57 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:uriparser</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>uriparser</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9789-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>uriparser</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9789-1 · Issued: December 14, 2026</p>
 <p>Several security issues were fixed in uriparser.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.1 · CVE-2026-42371 — Ubuntu priority: medium</li>
 <li>CVSS 2.9 · CVE-2026-44928 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> uriparser 0.9.8+dfsg-2ubuntu0.1~esm1 (resolute), uriparser 0.9.7+dfsg-2ubuntu0.1~esm3 (noble), uriparser 0.9.6+dfsg-1ubuntu0.1~esm3 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · game-music-emu · stonking, resolute, noble, jammy · CVSS 5.5</title>
+<title>Medium · game-music-emu · stonking, resolute, noble, jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9788-1</link>
 <guid isPermaLink="false">USN-9788-1</guid>
 <pubDate>Mon, 14 Dec 2026 07:43:49 +0000</pubDate>
-<category>Important</category>
+<category>Medium</category>
 <category>priority:medium</category>
 <category>stonking</category>
 <category>resolute</category>
 <category>noble</category>
 <category>jammy</category>
 <category>pkg:game-music-emu</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>game-music-emu</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9788-1 · Issued: December 14, 2026</p>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>game-music-emu</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9788-1 · Issued: December 14, 2026</p>
 <p>game-music-emu could be made to crash if it opened a specially crafted file.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2026-111152 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> game-music-emu 0.6.4-1ubuntu0.26.10.1 (stonking), game-music-emu 0.6.4-1ubuntu0.26.04.1~esm1 (resolute), game-music-emu 0.6.3-7ubuntu0.1~esm1 (noble), game-music-emu 0.6.3-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Important (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

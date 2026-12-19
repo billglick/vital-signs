@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
 """Validate the Vital Signs feed pairs before promotion.
 
-Feeds (each an RSS XML + JSON twin, validated against its own severity):
-  * rhel/critical/feed.xml  / rhel/critical/feed.json  — Critical only
-  * rhel/important/feed.xml / rhel/important/feed.json — Important only
-  * debian/critical/feed.xml  / debian/critical/feed.json  — Critical only
-  * debian/important/feed.xml / debian/important/feed.json — Important only
-  * ubuntu/critical/feed.xml  / ubuntu/critical/feed.json  — Critical only
-  * ubuntu/important/feed.xml / ubuntu/important/feed.json — Important only
+Feeds (each an RSS XML + JSON twin, validated against its own set):
+  * rhel/critical, rhel/important, rhel/moderate, rhel/low —
+    Red Hat's four severity ratings, one set each
+  * debian/latest, debian/lts — Debian's two advisory streams
+  * ubuntu/critical, ubuntu/high, ubuntu/medium, ubuntu/low,
+    ubuntu/negligible, ubuntu/unclassified — Canonical's five CVE
+    priority levels, plus Unclassified (no priority yet)
 
-Ubuntu pairs (added 2026-12-18 with the Ubuntu product) are validated
-with the analogous checks, adjusted for Ubuntu's data: advisory IDs are
-USN-NNNN-R, links point at the notice's page on ubuntu.com, the JSON
-title field is "title", and — because the sets are defined by Ubuntu's
-own CVE priority ratings (Bill, 2026-12-18) — a set-purity rule
-replaces the severity-source check: every Critical item's maximum CVE
-priority (JSON: the "max_priority" field; XML: the "priority:<level>"
-category) is critical or high, and every Important item's maximum is
-medium, low, negligible, or absent (no priority published yet).
+Ubuntu pairs (added 2026-12-18 with the Ubuntu product; restructured
+2026-12-19) are validated with the analogous checks, adjusted for
+Ubuntu's data: advisory IDs are USN-NNNN-R, links point at the
+notice's page on ubuntu.com, the JSON title field is "title", and —
+because the sets mirror Ubuntu's own CVE priority ratings exactly
+(Bill, 2026-12-19) — a set-purity rule replaces the severity-source
+check: every item's maximum CVE priority (JSON: the "max_priority"
+field; XML: the "priority:<level>" category) equals its set's level,
+with Unclassified holding exactly the notices whose maximum is absent
+(no priority published yet).
 
 Every product's feeds are also checked for the CVE display order
 (Bill, 2026-12-18): within each item, CVE entries are sorted by CVSS
@@ -25,17 +26,19 @@ score descending, highest first, with unscored CVEs last. The check
 runs on the JSON records' cves arrays and on the XML items'
 <content:encoded> "What it fixes" list entries.
 
-Debian pairs (added 2026-12-18 with the Debian product) are validated
-with the analogous checks, adjusted for Debian's data: advisory IDs are
-DSA-NNNN-R / DLA-NNNN-R, links point at the advisory's Debian Security
-Tracker page, the JSON title field is "title", and — because Debian
-assigns no severity ratings and Vital Signs defines the sets by NVD
-score (Bill, 2026-12-18) — a set-purity rule replaces the RHEL
-severity-source check: every Critical item's headline score (the
-highest CVSS among its CVEs) is >= 9.0, and every Important item's
-headline is < 9.0 or absent (not yet scored). The --tag-info line is
-unchanged: it still reports the RHEL pairs only, in the original
-format, because the promote workflow parses exactly those fields.
+Debian pairs (added 2026-12-18 with the Debian product; restructured
+2026-12-19) are validated with the analogous checks, adjusted for
+Debian's data: advisory IDs are DSA-NNNN-R / DLA-NNNN-R, links point
+at the advisory's Debian Security Tracker page, the JSON title field
+is "title", and — because Debian assigns no severity ratings and the
+sets are its two advisory streams (Bill, 2026-12-19) — a set-purity
+rule replaces the RHEL severity-source check: every Latest item is a
+DSA advisory and every LTS item is a DLA advisory (JSON: the "stream"
+field; XML: the stream category). NVD scores no longer assign set
+membership; they are display enrichment only. The --tag-info line is
+unchanged: it still reports the RHEL Critical and Important pairs
+only, in the original format, because the promote workflow parses
+exactly those fields.
 
 Run by .github/workflows/verify-and-promote.yml on every push to the
 `feed-update` staging branch. Exits 0 only if EVERY feed passes every check:
@@ -88,18 +91,29 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-SEVERITY_WORDS = {"Critical", "Important", "Moderate", "Low"}
+# Every set label any product's items may carry as their severity
+# category / "severity" field (RHEL ratings, Debian stream sets,
+# Ubuntu priority sets).
+SEVERITY_WORDS = {"Critical", "Important", "Moderate", "Low",
+                  "Latest", "LTS",
+                  "High", "Medium", "Negligible", "Unclassified"}
 ID_RE = re.compile(r"^RHSA-\d{4}:\d{4,6}$")
 LINK_RE = re.compile(r"^https://access\.redhat\.com/errata/(RHSA-\d{4}:\d{4,6})$")
 DEB_ID_RE = re.compile(r"^(?:DSA|DLA)-\d+-\d+$")
 DEB_LINK_RE = re.compile(
     r"^https://security-tracker\.debian\.org/tracker/((?:DSA|DLA)-\d+-\d+)$")
-DEB_CRITICAL_MIN = 9.0  # Vital Signs' Debian set definition (Bill, 2026-12-18)
+# Debian set purity (Bill, 2026-12-19): the sets are the streams.
+DEB_STREAM_BY_LABEL = {"Latest": "DSA", "LTS": "DLA"}
 UBU_ID_RE = re.compile(r"^USN-\d+-\d+$")
 UBU_LINK_RE = re.compile(
     r"^https://ubuntu\.com/security/notices/(USN-\d+-\d+)$")
-UBU_TOP_PRIORITIES = {"critical", "high"}  # the Ubuntu Critical set (Bill, 2026-12-18)
-UBU_LOWER_PRIORITIES = {"medium", "low", "negligible"}
+# Ubuntu set purity (Bill, 2026-12-19): each set holds exactly the
+# notices whose maximum CVE priority is the set's level; Unclassified
+# holds those with no priority on any CVE (None).
+UBU_PRIORITY_BY_LABEL = {"Critical": "critical", "High": "high",
+                         "Medium": "medium", "Low": "low",
+                         "Negligible": "negligible",
+                         "Unclassified": None}
 LI_CVSS_RE = re.compile(r"^CVSS (\d+\.\d+)")
 TITLE_CVSS_RE = re.compile(r"CVSS (\d+\.\d+)$")
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
@@ -113,10 +127,16 @@ MAX_FUTURE_SKEW = timedelta(minutes=15)
 FEEDS = [
     ("rhel/critical/feed.xml", "rhel/critical/feed.json", "Critical", "rhel"),
     ("rhel/important/feed.xml", "rhel/important/feed.json", "Important", "rhel"),
-    ("debian/critical/feed.xml", "debian/critical/feed.json", "Critical", "debian"),
-    ("debian/important/feed.xml", "debian/important/feed.json", "Important", "debian"),
+    ("rhel/moderate/feed.xml", "rhel/moderate/feed.json", "Moderate", "rhel"),
+    ("rhel/low/feed.xml", "rhel/low/feed.json", "Low", "rhel"),
+    ("debian/latest/feed.xml", "debian/latest/feed.json", "Latest", "debian"),
+    ("debian/lts/feed.xml", "debian/lts/feed.json", "LTS", "debian"),
     ("ubuntu/critical/feed.xml", "ubuntu/critical/feed.json", "Critical", "ubuntu"),
-    ("ubuntu/important/feed.xml", "ubuntu/important/feed.json", "Important", "ubuntu"),
+    ("ubuntu/high/feed.xml", "ubuntu/high/feed.json", "High", "ubuntu"),
+    ("ubuntu/medium/feed.xml", "ubuntu/medium/feed.json", "Medium", "ubuntu"),
+    ("ubuntu/low/feed.xml", "ubuntu/low/feed.json", "Low", "ubuntu"),
+    ("ubuntu/negligible/feed.xml", "ubuntu/negligible/feed.json", "Negligible", "ubuntu"),
+    ("ubuntu/unclassified/feed.xml", "ubuntu/unclassified/feed.json", "Unclassified", "ubuntu"),
 ]
 
 errors = []
@@ -171,36 +191,26 @@ def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts,
     return pub
 
 
-def check_debian_purity(where, severity, headline):
-    """Debian set purity (Bill, 2026-12-18): the sets are defined by the
-    headline NVD score — Critical holds headline >= 9.0 only; Important
-    holds headline < 9.0 or no score yet."""
-    if severity == "Critical":
-        if headline is None:
-            err(f"{where}: unscored item in the Critical feed "
-                f"(Critical requires a headline score >= {DEB_CRITICAL_MIN})")
-        elif headline < DEB_CRITICAL_MIN:
-            err(f"{where}: headline score {headline} in the Critical feed "
-                f"(< {DEB_CRITICAL_MIN})")
-    else:
-        if headline is not None and headline >= DEB_CRITICAL_MIN:
-            err(f"{where}: headline score {headline} in the Important feed "
-                f"(>= {DEB_CRITICAL_MIN} belongs in Critical)")
+def check_debian_purity(where, severity, stream):
+    """Debian set purity (Bill, 2026-12-19): the sets are the advisory
+    streams — Latest holds DSA advisories only, LTS holds DLA
+    advisories only. (The score-threshold purity of the retired
+    Critical/Important split is gone; NVD scores are enrichment.)"""
+    expected = DEB_STREAM_BY_LABEL.get(severity)
+    if stream != expected:
+        err(f"{where}: stream {stream!r} in the {severity} feed "
+            f"(requires {expected})")
 
 
 def check_ubuntu_purity(where, severity, max_priority):
-    """Ubuntu set purity (Bill, 2026-12-18): the sets are defined by
-    Ubuntu's own CVE priority ratings — Critical holds notices whose
-    maximum CVE priority is critical or high; Important holds maximum
-    medium / low / negligible, or no priority published yet (None)."""
-    if severity == "Critical":
-        if max_priority not in UBU_TOP_PRIORITIES:
-            err(f"{where}: max Ubuntu priority {max_priority!r} in the "
-                f"Critical feed (requires critical or high)")
-    else:
-        if max_priority is not None and max_priority not in UBU_LOWER_PRIORITIES:
-            err(f"{where}: max Ubuntu priority {max_priority!r} in the "
-                f"Important feed (belongs in Critical)")
+    """Ubuntu set purity (Bill, 2026-12-19): the sets mirror Ubuntu's
+    own CVE priority levels exactly — each set holds precisely the
+    notices whose maximum CVE priority is the set's level, and
+    Unclassified holds those with no priority on any CVE (None)."""
+    expected = UBU_PRIORITY_BY_LABEL.get(severity)
+    if max_priority != expected:
+        err(f"{where}: max Ubuntu priority {max_priority!r} in the "
+            f"{severity} feed (requires {expected!r})")
 
 
 def check_cve_order(where, scores):
@@ -275,11 +285,15 @@ def validate_xml(path, severity, kind="rhel"):
                 item.findtext("pubDate"), blob,
                 id_re=DEB_ID_RE, link_re=DEB_LINK_RE,
                 link_desc="https://security-tracker.debian.org/tracker/DSA-...")
-            # Debian XML purity: the headline score rides in the title's
-            # trailing CVSS element (absent when unscored).
-            tm = TITLE_CVSS_RE.search((item.findtext("title") or "").strip())
+            # Debian XML purity: the advisory's stream rides as a
+            # category of its own ("DSA" / "DLA"); the set must match
+            # it exactly.
+            stream_cats = [c for c in cats if c in ("DSA", "DLA")]
+            if len(stream_cats) != 1:
+                err(f"{where}: stream categories {stream_cats}, expected "
+                    f"exactly one of 'DSA' / 'DLA'")
             check_debian_purity(where, severity,
-                                float(tm.group(1)) if tm else None)
+                                stream_cats[0] if stream_cats else None)
         elif kind == "ubuntu":
             pub = check_item_common(
                 where, guid, item.findtext("title"),
@@ -352,8 +366,8 @@ def validate_json(path, severity, kind="rhel"):
                               rec.get("pubDate"), cve_texts,
                               id_re=DEB_ID_RE, link_re=DEB_LINK_RE,
                               link_desc="https://security-tracker.debian.org/tracker/DSA-...")
-            # Debian JSON purity: the record carries its headline score.
-            check_debian_purity(where, severity, rec.get("worst_cvss"))
+            # Debian JSON purity: the record carries its stream.
+            check_debian_purity(where, severity, rec.get("stream"))
         elif kind == "ubuntu":
             check_item_common(where, adv_id, rec.get("title"),
                               (rec.get("link") or "").strip(),
@@ -429,19 +443,30 @@ def main(argv):
         for page in ("index.html", "rhel/index.html",
                      "rhel/critical/index.html",
                      "rhel/important/index.html",
+                     "rhel/moderate/index.html",
+                     "rhel/low/index.html",
                      "debian/index.html",
-                     "debian/critical/index.html",
-                     "debian/important/index.html",
+                     "debian/latest/index.html",
+                     "debian/lts/index.html",
                      "ubuntu/index.html",
                      "ubuntu/critical/index.html",
-                     "ubuntu/important/index.html",
-                     "search/index.html"):
+                     "ubuntu/high/index.html",
+                     "ubuntu/medium/index.html",
+                     "ubuntu/low/index.html",
+                     "ubuntu/negligible/index.html",
+                     "ubuntu/unclassified/index.html"):
             if not os.path.isfile(page):
                 err(f"missing generated page: {page}")
-        # The search index (site package, 2026-12-18): emitted by the
-        # builder at the site root on every run.
-        if not os.path.isfile("search-index.json"):
-            err("missing generated file: search-index.json")
+        # The site search was removed entirely (Bill, 2026-12-19): a
+        # staged tree that still carries its artifacts is stale. The
+        # same holds for the retired set directories (Debian
+        # critical/important, Ubuntu important).
+        for gone in ("search/index.html", "search-index.json",
+                     "debian/critical/feed.xml",
+                     "debian/important/feed.xml",
+                     "ubuntu/important/feed.xml"):
+            if os.path.isfile(gone):
+                err(f"retired artifact still present: {gone}")
 
     if errors:
         for e in errors:
@@ -467,7 +492,10 @@ def main(argv):
             print(f"{tag} {first[1]} {first[3]}")
         else:
             parts = [tag]
-            for _sev, count, _lb, newest, _kind in rhel:
+            # The line keeps its original shape — Critical and
+            # Important only — even though RHEL now has four pairs;
+            # the promote workflow parses exactly these fields.
+            for _sev, count, _lb, newest, _kind in rhel[:2]:
                 parts += [str(count), newest]
             print(" ".join(parts))
     return 0

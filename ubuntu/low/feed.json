@@ -1,0 +1,560 @@
+[
+ {
+  "title": "Low \u00b7 libgeotiff \u00b7 resolute, noble, jammy \u00b7 CVSS 3.3",
+  "body_html": "<p><strong>Low</strong> security update for <strong>libgeotiff</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9837-1 \u00b7 Issued: December 16, 2026</p>\n<p>libgeotiff could be made to crash if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2023-6228\">CVE-2023-6228</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> libgeotiff 1.7.4-1ubuntu0.1~esm1 (resolute), libgeotiff 1.7.1-5ubuntu0.1~esm1 (noble), libgeotiff 1.7.0-2ubuntu0.1~esm1 (jammy)</p>",
+  "id": "USN-9837-1",
+  "package": "libgeotiff",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "libgeotiff 1.7.4-1ubuntu0.1~esm1 (resolute)",
+   "libgeotiff 1.7.1-5ubuntu0.1~esm1 (noble)",
+   "libgeotiff 1.7.0-2ubuntu0.1~esm1 (jammy)"
+  ],
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 13:53:18 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9837-1",
+  "cves": [
+   {
+    "id": "CVE-2023-6228",
+    "priority": "low",
+    "cvss": 3.3
+   }
+  ],
+  "worst_cvss": 3.3,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "libgeotiff could be made to crash if it opened a specially crafted file."
+ },
+ {
+  "title": "Low \u00b7 bzip2 \u00b7 stonking",
+  "body_html": "<p><strong>Low</strong> security update for <strong>bzip2</strong> \u2014 Ubuntu 26.10 (stonking).<br/>Advisory: USN-8685-2 \u00b7 Issued: December 15, 2026</p>\n<p>bzip2 could be made to crash if it processed a specially crafted archive.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42250\">CVE-2026-42250</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> bzip2 1.0.8-6ubuntu0.26.10.1 (stonking)</p>",
+  "id": "USN-8685-2",
+  "package": "bzip2",
+  "releases": [
+   "stonking"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking)",
+  "fixed_packages": [
+   "bzip2 1.0.8-6ubuntu0.26.10.1 (stonking)"
+  ],
+  "date": "2026-12-15",
+  "pubDate": "Tue, 15 Dec 2026 20:20:47 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-8685-2",
+  "cves": [
+   {
+    "id": "CVE-2026-42250",
+    "priority": "low",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "bzip2 could be made to crash if it processed a specially crafted archive."
+ },
+ {
+  "title": "Low \u00b7 wavpack \u00b7 jammy \u00b7 CVSS 5.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>wavpack</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9798-1 \u00b7 Issued: December 14, 2026</p>\n<p>WavPack could be made to crash if it opened a specially crafted audio file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2022-2476\">CVE-2022-2476</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2021-44269\">CVE-2021-44269</a> \u2014 Ubuntu priority: negligible</li>\n</ul>\n<p><strong>Fixed packages:</strong> wavpack 5.4.0-1ubuntu0.1 (jammy)</p>",
+  "id": "USN-9798-1",
+  "package": "wavpack",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "wavpack 5.4.0-1ubuntu0.1 (jammy)"
+  ],
+  "date": "2026-12-14",
+  "pubDate": "Mon, 14 Dec 2026 14:24:43 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9798-1",
+  "cves": [
+   {
+    "id": "CVE-2022-2476",
+    "priority": "low",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2021-44269",
+    "priority": "negligible",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 5.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "WavPack could be made to crash if it opened a specially crafted audio file."
+ },
+ {
+  "title": "Low \u00b7 patch \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 5.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>patch</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9783-1 \u00b7 Issued: December 11, 2026</p>\n<p>Several security issues were fixed in GNU patch.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-56289\">CVE-2026-56289</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-56288\">CVE-2026-56288</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> patch 2.8-2ubuntu0.26.10.1 (stonking), patch 2.8-2ubuntu0.26.04.1 (resolute), patch 2.7.6-7ubuntu0.24.04.1 (noble), patch 2.7.6-7ubuntu0.22.04.1 (jammy)</p>",
+  "id": "USN-9783-1",
+  "package": "patch",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "patch 2.8-2ubuntu0.26.10.1 (stonking)",
+   "patch 2.8-2ubuntu0.26.04.1 (resolute)",
+   "patch 2.7.6-7ubuntu0.24.04.1 (noble)",
+   "patch 2.7.6-7ubuntu0.22.04.1 (jammy)"
+  ],
+  "date": "2026-12-11",
+  "pubDate": "Fri, 11 Dec 2026 00:54:26 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9783-1",
+  "cves": [
+   {
+    "id": "CVE-2026-56289",
+    "priority": "low",
+    "cvss": 5.5
+   },
+   {
+    "id": "CVE-2026-56288",
+    "priority": "low",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 5.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "Several security issues were fixed in GNU patch."
+ },
+ {
+  "title": "Low \u00b7 icu \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.0",
+  "body_html": "<p><strong>Low</strong> security update for <strong>icu</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9584-1 \u00b7 Issued: December 7, 2026</p>\n<p>ICU could be made to crash or run programs as your login if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-5222\">CVE-2025-5222</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> icu 78.3-2ubuntu1.1 (stonking), icu 78.2-2ubuntu1.1 (resolute), icu 74.2-1ubuntu3.3 (noble), icu 70.1-2ubuntu1.2 (jammy)</p>",
+  "id": "USN-9584-1",
+  "package": "icu",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "icu 78.3-2ubuntu1.1 (stonking)",
+   "icu 78.2-2ubuntu1.1 (resolute)",
+   "icu 74.2-1ubuntu3.3 (noble)",
+   "icu 70.1-2ubuntu1.2 (jammy)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 19:47:56 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9584-1",
+  "cves": [
+   {
+    "id": "CVE-2025-5222",
+    "priority": "low",
+    "cvss": 7.0
+   }
+  ],
+  "worst_cvss": 7.0,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "ICU could be made to crash or run programs as your login if it opened a specially crafted file."
+ },
+ {
+  "title": "Low \u00b7 harfbuzz \u00b7 noble \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Low</strong> security update for <strong>harfbuzz</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9719-1 \u00b7 Issued: December 7, 2026</p>\n<p>Applications using HarfBuzz could crash when subsetting fonts.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-22693\">CVE-2026-22693</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> harfbuzz 8.3.0-2ubuntu0.1 (noble)</p>",
+  "id": "USN-9719-1",
+  "package": "harfbuzz",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "harfbuzz 8.3.0-2ubuntu0.1 (noble)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 19:16:00 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9719-1",
+  "cves": [
+   {
+    "id": "CVE-2026-22693",
+    "priority": "low",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "Applications using HarfBuzz could crash when subsetting fonts."
+ },
+ {
+  "title": "Low \u00b7 ncurses \u00b7 jammy \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>ncurses</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9718-1 \u00b7 Issued: December 7, 2026</p>\n<p>ncurses could be made to crash if it received specially crafted input.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2023-50495\">CVE-2023-50495</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> ncurses 6.3-2ubuntu0.4 (jammy)</p>",
+  "id": "USN-9718-1",
+  "package": "ncurses",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "ncurses 6.3-2ubuntu0.4 (jammy)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 19:04:31 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9718-1",
+  "cves": [
+   {
+    "id": "CVE-2023-50495",
+    "priority": "low",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 6.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "ncurses could be made to crash if it received specially crafted input."
+ },
+ {
+  "title": "Low \u00b7 taglib \u00b7 noble, jammy \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>taglib</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9697-1 \u00b7 Issued: December 7, 2026</p>\n<p>TagLib could be made to crash or expose sensitive information if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2018-11439\">CVE-2018-11439</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 2.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2023-47466\">CVE-2023-47466</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> taglib 1.13.1-1ubuntu0.1 (noble), taglib 1.11.1+dfsg.1-3ubuntu3.1 (jammy)</p>",
+  "id": "USN-9697-1",
+  "package": "taglib",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "taglib 1.13.1-1ubuntu0.1 (noble)",
+   "taglib 1.11.1+dfsg.1-3ubuntu3.1 (jammy)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 16:11:11 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9697-1",
+  "cves": [
+   {
+    "id": "CVE-2018-11439",
+    "priority": "low",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2023-47466",
+    "priority": "low",
+    "cvss": 2.9
+   }
+  ],
+  "worst_cvss": 6.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "TagLib could be made to crash or expose sensitive information if it opened a specially crafted file."
+ },
+ {
+  "title": "Low \u00b7 dbus \u00b7 jammy \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>dbus</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9549-1 \u00b7 Issued: December 7, 2026</p>\n<p>DBus could be made to crash if it received a specially crafted request.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2023-34969\">CVE-2023-34969</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.12.20-2ubuntu4.2 (jammy)</p>",
+  "id": "USN-9549-1",
+  "package": "dbus",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "dbus 1.12.20-2ubuntu4.2 (jammy)"
+  ],
+  "date": "2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 15:36:13 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9549-1",
+  "cves": [
+   {
+    "id": "CVE-2023-34969",
+    "priority": "low",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 6.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "DBus could be made to crash if it received a specially crafted request."
+ },
+ {
+  "title": "Low \u00b7 scilab \u00b7 noble, jammy \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>scilab</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9519-1 \u00b7 Issued: December 3, 2026</p>\n<p>Several security issues were fixed in Scilab.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2021-31598\">CVE-2021-31598</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2021-31348\">CVE-2021-31348</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2021-31347\">CVE-2021-31347</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2021-31229\">CVE-2021-31229</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2021-30485\">CVE-2021-30485</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> scilab 2024.0.0+dfsg-5ubuntu0.1~esm1 (noble), scilab 6.1.1+dfsg2-3ubuntu1+esm1 (jammy)</p>",
+  "id": "USN-9519-1",
+  "package": "scilab",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "scilab 2024.0.0+dfsg-5ubuntu0.1~esm1 (noble)",
+   "scilab 6.1.1+dfsg2-3ubuntu1+esm1 (jammy)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 22:56:27 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9519-1",
+  "cves": [
+   {
+    "id": "CVE-2021-31598",
+    "priority": "low",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2021-31348",
+    "priority": "low",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2021-31347",
+    "priority": "low",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2021-31229",
+    "priority": "low",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2021-30485",
+    "priority": "low",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "Several security issues were fixed in Scilab."
+ },
+ {
+  "title": "Low \u00b7 nasm \u00b7 stonking \u00b7 CVSS 5.3",
+  "body_html": "<p><strong>Low</strong> security update for <strong>nasm</strong> \u2014 Ubuntu 26.10 (stonking).<br/>Advisory: USN-9253-2 \u00b7 Issued: December 3, 2026</p>\n<p>USN-9253-1 included a change for <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-8843\">CVE-2025-8843</a> that has been removed.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-8843\">CVE-2025-8843</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> nasm 3.01-1ubuntu0.26.10.2 (stonking)</p>",
+  "id": "USN-9253-2",
+  "package": "nasm",
+  "releases": [
+   "stonking"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking)",
+  "fixed_packages": [
+   "nasm 3.01-1ubuntu0.26.10.2 (stonking)"
+  ],
+  "date": "2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 21:50:24 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9253-2",
+  "cves": [
+   {
+    "id": "CVE-2025-8843",
+    "priority": "low",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 5.3,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "USN-9253-1 included a change for CVE-2025-8843 that has been removed."
+ },
+ {
+  "title": "Low \u00b7 libpam-tacplus \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Low</strong> security update for <strong>libpam-tacplus</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9319-1 \u00b7 Issued: December 1, 2026</p>\n<p>pam_tacplus could be made to crash or run programs if it received specially crafted network traffic.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2016-20014\">CVE-2016-20014</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> libpam-tacplus 1.3.8-2.1ubuntu0.1~esm1 (jammy)</p>",
+  "id": "USN-9319-1",
+  "package": "libpam-tacplus",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "libpam-tacplus 1.3.8-2.1ubuntu0.1~esm1 (jammy)"
+  ],
+  "date": "2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 17:19:00 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9319-1",
+  "cves": [
+   {
+    "id": "CVE-2016-20014",
+    "priority": "low",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "pam_tacplus could be made to crash or run programs if it received specially crafted network traffic."
+ },
+ {
+  "title": "Low \u00b7 icu \u00b7 noble, jammy \u00b7 CVSS 7.0",
+  "body_html": "<p><strong>Low</strong> security update for <strong>icu</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9210-1 \u00b7 Issued: December 1, 2026</p>\n<p>ICU could be made to crash or corrupt memory if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-5222\">CVE-2025-5222</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> icu 74.2-1ubuntu3.2 (noble), icu 70.1-2ubuntu1.1 (jammy)</p>",
+  "id": "USN-9210-1",
+  "package": "icu",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "icu 74.2-1ubuntu3.2 (noble)",
+   "icu 70.1-2ubuntu1.1 (jammy)"
+  ],
+  "date": "2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 03:27:57 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9210-1",
+  "cves": [
+   {
+    "id": "CVE-2025-5222",
+    "priority": "low",
+    "cvss": 7.0
+   }
+  ],
+  "worst_cvss": 7.0,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "ICU could be made to crash or corrupt memory if it opened a specially crafted file."
+ },
+ {
+  "title": "Low \u00b7 awstats \u00b7 resolute, noble, jammy \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Low</strong> security update for <strong>awstats</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9234-1 \u00b7 Issued: November 30, 2026</p>\n<p>AWStats could be made to run programs if it loaded a specially crafted configuration file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-63261\">CVE-2025-63261</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> awstats 8.0-4ubuntu0.1 (resolute), awstats 7.9-1ubuntu0.1 (noble), awstats 7.8-2ubuntu0.22.04.2 (jammy)</p>",
+  "id": "USN-9234-1",
+  "package": "awstats",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "awstats 8.0-4ubuntu0.1 (resolute)",
+   "awstats 7.9-1ubuntu0.1 (noble)",
+   "awstats 7.8-2ubuntu0.22.04.2 (jammy)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 21:14:41 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9234-1",
+  "cves": [
+   {
+    "id": "CVE-2025-63261",
+    "priority": "low",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "AWStats could be made to run programs if it loaded a specially crafted configuration file."
+ },
+ {
+  "title": "Low \u00b7 slang2 \u00b7 resolute, noble, jammy \u00b7 CVSS 9.1",
+  "body_html": "<p><strong>Low</strong> security update for <strong>slang2</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9218-1 \u00b7 Issued: November 30, 2026</p>\n<p>S-Lang could be made to crash if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2023-45929\">CVE-2023-45929</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> slang2 2.3.3-5ubuntu0.1 (resolute), slang2 2.3.3-3ubuntu0.1 (noble), slang2 2.3.2-5ubuntu0.1 (jammy)</p>",
+  "id": "USN-9218-1",
+  "package": "slang2",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "slang2 2.3.3-5ubuntu0.1 (resolute)",
+   "slang2 2.3.3-3ubuntu0.1 (noble)",
+   "slang2 2.3.2-5ubuntu0.1 (jammy)"
+  ],
+  "date": "2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 11:31:14 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9218-1",
+  "cves": [
+   {
+    "id": "CVE-2023-45929",
+    "priority": "low",
+    "cvss": 9.1
+   }
+  ],
+  "worst_cvss": 9.1,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "S-Lang could be made to crash if it opened a specially crafted file."
+ },
+ {
+  "title": "Low \u00b7 libsdl2 \u00b7 jammy \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>libsdl2</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9209-1 \u00b7 Issued: November 26, 2026</p>\n<p>Simple DirectMedia Layer could be made to consume resources.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2022-4743\">CVE-2022-4743</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> libsdl2 2.0.20+dfsg-2ubuntu1.22.04.2 (jammy)</p>",
+  "id": "USN-9209-1",
+  "package": "libsdl2",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "libsdl2 2.0.20+dfsg-2ubuntu1.22.04.2 (jammy)"
+  ],
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 09:14:33 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9209-1",
+  "cves": [
+   {
+    "id": "CVE-2022-4743",
+    "priority": "low",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "Simple DirectMedia Layer could be made to consume resources."
+ },
+ {
+  "title": "Low \u00b7 elfutils \u00b7 noble, jammy \u00b7 CVSS 5.0",
+  "body_html": "<p><strong>Low</strong> security update for <strong>elfutils</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9200-1 \u00b7 Issued: November 25, 2026</p>\n<p>Several security issues were fixed in elfutils.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-1352\">CVE-2025-1352</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-1376\">CVE-2025-1376</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> elfutils 0.190-1.1ubuntu0.2 (noble), elfutils 0.186-1ubuntu0.2 (jammy)</p>",
+  "id": "USN-9200-1",
+  "package": "elfutils",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "elfutils 0.190-1.1ubuntu0.2 (noble)",
+   "elfutils 0.186-1ubuntu0.2 (jammy)"
+  ],
+  "date": "2026-11-25",
+  "pubDate": "Wed, 25 Nov 2026 18:52:08 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9200-1",
+  "cves": [
+   {
+    "id": "CVE-2025-1352",
+    "priority": "low",
+    "cvss": 5.0
+   },
+   {
+    "id": "CVE-2025-1376",
+    "priority": "low",
+    "cvss": 2.5
+   }
+  ],
+  "worst_cvss": 5.0,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "Several security issues were fixed in elfutils."
+ },
+ {
+  "title": "Low \u00b7 pcre3 \u00b7 noble \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Low</strong> security update for <strong>pcre3</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9193-1 \u00b7 Issued: November 24, 2026</p>\n<p>PCRE could be made to expose sensitive information if it received specially crafted input.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2019-20838\">CVE-2019-20838</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p><strong>Fixed packages:</strong> pcre3 2:8.39-15ubuntu0.24.04.1~esm1 (noble)</p>",
+  "id": "USN-9193-1",
+  "package": "pcre3",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "pcre3 2:8.39-15ubuntu0.24.04.1~esm1 (noble)"
+  ],
+  "date": "2026-11-24",
+  "pubDate": "Tue, 24 Nov 2026 21:11:52 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9193-1",
+  "cves": [
+   {
+    "id": "CVE-2019-20838",
+    "priority": "low",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "max_priority": "low",
+  "severity": "Low",
+  "summary": "PCRE could be made to expose sensitive information if it received specially crafted input."
+ }
+]

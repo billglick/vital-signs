@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Ubuntu Low Security Advisories</title>
+<link>https://ubuntu.com/security/notices</link>
+<description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is low — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
+<lastBuildDate>Sat, 19 Dec 2026 14:27:45 +0000</lastBuildDate>
+<item>
+<title>Low · libgeotiff · resolute, noble, jammy · CVSS 3.3</title>
+<link>https://ubuntu.com/security/notices/USN-9837-1</link>
+<guid isPermaLink="false">USN-9837-1</guid>
+<pubDate>Wed, 16 Dec 2026 13:53:18 +0000</pubDate>
+<category>Low</category>
+<category>priority:low</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:libgeotiff</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>libgeotiff</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9837-1 · Issued: December 16, 2026</p>
+<p>libgeotiff could be made to crash if it opened a specially crafted file.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 3.3 · CVE-2023-6228 — Ubuntu priority: low</li>
+</ul>
+<p><strong>Fixed packages:</strong> libgeotiff 1.7.4-1ubuntu0.1~esm1 (resolute), libgeotiff 1.7.1-5ubuntu0.1~esm1 (noble), libgeotiff 1.7.0-2ubuntu0.1~esm1 (jammy)</p>
+<p><em>Severity: Low (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · bzip2 · stonking</title>
+<link>https://ubuntu.com/security/notices/USN-8685-2</link>
+<guid isPermaLink="false">USN-8685-2</guid>
+<pubDate>Tue, 15 Dec 2026 20:20:47 +0000</pubDate>
+<category>Low</category>
+<category>priority:low</category>
+<category>stonking</category>
+<category>pkg:bzip2</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>bzip2</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-8685-2 · Issued: December 15, 2026</p>
+<p>bzip2 could be made to crash if it processed a specially crafted archive.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-42250 — Ubuntu priority: low</li>
+</ul>
+<p><strong>Fixed packages:</strong> bzip2 1.0.8-6ubuntu0.26.10.1 (stonking)</p>
+<p><em>Severity: Low (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · wavpack · jammy · CVSS 5.5</title>
+<link>https://ubuntu.com/security/notices/USN-9798-1</link>
+<guid isPermaLink="false">USN-9798-1</guid>
+<pubDate>Mon, 14 Dec 2026 14:24:43 +0000</pubDate>
+<category>Low</category>
+<category>priority:low</category>
+<category>jammy</category>
+<category>pkg:wavpack</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>wavpack</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9798-1 · Issued: December 14, 2026</p>
+<p>WavPack could be made to crash if it opened a specially crafted audio file.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 5.5 · CVE-2022-2476 — Ubuntu priority: low</li>
+<li>CVSS 5.5 · CVE-2021-44269 — Ubuntu priority: negligible</li>
+</ul>
+<p><strong>Fixed packages:</strong> wavpack 5.4.0-1ubuntu0.1 (jammy)</p>
+<p><em>Severity: Low (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · patch · stonking, resolute, noble, jammy · CVSS 5.5</title>
+<link>https://ubuntu.com/security/notices/USN-9783-1</link>
+<guid isPermaLink="false">USN-9783-1</guid>
+<pubDate>Fri, 11 Dec 2026 00:54:26 +0000</pubDate>
+<category>Low</category>
+<category>priority:low</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:patch</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>patch</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9783-1 · Issued: December 11, 2026</p>
+<p>Several security issues were fixed in GNU patch.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 5.5 · CVE-2026-56289 — Ubuntu priority: low</li>
+<li>CVSS 5.5 · CVE-2026-56288 — Ubuntu priority: low</li>
+</ul>
+<p><strong>Fixed packages:</strong> patch 2.8-2ubuntu0.26.10.1 (stonking), patch 2.8-2ubuntu0.26.04.1 (resolute), patch 2.7.6-7ubuntu0.24.04.1 (noble), patch 2.7.6-7ubuntu0.22.04.1 (jammy)</p>
+<p><em>Severity: Low (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Low · icu · stonking, resolute, noble, jammy · CVSS 7.0</title>
+<link>https://ubuntu.com/security/notices/USN-9584-1</link>
+<guid isPermaLink="false">USN-9584-1</guid>
+<pubDate>Mon, 07 Dec 2026 19:47:56 +0000</pubDate>
+<category>Low</category>
+<category>priority:low</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:icu</category>
+<content:encoded><![CDATA[<p><strong>Low</strong> security update for <strong>icu</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9584-1 · Issued: December 7, 2026</p>
+<p>ICU could be made to crash or run programs as your login if it opened a specially crafted file.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.0 · CVE-2025-5222 — Ubuntu priority: low</li>
+</ul>
+<p><strong>Fixed packages:</strong> icu 78.3-2ubuntu1.1 (stonking), icu 78.2-2ubuntu1.1 (resolute), icu 74.2-1ubuntu3.3 (noble), icu 70.1-2ubuntu1.2 (jammy)</p>
+<p><em>Severity: Low (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: low). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>
