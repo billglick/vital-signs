@@ -6,6 +6,24 @@ Feeds (each an RSS XML + JSON twin, validated against its own severity):
   * rhel/important/feed.xml / rhel/important/feed.json — Important only
   * debian/critical/feed.xml  / debian/critical/feed.json  — Critical only
   * debian/important/feed.xml / debian/important/feed.json — Important only
+  * ubuntu/critical/feed.xml  / ubuntu/critical/feed.json  — Critical only
+  * ubuntu/important/feed.xml / ubuntu/important/feed.json — Important only
+
+Ubuntu pairs (added 2026-12-18 with the Ubuntu product) are validated
+with the analogous checks, adjusted for Ubuntu's data: advisory IDs are
+USN-NNNN-R, links point at the notice's page on ubuntu.com, the JSON
+title field is "title", and — because the sets are defined by Ubuntu's
+own CVE priority ratings (Bill, 2026-12-18) — a set-purity rule
+replaces the severity-source check: every Critical item's maximum CVE
+priority (JSON: the "max_priority" field; XML: the "priority:<level>"
+category) is critical or high, and every Important item's maximum is
+medium, low, negligible, or absent (no priority published yet).
+
+Every product's feeds are also checked for the CVE display order
+(Bill, 2026-12-18): within each item, CVE entries are sorted by CVSS
+score descending, highest first, with unscored CVEs last. The check
+runs on the JSON records' cves arrays and on the XML items'
+<content:encoded> "What it fixes" list entries.
 
 Debian pairs (added 2026-12-18 with the Debian product) are validated
 with the analogous checks, adjusted for Debian's data: advisory IDs are
@@ -71,6 +89,12 @@ DEB_ID_RE = re.compile(r"^(?:DSA|DLA)-\d+-\d+$")
 DEB_LINK_RE = re.compile(
     r"^https://security-tracker\.debian\.org/tracker/((?:DSA|DLA)-\d+-\d+)$")
 DEB_CRITICAL_MIN = 9.0  # Vital Signs' Debian set definition (Bill, 2026-12-18)
+UBU_ID_RE = re.compile(r"^USN-\d+-\d+$")
+UBU_LINK_RE = re.compile(
+    r"^https://ubuntu\.com/security/notices/(USN-\d+-\d+)$")
+UBU_TOP_PRIORITIES = {"critical", "high"}  # the Ubuntu Critical set (Bill, 2026-12-18)
+UBU_LOWER_PRIORITIES = {"medium", "low", "negligible"}
+LI_CVSS_RE = re.compile(r"^CVSS (\d+\.\d+)")
 TITLE_CVSS_RE = re.compile(r"CVSS (\d+\.\d+)$")
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
 CONTENT_ENCODED = "{http://purl.org/rss/1.0/modules/content/}encoded"
@@ -85,6 +109,8 @@ FEEDS = [
     ("rhel/important/feed.xml", "rhel/important/feed.json", "Important", "rhel"),
     ("debian/critical/feed.xml", "debian/critical/feed.json", "Critical", "debian"),
     ("debian/important/feed.xml", "debian/important/feed.json", "Important", "debian"),
+    ("ubuntu/critical/feed.xml", "ubuntu/critical/feed.json", "Critical", "ubuntu"),
+    ("ubuntu/important/feed.xml", "ubuntu/important/feed.json", "Important", "ubuntu"),
 ]
 
 errors = []
@@ -156,6 +182,43 @@ def check_debian_purity(where, severity, headline):
                 f"(>= {DEB_CRITICAL_MIN} belongs in Critical)")
 
 
+def check_ubuntu_purity(where, severity, max_priority):
+    """Ubuntu set purity (Bill, 2026-12-18): the sets are defined by
+    Ubuntu's own CVE priority ratings — Critical holds notices whose
+    maximum CVE priority is critical or high; Important holds maximum
+    medium / low / negligible, or no priority published yet (None)."""
+    if severity == "Critical":
+        if max_priority not in UBU_TOP_PRIORITIES:
+            err(f"{where}: max Ubuntu priority {max_priority!r} in the "
+                f"Critical feed (requires critical or high)")
+    else:
+        if max_priority is not None and max_priority not in UBU_LOWER_PRIORITIES:
+            err(f"{where}: max Ubuntu priority {max_priority!r} in the "
+                f"Important feed (belongs in Critical)")
+
+
+def check_cve_order(where, scores):
+    """CVE display order (Bill, 2026-12-18 — all products): scores in
+    emitted order must be non-increasing, and no scored entry may
+    follow an unscored one (unscored CVEs go last)."""
+    seen_unscored = False
+    prev = None
+    for score in scores:
+        if score is None:
+            seen_unscored = True
+            continue
+        if seen_unscored:
+            err(f"{where}: scored CVE (CVSS {score}) listed after an "
+                f"unscored CVE — CVEs must be score-descending, "
+                f"unscored last")
+            return
+        if prev is not None and score > prev:
+            err(f"{where}: CVE scores out of order — CVSS {score} "
+                f"follows CVSS {prev} (must be descending)")
+            return
+        prev = score
+
+
 def validate_xml(path, severity, kind="rhel"):
     """Returns (ids, last_build_date, newest_id)."""
     label = path  # full relative path: both feeds are named feed.xml
@@ -211,10 +274,38 @@ def validate_xml(path, severity, kind="rhel"):
             tm = TITLE_CVSS_RE.search((item.findtext("title") or "").strip())
             check_debian_purity(where, severity,
                                 float(tm.group(1)) if tm else None)
+        elif kind == "ubuntu":
+            pub = check_item_common(
+                where, guid, item.findtext("title"),
+                (item.findtext("link") or "").strip(),
+                item.findtext("pubDate"), blob,
+                id_re=UBU_ID_RE, link_re=UBU_LINK_RE,
+                link_desc="https://ubuntu.com/security/notices/USN-...")
+            # Ubuntu XML purity: the notice's maximum CVE priority
+            # rides as a "priority:<level>" category ("priority:none"
+            # when no CVE carries one yet).
+            pri_cats = [c[len("priority:"):] for c in cats
+                        if c.startswith("priority:")]
+            max_pri = (pri_cats[0] if pri_cats else None)
+            if max_pri == "none":
+                max_pri = None
+            if len(pri_cats) != 1:
+                err(f"{where}: priority categories {pri_cats}, expected "
+                    f"exactly one 'priority:<level>' category")
+            check_ubuntu_purity(where, severity, max_pri)
         else:
             pub = check_item_common(where, guid, item.findtext("title"),
                                     (item.findtext("link") or "").strip(),
                                     item.findtext("pubDate"), blob)
+        # CVE display order (all products): the scores heading each
+        # "What it fixes" list entry in the item body must be
+        # descending, unscored entries last.
+        content = item.findtext(CONTENT_ENCODED) or ""
+        li_scores = []
+        for li in re.findall(r"<li>(.*?)</li>", content, re.S):
+            m = LI_CVSS_RE.match(li.strip())
+            li_scores.append(float(m.group(1)) if m else None)
+        check_cve_order(where, li_scores)
         if guid:
             if guid in ids:
                 err(f"{where}: duplicate advisory ID in {label}")
@@ -257,10 +348,24 @@ def validate_json(path, severity, kind="rhel"):
                               link_desc="https://security-tracker.debian.org/tracker/DSA-...")
             # Debian JSON purity: the record carries its headline score.
             check_debian_purity(where, severity, rec.get("worst_cvss"))
+        elif kind == "ubuntu":
+            check_item_common(where, adv_id, rec.get("title"),
+                              (rec.get("link") or "").strip(),
+                              rec.get("pubDate"), cve_texts,
+                              id_re=UBU_ID_RE, link_re=UBU_LINK_RE,
+                              link_desc="https://ubuntu.com/security/notices/USN-...")
+            # Ubuntu JSON purity: the record carries its maximum CVE
+            # priority.
+            check_ubuntu_purity(where, severity, rec.get("max_priority"))
         else:
             check_item_common(where, adv_id, rec.get("synopsis"),
                               (rec.get("link") or "").strip(),
                               rec.get("pubDate"), cve_texts)
+        # CVE display order (all products): the record's cves array
+        # must be score-descending, unscored last.
+        check_cve_order(where, [c.get("cvss") if isinstance(c, dict)
+                                else None
+                                for c in rec.get("cves") or []])
         if adv_id:
             if adv_id in ids:
                 err(f"{where}: duplicate advisory ID in {label}")
@@ -314,7 +419,10 @@ def main(argv):
                      "rhel/important/index.html",
                      "debian/index.html",
                      "debian/critical/index.html",
-                     "debian/important/index.html"):
+                     "debian/important/index.html",
+                     "ubuntu/index.html",
+                     "ubuntu/critical/index.html",
+                     "ubuntu/important/index.html"):
             if not os.path.isfile(page):
                 err(f"missing generated page: {page}")
 
