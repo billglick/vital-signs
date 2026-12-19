@@ -4,7 +4,7 @@
 <title>RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 19:47:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:47:26 +0000</lastBuildDate>
 <item>
 <title>Critical · kernel live patch (kpatch) · RHEL 9.9 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118890</link>
