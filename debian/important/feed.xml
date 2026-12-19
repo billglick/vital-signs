@@ -4,7 +4,7 @@
 <title>Debian Important Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian security advisories (DSA for the current stable release, DLA for the current LTS release) whose highest CVE score in the U.S. National Vulnerability Database (NVD) is below 9.0, including advisories NVD has not scored yet. Debian assigns no severity ratings; the Critical/Important split is defined by Vital Signs on NVD scores. Unofficial filtered view. Source data: Debian Security Advisories (Debian Security Team / Debian LTS Team) via the Debian Security Tracker; CVE scores from the NVD; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 04:47:31 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:47:30 +0000</lastBuildDate>
 <item>
 <title>Important · dropbear · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
