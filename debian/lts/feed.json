@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 wordpress \u00b7 bookworm \u00b7 CVSS 8.9",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>wordpress</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4996-1 \u00b7 Issued: December 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-64638\">CVE-2026-64638</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-65640\">CVE-2026-65640</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87902\">CVE-2026-87902</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119977\">CVE-2026-119977</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93485\">CVE-2026-93485</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> wordpress 6.1.17+dfsg1-0+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>wordpress</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4996-1 \u00b7 Issued: December 19, 2026</p>\n<p>Several vulnerabilities were discovered in wordpress, a web blogging tool, which could result in denial of service, cross-site scripting, SQL injection, information disclosure, privilege escalation or remote code execution.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-64638\">CVE-2026-64638</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-65640\">CVE-2026-65640</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87902\">CVE-2026-87902</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119977\">CVE-2026-119977</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93485\">CVE-2026-93485</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> wordpress 6.1.17+dfsg1-0+deb12u1 (bookworm)</p>",
   "id": "DLA-4996-1",
   "stream": "DLA",
   "package": "wordpress",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 8.9,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Several vulnerabilities were discovered in wordpress, a web blogging tool, which could result in denial of service, cross-site scripting, SQL injection, information disclosure, privilege escalation or remote code execution.",
   "cve_total": 7
  },
  {
