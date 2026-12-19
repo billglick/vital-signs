@@ -346,6 +346,18 @@ Ubuntu is a registered trademark of Canonical Ltd.</p>
   var nextBtns = document.querySelectorAll('.pager-next');
   var records = [];
   var page = 0;
+  var SIZE_KEY = 'vital-signs-page-size';
+  var SIZES = ['10', '25', '50', '100'];
+  function restoreSize() {
+    try {
+      var v = window.localStorage.getItem(SIZE_KEY);
+      if (v !== null && SIZES.indexOf(v) !== -1) sizeSel.value = v;
+    } catch (e) { /* storage unavailable: keep the default 25 */ }
+  }
+  function saveSize() {
+    try { window.localStorage.setItem(SIZE_KEY, sizeSel.value); } catch (e) {}
+  }
+  restoreSize();
   function fmtDate(rfc) {
     var d = new Date(rfc);
     if (isNaN(d)) return rfc;
@@ -403,7 +415,7 @@ Ubuntu is a registered trademark of Canonical Ltd.</p>
   nextBtns.forEach(function (b) {
     b.addEventListener('click', function () { page += 1; render(); listEl.scrollIntoView(); });
   });
-  sizeSel.addEventListener('change', function () { page = 0; render(); });
+  sizeSel.addEventListener('change', function () { page = 0; saveSize(); render(); });
   window.addEventListener('hashchange', function () {
     if (location.hash.indexOf('#adv-') === 0) goToId(location.hash.slice(5));
   });
