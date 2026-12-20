@@ -1,5 +1,49 @@
 [
  {
+  "title": "Latest \u00b7 chromium \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>chromium</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6723-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121035\">CVE-2026-121035</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121052\">CVE-2026-121052</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121083\">CVE-2026-121083</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121118\">CVE-2026-121118</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121185\">CVE-2026-121185</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 21 more CVEs</p>\n<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb13u1 (trixie)</p>",
+  "id": "DSA-6723-1",
+  "stream": "DSA",
+  "package": "chromium",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "156.0.8078.159-1~deb13u1"
+  },
+  "fixed_packages": [
+   "chromium 156.0.8078.159-1~deb13u1 (trixie)"
+  ],
+  "date": "2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6723-1",
+  "cves": [
+   {
+    "id": "CVE-2026-121035",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-121052",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-121083",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-121118",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-121185",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 26
+ },
+ {
   "title": "Latest \u00b7 dropbear \u00b7 trixie \u00b7 CVSS 8.7",
   "body_html": "<p><strong>Latest</strong> security update for <strong>dropbear</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6722-1 \u00b7 Issued: December 17, 2026</p>\n<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146431\">CVE-2026-146431</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> dropbear 2025.89-1~deb13u2 (trixie)</p>",
   "id": "DSA-6722-1",

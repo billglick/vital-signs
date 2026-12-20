@@ -4,7 +4,28 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Sun, 20 Dec 2026 07:47:37 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:47:38 +0000</lastBuildDate>
+<item>
+<title>Latest · chromium · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6723-1</link>
+<guid isPermaLink="false">DSA-6723-1</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:chromium</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>chromium</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6723-1 · Issued: December 20, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-121035</li>
+<li>CVE-2026-121052</li>
+<li>CVE-2026-121083</li>
+<li>CVE-2026-121118</li>
+<li>CVE-2026-121185</li>
+</ul>
+<p class="cve-more">…and 21 more CVEs</p>
+<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · dropbear · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
