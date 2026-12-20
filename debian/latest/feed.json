@@ -1,5 +1,116 @@
 [
  {
+  "title": "Latest \u00b7 davical \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>davical</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6726-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>Fixed packages:</strong> davical 1.1.12-2.1+deb13u1 (trixie)</p>",
+  "id": "DSA-6726-1",
+  "stream": "DSA",
+  "package": "davical",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.1.12-2.1+deb13u1"
+  },
+  "fixed_packages": [
+   "davical 1.1.12-2.1+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6726-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 0
+ },
+ {
+  "title": "Latest \u00b7 fastnetmon \u00b7 trixie \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>fastnetmon</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6725-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92693\">CVE-2026-92693</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92695\">CVE-2026-92695</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92698\">CVE-2026-92698</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92697\">CVE-2026-92697</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93424\">CVE-2026-93424</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> fastnetmon 1.2.9-0+deb13u2 (trixie)</p>",
+  "id": "DSA-6725-1",
+  "stream": "DSA",
+  "package": "fastnetmon",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.2.9-0+deb13u2"
+  },
+  "fixed_packages": [
+   "fastnetmon 1.2.9-0+deb13u2 (trixie)"
+  ],
+  "date": "2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6725-1",
+  "cves": [
+   {
+    "id": "CVE-2026-92693",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-92695",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-92698",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-92697",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-93424",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 8.2,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 6
+ },
+ {
+  "title": "Latest \u00b7 symfony \u00b7 trixie \u00b7 CVSS 9.2",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>symfony</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6724-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149647\">CVE-2026-149647</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149609\">CVE-2026-149609</a></li>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149613\">CVE-2026-149613</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149628\">CVE-2026-149628</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149603\">CVE-2026-149603</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 51 more CVEs</p>\n<p><strong>Fixed packages:</strong> symfony 6.4.53+dfsg-0+deb13u1 (trixie)</p>",
+  "id": "DSA-6724-1",
+  "stream": "DSA",
+  "package": "symfony",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "6.4.53+dfsg-0+deb13u1"
+  },
+  "fixed_packages": [
+   "symfony 6.4.53+dfsg-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6724-1",
+  "cves": [
+   {
+    "id": "CVE-2026-149647",
+    "cvss": 9.2
+   },
+   {
+    "id": "CVE-2026-149609",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-149613",
+    "cvss": 8.4
+   },
+   {
+    "id": "CVE-2026-149628",
+    "cvss": 8.3
+   },
+   {
+    "id": "CVE-2026-149603",
+    "cvss": 8.2
+   }
+  ],
+  "worst_cvss": 9.2,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 56
+ },
+ {
   "title": "Latest \u00b7 chromium \u00b7 trixie \u00b7 CVSS 9.6",
   "body_html": "<p><strong>Latest</strong> security update for <strong>chromium</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6723-1 \u00b7 Issued: December 20, 2026</p>\n<p>Security issues were discovered in Chromium which could result in the execution of arbitrary code, denial of service, or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121035\">CVE-2026-121035</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121185\">CVE-2026-121185</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121189\">CVE-2026-121189</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-153128\">CVE-2026-153128</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-153232\">CVE-2026-153232</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 21 more CVEs</p>\n<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb13u1 (trixie)</p>",
   "id": "DSA-6723-1",
