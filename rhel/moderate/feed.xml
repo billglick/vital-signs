@@ -4,7 +4,7 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Sun, 20 Dec 2026 02:47:32 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 03:47:27 +0000</lastBuildDate>
 <item>
 <title>Moderate · libreswan · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117143</link>
