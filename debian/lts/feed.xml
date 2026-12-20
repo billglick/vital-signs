@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 23:47:31 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 00:47:35 +0000</lastBuildDate>
 <item>
 <title>LTS · wordpress · bookworm · CVSS 8.9</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4996-1</link>
@@ -191,62 +191,6 @@
 </ul>
 <p class="cve-more">…and 1 more CVE</p>
 <p><strong>Fixed packages:</strong> bluez 5.66-1+deb12u3 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · pgbouncer · bookworm · CVSS 9.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4987-1</link>
-<guid isPermaLink="false">DLA-4987-1</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:pgbouncer</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>pgbouncer</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4987-1 · Issued: December 13, 2026</p>
-<p>Multiple security issues were found in PgBouncer, a lightweight connection pooler for PostgreSQL, which could result in a denial of service or authentication bypass.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-6665</li>
-<li>CVSS 8.8 · CVE-2026-107350</li>
-<li>CVSS 7.5 · CVE-2026-6664</li>
-<li>CVSS 7.5 · CVE-2026-6668</li>
-<li>CVSS 7.5 · CVE-2026-19888</li>
-</ul>
-<p class="cve-more">…and 1 more CVE</p>
-<p><strong>Fixed packages:</strong> pgbouncer 1.18.0-1+deb12u2 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · dropbear · bookworm · CVSS 8.7</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4986-1</link>
-<guid isPermaLink="false">DLA-4986-1</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:dropbear</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>dropbear</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4986-1 · Issued: December 13, 2026</p>
-<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, was prone to network-visible timing variation in ECDSA signing, which could leak private host keys via repeated handshakes.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.7 · CVE-2026-146431</li>
-</ul>
-<p><strong>Fixed packages:</strong> dropbear 2022.83-1+deb12u4 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · libtomcrypt · bookworm · CVSS 8.7</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4985-1</link>
-<guid isPermaLink="false">DLA-4985-1</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:libtomcrypt</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>libtomcrypt</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4985-1 · Issued: December 13, 2026</p>
-<p>Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit, was prone to network-visible timing variation in ECDSA signing, which could leak private key material in application code via repeated handshake.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.7 · CVE-2026-146431</li>
-</ul>
-<p><strong>Fixed packages:</strong> libtomcrypt 1.18.2-6+deb12u1 (bookworm)</p>
 <p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
