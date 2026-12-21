@@ -4,145 +4,277 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 17:48:10 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 18:47:56 +0000</lastBuildDate>
 <item>
-<title>Important · .NET 10.0 · RHEL 9.8 EUS</title>
+<title>Important · sqlite · RHEL 9.9 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120656</link>
+<guid isPermaLink="false">RHSA-2026:120656</guid>
+<pubDate>Mon, 21 Dec 2026 18:25:29 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:sqlite</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sqlite</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120656 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-154739 — sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>
+<li>CVSS 7.8 · CVE-2026-154740 — sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>
+<li>CVSS 4.4 · CVE-2026-154741 — sqlite: sqlite: information disclosure via use-after-free in FTS5</li>
+<li>CVSS 4.4 · CVE-2026-154742 — sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension</li>
+</ul>
+<p><strong>Fixed packages:</strong> sqlite 3.34.1-13.el9_9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · sqlite · RHEL 10.3 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120622</link>
+<guid isPermaLink="false">RHSA-2026:120622</guid>
+<pubDate>Mon, 21 Dec 2026 18:24:14 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:sqlite</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sqlite</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120622 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-154739 — sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>
+<li>CVSS 7.8 · CVE-2026-154740 — sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>
+<li>CVSS 4.4 · CVE-2026-154741 — sqlite: sqlite: information disclosure via use-after-free in FTS5</li>
+<li>CVSS 4.4 · CVE-2026-154742 — sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension</li>
+</ul>
+<p><strong>Fixed packages:</strong> sqlite 3.46.1-8.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · dotnet10.0 · RHEL 9.8 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120649</link>
 <guid isPermaLink="false">RHSA-2026:120649</guid>
 <pubDate>Mon, 21 Dec 2026 17:40:12 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.8 EUS</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>.NET 10.0</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120649 · Issued: December 21, 2026</p>
+<category>pkg:dotnet10.0</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dotnet10.0</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120649 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-128145 — dotnet11.0: dotnet10.0: .NET Denial of Service Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133285 — dotnet11.0: dotnet10.0: .NET Denial of Service Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133289 — dotnet10.0: dotnet11.0: ASP.NET Core Denial of Service Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133290 — dotnet11.0: dotnet10.0: ASP.NET Core Elevation of Privilege Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133298 — dotnet10.0: dotnet11.0: ASP.NET Core Denial of Service Vulnerability</li>
+</ul>
+<p class="cve-more">…and 10 more CVEs</p>
+<p><strong>Fixed packages:</strong> dotnet10.0 10.0.116-1.el9_8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · .NET 10.0 · RHEL 10.2 EUS</title>
+<title>Important · dotnet10.0 · RHEL 10.2 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120648</link>
 <guid isPermaLink="false">RHSA-2026:120648</guid>
 <pubDate>Mon, 21 Dec 2026 17:34:05 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.2 EUS</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>.NET 10.0</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:120648 · Issued: December 21, 2026</p>
+<category>pkg:dotnet10.0</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dotnet10.0</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:120648 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-128145 — dotnet11.0: dotnet10.0: .NET Denial of Service Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133285 — dotnet11.0: dotnet10.0: .NET Denial of Service Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133289 — dotnet10.0: dotnet11.0: ASP.NET Core Denial of Service Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133290 — dotnet11.0: dotnet10.0: ASP.NET Core Elevation of Privilege Vulnerability</li>
+<li>CVSS 7.5 · CVE-2026-133298 — dotnet10.0: dotnet11.0: ASP.NET Core Denial of Service Vulnerability</li>
+</ul>
+<p class="cve-more">…and 10 more CVEs</p>
+<p><strong>Fixed packages:</strong> dotnet10.0 10.0.116-1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · haproxy · RHEL 9.6 EUS</title>
+<title>Important · haproxy · RHEL 9.6 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120637</link>
 <guid isPermaLink="false">RHSA-2026:120637</guid>
 <pubDate>Mon, 21 Dec 2026 17:03:20 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.6 EUS</category>
+<category>pkg:haproxy</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>haproxy</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:120637 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-110354 — haproxy: haproxy: Denial of Service via specially crafted HTTP/1.1 chunked request</li>
+</ul>
+<p><strong>Fixed packages:</strong> haproxy 2.4.22-4.el9_6.4</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · criu · RHEL 9.9</title>
+<title>Important · criu · RHEL 9.9 · CVSS 7.9</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120231</link>
 <guid isPermaLink="false">RHSA-2026:120231</guid>
 <pubDate>Mon, 21 Dec 2026 16:49:07 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.9</category>
+<category>pkg:criu</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>criu</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120231 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.9 · CVE-2026-119614 — criu: criu: external mount key delimiter injection allows host path bind-mount on restore</li>
+</ul>
+<p><strong>Fixed packages:</strong> criu 3.19-7.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · redis · RHEL 9.9</title>
+<title>Important · redis · RHEL 9.9 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120218</link>
 <guid isPermaLink="false">RHSA-2026:120218</guid>
 <pubDate>Mon, 21 Dec 2026 16:47:45 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.9</category>
+<category>pkg:redis</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>redis</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120218 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-125939 — valkey: Valkey: Arbitrary code execution via improper connection cleanup in script debugger</li>
+<li>CVSS 8.8 · CVE-2026-125944 — valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages</li>
+<li>CVSS 7.5 · CVE-2026-125945 — valkey: Valkey Sentinel: Arbitrary code execution via configuration directive injection</li>
+</ul>
+<p><strong>Fixed packages:</strong> redis 6.2.24-3.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · valkey · RHEL 9.9</title>
+<title>Important · valkey · RHEL 9.9 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120219</link>
 <guid isPermaLink="false">RHSA-2026:120219</guid>
 <pubDate>Mon, 21 Dec 2026 16:46:12 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.9</category>
+<category>pkg:valkey</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>valkey</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120219 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-125939 — valkey: Valkey: Arbitrary code execution via improper connection cleanup in script debugger</li>
+<li>CVSS 8.8 · CVE-2026-125941 — valkey: Valkey: Heap buffer overflow via integer overflow in string argument parsing</li>
+<li>CVSS 8.8 · CVE-2026-125944 — valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages</li>
+</ul>
+<p><strong>Fixed packages:</strong> valkey 8.1.13-1.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · nodejs26 · RHEL 10.3</title>
+<title>Important · nodejs26 · RHEL 10.3 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120563</link>
 <guid isPermaLink="false">RHSA-2026:120563</guid>
 <pubDate>Mon, 21 Dec 2026 16:23:11 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.3</category>
+<category>pkg:nodejs26</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs26</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120563 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · CVE-2026-143945 — nodejs: Node.js: Arbitrary code execution via malformed JSON parsing</li>
+</ul>
+<p><strong>Fixed packages:</strong> nodejs26 26.15.1-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · grub2 · RHEL 8.10</title>
+<title>Important · grub2 · RHEL 8.10 · CVSS 8.2</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120575</link>
 <guid isPermaLink="false">RHSA-2026:120575</guid>
 <pubDate>Mon, 21 Dec 2026 15:56:21 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 8.10</category>
+<category>pkg:grub2</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grub2</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120575 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.2 · CVE-2026-136524 — grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after DYNCMD removal</li>
+<li>CVSS 8.2 · CVE-2026-138620 — grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu</li>
+<li>CVSS 8.1 · CVE-2026-92728 — grub2: Heap out-of-bounds write in grub2 DNS response parsing due to reparse accumulation in recv_hook</li>
+<li>CVSS 7.5 · CVE-2026-136678 — grub2: grub2: out-of-bounds NULL write in XFS single-extent directory parsing via untrusted leaf_count</li>
+</ul>
+<p><strong>Fixed packages:</strong> grub2 2.02-170.el8_10.6</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · kernel · RHEL 10.2 EUS</title>
+<title>Important · kernel · RHEL 10.2 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120511</link>
 <guid isPermaLink="false">RHSA-2026:120511</guid>
 <pubDate>Mon, 21 Dec 2026 15:45:47 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.2 EUS</category>
+<category>pkg:kernel</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:120511 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-72323 — kernel: ipv4: igmp: Fix potential UAF in igmp_gq_start_timer()</li>
+<li>CVSS 8.6 · CVE-2026-90110 — kernel: inetpeer: randomize RB-tree node comparison using SipHash</li>
+<li>CVSS 7.8 · CVE-2026-89564 — kernel: ip: orphan prefetched skbs before multicast forwarding</li>
+<li>CVSS 7.8 · CVE-2026-143113 — kernel: kernel: Out-of-bounds write via malformed RSA CRT key parameters in CAAM driver</li>
+<li>CVSS 7.8 · CVE-2026-143204 — kernel: kernel: Denial of service via invalid TCP socket state transitions</li>
+</ul>
+<p class="cve-more">…and 12 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel 6.12.0-211.85.1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · gdm · RHEL 10.0 EUS</title>
+<title>Important · gdm · RHEL 10.0 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120576</link>
 <guid isPermaLink="false">RHSA-2026:120576</guid>
 <pubDate>Mon, 21 Dec 2026 15:36:56 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.0 EUS</category>
+<category>pkg:gdm</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdm</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:120576 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-133445 — gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication</li>
+</ul>
+<p><strong>Fixed packages:</strong> gdm 47.0-7.el10_0.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · samba · RHEL 9.9</title>
+<title>Important · samba · RHEL 9.9 · CVSS 8.3</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119884</link>
 <guid isPermaLink="false">RHSA-2026:119884</guid>
 <pubDate>Mon, 21 Dec 2026 15:34:47 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.9</category>
+<category>pkg:samba</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>samba</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119884 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.3 · CVE-2026-120972 — samba: SMB reauthentication can change the user of an existing session</li>
+<li>CVSS 7.4 · CVE-2026-126983 — samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>
+<li>CVSS 4.9 · CVE-2026-120378 — samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>
+</ul>
+<p><strong>Fixed packages:</strong> samba 4.24.5-3.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · gdm · RHEL 10.2 EUS</title>
+<title>Important · gdm · RHEL 10.2 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120566</link>
 <guid isPermaLink="false">RHSA-2026:120566</guid>
 <pubDate>Mon, 21 Dec 2026 15:34:03 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.2 EUS</category>
+<category>pkg:gdm</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdm</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:120566 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-133445 — gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication</li>
+</ul>
+<p><strong>Fixed packages:</strong> gdm 47.0-24.el10_2.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · httpd · RHEL 9.9</title>
+<title>Important · httpd · RHEL 9.9 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119901</link>
 <guid isPermaLink="false">RHSA-2026:119901</guid>
 <pubDate>Mon, 21 Dec 2026 15:26:05 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.9</category>
+<category>pkg:httpd</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>httpd</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119901 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-130807 — httpd: mod_ssl UAF in connection shutdown with HTTP/2</li>
+<li>CVSS 7.4 · CVE-2026-121991 — httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient</li>
+<li>CVSS 5.9 · CVE-2026-106165 — httpd: mod_ssl HTTP/2 per-location authentication bypass</li>
+</ul>
+<p><strong>Fixed packages:</strong> httpd 2.4.62-18.el9_9.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · libvirt · RHEL 9.8 EUS</title>
+<title>Important · libvirt · RHEL 9.8 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120432</link>
 <guid isPermaLink="false">RHSA-2026:120432</guid>
 <pubDate>Mon, 21 Dec 2026 15:13:58 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.8 EUS</category>
+<category>pkg:libvirt</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libvirt</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120432 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-15268 — libvirt: Local privilege escalation via nested ext URI</li>
+</ul>
+<p><strong>Fixed packages:</strong> libvirt 11.10.0-12.9.el9_8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -194,13 +326,21 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · valkey · RHEL 10.3</title>
+<title>Important · valkey · RHEL 10.3 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120310</link>
 <guid isPermaLink="false">RHSA-2026:120310</guid>
 <pubDate>Mon, 21 Dec 2026 14:16:12 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.3</category>
+<category>pkg:valkey</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>valkey</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120310 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-125939 — valkey: Valkey: Arbitrary code execution via improper connection cleanup in script debugger</li>
+<li>CVSS 8.8 · CVE-2026-125941 — valkey: Valkey: Heap buffer overflow via integer overflow in string argument parsing</li>
+<li>CVSS 8.8 · CVE-2026-125944 — valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages</li>
+<li>CVSS 7.5 · CVE-2026-125945 — valkey: Valkey Sentinel: Arbitrary code execution via configuration directive injection</li>
+</ul>
+<p><strong>Fixed packages:</strong> valkey 8.1.13-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -1710,6 +1850,25 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
+<title>Important · libxml2 · RHEL 8.10 · CVSS 5.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:117437</link>
+<guid isPermaLink="false">RHSA-2026:117437</guid>
+<pubDate>Wed, 16 Dec 2026 23:42:53 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:libxml2</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libxml2</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117437 · Issued: December 16, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 5.8 · CVE-2026-137067 — libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse</li>
+<li>CVSS 5.8 · CVE-2026-137068 — libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader</li>
+<li>CVSS 5.8 · CVE-2026-137072 — libxml2: libxml2: Denial of Service via use-after-free in XML reader</li>
+<li>CVSS 5.8 · CVE-2026-137073 — libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>
+<li>CVSS 3.6 · CVE-2026-137075 — libxml2: libxml2: Information disclosure via missing buffer termination in xmlBufferAddHead</li>
+</ul>
+<p><strong>Fixed packages:</strong> libxml2 2.9.7-21.el8_10.11</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
 <title>Important · mod_security · RHEL 8.10 · CVSS 8.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117267</link>
 <guid isPermaLink="false">RHSA-2026:117267</guid>
@@ -2036,6 +2195,21 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
+<title>Important · glibc · RHEL 8.10 · CVSS 7.4</title>
+<link>https://access.redhat.com/errata/RHSA-2026:116483</link>
+<guid isPermaLink="false">RHSA-2026:116483</guid>
+<pubDate>Wed, 16 Dec 2026 10:24:01 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:glibc</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>glibc</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116483 · Issued: December 16, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
+</ul>
+<p><strong>Fixed packages:</strong> glibc 2.28-251.el8_10.55.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
 <title>Important · gstreamer1 · RHEL 10.2 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:116509</link>
 <guid isPermaLink="false">RHSA-2026:116509</guid>
@@ -2062,6 +2236,21 @@
 <li>CVSS 7.5 · CVE-2026-106023 — mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md</li>
 <li>CVSS 7.5 · CVE-2026-138782 — mod_http2: mod_http2 method pseudo-header NULL pointer dereference</li>
 </ul>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · glibc · RHEL 10.3 · CVSS 7.4</title>
+<link>https://access.redhat.com/errata/RHSA-2026:116484</link>
+<guid isPermaLink="false">RHSA-2026:116484</guid>
+<pubDate>Wed, 16 Dec 2026 09:13:36 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:glibc</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>glibc</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:116484 · Issued: December 16, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
+</ul>
+<p><strong>Fixed packages:</strong> glibc 2.39-147.el10_3.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -2151,6 +2340,21 @@
 <li>CVSS 7.5 · CVE-2026-116591 — github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input</li>
 </ul>
 <p><strong>Fixed packages:</strong> skopeo 1.22.2-11.el9_8</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · glibc · RHEL 9.9 · CVSS 7.4</title>
+<link>https://access.redhat.com/errata/RHSA-2026:115930</link>
+<guid isPermaLink="false">RHSA-2026:115930</guid>
+<pubDate>Tue, 15 Dec 2026 22:34:28 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:glibc</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>glibc</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:115930 · Issued: December 15, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
+</ul>
+<p><strong>Fixed packages:</strong> glibc 2.34-290.el9_9.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>

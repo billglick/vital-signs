@@ -4,15 +4,21 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 17:48:10 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 18:47:56 +0000</lastBuildDate>
 <item>
-<title>Moderate · NetworkManager · RHEL 8.10</title>
+<title>Moderate · NetworkManager · RHEL 8.10 · CVSS 6.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120605</link>
 <guid isPermaLink="false">RHSA-2026:120605</guid>
 <pubDate>Mon, 21 Dec 2026 17:12:52 +0000</pubDate>
 <category>Moderate</category>
 <category>RHEL 8.10</category>
+<category>pkg:NetworkManager</category>
 <content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>NetworkManager</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120605 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 6.5 · CVE-2026-135229 — networkmanager: NetworkManager: Denial of service via DHCPv6 duplicate address detection handling</li>
+<li>CVSS 5.3 · CVE-2026-132787 — NetworkManager: NetworkManager: Denial of Service via malformed DHCP packets</li>
+</ul>
+<p><strong>Fixed packages:</strong> NetworkManager 1.40.16-22.el8_10</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -43,6 +49,25 @@
 <li>CVSS 5.5 · CVE-2026-155765 — speech-tools: speech-tools: heap out-of-bounds write in waveform loaders from unchecked sample counts</li>
 </ul>
 <p><strong>Fixed packages:</strong> speech-tools 2.5-19.el9_9</p>
+<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Moderate · libxml2 · RHEL 9.9 · CVSS 5.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:117416</link>
+<guid isPermaLink="false">RHSA-2026:117416</guid>
+<pubDate>Wed, 16 Dec 2026 23:22:23 +0000</pubDate>
+<category>Moderate</category>
+<category>RHEL 9.9</category>
+<category>pkg:libxml2</category>
+<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>libxml2</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:117416 · Issued: December 16, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 5.8 · CVE-2026-137067 — libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse</li>
+<li>CVSS 5.8 · CVE-2026-137068 — libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader</li>
+<li>CVSS 5.8 · CVE-2026-137072 — libxml2: libxml2: Denial of Service via use-after-free in XML reader</li>
+<li>CVSS 5.8 · CVE-2026-137073 — libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>
+<li>CVSS 3.6 · CVE-2026-137075 — libxml2: libxml2: Information disclosure via missing buffer termination in xmlBufferAddHead</li>
+</ul>
+<p><strong>Fixed packages:</strong> libxml2 2.9.13-18.el9_9.2</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>

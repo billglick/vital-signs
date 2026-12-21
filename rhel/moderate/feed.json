@@ -1,20 +1,35 @@
 [
  {
-  "title": "Moderate \u00b7 NetworkManager \u00b7 RHEL 8.10",
-  "body_html": "<p><strong>Moderate</strong> security update for <strong>NetworkManager</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120605 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Moderate \u00b7 NetworkManager \u00b7 RHEL 8.10 \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Moderate</strong> security update for <strong>NetworkManager</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120605 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135229\">CVE-2026-135229</a> \u2014 networkmanager: NetworkManager: Denial of service via DHCPv6 duplicate address detection handling</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132787\">CVE-2026-132787</a> \u2014 NetworkManager: NetworkManager: Denial of Service via malformed DHCP packets</li>\n</ul>\n<p><strong>Fixed packages:</strong> NetworkManager 1.40.16-22.el8_10</p>",
   "id": "RHSA-2026:120605",
   "severity": "Moderate",
   "synopsis": "NetworkManager security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:120605",
   "product": "Red Hat Enterprise Linux 8",
   "pubDate": "Mon, 21 Dec 2026 17:12:52 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-135229",
+    "title": "networkmanager: NetworkManager: Denial of service via DHCPv6 duplicate address detection handling",
+    "cvss": 6.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-135229"
+   },
+   {
+    "id": "CVE-2026-132787",
+    "title": "NetworkManager: NetworkManager: Denial of Service via malformed DHCP packets",
+    "cvss": 5.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-132787"
+   }
+  ],
+  "worst_cvss": 6.5,
+  "fixed_packages": [
+   "NetworkManager 1.40.16-22.el8_10"
+  ],
+  "summary": "An update for NetworkManager is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 8",
   "package": "NetworkManager",
-  "cve_total": 0
+  "cve_total": 2
  },
  {
   "title": "Moderate \u00b7 cockpit \u00b7 RHEL 10.3 \u00b7 CVSS 6.6",
@@ -67,6 +82,56 @@
   "product_short": "RHEL 9",
   "package": "speech-tools",
   "cve_total": 1
+ },
+ {
+  "title": "Moderate \u00b7 libxml2 \u00b7 RHEL 9.9 \u00b7 CVSS 5.8",
+  "body_html": "<p><strong>Moderate</strong> security update for <strong>libxml2</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:117416 \u00b7 Issued: December 16, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137067\">CVE-2026-137067</a> \u2014 libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse</li>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137068\">CVE-2026-137068</a> \u2014 libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader</li>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137072\">CVE-2026-137072</a> \u2014 libxml2: libxml2: Denial of Service via use-after-free in XML reader</li>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137073\">CVE-2026-137073</a> \u2014 libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>\n<li>CVSS 3.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137075\">CVE-2026-137075</a> \u2014 libxml2: libxml2: Information disclosure via missing buffer termination in xmlBufferAddHead</li>\n</ul>\n<p><strong>Fixed packages:</strong> libxml2 2.9.13-18.el9_9.2</p>",
+  "id": "RHSA-2026:117416",
+  "severity": "Moderate",
+  "synopsis": "libxml2 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:117416",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Wed, 16 Dec 2026 23:22:23 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-137067",
+    "title": "libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137067"
+   },
+   {
+    "id": "CVE-2026-137068",
+    "title": "libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137068"
+   },
+   {
+    "id": "CVE-2026-137072",
+    "title": "libxml2: libxml2: Denial of Service via use-after-free in XML reader",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137072"
+   },
+   {
+    "id": "CVE-2026-137073",
+    "title": "libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137073"
+   },
+   {
+    "id": "CVE-2026-137075",
+    "title": "libxml2: libxml2: Information disclosure via missing buffer termination in xmlBufferAddHead",
+    "cvss": 3.6,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137075"
+   }
+  ],
+  "worst_cvss": 5.8,
+  "fixed_packages": [
+   "libxml2 2.9.13-18.el9_9.2"
+  ],
+  "summary": "An update for libxml2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "libxml2",
+  "cve_total": 5
  },
  {
   "title": "Moderate \u00b7 libreswan \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
