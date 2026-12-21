@@ -1,122 +1,501 @@
 [
  {
-  "title": "Important \u00b7 podman \u00b7 RHEL 10.3",
-  "body_html": "<p><strong>Important</strong> security update for <strong>podman</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119868 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 thunderbird \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>thunderbird</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119881 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144689\">CVE-2026-144689</a> \u2014 rnp: rnp: Denial of service via heap-based buffer overflow during DSA signature verification</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144690\">CVE-2026-144690</a> \u2014 rnp: RNP: Information disclosure via cryptographic decryption oracle</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144697\">CVE-2026-144697</a> \u2014 rnp: rnp: Denial of service via unbounded decompression of compressed data packets</li>\n</ul>\n<p><strong>Fixed packages:</strong> thunderbird 153.9.0-2.el10_3</p>",
+  "id": "RHSA-2026:119881",
+  "severity": "Important",
+  "synopsis": "thunderbird security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119881",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Mon, 21 Dec 2026 07:33:33 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-144689",
+    "title": "rnp: rnp: Denial of service via heap-based buffer overflow during DSA signature verification",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-144689"
+   },
+   {
+    "id": "CVE-2026-144690",
+    "title": "rnp: RNP: Information disclosure via cryptographic decryption oracle",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-144690"
+   },
+   {
+    "id": "CVE-2026-144697",
+    "title": "rnp: rnp: Denial of service via unbounded decompression of compressed data packets",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-144697"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "thunderbird 153.9.0-2.el10_3"
+  ],
+  "summary": "An update for thunderbird is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "thunderbird",
+  "cve_total": 3
+ },
+ {
+  "title": "Important \u00b7 freerdp \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>freerdp</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119849 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137456\">CVE-2026-137456</a> \u2014 freerdp: freerdp: Arbitrary code execution via drawing bounds integer overflow</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137452\">CVE-2026-137452</a> \u2014 freerdp: freerdp: Denial of Service via race condition in asynchronous device redirection</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137455\">CVE-2026-137455</a> \u2014 freerdp: freerdp: Denial of Service via premature data packets in proxy</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137457\">CVE-2026-137457</a> \u2014 freerdp: freerdp: Unauthenticated input injection via fast-path input handlers</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137459\">CVE-2026-137459</a> \u2014 freerdp: FreeRDP: Denial of Service via unbounded resource consumption in the Progressive codec</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> freerdp 3.33.1-1.el10_0</p>",
+  "id": "RHSA-2026:119849",
+  "severity": "Important",
+  "synopsis": "freerdp security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119849",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 07:31:20 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-137456",
+    "title": "freerdp: freerdp: Arbitrary code execution via drawing bounds integer overflow",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137456"
+   },
+   {
+    "id": "CVE-2026-137452",
+    "title": "freerdp: freerdp: Denial of Service via race condition in asynchronous device redirection",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137452"
+   },
+   {
+    "id": "CVE-2026-137455",
+    "title": "freerdp: freerdp: Denial of Service via premature data packets in proxy",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137455"
+   },
+   {
+    "id": "CVE-2026-137457",
+    "title": "freerdp: freerdp: Unauthenticated input injection via fast-path input handlers",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137457"
+   },
+   {
+    "id": "CVE-2026-137459",
+    "title": "freerdp: FreeRDP: Denial of Service via unbounded resource consumption in the Progressive codec",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137459"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "freerdp 3.33.1-1.el10_0"
+  ],
+  "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "freerdp",
+  "cve_total": 7
+ },
+ {
+  "title": "Important \u00b7 tuned \u00b7 RHEL 8.10 \u00b7 CVSS 7.0",
+  "body_html": "<p><strong>Important</strong> security update for <strong>tuned</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119890 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137974\">CVE-2026-137974</a> \u2014 tuned: Local privilege escalation through untrusted mount table parsing in the spindown-disk profile</li>\n</ul>\n<p><strong>Fixed packages:</strong> tuned 2.22.1-8.el8_10</p>",
+  "id": "RHSA-2026:119890",
+  "severity": "Important",
+  "synopsis": "tuned security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119890",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Mon, 21 Dec 2026 07:22:31 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-137974",
+    "title": "tuned: Local privilege escalation through untrusted mount table parsing in the spindown-disk profile",
+    "cvss": 7.0,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137974"
+   }
+  ],
+  "worst_cvss": 7.0,
+  "fixed_packages": [
+   "tuned 2.22.1-8.el8_10"
+  ],
+  "summary": "An update for tuned is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "tuned",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 nodejs:24 \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nodejs:24</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119871 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143942\">CVE-2026-143942</a> \u2014 nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143941\">CVE-2026-143941</a> \u2014 nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143948\">CVE-2026-143948</a> \u2014 nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143943\">CVE-2026-143943</a> \u2014 nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>\n</ul>",
+  "id": "RHSA-2026:119871",
+  "severity": "Important",
+  "synopsis": "nodejs:24 security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119871",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Mon, 21 Dec 2026 07:12:01 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-143942",
+    "title": "nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation",
+    "cvss": 8.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143942"
+   },
+   {
+    "id": "CVE-2026-143941",
+    "title": "nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143941"
+   },
+   {
+    "id": "CVE-2026-143948",
+    "title": "nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143948"
+   },
+   {
+    "id": "CVE-2026-143943",
+    "title": "nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143943"
+   }
+  ],
+  "worst_cvss": 8.1,
+  "fixed_packages": [],
+  "summary": "An update for the nodejs:24 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "nodejs:24",
+  "cve_total": 4
+ },
+ {
+  "title": "Important \u00b7 openssl \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>openssl</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119893 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107494\">CVE-2026-107494</a> \u2014 openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124709\">CVE-2026-124709</a> \u2014 openssl: openssl: Denial of Service via memory leak in QUIC stream handling</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84786\">CVE-2026-84786</a> \u2014 openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107496\">CVE-2026-107496</a> \u2014 openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption</li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95691\">CVE-2026-95691</a> \u2014 openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> openssl 3.5.10-1.el9_8</p>",
+  "id": "RHSA-2026:119893",
+  "severity": "Important",
+  "synopsis": "openssl security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119893",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 07:08:11 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-107494",
+    "title": "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-107494"
+   },
+   {
+    "id": "CVE-2026-124709",
+    "title": "openssl: openssl: Denial of Service via memory leak in QUIC stream handling",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-124709"
+   },
+   {
+    "id": "CVE-2026-84786",
+    "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing",
+    "cvss": 5.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-84786"
+   },
+   {
+    "id": "CVE-2026-107496",
+    "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption",
+    "cvss": 5.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-107496"
+   },
+   {
+    "id": "CVE-2026-95691",
+    "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing",
+    "cvss": 5.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-95691"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "openssl 3.5.10-1.el9_8"
+  ],
+  "summary": "An update for openssl is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "openssl",
+  "cve_total": 7
+ },
+ {
+  "title": "Important \u00b7 fontforge \u00b7 RHEL 8.10 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>fontforge</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119892 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135295\">CVE-2026-135295</a> \u2014 fontforge: FontForge: Arbitrary code execution via crafted PCF font file</li>\n</ul>\n<p><strong>Fixed packages:</strong> fontforge 20200314-8.el8_10</p>",
+  "id": "RHSA-2026:119892",
+  "severity": "Important",
+  "synopsis": "fontforge security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119892",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Mon, 21 Dec 2026 06:52:16 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-135295",
+    "title": "fontforge: FontForge: Arbitrary code execution via crafted PCF font file",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-135295"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "fontforge 20200314-8.el8_10"
+  ],
+  "summary": "An update for fontforge is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "fontforge",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 podman \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>podman</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119868 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78669\">CVE-2026-78669</a> \u2014 net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>\n</ul>\n<p><strong>Fixed packages:</strong> podman 6.1.4-5.el10_3</p>",
   "id": "RHSA-2026:119868",
   "severity": "Important",
   "synopsis": "podman security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119868",
   "product": "Red Hat Enterprise Linux 10",
   "pubDate": "Mon, 21 Dec 2026 06:33:14 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-78669",
+    "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "podman 6.1.4-5.el10_3"
+  ],
+  "summary": "An update for podman is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10",
   "package": "podman",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
-  "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 10.3",
-  "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119866 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119866 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145199\">CVE-2026-145199</a> \u2014 gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>\n</ul>\n<p><strong>Fixed packages:</strong> gstreamer1 1.26.7-5.el10_3.2</p>",
   "id": "RHSA-2026:119866",
   "severity": "Important",
   "synopsis": "gstreamer1 security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119866",
   "product": "Red Hat Enterprise Linux 10",
   "pubDate": "Mon, 21 Dec 2026 06:29:32 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-145199",
+    "title": "gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145199"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "gstreamer1 1.26.7-5.el10_3.2"
+  ],
+  "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10",
   "package": "gstreamer1",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
-  "title": "Important \u00b7 crun \u00b7 RHEL 10.3",
-  "body_html": "<p><strong>Important</strong> security update for <strong>crun</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119869 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 crun \u00b7 RHEL 10.3 \u00b7 CVSS 7.9",
+  "body_html": "<p><strong>Important</strong> security update for <strong>crun</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119869 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115520\">CVE-2026-115520</a> \u2014 github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1</li>\n</ul>\n<p><strong>Fixed packages:</strong> crun 1.31-1.el10_3</p>",
   "id": "RHSA-2026:119869",
   "severity": "Important",
   "synopsis": "crun security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119869",
   "product": "Red Hat Enterprise Linux 10",
   "pubDate": "Mon, 21 Dec 2026 06:29:21 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-115520",
+    "title": "github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1",
+    "cvss": 7.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-115520"
+   }
+  ],
+  "worst_cvss": 7.9,
+  "fixed_packages": [
+   "crun 1.31-1.el10_3"
+  ],
+  "summary": "An update for crun is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10",
   "package": "crun",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
-  "title": "Important \u00b7 openssl \u00b7 RHEL 10.2 EUS",
-  "body_html": "<p><strong>Important</strong> security update for <strong>openssl</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119891 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 openssl \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>openssl</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119891 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107494\">CVE-2026-107494</a> \u2014 openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124709\">CVE-2026-124709</a> \u2014 openssl: openssl: Denial of Service via memory leak in QUIC stream handling</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-84786\">CVE-2026-84786</a> \u2014 openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing</li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-107496\">CVE-2026-107496</a> \u2014 openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption</li>\n<li>CVSS 5.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95691\">CVE-2026-95691</a> \u2014 openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> openssl 3.5.10-1.el10_2</p>",
   "id": "RHSA-2026:119891",
   "severity": "Important",
   "synopsis": "openssl security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119891",
   "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
   "pubDate": "Mon, 21 Dec 2026 06:26:56 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-107494",
+    "title": "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-107494"
+   },
+   {
+    "id": "CVE-2026-124709",
+    "title": "openssl: openssl: Denial of Service via memory leak in QUIC stream handling",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-124709"
+   },
+   {
+    "id": "CVE-2026-84786",
+    "title": "openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing",
+    "cvss": 5.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-84786"
+   },
+   {
+    "id": "CVE-2026-107496",
+    "title": "openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption",
+    "cvss": 5.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-107496"
+   },
+   {
+    "id": "CVE-2026-95691",
+    "title": "openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing",
+    "cvss": 5.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-95691"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "openssl 3.5.10-1.el10_2"
+  ],
+  "summary": "An update for openssl is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10.2 Extended Update Support",
   "package": "openssl",
-  "cve_total": 0
+  "cve_total": 7
  },
  {
-  "title": "Important \u00b7 grub2 \u00b7 RHEL 9.9",
-  "body_html": "<p><strong>Important</strong> security update for <strong>grub2</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119879 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 grub2 \u00b7 RHEL 9.9 \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Important</strong> security update for <strong>grub2</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119879 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136524\">CVE-2026-136524</a> \u2014 grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after DYNCMD removal</li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138620\">CVE-2026-138620</a> \u2014 grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136678\">CVE-2026-136678</a> \u2014 grub2: grub2: out-of-bounds NULL write in XFS single-extent directory parsing via untrusted leaf_count</li>\n</ul>\n<p><strong>Fixed packages:</strong> grub2 2.06-134.el9_9.1</p>",
   "id": "RHSA-2026:119879",
   "severity": "Important",
   "synopsis": "grub2 security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119879",
   "product": "Red Hat Enterprise Linux 9",
   "pubDate": "Mon, 21 Dec 2026 06:19:21 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-136524",
+    "title": "grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after DYNCMD removal",
+    "cvss": 8.2,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-136524"
+   },
+   {
+    "id": "CVE-2026-138620",
+    "title": "grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu",
+    "cvss": 8.2,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-138620"
+   },
+   {
+    "id": "CVE-2026-136678",
+    "title": "grub2: grub2: out-of-bounds NULL write in XFS single-extent directory parsing via untrusted leaf_count",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-136678"
+   }
+  ],
+  "worst_cvss": 8.2,
+  "fixed_packages": [
+   "grub2 2.06-134.el9_9.1"
+  ],
+  "summary": "An update for grub2 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
   "package": "grub2",
-  "cve_total": 0
+  "cve_total": 3
  },
  {
-  "title": "Important \u00b7 postgresql \u00b7 RHEL 9.6 EUS",
-  "body_html": "<p><strong>Important</strong> security update for <strong>postgresql</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119867 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 postgresql \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>postgresql</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119867 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-6460\">CVE-2026-6460</a> \u2014 postgresql: postgresql: Arbitrary code execution via type confusion in data definition commands</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18447\">CVE-2026-18447</a> \u2014 postgresql: postgresql: Arbitrary code execution via type confusion in SQL-language functions</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116304\">CVE-2026-116304</a> \u2014 postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116306\">CVE-2026-116306</a> \u2014 postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116307\">CVE-2026-116307</a> \u2014 postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>\n</ul>\n<p class=\"cve-more\">\u2026and 23 more CVEs</p>\n<p><strong>Fixed packages:</strong> postgresql 13.23-1.el9_6.6</p>",
   "id": "RHSA-2026:119867",
   "severity": "Important",
   "synopsis": "postgresql security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119867",
   "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
   "pubDate": "Mon, 21 Dec 2026 06:15:31 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-6460",
+    "title": "postgresql: postgresql: Arbitrary code execution via type confusion in data definition commands",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-6460"
+   },
+   {
+    "id": "CVE-2026-18447",
+    "title": "postgresql: postgresql: Arbitrary code execution via type confusion in SQL-language functions",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-18447"
+   },
+   {
+    "id": "CVE-2026-116304",
+    "title": "postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-116304"
+   },
+   {
+    "id": "CVE-2026-116306",
+    "title": "postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-116306"
+   },
+   {
+    "id": "CVE-2026-116307",
+    "title": "postgresql: postgresql: Arbitrary code execution via use-after-free in plperl",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-116307"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "postgresql 13.23-1.el9_6.6"
+  ],
+  "summary": "An update for postgresql is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.6 Extended Update Support",
   "package": "postgresql",
-  "cve_total": 0
+  "cve_total": 28
  },
  {
-  "title": "Important \u00b7 postgresql-odbc \u00b7 RHEL 9.6 EUS",
-  "body_html": "<p><strong>Important</strong> security update for <strong>postgresql-odbc</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119888 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 postgresql-odbc \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>postgresql-odbc</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119888 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120057\">CVE-2026-120057</a> \u2014 postgresql-odbc: postgresql-odbc: arbitrary code execution via buffer overflow in large-object read</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120058\">CVE-2026-120058</a> \u2014 postgresql-odbc: postgresql-odbc: Arbitrary code execution via heap buffer overflow during cursor fetch</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120061\">CVE-2026-120061</a> \u2014 postgresql-odbc: postgresql-odbc: Memory corruption via malformed SQL escape sequences</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120064\">CVE-2026-120064</a> \u2014 psqlodbc: psqlodbc: Arbitrary code execution via unvalidated column and row indexes</li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120065\">CVE-2026-120065</a> \u2014 postgresql-odbc: postgresql-odbc: SQL injection via unescaped column names in updatable cursors</li>\n</ul>\n<p><strong>Fixed packages:</strong> postgresql-odbc 12.02.0000-7.el9_6</p>",
   "id": "RHSA-2026:119888",
   "severity": "Important",
   "synopsis": "postgresql-odbc security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119888",
   "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
   "pubDate": "Mon, 21 Dec 2026 06:12:41 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-120057",
+    "title": "postgresql-odbc: postgresql-odbc: arbitrary code execution via buffer overflow in large-object read",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120057"
+   },
+   {
+    "id": "CVE-2026-120058",
+    "title": "postgresql-odbc: postgresql-odbc: Arbitrary code execution via heap buffer overflow during cursor fetch",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120058"
+   },
+   {
+    "id": "CVE-2026-120061",
+    "title": "postgresql-odbc: postgresql-odbc: Memory corruption via malformed SQL escape sequences",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120061"
+   },
+   {
+    "id": "CVE-2026-120064",
+    "title": "psqlodbc: psqlodbc: Arbitrary code execution via unvalidated column and row indexes",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120064"
+   },
+   {
+    "id": "CVE-2026-120065",
+    "title": "postgresql-odbc: postgresql-odbc: SQL injection via unescaped column names in updatable cursors",
+    "cvss": 7.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120065"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "postgresql-odbc 12.02.0000-7.el9_6"
+  ],
+  "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.6 Extended Update Support",
   "package": "postgresql-odbc",
-  "cve_total": 0
+  "cve_total": 5
  },
  {
   "title": "Important \u00b7 grub2 \u00b7 RHEL 10.3 \u00b7 CVSS 8.2",

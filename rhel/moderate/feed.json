@@ -1,5 +1,31 @@
 [
  {
+  "title": "Moderate \u00b7 cockpit \u00b7 RHEL 10.3 \u00b7 CVSS 6.6",
+  "body_html": "<p><strong>Moderate</strong> security update for <strong>cockpit</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119897 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125672\">CVE-2026-125672</a> \u2014 cockpit: cockpit-storaged: Tang keyserver address from an untrusted LUKS header clevis token reaches curl&#x27;s argument vector as an option</li>\n</ul>\n<p><strong>Fixed packages:</strong> cockpit 366.2-1.el10_3</p>",
+  "id": "RHSA-2026:119897",
+  "severity": "Moderate",
+  "synopsis": "cockpit security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119897",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Mon, 21 Dec 2026 07:39:50 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-125672",
+    "title": "cockpit: cockpit-storaged: Tang keyserver address from an untrusted LUKS header clevis token reaches curl's argument vector as an option",
+    "cvss": 6.6,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-125672"
+   }
+  ],
+  "worst_cvss": 6.6,
+  "fixed_packages": [
+   "cockpit 366.2-1.el10_3"
+  ],
+  "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "cockpit",
+  "cve_total": 1
+ },
+ {
   "title": "Moderate \u00b7 speech-tools \u00b7 RHEL 9.9 \u00b7 CVSS 5.5",
   "body_html": "<p><strong>Moderate</strong> security update for <strong>speech-tools</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119835 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155765\">CVE-2026-155765</a> \u2014 speech-tools: speech-tools: heap out-of-bounds write in waveform loaders from unchecked sample counts</li>\n</ul>\n<p><strong>Fixed packages:</strong> speech-tools 2.5-19.el9_9</p>",
   "id": "RHSA-2026:119835",

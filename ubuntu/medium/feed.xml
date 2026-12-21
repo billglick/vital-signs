@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 21 Dec 2026 05:47:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:48:25 +0000</lastBuildDate>
 <item>
 <title>Medium · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
 <link>https://ubuntu.com/security/notices/USN-9886-1</link>
@@ -1188,26 +1188,6 @@
 <li>CVSS 2.9 · CVE-2026-44928 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> uriparser 0.9.8+dfsg-2ubuntu0.1~esm1 (resolute), uriparser 0.9.7+dfsg-2ubuntu0.1~esm3 (noble), uriparser 0.9.6+dfsg-1ubuntu0.1~esm3 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · game-music-emu · stonking, resolute, noble, jammy · CVSS 5.5</title>
-<link>https://ubuntu.com/security/notices/USN-9788-1</link>
-<guid isPermaLink="false">USN-9788-1</guid>
-<pubDate>Mon, 14 Dec 2026 07:43:49 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:game-music-emu</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>game-music-emu</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9788-1 · Issued: December 14, 2026</p>
-<p>game-music-emu could be made to crash if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-111152 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> game-music-emu 0.6.4-1ubuntu0.26.10.1 (stonking), game-music-emu 0.6.4-1ubuntu0.26.04.1~esm1 (resolute), game-music-emu 0.6.3-7ubuntu0.1~esm1 (noble), game-music-emu 0.6.3-2ubuntu0.1~esm1 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
