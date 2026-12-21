@@ -4,7 +4,17 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 16:47:29 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 17:48:10 +0000</lastBuildDate>
+<item>
+<title>Moderate · NetworkManager · RHEL 8.10</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120605</link>
+<guid isPermaLink="false">RHSA-2026:120605</guid>
+<pubDate>Mon, 21 Dec 2026 17:12:52 +0000</pubDate>
+<category>Moderate</category>
+<category>RHEL 8.10</category>
+<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>NetworkManager</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120605 · Issued: December 21, 2026</p>
+<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Moderate · cockpit · RHEL 10.3 · CVSS 6.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119897</link>
@@ -150,24 +160,6 @@
 <li>CVSS 4.0 · CVE-2026-40467 — gawk: gawk: Denial of Service due to Use After Free vulnerability in io.c</li>
 </ul>
 <p><strong>Fixed packages:</strong> gawk 5.1.0-6.el9_6.1</p>
-<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Moderate · rpm · RHEL 8.10 · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113969</link>
-<guid isPermaLink="false">RHSA-2026:113969</guid>
-<pubDate>Mon, 14 Dec 2026 17:27:48 +0000</pubDate>
-<category>Moderate</category>
-<category>RHEL 8.10</category>
-<category>pkg:rpm</category>
-<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>rpm</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:113969 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-95519 — rpm: Code Execution via Macro Expansion of Manifest Entries in `rpmgi` (`-q -p` / verify manifest flows)</li>
-<li>CVSS 7.8 · CVE-2026-95521 — rpm: rpm: shell command injection via macro expansion of source/spec file basenames when installing a source RPM</li>
-<li>CVSS 7.1 · CVE-2026-95520 — rpm: rpm: integer overflow in iterReadArchiveNext() leads to heap-based buffer overflow when parsing untrusted RPM packages</li>
-<li>CVSS 7.1 · CVE-2026-103242 — rpm: Heap-based buffer overflow write in hex2binv() via a mistyped RPMTAG_FILESIGNATURES header tag</li>
-</ul>
-<p><strong>Fixed packages:</strong> rpm 4.14.3-36.el8_10</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

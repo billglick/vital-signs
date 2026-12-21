@@ -4,9 +4,9 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 16:47:58 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 17:48:44 +0000</lastBuildDate>
 <item>
-<title>LTS · libwebsockets · bookworm</title>
+<title>LTS · libwebsockets · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5001-1</link>
 <guid isPermaLink="false">DLA-5001-1</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
@@ -16,11 +16,11 @@
 <category>pkg:libwebsockets</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 · Issued: December 21, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2025-11677</li>
-<li>CVE-2025-11678</li>
-<li>CVE-2026-10650</li>
-<li>CVE-2026-19773</li>
-<li>CVE-2026-95114</li>
+<li>CVSS 9.8 · CVE-2026-19773</li>
+<li>CVSS 7.5 · CVE-2025-11678</li>
+<li>CVSS 7.5 · CVE-2026-95114</li>
+<li>CVSS 7.5 · CVE-2026-95115</li>
+<li>CVSS 6.3 · CVE-2025-11677</li>
 </ul>
 <p class="cve-more">…and 1 more CVE</p>
 <p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>

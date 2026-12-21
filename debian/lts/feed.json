@@ -1,7 +1,7 @@
 [
  {
-  "title": "LTS \u00b7 libwebsockets \u00b7 bookworm",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11677\">CVE-2025-11677</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11678\">CVE-2025-11678</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-10650\">CVE-2026-10650</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19773\">CVE-2026-19773</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95114\">CVE-2026-95114</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>",
+  "title": "LTS \u00b7 libwebsockets \u00b7 bookworm \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19773\">CVE-2026-19773</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11678\">CVE-2025-11678</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95114\">CVE-2026-95114</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95115\">CVE-2026-95115</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11677\">CVE-2025-11677</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>",
   "id": "DLA-5001-1",
   "stream": "DLA",
   "package": "libwebsockets",
@@ -18,27 +18,27 @@
   "link": "https://security-tracker.debian.org/tracker/DLA-5001-1",
   "cves": [
    {
-    "id": "CVE-2025-11677",
-    "cvss": null
+    "id": "CVE-2026-19773",
+    "cvss": 9.8
    },
    {
     "id": "CVE-2025-11678",
-    "cvss": null
-   },
-   {
-    "id": "CVE-2026-10650",
-    "cvss": null
-   },
-   {
-    "id": "CVE-2026-19773",
-    "cvss": null
+    "cvss": 7.5
    },
    {
     "id": "CVE-2026-95114",
-    "cvss": null
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-95115",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2025-11677",
+    "cvss": 6.3
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 9.8,
   "severity": "LTS",
   "summary": "",
   "cve_total": 6
