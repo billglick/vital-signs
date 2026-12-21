@@ -1,5 +1,41 @@
 [
  {
+  "title": "Latest \u00b7 sudo \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>sudo</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6727-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149763\">CVE-2026-149763</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150135\">CVE-2026-150135</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155918\">CVE-2026-155918</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u7 (trixie)</p>",
+  "id": "DSA-6727-1",
+  "stream": "DSA",
+  "package": "sudo",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.9.16p2-3+deb13u7"
+  },
+  "fixed_packages": [
+   "sudo 1.9.16p2-3+deb13u7 (trixie)"
+  ],
+  "date": "2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6727-1",
+  "cves": [
+   {
+    "id": "CVE-2026-149763",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-150135",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-155918",
+    "cvss": 7.0
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 3
+ },
+ {
   "title": "Latest \u00b7 davical \u00b7 trixie",
   "body_html": "<p><strong>Latest</strong> security update for <strong>davical</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6726-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>Fixed packages:</strong> davical 1.1.12-2.1+deb13u1 (trixie)</p>",
   "id": "DSA-6726-1",
