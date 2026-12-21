@@ -1,5 +1,22 @@
 [
  {
+  "title": "Important \u00b7 evince \u00b7 RHEL 9.9",
+  "body_html": "<p><strong>Important</strong> security update for <strong>evince</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120687 \u00b7 Issued: December 21, 2026</p>",
+  "id": "RHSA-2026:120687",
+  "severity": "Important",
+  "synopsis": "evince security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:120687",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Mon, 21 Dec 2026 21:13:22 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 9",
+  "package": "evince",
+  "cve_total": 0
+ },
+ {
   "title": "Important \u00b7 kernel \u00b7 RHEL 10.3 \u00b7 CVSS 9.8",
   "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120680 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99891\">CVE-2026-99891</a> \u2014 kernel: kernel: ceph: Denial of Service via integer wrap in ceph_mdsmap_decode()</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139120\">CVE-2026-139120</a> \u2014 kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146213\">CVE-2026-146213</a> \u2014 kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74744\">CVE-2026-74744</a> \u2014 kernel: ipvlan: inherit needed_headroom and needed_tailroom from phy_dev</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89656\">CVE-2026-89656</a> \u2014 kernel: libceph: reject buckets with mismatched CRUSH ids</li>\n</ul>\n<p class=\"cve-more\">\u2026and 61 more CVEs</p>\n<p><strong>Fixed packages:</strong> kernel 6.12.0-264.29.1.el10_3</p>",
   "id": "RHSA-2026:120680",
