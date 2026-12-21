@@ -4,7 +4,7 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 02:47:33 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 03:47:29 +0000</lastBuildDate>
 <item>
 <title>Moderate · libreswan · RHEL 8.10 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:117143</link>
@@ -189,21 +189,6 @@
 <li>CVSS 7.1 · CVE-2026-125707 — gst-plugins-bad: gst-plugins-bad: off-by-one write in MXF demuxer temporal offset table</li>
 </ul>
 <p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.22.12-7.el9_8.5</p>
-<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Moderate · gstreamer1-plugins-bad-free · RHEL 10.0 EUS · CVSS 7.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113944</link>
-<guid isPermaLink="false">RHSA-2026:113944</guid>
-<pubDate>Mon, 14 Dec 2026 03:41:21 +0000</pubDate>
-<category>Moderate</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:gstreamer1-plugins-bad-free</category>
-<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:113944 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.1 · CVE-2026-125707 — gst-plugins-bad: gst-plugins-bad: off-by-one write in MXF demuxer temporal offset table</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.24.11-3.el10_0.8</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
