@@ -4,7 +4,28 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 07:48:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 08:47:56 +0000</lastBuildDate>
+<item>
+<title>LTS · chromium · bookworm · CVSS 9.6</title>
+<link>https://security-tracker.debian.org/tracker/DLA-5000-1</link>
+<guid isPermaLink="false">DLA-5000-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:chromium</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>chromium</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5000-1 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.6 · CVE-2026-121035</li>
+<li>CVSS 9.6 · CVE-2026-121185</li>
+<li>CVSS 9.6 · CVE-2026-121189</li>
+<li>CVSS 9.6 · CVE-2026-153128</li>
+<li>CVSS 9.6 · CVE-2026-153232</li>
+</ul>
+<p class="cve-more">…and 21 more CVEs</p>
+<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb12u1 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>LTS · flatpak · bookworm · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-4999-1</link>

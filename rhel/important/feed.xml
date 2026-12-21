@@ -4,7 +4,37 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 07:48:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 08:47:35 +0000</lastBuildDate>
+<item>
+<title>Important · buildah · RHEL 10.3 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119898</link>
+<guid isPermaLink="false">RHSA-2026:119898</guid>
+<pubDate>Mon, 21 Dec 2026 08:22:30 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:buildah</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>buildah</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119898 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-116591 — github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input</li>
+</ul>
+<p><strong>Fixed packages:</strong> buildah 1.45.2-2.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1-plugins-bad-free · RHEL 9.6 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119997</link>
+<guid isPermaLink="false">RHSA-2026:119997</guid>
+<pubDate>Mon, 21 Dec 2026 08:15:30 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:gstreamer1-plugins-bad-free</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119997 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.22.12-5.el9_6.9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · thunderbird · RHEL 10.3 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119881</link>
