@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 03:47:29 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:47:27 +0000</lastBuildDate>
 <item>
 <title>Important · gstreamer1-plugins-good · RHEL 9.6 EUS</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119843</link>
@@ -2086,115 +2086,6 @@
 <li>CVSS 7.5 · CVE-2026-116591 — github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input</li>
 </ul>
 <p><strong>Fixed packages:</strong> podman 5.8.2-11.el9_8</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · unbound · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113914</link>
-<guid isPermaLink="false">RHSA-2026:113914</guid>
-<pubDate>Mon, 14 Dec 2026 04:43:57 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:unbound</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>unbound</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:113914 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-129515 — unbound: unbound: Denial of Service via crafted DNS response</li>
-</ul>
-<p><strong>Fixed packages:</strong> unbound 1.16.2-5.14.el8_10.6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · dbus · RHEL 9.9 · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113916</link>
-<guid isPermaLink="false">RHSA-2026:113916</guid>
-<pubDate>Mon, 14 Dec 2026 04:39:37 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:dbus</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dbus</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113916 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-143951 — dbus: dbus: privilege escalation via forged replies in libdbus</li>
-</ul>
-<p><strong>Fixed packages:</strong> dbus 1.12.20-10.el9_9.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · grafana · RHEL 8.10 · CVSS 7.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113909</link>
-<guid isPermaLink="false">RHSA-2026:113909</guid>
-<pubDate>Mon, 14 Dec 2026 04:12:21 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:grafana</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grafana</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:113909 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.4 · CVE-2026-88965 — grafana: Signup could grant pending organization invitations without proof of email ownership</li>
-</ul>
-<p><strong>Fixed packages:</strong> grafana 9.2.10-42.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · python-dns · RHEL 9.6 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113954</link>
-<guid isPermaLink="false">RHSA-2026:113954</guid>
-<pubDate>Mon, 14 Dec 2026 04:09:24 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:python-dns</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-dns</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:113954 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-114605 — dnspython: dnspython: Denial of Service via excessive DNS compression pointer traversal</li>
-</ul>
-<p><strong>Fixed packages:</strong> python-dns 2.6.1-3.el9_6.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · python-dns · RHEL 10.0 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113958</link>
-<guid isPermaLink="false">RHSA-2026:113958</guid>
-<pubDate>Mon, 14 Dec 2026 04:08:29 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:python-dns</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-dns</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:113958 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-114605 — dnspython: dnspython: Denial of Service via excessive DNS compression pointer traversal</li>
-</ul>
-<p><strong>Fixed packages:</strong> python-dns 2.6.1-5.el10_0.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · python-urllib3 · RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113927</link>
-<guid isPermaLink="false">RHSA-2026:113927</guid>
-<pubDate>Mon, 14 Dec 2026 04:05:04 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:python-urllib3</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-urllib3</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113927 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-97689 — urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser</li>
-<li>CVSS 7.4 · CVE-2026-97687 — urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override</li>
-</ul>
-<p><strong>Fixed packages:</strong> python-urllib3 1.26.5-11.el9_9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · osbuild-composer · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113931</link>
-<guid isPermaLink="false">RHSA-2026:113931</guid>
-<pubDate>Mon, 14 Dec 2026 03:56:36 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:osbuild-composer</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>osbuild-composer</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:113931 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-78667 — net/http: golang: golang: Denial of Service via crafted HTTP Range headers</li>
-<li>CVSS 7.5 · CVE-2026-78669 — net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>
-<li>CVSS 7.5 · CVE-2026-94440 — net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing</li>
-<li>CVSS 7.5 · CVE-2026-97031 — crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references</li>
-</ul>
-<p><strong>Fixed packages:</strong> osbuild-composer 165.1-6.el9_8.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
