@@ -1,71 +1,151 @@
 [
  {
-  "title": "Important \u00b7 sqlite \u00b7 RHEL 8.10",
-  "body_html": "<p><strong>Important</strong> security update for <strong>sqlite</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120404 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 libvirt \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libvirt</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:120433 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-15268\">CVE-2026-15268</a> \u2014 libvirt: Local privilege escalation via nested ext URI</li>\n</ul>\n<p><strong>Fixed packages:</strong> libvirt 11.10.0-12.12.el10_2</p>",
+  "id": "RHSA-2026:120433",
+  "severity": "Important",
+  "synopsis": "libvirt security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:120433",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 14:43:07 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-15268",
+    "title": "libvirt: Local privilege escalation via nested ext URI",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-15268"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "libvirt 11.10.0-12.12.el10_2"
+  ],
+  "summary": "An update for libvirt is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "libvirt",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 sqlite \u00b7 RHEL 8.10 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>sqlite</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120404 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154739\">CVE-2026-154739</a> \u2014 sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154740\">CVE-2026-154740</a> \u2014 sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154741\">CVE-2026-154741</a> \u2014 sqlite: sqlite: information disclosure via use-after-free in FTS5</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154742\">CVE-2026-154742</a> \u2014 sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension</li>\n</ul>\n<p><strong>Fixed packages:</strong> sqlite 3.26.0-29.el8_10</p>",
   "id": "RHSA-2026:120404",
   "severity": "Important",
   "synopsis": "sqlite security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:120404",
   "product": "Red Hat Enterprise Linux 8",
   "pubDate": "Mon, 21 Dec 2026 14:32:33 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-154739",
+    "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154739"
+   },
+   {
+    "id": "CVE-2026-154740",
+    "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154740"
+   },
+   {
+    "id": "CVE-2026-154741",
+    "title": "sqlite: sqlite: information disclosure via use-after-free in FTS5",
+    "cvss": 4.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154741"
+   },
+   {
+    "id": "CVE-2026-154742",
+    "title": "sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension",
+    "cvss": 4.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154742"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "sqlite 3.26.0-29.el8_10"
+  ],
+  "summary": "An update for sqlite is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 8",
   "package": "sqlite",
-  "cve_total": 0
+  "cve_total": 4
  },
  {
-  "title": "Important \u00b7 net-snmp \u00b7 RHEL 10.3",
-  "body_html": "<p><strong>Important</strong> security update for <strong>net-snmp</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120308 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 net-snmp \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>net-snmp</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120308 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89147\">CVE-2026-89147</a> \u2014 net-snmp: Net-SNMP: Denial of Service via unauthenticated SMUX read</li>\n</ul>\n<p><strong>Fixed packages:</strong> net-snmp 5.9.4-20.el10_3.1</p>",
   "id": "RHSA-2026:120308",
   "severity": "Important",
   "synopsis": "net-snmp security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:120308",
   "product": "Red Hat Enterprise Linux 10",
   "pubDate": "Mon, 21 Dec 2026 14:17:58 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-89147",
+    "title": "net-snmp: Net-SNMP: Denial of Service via unauthenticated SMUX read",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-89147"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "net-snmp 5.9.4-20.el10_3.1"
+  ],
+  "summary": "An update for net-snmp is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10",
   "package": "net-snmp",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
-  "title": "Important \u00b7 buildah \u00b7 RHEL 9.9",
-  "body_html": "<p><strong>Important</strong> security update for <strong>buildah</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119900 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 buildah \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>buildah</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119900 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78669\">CVE-2026-78669</a> \u2014 net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>\n</ul>\n<p><strong>Fixed packages:</strong> buildah 1.43.5-2.el9_9</p>",
   "id": "RHSA-2026:119900",
   "severity": "Important",
   "synopsis": "buildah security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:119900",
   "product": "Red Hat Enterprise Linux 9",
   "pubDate": "Mon, 21 Dec 2026 14:11:42 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-78669",
+    "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "buildah 1.43.5-2.el9_9"
+  ],
+  "summary": "An update for buildah is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
   "package": "buildah",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
-  "title": "Important \u00b7 criu \u00b7 RHEL 9.8 EUS",
-  "body_html": "<p><strong>Important</strong> security update for <strong>criu</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120307 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 criu \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.9",
+  "body_html": "<p><strong>Important</strong> security update for <strong>criu</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120307 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119614\">CVE-2026-119614</a> \u2014 criu: criu: external mount key delimiter injection allows host path bind-mount on restore</li>\n</ul>\n<p><strong>Fixed packages:</strong> criu 3.19-5.el9_8</p>",
   "id": "RHSA-2026:120307",
   "severity": "Important",
   "synopsis": "criu security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:120307",
   "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
   "pubDate": "Mon, 21 Dec 2026 13:38:47 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-119614",
+    "title": "criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+    "cvss": 7.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-119614"
+   }
+  ],
+  "worst_cvss": 7.9,
+  "fixed_packages": [
+   "criu 3.19-5.el9_8"
+  ],
+  "summary": "An update for criu is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.8 Extended Update Support",
   "package": "criu",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
   "title": "Important \u00b7 criu \u00b7 RHEL 10.3 \u00b7 CVSS 7.9",

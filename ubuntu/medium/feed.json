@@ -1,5 +1,59 @@
 [
  {
+  "title": "Medium \u00b7 php8.5, php8.3, php8.1 \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>php8.5, php8.3, php8.1</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9888-1 \u00b7 Issued: December 21, 2026</p>\n<p>Several security issues were fixed in PHP</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150630\">CVE-2026-150630</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128988\">CVE-2026-128988</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151070\">CVE-2026-151070</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150728\">CVE-2026-150728</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151056\">CVE-2026-151056</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 10 more CVEs</p>\n<p><strong>Fixed packages:</strong> php8.5 8.5.9-0ubuntu2.5 (stonking), php8.5 8.5.4-0ubuntu1.9 (resolute), php8.3 8.3.6-0ubuntu0.24.04.15 (noble), php8.1 8.1.2-1ubuntu2.30 (jammy)</p>",
+  "id": "USN-9888-1",
+  "package": "php8.5, php8.3, php8.1",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "php8.5 8.5.9-0ubuntu2.5 (stonking)",
+   "php8.5 8.5.4-0ubuntu1.9 (resolute)",
+   "php8.3 8.3.6-0ubuntu0.24.04.15 (noble)",
+   "php8.1 8.1.2-1ubuntu2.30 (jammy)"
+  ],
+  "date": "2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 13:49:55 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9888-1",
+  "cves": [
+   {
+    "id": "CVE-2026-150630",
+    "priority": "medium",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-128988",
+    "priority": "medium",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-151070",
+    "priority": "medium",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-150728",
+    "priority": "medium",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-151056",
+    "priority": "medium",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Several security issues were fixed in PHP",
+  "cve_total": 15
+ },
+ {
   "title": "Medium \u00b7 krb5 \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 8.6",
   "body_html": "<p><strong>Medium</strong> security update for <strong>krb5</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9887-1 \u00b7 Issued: December 18, 2026</p>\n<p>Several security issues were fixed in Kerberos.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144714\">CVE-2026-144714</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 8.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137717\">CVE-2026-137717</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144713\">CVE-2026-144713</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144716\">CVE-2026-144716</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131918\">CVE-2026-131918</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> krb5 1.22.1-3ubuntu2.2 (stonking), krb5 1.22.1-2ubuntu4.4 (resolute), krb5 1.20.1-6ubuntu2.13 (noble), krb5 1.19.2-2ubuntu0.13 (jammy)</p>",
   "id": "USN-9887-1",

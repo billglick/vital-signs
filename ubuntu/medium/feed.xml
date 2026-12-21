@@ -4,7 +4,32 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 21 Dec 2026 14:48:38 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:48:07 +0000</lastBuildDate>
+<item>
+<title>Medium · php8.5, php8.3, php8.1 · stonking, resolute, noble, jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9888-1</link>
+<guid isPermaLink="false">USN-9888-1</guid>
+<pubDate>Mon, 21 Dec 2026 13:49:55 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:php8.5, php8.3, php8.1</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>php8.5, php8.3, php8.1</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9888-1 · Issued: December 21, 2026</p>
+<p>Several security issues were fixed in PHP</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-150630 — Ubuntu priority: medium</li>
+<li>CVE-2026-128988 — Ubuntu priority: medium</li>
+<li>CVE-2026-151070 — Ubuntu priority: medium</li>
+<li>CVE-2026-150728 — Ubuntu priority: medium</li>
+<li>CVE-2026-151056 — Ubuntu priority: medium</li>
+</ul>
+<p class="cve-more">…and 10 more CVEs</p>
+<p><strong>Fixed packages:</strong> php8.5 8.5.9-0ubuntu2.5 (stonking), php8.5 8.5.4-0ubuntu1.9 (resolute), php8.3 8.3.6-0ubuntu0.24.04.15 (noble), php8.1 8.1.2-1ubuntu2.30 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Medium · krb5 · stonking, resolute, noble, jammy · CVSS 8.6</title>
 <link>https://ubuntu.com/security/notices/USN-9887-1</link>
@@ -1049,27 +1074,6 @@
 <li>CVSS 5.3 · CVE-2026-137083 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> opencv 4.10.0+dfsg-7ubuntu5+esm1 (resolute), opencv 4.6.0+dfsg-13.1ubuntu1+esm1 (noble), opencv 4.5.4+dfsg-9ubuntu4+esm2 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · pango1.0 · stonking, resolute, noble, jammy · CVSS 6.4</title>
-<link>https://ubuntu.com/security/notices/USN-9792-1</link>
-<guid isPermaLink="false">USN-9792-1</guid>
-<pubDate>Mon, 14 Dec 2026 14:50:13 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:pango1.0</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pango1.0</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9792-1 · Issued: December 14, 2026</p>
-<p>Pango could be made to crash if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.4 · CVE-2026-147323 — Ubuntu priority: medium</li>
-<li>CVSS 6.4 · CVE-2026-147322 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> pango1.0 1.58.0-1ubuntu0.1 (stonking), pango1.0 1.57.0-1ubuntu0.1 (resolute), pango1.0 1.52.1+ds-1ubuntu0.24.04.1 (noble), pango1.0 1.50.6+ds-2ubuntu1.1 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

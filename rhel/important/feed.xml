@@ -4,45 +4,83 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 14:48:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:47:39 +0000</lastBuildDate>
 <item>
-<title>Important · sqlite · RHEL 8.10</title>
+<title>Important · libvirt · RHEL 10.2 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120433</link>
+<guid isPermaLink="false">RHSA-2026:120433</guid>
+<pubDate>Mon, 21 Dec 2026 14:43:07 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:libvirt</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libvirt</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:120433 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-15268 — libvirt: Local privilege escalation via nested ext URI</li>
+</ul>
+<p><strong>Fixed packages:</strong> libvirt 11.10.0-12.12.el10_2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · sqlite · RHEL 8.10 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120404</link>
 <guid isPermaLink="false">RHSA-2026:120404</guid>
 <pubDate>Mon, 21 Dec 2026 14:32:33 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 8.10</category>
+<category>pkg:sqlite</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sqlite</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120404 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-154739 — sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>
+<li>CVSS 7.8 · CVE-2026-154740 — sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>
+<li>CVSS 4.4 · CVE-2026-154741 — sqlite: sqlite: information disclosure via use-after-free in FTS5</li>
+<li>CVSS 4.4 · CVE-2026-154742 — sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension</li>
+</ul>
+<p><strong>Fixed packages:</strong> sqlite 3.26.0-29.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · net-snmp · RHEL 10.3</title>
+<title>Important · net-snmp · RHEL 10.3 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120308</link>
 <guid isPermaLink="false">RHSA-2026:120308</guid>
 <pubDate>Mon, 21 Dec 2026 14:17:58 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.3</category>
+<category>pkg:net-snmp</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>net-snmp</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120308 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-89147 — net-snmp: Net-SNMP: Denial of Service via unauthenticated SMUX read</li>
+</ul>
+<p><strong>Fixed packages:</strong> net-snmp 5.9.4-20.el10_3.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · buildah · RHEL 9.9</title>
+<title>Important · buildah · RHEL 9.9 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119900</link>
 <guid isPermaLink="false">RHSA-2026:119900</guid>
 <pubDate>Mon, 21 Dec 2026 14:11:42 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.9</category>
+<category>pkg:buildah</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>buildah</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119900 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-78669 — net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>
+</ul>
+<p><strong>Fixed packages:</strong> buildah 1.43.5-2.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · criu · RHEL 9.8 EUS</title>
+<title>Important · criu · RHEL 9.8 EUS · CVSS 7.9</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120307</link>
 <guid isPermaLink="false">RHSA-2026:120307</guid>
 <pubDate>Mon, 21 Dec 2026 13:38:47 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.8 EUS</category>
+<category>pkg:criu</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>criu</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120307 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.9 · CVE-2026-119614 — criu: criu: external mount key delimiter injection allows host path bind-mount on restore</li>
+</ul>
+<p><strong>Fixed packages:</strong> criu 3.19-5.el9_8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
