@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 15:47:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:47:29 +0000</lastBuildDate>
 <item>
 <title>Important · libvirt · RHEL 10.2 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120433</link>
@@ -2626,73 +2626,6 @@
 <li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
 </ul>
 <p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.26.7-10.el10_3.3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · xorg-x11-server · RHEL 9.6 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113951</link>
-<guid isPermaLink="false">RHSA-2026:113951</guid>
-<pubDate>Mon, 14 Dec 2026 16:46:52 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:xorg-x11-server</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>xorg-x11-server</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:113951 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-109091 — xorg: X.Org Server EDID DS_RANGES Out-Of-Bounds Write</li>
-<li>CVSS 7.8 · CVE-2026-109092 — xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow</li>
-<li>CVSS 7.8 · CVE-2026-109093 — xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write</li>
-<li>CVSS 7.8 · CVE-2026-109094 — xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow</li>
-<li>CVSS 7.8 · CVE-2026-109096 — xorg: X.Org Server XvPutImage Negative Image Size Length Bypass</li>
-</ul>
-<p class="cve-more">…and 3 more CVEs</p>
-<p><strong>Fixed packages:</strong> xorg-x11-server 1.20.11-34.el9_6.10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · expat · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:114262</link>
-<guid isPermaLink="false">RHSA-2026:114262</guid>
-<pubDate>Mon, 14 Dec 2026 16:07:36 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:expat</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>expat</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:114262 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-137992 — expat: expat: Denial of Service via duplicate XML attribute declarations</li>
-<li>CVSS 4.4 · CVE-2026-128241 — expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory</li>
-</ul>
-<p><strong>Fixed packages:</strong> expat 2.5.0-12.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · mariadb:10.11 · RHEL 9.6 EUS · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:114274</link>
-<guid isPermaLink="false">RHSA-2026:114274</guid>
-<pubDate>Mon, 14 Dec 2026 15:56:00 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>mariadb:10.11</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:114274 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-85746 — mariadb: MariaDB: Out-of-bound buffer write on in `ST_AsText` of nested GeometryCollections</li>
-<li>CVSS 8.8 · CVE-2026-92262 — mariadb: MariaDB: Numerous issues caused by historical #mysql50# tablename encoding bypass.</li>
-<li>CVSS 8.8 · CVE-2026-97380 — mariadb: mariadb: Privilege escalation via empty password in GRANT PROXY statement</li>
-<li>CVSS 8.4 · CVE-2026-107814 — mariadb: mariadb: Arbitrary code execution via insecure service account home directory</li>
-<li>CVSS 8.4 · CVE-2026-107818 — mariadb: mariadb: Privilege escalation via environment variable injection during service restart</li>
-</ul>
-<p class="cve-more">…and 3 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · redis:6 · RHEL 8.10 · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113967</link>
-<guid isPermaLink="false">RHSA-2026:113967</guid>
-<pubDate>Mon, 14 Dec 2026 15:49:19 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>redis:6</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:113967 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-136156 — valkey: valkey: Arbitrary code execution via integer truncation in cluster mode</li>
-</ul>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
