@@ -1,20 +1,91 @@
 [
  {
-  "title": "Important \u00b7 evince \u00b7 RHEL 9.9",
-  "body_html": "<p><strong>Important</strong> security update for <strong>evince</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120687 \u00b7 Issued: December 21, 2026</p>",
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:120884 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-98232\">CVE-2026-98232</a> \u2014 kernel: kernel: arbitrary code execution via out-of-bounds stack access in scsi_cdl_enable()</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53262\">CVE-2026-53262</a> \u2014 kernel: l2tp: pppol2tp: hold reference to session in pppol2tp_ioctl()</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-64034\">CVE-2026-64034</a> \u2014 kernel: net: mana: Fix TOCTOU double-fetch of hwc_msg_id from DMA buffer</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68398\">CVE-2026-68398</a> \u2014 kernel: Linux kernel: PPP over L2TP Use-After-Free vulnerability</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-80921\">CVE-2026-80921</a> \u2014 kernel: KVM: s390: vsie: zero stale crypto bits</li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> kernel 6.12.0-55.128.1.el10_0</p>",
+  "id": "RHSA-2026:120884",
+  "severity": "Important",
+  "synopsis": "kernel security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:120884",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 23:27:38 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-98232",
+    "title": "kernel: kernel: arbitrary code execution via out-of-bounds stack access in scsi_cdl_enable()",
+    "cvss": 8.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-98232"
+   },
+   {
+    "id": "CVE-2026-53262",
+    "title": "kernel: l2tp: pppol2tp: hold reference to session in pppol2tp_ioctl()",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-53262"
+   },
+   {
+    "id": "CVE-2026-64034",
+    "title": "kernel: net: mana: Fix TOCTOU double-fetch of hwc_msg_id from DMA buffer",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-64034"
+   },
+   {
+    "id": "CVE-2026-68398",
+    "title": "kernel: Linux kernel: PPP over L2TP Use-After-Free vulnerability",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-68398"
+   },
+   {
+    "id": "CVE-2026-80921",
+    "title": "kernel: KVM: s390: vsie: zero stale crypto bits",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-80921"
+   }
+  ],
+  "worst_cvss": 8.4,
+  "fixed_packages": [
+   "kernel 6.12.0-55.128.1.el10_0"
+  ],
+  "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "kernel",
+  "cve_total": 17
+ },
+ {
+  "title": "Important \u00b7 evince \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>evince</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120687 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151237\">CVE-2026-151237</a> \u2014 evince: evince: incomplete <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-46529\">CVE-2026-46529</a> fix allows argument injection via desktop field codes in ev_spawn</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151718\">CVE-2026-151718</a> \u2014 evince: evince: out-of-bounds writes in DVI backend TFM/GF/VF/PK font parsers</li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149759\">CVE-2026-149759</a> \u2014 evince: evince: heap out-of-bounds write in DVI PK font decoder</li>\n</ul>\n<p><strong>Fixed packages:</strong> evince 40.5-5.el9_9.2</p>",
   "id": "RHSA-2026:120687",
   "severity": "Important",
   "synopsis": "evince security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:120687",
   "product": "Red Hat Enterprise Linux 9",
   "pubDate": "Mon, 21 Dec 2026 21:13:22 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-151237",
+    "title": "evince: evince: incomplete CVE-2026-46529 fix allows argument injection via desktop field codes in ev_spawn",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151237"
+   },
+   {
+    "id": "CVE-2026-151718",
+    "title": "evince: evince: out-of-bounds writes in DVI backend TFM/GF/VF/PK font parsers",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151718"
+   },
+   {
+    "id": "CVE-2026-149759",
+    "title": "evince: evince: heap out-of-bounds write in DVI PK font decoder",
+    "cvss": 7.0,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-149759"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "evince 40.5-5.el9_9.2"
+  ],
+  "summary": "An update for evince is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9",
   "package": "evince",
-  "cve_total": 0
+  "cve_total": 3
  },
  {
   "title": "Important \u00b7 kernel \u00b7 RHEL 10.3 \u00b7 CVSS 9.8",
