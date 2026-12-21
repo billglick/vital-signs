@@ -4,15 +4,304 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 05:47:26 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 06:49:20 +0000</lastBuildDate>
 <item>
-<title>Important · gstreamer1-plugins-good · RHEL 9.6 EUS</title>
+<title>Important · podman · RHEL 10.3</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119868</link>
+<guid isPermaLink="false">RHSA-2026:119868</guid>
+<pubDate>Mon, 21 Dec 2026 06:33:14 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>podman</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119868 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1 · RHEL 10.3</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119866</link>
+<guid isPermaLink="false">RHSA-2026:119866</guid>
+<pubDate>Mon, 21 Dec 2026 06:29:32 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119866 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · crun · RHEL 10.3</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119869</link>
+<guid isPermaLink="false">RHSA-2026:119869</guid>
+<pubDate>Mon, 21 Dec 2026 06:29:21 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>crun</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119869 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · openssl · RHEL 10.2 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119891</link>
+<guid isPermaLink="false">RHSA-2026:119891</guid>
+<pubDate>Mon, 21 Dec 2026 06:26:56 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openssl</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119891 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · grub2 · RHEL 9.9</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119879</link>
+<guid isPermaLink="false">RHSA-2026:119879</guid>
+<pubDate>Mon, 21 Dec 2026 06:19:21 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grub2</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119879 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · postgresql · RHEL 9.6 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119867</link>
+<guid isPermaLink="false">RHSA-2026:119867</guid>
+<pubDate>Mon, 21 Dec 2026 06:15:31 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119867 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · postgresql-odbc · RHEL 9.6 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119888</link>
+<guid isPermaLink="false">RHSA-2026:119888</guid>
+<pubDate>Mon, 21 Dec 2026 06:12:41 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql-odbc</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119888 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · grub2 · RHEL 10.3 · CVSS 8.2</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119878</link>
+<guid isPermaLink="false">RHSA-2026:119878</guid>
+<pubDate>Mon, 21 Dec 2026 05:29:36 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:grub2</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grub2</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119878 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.2 · CVE-2026-136524 — grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after DYNCMD removal</li>
+<li>CVSS 8.2 · CVE-2026-138620 — grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu</li>
+<li>CVSS 7.5 · CVE-2026-136678 — grub2: grub2: out-of-bounds NULL write in XFS single-extent directory parsing via untrusted leaf_count</li>
+</ul>
+<p><strong>Fixed packages:</strong> grub2 2.12-56.el10_3.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · criu · RHEL 10.2 EUS · CVSS 7.9</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119870</link>
+<guid isPermaLink="false">RHSA-2026:119870</guid>
+<pubDate>Mon, 21 Dec 2026 05:22:57 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:criu</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>criu</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119870 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.9 · CVE-2026-119614 — criu: criu: external mount key delimiter injection allows host path bind-mount on restore</li>
+</ul>
+<p><strong>Fixed packages:</strong> criu 4.2-4.el10_2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · openssh · RHEL 9.8 EUS · CVSS 7.0</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119838</link>
+<guid isPermaLink="false">RHSA-2026:119838</guid>
+<pubDate>Mon, 21 Dec 2026 05:08:12 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:openssh</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openssh</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119838 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.0 · CVE-2026-106583 — openssh: openssh: Command injection via unvalidated command-line username</li>
+<li>CVSS 6.5 · CVE-2026-106585 — openssh: openssh: Denial of service via oversized decompressed packets</li>
+<li>CVSS 5.3 · CVE-2026-106553 — openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication</li>
+<li>CVSS 4.2 · CVE-2026-106552 — openssh: openssh: Arbitrary file write via directory traversal during sftp recursive copy</li>
+<li>CVSS 3.7 · CVE-2026-106582 — openssh: openssh: Information disclosure via shared compression side-channel</li>
+</ul>
+<p><strong>Fixed packages:</strong> openssh 9.9p1-13.el9_8.2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · postgresql-odbc · RHEL 10.0 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119864</link>
+<guid isPermaLink="false">RHSA-2026:119864</guid>
+<pubDate>Mon, 21 Dec 2026 05:01:39 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:postgresql-odbc</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql-odbc</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119864 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-120057 — postgresql-odbc: postgresql-odbc: arbitrary code execution via buffer overflow in large-object read</li>
+<li>CVSS 7.5 · CVE-2026-120058 — postgresql-odbc: postgresql-odbc: Arbitrary code execution via heap buffer overflow during cursor fetch</li>
+<li>CVSS 7.5 · CVE-2026-120061 — postgresql-odbc: postgresql-odbc: Memory corruption via malformed SQL escape sequences</li>
+<li>CVSS 7.5 · CVE-2026-120062 — postgresql-odbc: postgresql-odbc: arbitrary SQL execution via unescaped input in SQLSpecialColumns</li>
+<li>CVSS 7.5 · CVE-2026-120064 — psqlodbc: psqlodbc: Arbitrary code execution via unvalidated column and row indexes</li>
+</ul>
+<p class="cve-more">…and 1 more CVE</p>
+<p><strong>Fixed packages:</strong> postgresql-odbc 18.00.0006-1.el10_0</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · openssh · RHEL 9.6 EUS · CVSS 7.0</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119837</link>
+<guid isPermaLink="false">RHSA-2026:119837</guid>
+<pubDate>Mon, 21 Dec 2026 04:20:02 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:openssh</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openssh</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119837 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.0 · CVE-2026-106583 — openssh: openssh: Command injection via unvalidated command-line username</li>
+<li>CVSS 6.5 · CVE-2026-106585 — openssh: openssh: Denial of service via oversized decompressed packets</li>
+<li>CVSS 5.9 · CVE-2026-60000 — openssh: OpenSSH: Denial of Service via excessive GSSAPI authentication attempts</li>
+<li>CVSS 5.6 · CVE-2026-73282 — openssh: OpenSSH: Information disclosure and data corruption via use-after-free in ssh client</li>
+<li>CVSS 5.3 · CVE-2026-106553 — openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication</li>
+</ul>
+<p class="cve-more">…and 2 more CVEs</p>
+<p><strong>Fixed packages:</strong> openssh 8.7p1-45.el9_6.6</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1-plugins-bad-free · RHEL 9.8 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119854</link>
+<guid isPermaLink="false">RHSA-2026:119854</guid>
+<pubDate>Mon, 21 Dec 2026 04:18:17 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:gstreamer1-plugins-bad-free</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119854 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.22.12-7.el9_8.6</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · httpd:2.4 · RHEL 8.10 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119836</link>
+<guid isPermaLink="false">RHSA-2026:119836</guid>
+<pubDate>Mon, 21 Dec 2026 04:08:57 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>httpd:2.4</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119836 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-130807 — httpd: mod_ssl UAF in connection shutdown with HTTP/2</li>
+<li>CVSS 7.4 · CVE-2026-121991 — httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient</li>
+<li>CVSS 5.9 · CVE-2026-106165 — httpd: mod_ssl HTTP/2 per-location authentication bypass</li>
+</ul>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1 · RHEL 8.10 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119863</link>
+<guid isPermaLink="false">RHSA-2026:119863</guid>
+<pubDate>Mon, 21 Dec 2026 04:05:07 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:gstreamer1</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119863 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-145199 — gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1 1.16.1-4.el8_10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1-plugins-bad-free · RHEL 10.2 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119855</link>
+<guid isPermaLink="false">RHSA-2026:119855</guid>
+<pubDate>Mon, 21 Dec 2026 04:01:27 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:gstreamer1-plugins-bad-free</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119855 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.26.7-2.el10_2.10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1-plugins-bad-free · RHEL 10.0 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119853</link>
+<guid isPermaLink="false">RHSA-2026:119853</guid>
+<pubDate>Mon, 21 Dec 2026 03:42:35 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:gstreamer1-plugins-bad-free</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119853 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.24.11-3.el10_0.9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gdm · RHEL 9.6 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119861</link>
+<guid isPermaLink="false">RHSA-2026:119861</guid>
+<pubDate>Mon, 21 Dec 2026 03:40:50 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:gdm</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdm</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119861 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-133445 — gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication</li>
+</ul>
+<p><strong>Fixed packages:</strong> gdm 40.1-34.el9_6.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1-plugins-good · RHEL 9.8 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119845</link>
+<guid isPermaLink="false">RHSA-2026:119845</guid>
+<pubDate>Mon, 21 Dec 2026 03:31:58 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:gstreamer1-plugins-good</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119845 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135214 — gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>
+<li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.22.12-7.el9_8.10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · cockpit · RHEL 10.0 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119851</link>
+<guid isPermaLink="false">RHSA-2026:119851</guid>
+<pubDate>Mon, 21 Dec 2026 03:14:49 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:cockpit</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>cockpit</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119851 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-91150 — cockpit: cockpit: Denial of Service via unbounded fragmented WebSocket messages</li>
+<li>CVSS 7.3 · CVE-2026-91151 — cockpit: Cockpit: Local privilege escalation via insecure symlink handling in public key addition helper</li>
+</ul>
+<p><strong>Fixed packages:</strong> cockpit 334.4-1.el10_0</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1-plugins-good · RHEL 9.6 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119843</link>
 <guid isPermaLink="false">RHSA-2026:119843</guid>
 <pubDate>Mon, 21 Dec 2026 03:04:05 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.6 EUS</category>
+<category>pkg:gstreamer1-plugins-good</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119843 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135214 — gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>
+<li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.22.12-5.el9_6.8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -1955,92 +2244,6 @@
 <li>CVSS 7.5 · CVE-2026-116591 — github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input</li>
 </ul>
 <p><strong>Fixed packages:</strong> podman 6.1.4-4.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · freeradius · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113948</link>
-<guid isPermaLink="false">RHSA-2026:113948</guid>
-<pubDate>Mon, 14 Dec 2026 06:48:20 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:freeradius</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>freeradius</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:113948 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-127029 — freeradius: Stack-based buffer overflow via unbounded EAP-SIM identity length</li>
-<li>CVSS 7.5 · CVE-2026-127030 — freeradius: Stack buffer overflow via unchecked EAP-FAST SessionTicket length</li>
-</ul>
-<p><strong>Fixed packages:</strong> freeradius 3.0.27-3.el9_8.2</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · dbus · RHEL 8.10 · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113918</link>
-<guid isPermaLink="false">RHSA-2026:113918</guid>
-<pubDate>Mon, 14 Dec 2026 06:14:39 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:dbus</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dbus</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:113918 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-143951 — dbus: dbus: privilege escalation via forged replies in libdbus</li>
-</ul>
-<p><strong>Fixed packages:</strong> dbus 1.12.8-29.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · unbound · RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113930</link>
-<guid isPermaLink="false">RHSA-2026:113930</guid>
-<pubDate>Mon, 14 Dec 2026 06:14:04 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:unbound</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>unbound</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113930 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-129515 — unbound: unbound: Denial of Service via crafted DNS response</li>
-<li>CVSS 5.9 · CVE-2026-35501 — unbound: unbound: Bypass of a configured island trust anchor underneath an insecure parent from an atacker-controlled NSEC record.</li>
-<li>CVSS 5.9 · CVE-2026-109125 — unbound: unbound: DNS cache poisoning via cache side-channel leakage</li>
-<li>CVSS 5.9 · CVE-2026-129554 — unbound: unbound: Denial of Service via access to freed memory during stream connection handling</li>
-<li>CVSS 5.9 · CVE-2026-134904 — unbound: Unbound: Denial of service via stale configuration reference during fast reload</li>
-</ul>
-<p class="cve-more">…and 6 more CVEs</p>
-<p><strong>Fixed packages:</strong> unbound 1.26.3-1.el9_9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · xorg-x11-server · RHEL 9.8 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113940</link>
-<guid isPermaLink="false">RHSA-2026:113940</guid>
-<pubDate>Mon, 14 Dec 2026 05:56:01 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:xorg-x11-server</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>xorg-x11-server</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:113940 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-109091 — xorg: X.Org Server EDID DS_RANGES Out-Of-Bounds Write</li>
-<li>CVSS 7.8 · CVE-2026-109092 — xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow</li>
-<li>CVSS 7.8 · CVE-2026-109093 — xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write</li>
-<li>CVSS 7.8 · CVE-2026-109094 — xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow</li>
-<li>CVSS 7.8 · CVE-2026-109096 — xorg: X.Org Server XvPutImage Negative Image Size Length Bypass</li>
-</ul>
-<p class="cve-more">…and 3 more CVEs</p>
-<p><strong>Fixed packages:</strong> xorg-x11-server 1.20.11-34.el9_8.14</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · python-dns · RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113961</link>
-<guid isPermaLink="false">RHSA-2026:113961</guid>
-<pubDate>Mon, 14 Dec 2026 05:47:32 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:python-dns</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python-dns</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113961 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-114605 — dnspython: dnspython: Denial of Service via excessive DNS compression pointer traversal</li>
-</ul>
-<p><strong>Fixed packages:</strong> python-dns 2.6.1-3.el9_9.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
