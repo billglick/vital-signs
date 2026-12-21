@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 19:47:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:47:52 +0000</lastBuildDate>
 <item>
 <title>Latest · sudo · trixie · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6727-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:sudo</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>sudo</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6727-1 · Issued: December 21, 2026</p>
+<p>Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-149763</li>
 <li>CVSS 7.5 · CVE-2026-150135</li>
@@ -33,6 +34,7 @@
 <category>trixie</category>
 <category>pkg:davical</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>davical</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6726-1 · Issued: December 20, 2026</p>
+<p>Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.</p>
 <p><strong>Fixed packages:</strong> davical 1.1.12-2.1+deb13u1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -46,6 +48,7 @@
 <category>trixie</category>
 <category>pkg:fastnetmon</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>fastnetmon</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6725-1 · Issued: December 20, 2026</p>
+<p>Multiple security issues have been discovered in FastNetMon, a fast DDoS analyser: Malformed Netflow/sFlow traffic could result in denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.2 · CVE-2026-92693</li>
 <li>CVSS 8.2 · CVE-2026-92695</li>
@@ -67,6 +70,7 @@
 <category>trixie</category>
 <category>pkg:symfony</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>symfony</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6724-1 · Issued: December 20, 2026</p>
+<p>Multiple vulnerabilities have been found in the Symfony PHP framework which could lead to informatiion disclosure, cache poisoning, HTTP request smuggling, session fixation, spoofing, denial of service, a bypass of access restrictions or impersonation attacks.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.2 · CVE-2026-149647</li>
 <li>CVSS 8.7 · CVE-2026-149609</li>

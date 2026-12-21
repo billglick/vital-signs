@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 sudo \u00b7 trixie \u00b7 CVSS 7.5",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>sudo</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6727-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149763\">CVE-2026-149763</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150135\">CVE-2026-150135</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155918\">CVE-2026-155918</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u7 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>sudo</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6727-1 \u00b7 Issued: December 21, 2026</p>\n<p>Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149763\">CVE-2026-149763</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150135\">CVE-2026-150135</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155918\">CVE-2026-155918</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u7 (trixie)</p>",
   "id": "DSA-6727-1",
   "stream": "DSA",
   "package": "sudo",
@@ -32,12 +32,12 @@
   ],
   "worst_cvss": 7.5,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.\n\nIssue without CVE ID\n\nnihmune discovered that sudoedit, a program designed to allow specific users to edit files owned by another user, does not correctly handle file names that contain /../ components. An attacker could leverage this to edit arbitrary files if only certain paths are allowed in /etc/sudoers. Depending on the rules present in the sudoers file this might lead to a local privilege escalation.\n\nCVE-2026-149763\n\n0xbbuddha discovered a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage.\n\nCVE-2026-150135\n\nErmenson Junior discovered another NULL pointer dereference in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server.\n\nCVE-2026-155918\n\n0xbuddha discovered a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal.\n\nCVE-2026-155025 0xbuddha discovered a double free in the DSO-based command intercept implementation which allows local users to crash sudo in certain environments.",
   "cve_total": 3
  },
  {
   "title": "Latest \u00b7 davical \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>davical</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6726-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>Fixed packages:</strong> davical 1.1.12-2.1+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>davical</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6726-1 \u00b7 Issued: December 20, 2026</p>\n<p>Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.</p>\n<p><strong>Fixed packages:</strong> davical 1.1.12-2.1+deb13u1 (trixie)</p>",
   "id": "DSA-6726-1",
   "stream": "DSA",
   "package": "davical",
@@ -55,12 +55,12 @@
   "cves": [],
   "worst_cvss": null,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.",
   "cve_total": 0
  },
  {
   "title": "Latest \u00b7 fastnetmon \u00b7 trixie \u00b7 CVSS 8.2",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>fastnetmon</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6725-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92693\">CVE-2026-92693</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92695\">CVE-2026-92695</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92698\">CVE-2026-92698</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92697\">CVE-2026-92697</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93424\">CVE-2026-93424</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> fastnetmon 1.2.9-0+deb13u2 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>fastnetmon</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6725-1 \u00b7 Issued: December 20, 2026</p>\n<p>Multiple security issues have been discovered in FastNetMon, a fast DDoS analyser: Malformed Netflow/sFlow traffic could result in denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92693\">CVE-2026-92693</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92695\">CVE-2026-92695</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92698\">CVE-2026-92698</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92697\">CVE-2026-92697</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93424\">CVE-2026-93424</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> fastnetmon 1.2.9-0+deb13u2 (trixie)</p>",
   "id": "DSA-6725-1",
   "stream": "DSA",
   "package": "fastnetmon",
@@ -99,12 +99,12 @@
   ],
   "worst_cvss": 8.2,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple security issues have been discovered in FastNetMon, a fast DDoS analyser: Malformed Netflow/sFlow traffic could result in denial of service.",
   "cve_total": 6
  },
  {
   "title": "Latest \u00b7 symfony \u00b7 trixie \u00b7 CVSS 9.2",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>symfony</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6724-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149647\">CVE-2026-149647</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149609\">CVE-2026-149609</a></li>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149613\">CVE-2026-149613</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149628\">CVE-2026-149628</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149603\">CVE-2026-149603</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 51 more CVEs</p>\n<p><strong>Fixed packages:</strong> symfony 6.4.53+dfsg-0+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>symfony</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6724-1 \u00b7 Issued: December 20, 2026</p>\n<p>Multiple vulnerabilities have been found in the Symfony PHP framework which could lead to informatiion disclosure, cache poisoning, HTTP request smuggling, session fixation, spoofing, denial of service, a bypass of access restrictions or impersonation attacks.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149647\">CVE-2026-149647</a></li>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149609\">CVE-2026-149609</a></li>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149613\">CVE-2026-149613</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149628\">CVE-2026-149628</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149603\">CVE-2026-149603</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 51 more CVEs</p>\n<p><strong>Fixed packages:</strong> symfony 6.4.53+dfsg-0+deb13u1 (trixie)</p>",
   "id": "DSA-6724-1",
   "stream": "DSA",
   "package": "symfony",
@@ -143,7 +143,7 @@
   ],
   "worst_cvss": 9.2,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple vulnerabilities have been found in the Symfony PHP framework which could lead to informatiion disclosure, cache poisoning, HTTP request smuggling, session fixation, spoofing, denial of service, a bypass of access restrictions or impersonation attacks.",
   "cve_total": 56
  },
  {

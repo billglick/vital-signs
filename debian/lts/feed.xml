@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 19:47:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:47:52 +0000</lastBuildDate>
 <item>
 <title>LTS · libwebsockets · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5001-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:libwebsockets</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 · Issued: December 21, 2026</p>
+<p>Multiple vulnerabilities were found in libwebsockets, a lightweight C library for WebSocket and HTTP clients and servers, which could result in denial of service or possibly the execution of arbitrary code.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2026-19773</li>
 <li>CVSS 7.5 · CVE-2025-11678</li>
@@ -36,6 +37,7 @@
 <category>bookworm</category>
 <category>pkg:chromium</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>chromium</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5000-1 · Issued: December 21, 2026</p>
+<p>Security issues were discovered in Chromium which could result in the execution of arbitrary code, denial of service, or information disclosure.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.6 · CVE-2026-121035</li>
 <li>CVSS 9.6 · CVE-2026-121185</li>
@@ -57,6 +59,7 @@
 <category>bookworm</category>
 <category>pkg:flatpak</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>flatpak</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4999-1 · Issued: December 21, 2026</p>
+<p>Multiple security vulnerabilities were discovered in Flatpak, an application deployment framework for desktop apps.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2026-96275</li>
 <li>CVSS 8.2 · CVE-2026-133842</li>
@@ -78,6 +81,7 @@
 <category>bookworm</category>
 <category>pkg:bubblewrap</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>bubblewrap</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4998-1 · Issued: December 21, 2026</p>
+<p>A security hole was found in bubblewrap, an utility to launch unprivileged containers. This vulnerability affects Flatpak if a malicious or compromised app is used, and potentially affects other app frameworks that work in a similar way.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2026-87766</li>
 </ul>
@@ -94,6 +98,7 @@
 <category>bookworm</category>
 <category>pkg:davical</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>davical</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4997-1 · Issued: December 20, 2026</p>
+<p>Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.</p>
 <p><strong>Fixed packages:</strong> davical 1.1.12-2+deb12u1 (bookworm)</p>
 <p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>

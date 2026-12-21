@@ -1,5 +1,55 @@
 [
  {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.3 \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120680 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99891\">CVE-2026-99891</a> \u2014 kernel: kernel: ceph: Denial of Service via integer wrap in ceph_mdsmap_decode()</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139120\">CVE-2026-139120</a> \u2014 kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146213\">CVE-2026-146213</a> \u2014 kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74744\">CVE-2026-74744</a> \u2014 kernel: ipvlan: inherit needed_headroom and needed_tailroom from phy_dev</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89656\">CVE-2026-89656</a> \u2014 kernel: libceph: reject buckets with mismatched CRUSH ids</li>\n</ul>\n<p class=\"cve-more\">\u2026and 61 more CVEs</p>\n<p><strong>Fixed packages:</strong> kernel 6.12.0-264.29.1.el10_3</p>",
+  "id": "RHSA-2026:120680",
+  "severity": "Important",
+  "synopsis": "kernel security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:120680",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Mon, 21 Dec 2026 20:14:46 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-99891",
+    "title": "kernel: kernel: ceph: Denial of Service via integer wrap in ceph_mdsmap_decode()",
+    "cvss": 9.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-99891"
+   },
+   {
+    "id": "CVE-2026-139120",
+    "title": "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization",
+    "cvss": 9.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-139120"
+   },
+   {
+    "id": "CVE-2026-146213",
+    "title": "kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling",
+    "cvss": 9.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-146213"
+   },
+   {
+    "id": "CVE-2026-74744",
+    "title": "kernel: ipvlan: inherit needed_headroom and needed_tailroom from phy_dev",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-74744"
+   },
+   {
+    "id": "CVE-2026-89656",
+    "title": "kernel: libceph: reject buckets with mismatched CRUSH ids",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-89656"
+   }
+  ],
+  "worst_cvss": 9.8,
+  "fixed_packages": [
+   "kernel 6.12.0-264.29.1.el10_3"
+  ],
+  "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "kernel",
+  "cve_total": 66
+ },
+ {
   "title": "Important \u00b7 dovecot \u00b7 RHEL 9.6 EUS \u00b7 CVSS 9.1",
   "body_html": "<p><strong>Important</strong> security update for <strong>dovecot</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:120675 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42007\">CVE-2026-42007</a> \u2014 dovecot: Dovecot: Arbitrary Code Execution via Sieve editheader use-after-free</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27852\">CVE-2026-27852</a> \u2014 dovecot: Dovecot: Denial of service via crafted email headers</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33605\">CVE-2026-33605</a> \u2014 dovecot: Dovecot: Denial of Service in ManageSieve login process</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-40019\">CVE-2026-40019</a> \u2014 dovecot: Dovecot: Denial of Service via truncated quoted argument in ManageSieve</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42391\">CVE-2026-42391</a> \u2014 dovecot: Dovecot: Denial of Service via IMAP ID command with excessive parameters</li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> dovecot 2.3.16-15.el9_6.9</p>",
   "id": "RHSA-2026:120675",

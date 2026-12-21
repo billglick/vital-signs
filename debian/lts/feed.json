@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 libwebsockets \u00b7 bookworm \u00b7 CVSS 9.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19773\">CVE-2026-19773</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11678\">CVE-2025-11678</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95114\">CVE-2026-95114</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95115\">CVE-2026-95115</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11677\">CVE-2025-11677</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 \u00b7 Issued: December 21, 2026</p>\n<p>Multiple vulnerabilities were found in libwebsockets, a lightweight C library for WebSocket and HTTP clients and servers, which could result in denial of service or possibly the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19773\">CVE-2026-19773</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11678\">CVE-2025-11678</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95114\">CVE-2026-95114</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95115\">CVE-2026-95115</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11677\">CVE-2025-11677</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>",
   "id": "DLA-5001-1",
   "stream": "DLA",
   "package": "libwebsockets",
@@ -40,12 +40,12 @@
   ],
   "worst_cvss": 9.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple vulnerabilities were found in libwebsockets, a lightweight C library for WebSocket and HTTP clients and servers, which could result in denial of service or possibly the execution of arbitrary code.\n\nCVE-2025-11677\n\nThe server handshake could free the request headers and then compare an upgrade string that still pointed into them. A client that reused a keep-alive connection and then requested an upgrade other than WebSocket or cleartext HTTP/2 could trigger a use-after-free.\n\nCVE-2025-11678\n\nThe async DNS label parser could check a label against the space left for the name and still omit bytes already copied. A response made of several short labels could write past the end of the name buffer. This code is only built when LWS_WITH_SYS_ASYNC_DNS is enabled at compile time, which is not the case for Debian 12 bookworm's packages. The fix is included for users who build from the Debian source with that option enabled.\n\nCVE-2026-10650\n\nThe SSH packet parser could accept a packet length and allocate from that length. A very large length could exhaust memory. Plugins are not built for Debian 12 bookworm's packages, so the binary packages are not affected. The fix is included for users who build from the Debian source with plugins enabled.\n\nCVE-2026-19773\n\nWhen an HTTP/2 header was decoded, a byte could be stored before the code checked that the header buffer still had room. A long header value could write past the end of that buffer.\n\nCVE-2026-95114\n\nThe incremental JSON parser could update its array index and only then check the index stack.",
   "cve_total": 6
  },
  {
   "title": "LTS \u00b7 chromium \u00b7 bookworm \u00b7 CVSS 9.6",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>chromium</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5000-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121035\">CVE-2026-121035</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121185\">CVE-2026-121185</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121189\">CVE-2026-121189</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-153128\">CVE-2026-153128</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-153232\">CVE-2026-153232</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 21 more CVEs</p>\n<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>chromium</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5000-1 \u00b7 Issued: December 21, 2026</p>\n<p>Security issues were discovered in Chromium which could result in the execution of arbitrary code, denial of service, or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121035\">CVE-2026-121035</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121185\">CVE-2026-121185</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-121189\">CVE-2026-121189</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-153128\">CVE-2026-153128</a></li>\n<li>CVSS 9.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-153232\">CVE-2026-153232</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 21 more CVEs</p>\n<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb12u1 (bookworm)</p>",
   "id": "DLA-5000-1",
   "stream": "DLA",
   "package": "chromium",
@@ -84,12 +84,12 @@
   ],
   "worst_cvss": 9.6,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Security issues were discovered in Chromium which could result in the execution of arbitrary code, denial of service, or information disclosure.",
   "cve_total": 26
  },
  {
   "title": "LTS \u00b7 flatpak \u00b7 bookworm \u00b7 CVSS 8.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>flatpak</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4999-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96275\">CVE-2026-96275</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133842\">CVE-2026-133842</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96280\">CVE-2026-96280</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-90616\">CVE-2026-90616</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96808\">CVE-2026-96808</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> flatpak 1.16.6-1~deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>flatpak</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4999-1 \u00b7 Issued: December 21, 2026</p>\n<p>Multiple security vulnerabilities were discovered in Flatpak, an application deployment framework for desktop apps.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96275\">CVE-2026-96275</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133842\">CVE-2026-133842</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96280\">CVE-2026-96280</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-90616\">CVE-2026-90616</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96808\">CVE-2026-96808</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> flatpak 1.16.6-1~deb12u1 (bookworm)</p>",
   "id": "DLA-4999-1",
   "stream": "DLA",
   "package": "flatpak",
@@ -128,12 +128,12 @@
   ],
   "worst_cvss": 8.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple security vulnerabilities were discovered in Flatpak, an application deployment framework for desktop apps.\n\nThe Debian LTS team decided to follow the approach taken in Debian 13 trixie (aka. stable), that is: backport Flatpak 1.16, rather than backporting individual patches. Thus version 1.16.6-1~deb12u1 is based on version 1.16.6-1~deb13u5 currently in trixie, with minor adjustments for bookworm.",
   "cve_total": 17
  },
  {
   "title": "LTS \u00b7 bubblewrap \u00b7 bookworm \u00b7 CVSS 8.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>bubblewrap</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4998-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87766\">CVE-2026-87766</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> bubblewrap 0.12.0-1~deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>bubblewrap</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4998-1 \u00b7 Issued: December 21, 2026</p>\n<p>A security hole was found in bubblewrap, an utility to launch unprivileged containers. This vulnerability affects Flatpak if a malicious or compromised app is used, and potentially affects other app frameworks that work in a similar way.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-87766\">CVE-2026-87766</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> bubblewrap 0.12.0-1~deb12u1 (bookworm)</p>",
   "id": "DLA-4998-1",
   "stream": "DLA",
   "package": "bubblewrap",
@@ -156,12 +156,12 @@
   ],
   "worst_cvss": 8.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "A security hole was found in bubblewrap, an utility to launch unprivileged containers. This vulnerability affects Flatpak if a malicious or compromised app is used, and potentially affects other app frameworks that work in a similar way.\n\nCVE-2026-87766\n\nDuring sandbox setup, creating files or directories under the new root can follow a parent symlink onto the host via /oldroot, writing attacker-chosen paths outside the sandbox as the launching user. This happens before the sandboxed process starts.",
   "cve_total": 1
  },
  {
   "title": "LTS \u00b7 davical \u00b7 bookworm",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>davical</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4997-1 \u00b7 Issued: December 20, 2026</p>\n<p><strong>Fixed packages:</strong> davical 1.1.12-2+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>davical</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4997-1 \u00b7 Issued: December 20, 2026</p>\n<p>Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.</p>\n<p><strong>Fixed packages:</strong> davical 1.1.12-2+deb12u1 (bookworm)</p>",
   "id": "DLA-4997-1",
   "stream": "DLA",
   "package": "davical",
@@ -179,7 +179,7 @@
   "cves": [],
   "worst_cvss": null,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.",
   "cve_total": 0
  },
  {

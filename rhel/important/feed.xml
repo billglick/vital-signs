@@ -4,7 +4,27 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 19:47:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:47:30 +0000</lastBuildDate>
+<item>
+<title>Important · kernel · RHEL 10.3 · CVSS 9.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120680</link>
+<guid isPermaLink="false">RHSA-2026:120680</guid>
+<pubDate>Mon, 21 Dec 2026 20:14:46 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120680 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-99891 — kernel: kernel: ceph: Denial of Service via integer wrap in ceph_mdsmap_decode()</li>
+<li>CVSS 9.8 · CVE-2026-139120 — kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization</li>
+<li>CVSS 9.8 · CVE-2026-146213 — kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling</li>
+<li>CVSS 8.8 · CVE-2026-74744 — kernel: ipvlan: inherit needed_headroom and needed_tailroom from phy_dev</li>
+<li>CVSS 8.8 · CVE-2026-89656 — kernel: libceph: reject buckets with mismatched CRUSH ids</li>
+</ul>
+<p class="cve-more">…and 61 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel 6.12.0-264.29.1.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · dovecot · RHEL 9.6 EUS · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120675</link>
