@@ -1,5 +1,59 @@
 [
  {
+  "title": "Medium \u00b7 krb5 \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 8.6",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>krb5</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9887-1 \u00b7 Issued: December 18, 2026</p>\n<p>Several security issues were fixed in Kerberos.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144714\">CVE-2026-144714</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 8.6 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137717\">CVE-2026-137717</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144713\">CVE-2026-144713</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-144716\">CVE-2026-144716</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131918\">CVE-2026-131918</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> krb5 1.22.1-3ubuntu2.2 (stonking), krb5 1.22.1-2ubuntu4.4 (resolute), krb5 1.20.1-6ubuntu2.13 (noble), krb5 1.19.2-2ubuntu0.13 (jammy)</p>",
+  "id": "USN-9887-1",
+  "package": "krb5",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "krb5 1.22.1-3ubuntu2.2 (stonking)",
+   "krb5 1.22.1-2ubuntu4.4 (resolute)",
+   "krb5 1.20.1-6ubuntu2.13 (noble)",
+   "krb5 1.19.2-2ubuntu0.13 (jammy)"
+  ],
+  "date": "2026-12-18",
+  "pubDate": "Fri, 18 Dec 2026 19:56:39 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9887-1",
+  "cves": [
+   {
+    "id": "CVE-2026-144714",
+    "priority": "medium",
+    "cvss": 8.6
+   },
+   {
+    "id": "CVE-2026-137717",
+    "priority": "medium",
+    "cvss": 8.6
+   },
+   {
+    "id": "CVE-2026-144713",
+    "priority": "medium",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-144716",
+    "priority": "medium",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-131918",
+    "priority": "medium",
+    "cvss": 5.3
+   }
+  ],
+  "worst_cvss": 8.6,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Several security issues were fixed in Kerberos.",
+  "cve_total": 6
+ },
+ {
   "title": "Medium \u00b7 curl \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 9.1",
   "body_html": "<p><strong>Medium</strong> security update for <strong>curl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9886-1 \u00b7 Issued: December 18, 2026</p>\n<p>Several security issues were fixed in curl.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-8926\">CVE-2026-8926</a> \u2014 Ubuntu priority: low</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111482\">CVE-2026-111482</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124334\">CVE-2026-124334</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111878\">CVE-2026-111878</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124333\">CVE-2026-124333</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 7 more CVEs</p>\n<p><strong>Fixed packages:</strong> curl 8.20.0-2ubuntu11.2 (stonking), curl 8.18.0-1ubuntu2.9 (resolute), curl 8.5.0-2ubuntu10.17 (noble), curl 7.81.0-1ubuntu1.32 (jammy)</p>",
   "id": "USN-9886-1",

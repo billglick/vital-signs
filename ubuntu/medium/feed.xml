@@ -4,7 +4,32 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 21 Dec 2026 13:47:57 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>Medium · krb5 · stonking, resolute, noble, jammy · CVSS 8.6</title>
+<link>https://ubuntu.com/security/notices/USN-9887-1</link>
+<guid isPermaLink="false">USN-9887-1</guid>
+<pubDate>Fri, 18 Dec 2026 19:56:39 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:krb5</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>krb5</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9887-1 · Issued: December 18, 2026</p>
+<p>Several security issues were fixed in Kerberos.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.6 · CVE-2026-144714 — Ubuntu priority: medium</li>
+<li>CVSS 8.6 · CVE-2026-137717 — Ubuntu priority: medium</li>
+<li>CVSS 8.2 · CVE-2026-144713 — Ubuntu priority: medium</li>
+<li>CVSS 6.3 · CVE-2026-144716 — Ubuntu priority: medium</li>
+<li>CVSS 5.3 · CVE-2026-131918 — Ubuntu priority: medium</li>
+</ul>
+<p class="cve-more">…and 1 more CVE</p>
+<p><strong>Fixed packages:</strong> krb5 1.22.1-3ubuntu2.2 (stonking), krb5 1.22.1-2ubuntu4.4 (resolute), krb5 1.20.1-6ubuntu2.13 (noble), krb5 1.19.2-2ubuntu0.13 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Medium · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
 <link>https://ubuntu.com/security/notices/USN-9886-1</link>
@@ -1045,91 +1070,6 @@
 <li>CVSS 6.4 · CVE-2026-147322 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> pango1.0 1.58.0-1ubuntu0.1 (stonking), pango1.0 1.57.0-1ubuntu0.1 (resolute), pango1.0 1.52.1+ds-1ubuntu0.24.04.1 (noble), pango1.0 1.50.6+ds-2ubuntu1.1 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · nginx · resolute, noble, jammy · CVSS 6.5</title>
-<link>https://ubuntu.com/security/notices/USN-9796-1</link>
-<guid isPermaLink="false">USN-9796-1</guid>
-<pubDate>Mon, 14 Dec 2026 14:24:27 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:nginx</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>nginx</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9796-1 · Issued: December 14, 2026</p>
-<p>Several security issues were fixed in nginx.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.5 · CVE-2026-141128 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-132779 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-141133 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-141132 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-137663 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 1 more CVE</p>
-<p><strong>Fixed packages:</strong> nginx 1.28.3-2ubuntu1.16 (resolute), nginx 1.24.0-2ubuntu7.23 (noble), nginx 1.18.0-6ubuntu14.25 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · binutils · resolute, noble · CVSS 5.1</title>
-<link>https://ubuntu.com/security/notices/USN-9794-1</link>
-<guid isPermaLink="false">USN-9794-1</guid>
-<pubDate>Mon, 14 Dec 2026 14:23:42 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>pkg:binutils</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>binutils</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9794-1 · Issued: December 14, 2026</p>
-<p>GNU binutils could be made to overwrite another user&#x27;s files.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.1 · CVE-2026-140038 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> binutils 2.46-3ubuntu2.2 (resolute), binutils 2.42-4ubuntu2.12 (noble)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · mbedtls · resolute, noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9795-1</link>
-<guid isPermaLink="false">USN-9795-1</guid>
-<pubDate>Mon, 14 Dec 2026 14:22:53 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:mbedtls</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>mbedtls</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9795-1 · Issued: December 14, 2026</p>
-<p>Several security issues were fixed in Mbed TLS.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-93843 — Ubuntu priority: medium</li>
-<li>CVE-2026-90475 — Ubuntu priority: medium</li>
-<li>CVE-2026-93777 — Ubuntu priority: medium</li>
-<li>CVE-2026-90470 — Ubuntu priority: medium</li>
-<li>CVE-2026-50582 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 3 more CVEs</p>
-<p><strong>Fixed packages:</strong> mbedtls 3.6.5-0.1ubuntu2+esm3 (resolute), mbedtls 2.28.8-1ubuntu0.1~esm4 (noble), mbedtls 2.28.0-1ubuntu0.1~esm4 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · gcc-11, gcc-12 · resolute, noble, jammy · CVSS 7.7</title>
-<link>https://ubuntu.com/security/notices/USN-9793-1</link>
-<guid isPermaLink="false">USN-9793-1</guid>
-<pubDate>Mon, 14 Dec 2026 14:03:06 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:gcc-11, gcc-12</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gcc-11, gcc-12</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9793-1 · Issued: December 14, 2026</p>
-<p>GCC could be made to crash or run programs.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.7 · CVE-2026-95619 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> gcc-11 11.5.0-11ubuntu2.2 (resolute), gcc-11 11.5.0-1ubuntu1~24.04.3 (noble), gcc-11 11.4.0-1ubuntu1~22.04.5 (jammy), gcc-12 12.3.0-1ubuntu1~22.04.5 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

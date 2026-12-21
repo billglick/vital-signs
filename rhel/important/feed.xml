@@ -4,7 +4,254 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 13:47:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:48:00 +0000</lastBuildDate>
+<item>
+<title>Important · sqlite · RHEL 8.10</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120404</link>
+<guid isPermaLink="false">RHSA-2026:120404</guid>
+<pubDate>Mon, 21 Dec 2026 14:32:33 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sqlite</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120404 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · net-snmp · RHEL 10.3</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120308</link>
+<guid isPermaLink="false">RHSA-2026:120308</guid>
+<pubDate>Mon, 21 Dec 2026 14:17:58 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>net-snmp</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120308 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · buildah · RHEL 9.9</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119900</link>
+<guid isPermaLink="false">RHSA-2026:119900</guid>
+<pubDate>Mon, 21 Dec 2026 14:11:42 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>buildah</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119900 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · criu · RHEL 9.8 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120307</link>
+<guid isPermaLink="false">RHSA-2026:120307</guid>
+<pubDate>Mon, 21 Dec 2026 13:38:47 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>criu</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120307 · Issued: December 21, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · criu · RHEL 10.3 · CVSS 7.9</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120230</link>
+<guid isPermaLink="false">RHSA-2026:120230</guid>
+<pubDate>Mon, 21 Dec 2026 13:01:52 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:criu</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>criu</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120230 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.9 · CVE-2026-119614 — criu: criu: external mount key delimiter injection allows host path bind-mount on restore</li>
+</ul>
+<p><strong>Fixed packages:</strong> criu 4.2-10.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel · RHEL 9.8 EUS · CVSS 9.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120197</link>
+<guid isPermaLink="false">RHSA-2026:120197</guid>
+<pubDate>Mon, 21 Dec 2026 12:37:30 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120197 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
+<li>CVSS 7.8 · CVE-2026-90049 — kernel: net: skbuff: don&#x27;t skb_tx_error() the source skb in skb_zerocopy()</li>
+<li>CVSS 7.8 · CVE-2026-90435 — kernel: RDMA/mlx5: Fix integer overflow of user QP buffer size</li>
+<li>CVSS 7.8 · CVE-2026-143113 — kernel: kernel: Out-of-bounds write via malformed RSA CRT key parameters in CAAM driver</li>
+<li>CVSS 7.8 · CVE-2026-143204 — kernel: kernel: Denial of service via invalid TCP socket state transitions</li>
+</ul>
+<p class="cve-more">…and 22 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel 5.14.0-687.77.1.el9_8</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · sssd · RHEL 10.3 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120002</link>
+<guid isPermaLink="false">RHSA-2026:120002</guid>
+<pubDate>Mon, 21 Dec 2026 11:11:03 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:sssd</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sssd</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120002 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-146567 — sssd: Idp provider maps Entra ID groups by displayName, allowing tenant members to match privileged local groups</li>
+</ul>
+<p><strong>Fixed packages:</strong> sssd 2.13.1-3.el10_3.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · postgresql-odbc · RHEL 9.8 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120168</link>
+<guid isPermaLink="false">RHSA-2026:120168</guid>
+<pubDate>Mon, 21 Dec 2026 10:48:04 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:postgresql-odbc</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql-odbc</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120168 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-120057 — postgresql-odbc: postgresql-odbc: arbitrary code execution via buffer overflow in large-object read</li>
+<li>CVSS 7.5 · CVE-2026-120058 — postgresql-odbc: postgresql-odbc: Arbitrary code execution via heap buffer overflow during cursor fetch</li>
+<li>CVSS 7.5 · CVE-2026-120061 — postgresql-odbc: postgresql-odbc: Memory corruption via malformed SQL escape sequences</li>
+<li>CVSS 7.5 · CVE-2026-120064 — psqlodbc: psqlodbc: Arbitrary code execution via unvalidated column and row indexes</li>
+<li>CVSS 7.1 · CVE-2026-120065 — postgresql-odbc: postgresql-odbc: SQL injection via unescaped column names in updatable cursors</li>
+</ul>
+<p><strong>Fixed packages:</strong> postgresql-odbc 12.02.0000-7.el9_8</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel · RHEL 8.10 · CVSS 9.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120187</link>
+<guid isPermaLink="false">RHSA-2026:120187</guid>
+<pubDate>Mon, 21 Dec 2026 10:42:25 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120187 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-146213 — kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling</li>
+<li>CVSS 8.8 · CVE-2026-89656 — kernel: libceph: reject buckets with mismatched CRUSH ids</li>
+<li>CVSS 8.8 · CVE-2026-143511 — kernel: kernel: Out-of-bounds data access via integer overflow in NVMe target file backend</li>
+<li>CVSS 8.1 · CVE-2026-98251 — kernel: openvswitch: avoid reallocating confirmed conntrack labels</li>
+<li>CVSS 8.1 · CVE-2026-99590 — kernel: kernel: Ceph: out-of-bounds write via oversized inline data</li>
+</ul>
+<p class="cve-more">…and 26 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel 4.18.0-553.201.1.el8_10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · samba · RHEL 10.3 · CVSS 8.3</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119886</link>
+<guid isPermaLink="false">RHSA-2026:119886</guid>
+<pubDate>Mon, 21 Dec 2026 10:16:26 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:samba</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>samba</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119886 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.3 · CVE-2026-120972 — samba: SMB reauthentication can change the user of an existing session</li>
+<li>CVSS 7.4 · CVE-2026-126983 — samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>
+<li>CVSS 4.9 · CVE-2026-120378 — samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>
+</ul>
+<p><strong>Fixed packages:</strong> samba 4.24.5-102.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · nodejs:24 · RHEL 9.9 · CVSS 8.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119872</link>
+<guid isPermaLink="false">RHSA-2026:119872</guid>
+<pubDate>Mon, 21 Dec 2026 10:15:36 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:24</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119872 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · CVE-2026-143942 — nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>
+<li>CVSS 7.5 · CVE-2026-143941 — nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>
+<li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
+<li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
+</ul>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · thunderbird · RHEL 9.9 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119883</link>
+<guid isPermaLink="false">RHSA-2026:119883</guid>
+<pubDate>Mon, 21 Dec 2026 10:15:17 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:thunderbird</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>thunderbird</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119883 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-144689 — rnp: rnp: Denial of service via heap-based buffer overflow during DSA signature verification</li>
+<li>CVSS 7.5 · CVE-2026-144690 — rnp: RNP: Information disclosure via cryptographic decryption oracle</li>
+<li>CVSS 7.5 · CVE-2026-144697 — rnp: rnp: Denial of service via unbounded decompression of compressed data packets</li>
+</ul>
+<p><strong>Fixed packages:</strong> thunderbird 153.9.0-2.el9_9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1 · RHEL 9.9 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119865</link>
+<guid isPermaLink="false">RHSA-2026:119865</guid>
+<pubDate>Mon, 21 Dec 2026 10:12:56 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:gstreamer1</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119865 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-145199 — gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1 1.22.12-3.el9_9.2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel-rt · RHEL 8.10 · CVSS 9.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120186</link>
+<guid isPermaLink="false">RHSA-2026:120186</guid>
+<pubDate>Mon, 21 Dec 2026 10:08:01 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:kernel-rt</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel-rt</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120186 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-146213 — kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling</li>
+<li>CVSS 8.8 · CVE-2026-89656 — kernel: libceph: reject buckets with mismatched CRUSH ids</li>
+<li>CVSS 8.8 · CVE-2026-143511 — kernel: kernel: Out-of-bounds data access via integer overflow in NVMe target file backend</li>
+<li>CVSS 8.1 · CVE-2026-98251 — kernel: openvswitch: avoid reallocating confirmed conntrack labels</li>
+<li>CVSS 8.1 · CVE-2026-99590 — kernel: kernel: Ceph: out-of-bounds write via oversized inline data</li>
+</ul>
+<p class="cve-more">…and 26 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel-rt 4.18.0-553.201.1.rt7.542.el8_10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · httpd · RHEL 10.3 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119902</link>
+<guid isPermaLink="false">RHSA-2026:119902</guid>
+<pubDate>Mon, 21 Dec 2026 09:20:24 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:httpd</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>httpd</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119902 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-130807 — httpd: mod_ssl UAF in connection shutdown with HTTP/2</li>
+<li>CVSS 7.4 · CVE-2026-121991 — httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient</li>
+<li>CVSS 5.9 · CVE-2026-106165 — httpd: mod_ssl HTTP/2 per-location authentication bypass</li>
+</ul>
+<p><strong>Fixed packages:</strong> httpd 2.4.63-20.el10_3.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · python3.12-urllib3 · RHEL 9.9 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119877</link>
+<guid isPermaLink="false">RHSA-2026:119877</guid>
+<pubDate>Mon, 21 Dec 2026 09:11:11 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:python3.12-urllib3</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>python3.12-urllib3</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119877 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-97689 — urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser</li>
+<li>CVSS 7.4 · CVE-2026-97687 — urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override</li>
+</ul>
+<p><strong>Fixed packages:</strong> python3.12-urllib3 1.26.19-7.el9_9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · samba · RHEL 8.10 · CVSS 8.3</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119885</link>
