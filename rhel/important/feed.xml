@@ -4,7 +4,53 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 01:47:28 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 02:47:33 +0000</lastBuildDate>
+<item>
+<title>Important · gstreamer1-plugins-good · RHEL 10.0 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119842</link>
+<guid isPermaLink="false">RHSA-2026:119842</guid>
+<pubDate>Mon, 21 Dec 2026 02:40:01 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:gstreamer1-plugins-good</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119842 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-135214 — gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>
+<li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.24.11-1.el10_0.9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · net-snmp · RHEL 9.9 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119824</link>
+<guid isPermaLink="false">RHSA-2026:119824</guid>
+<pubDate>Mon, 21 Dec 2026 02:39:46 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:net-snmp</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>net-snmp</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119824 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-89147 — net-snmp: Net-SNMP: Denial of Service via unauthenticated SMUX read</li>
+</ul>
+<p><strong>Fixed packages:</strong> net-snmp 5.9.1-22.el9_9.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · qt6-qt3d · RHEL 10.0 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119840</link>
+<guid isPermaLink="false">RHSA-2026:119840</guid>
+<pubDate>Mon, 21 Dec 2026 02:30:26 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:qt6-qt3d</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>qt6-qt3d</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119840 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-111487 — qt3d: qt: arbitrary code execution via out-of-bounds write in Qt3D assimp plugin</li>
+</ul>
+<p><strong>Fixed packages:</strong> qt6-qt3d 6.8.1-1.el10_0.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · php:8.3 · RHEL 9.8 EUS · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119052</link>
@@ -2154,21 +2200,6 @@
 <li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
 </ul>
 <p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.26.7-9.el10_3.3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-bad-free · RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:113910</link>
-<guid isPermaLink="false">RHSA-2026:113910</guid>
-<pubDate>Mon, 14 Dec 2026 01:53:05 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:gstreamer1-plugins-bad-free</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:113910 · Issued: December 14, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.22.12-15.el9_9.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

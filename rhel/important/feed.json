@@ -1,5 +1,89 @@
 [
  {
+  "title": "Important \u00b7 gstreamer1-plugins-good \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119842 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135214\">CVE-2026-135214</a> \u2014 gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135216\">CVE-2026-135216</a> \u2014 gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>\n</ul>\n<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.24.11-1.el10_0.9</p>",
+  "id": "RHSA-2026:119842",
+  "severity": "Important",
+  "synopsis": "gstreamer1-plugins-good security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119842",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 02:40:01 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-135214",
+    "title": "gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-135214"
+   },
+   {
+    "id": "CVE-2026-135216",
+    "title": "gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-135216"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "gstreamer1-plugins-good 1.24.11-1.el10_0.9"
+  ],
+  "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "gstreamer1-plugins-good",
+  "cve_total": 2
+ },
+ {
+  "title": "Important \u00b7 net-snmp \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>net-snmp</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:119824 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89147\">CVE-2026-89147</a> \u2014 net-snmp: Net-SNMP: Denial of Service via unauthenticated SMUX read</li>\n</ul>\n<p><strong>Fixed packages:</strong> net-snmp 5.9.1-22.el9_9.1</p>",
+  "id": "RHSA-2026:119824",
+  "severity": "Important",
+  "synopsis": "net-snmp security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119824",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Mon, 21 Dec 2026 02:39:46 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-89147",
+    "title": "net-snmp: Net-SNMP: Denial of Service via unauthenticated SMUX read",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-89147"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "net-snmp 5.9.1-22.el9_9.1"
+  ],
+  "summary": "An update for net-snmp is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "net-snmp",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 qt6-qt3d \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>qt6-qt3d</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119840 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111487\">CVE-2026-111487</a> \u2014 qt3d: qt: arbitrary code execution via out-of-bounds write in Qt3D assimp plugin</li>\n</ul>\n<p><strong>Fixed packages:</strong> qt6-qt3d 6.8.1-1.el10_0.1</p>",
+  "id": "RHSA-2026:119840",
+  "severity": "Important",
+  "synopsis": "qt6-qt3d security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119840",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 02:30:26 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-111487",
+    "title": "qt3d: qt: arbitrary code execution via out-of-bounds write in Qt3D assimp plugin",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-111487"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "qt6-qt3d 6.8.1-1.el10_0.1"
+  ],
+  "summary": "An update for qt6-qt3d is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "qt6-qt3d",
+  "cve_total": 1
+ },
+ {
   "title": "Important \u00b7 php:8.3 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.1",
   "body_html": "<p><strong>Important</strong> security update for <strong>php:8.3</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119052 \u00b7 Issued: December 19, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-128988\">CVE-2026-128988</a> \u2014 php: Shell escaping bypass with legacy charsets can lead to command injection</li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150691\">CVE-2026-150691</a> \u2014 php: JIT memory corruption after a process is terminated during a compilation</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-8928\">CVE-2024-8928</a> \u2014 php: temporary files left behind by aborted requests can fill the disk</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151070\">CVE-2026-151070</a> \u2014 php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150387\">CVE-2026-150387</a> \u2014 php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>\n</ul>\n<p class=\"cve-more\">\u2026and 6 more CVEs</p>",
   "id": "RHSA-2026:119052",
