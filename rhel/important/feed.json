@@ -1,5 +1,55 @@
 [
  {
+  "title": "Important \u00b7 dovecot \u00b7 RHEL 9.6 EUS \u00b7 CVSS 9.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dovecot</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:120675 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42007\">CVE-2026-42007</a> \u2014 dovecot: Dovecot: Arbitrary Code Execution via Sieve editheader use-after-free</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-27852\">CVE-2026-27852</a> \u2014 dovecot: Dovecot: Denial of service via crafted email headers</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33605\">CVE-2026-33605</a> \u2014 dovecot: Dovecot: Denial of Service in ManageSieve login process</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-40019\">CVE-2026-40019</a> \u2014 dovecot: Dovecot: Denial of Service via truncated quoted argument in ManageSieve</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42391\">CVE-2026-42391</a> \u2014 dovecot: Dovecot: Denial of Service via IMAP ID command with excessive parameters</li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> dovecot 2.3.16-15.el9_6.9</p>",
+  "id": "RHSA-2026:120675",
+  "severity": "Important",
+  "synopsis": "dovecot security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:120675",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Mon, 21 Dec 2026 19:11:51 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-42007",
+    "title": "dovecot: Dovecot: Arbitrary Code Execution via Sieve editheader use-after-free",
+    "cvss": 9.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-42007"
+   },
+   {
+    "id": "CVE-2026-27852",
+    "title": "dovecot: Dovecot: Denial of service via crafted email headers",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-27852"
+   },
+   {
+    "id": "CVE-2026-33605",
+    "title": "dovecot: Dovecot: Denial of Service in ManageSieve login process",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-33605"
+   },
+   {
+    "id": "CVE-2026-40019",
+    "title": "dovecot: Dovecot: Denial of Service via truncated quoted argument in ManageSieve",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-40019"
+   },
+   {
+    "id": "CVE-2026-42391",
+    "title": "dovecot: Dovecot: Denial of Service via IMAP ID command with excessive parameters",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-42391"
+   }
+  ],
+  "worst_cvss": 9.1,
+  "fixed_packages": [
+   "dovecot 2.3.16-15.el9_6.9"
+  ],
+  "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "dovecot",
+  "cve_total": 8
+ },
+ {
   "title": "Important \u00b7 sqlite \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
   "body_html": "<p><strong>Important</strong> security update for <strong>sqlite</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120656 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154739\">CVE-2026-154739</a> \u2014 sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154740\">CVE-2026-154740</a> \u2014 sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154741\">CVE-2026-154741</a> \u2014 sqlite: sqlite: information disclosure via use-after-free in FTS5</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154742\">CVE-2026-154742</a> \u2014 sqlite: SQLite: Information disclosure via out-of-bounds read in FTS5 extension</li>\n</ul>\n<p><strong>Fixed packages:</strong> sqlite 3.34.1-13.el9_9</p>",
   "id": "RHSA-2026:120656",

@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 21 Dec 2026 19:16:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:47:47 +0000</lastBuildDate>
 <item>
 <title>Medium · jq · noble · CVSS 6.2</title>
 <link>https://ubuntu.com/security/notices/USN-9782-2</link>
@@ -1039,62 +1039,6 @@
 <li>CVSS 7.0 · CVE-2015-8239 — Ubuntu priority: low</li>
 </ul>
 <p><strong>Fixed packages:</strong> sudo 1.9.17p2-7ubuntu5.1 (stonking), sudo 1.9.17p2-1ubuntu3.3 (resolute), sudo 1.9.15p5-3ubuntu5.24.04.5 (noble), sudo 1.9.9-1ubuntu2.8 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · rust-coreutils · resolute, noble · CVSS 4.4</title>
-<link>https://ubuntu.com/security/notices/USN-9800-1</link>
-<guid isPermaLink="false">USN-9800-1</guid>
-<pubDate>Mon, 14 Dec 2026 19:42:05 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>pkg:rust-coreutils</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>rust-coreutils</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9800-1 · Issued: December 14, 2026</p>
-<p>uutils coreutils could provide incorrect identity information.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 4.4 · CVE-2026-35370 — Ubuntu priority: medium</li>
-<li>CVSS 3.3 · CVE-2026-35371 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> rust-coreutils 0.10.0-1ubuntu2~26.04.2 (resolute), rust-coreutils 0.0.24-2ubuntu0.1~esm1 (noble)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · openrefine · jammy · CVSS 6.5</title>
-<link>https://ubuntu.com/security/notices/USN-9801-1</link>
-<guid isPermaLink="false">USN-9801-1</guid>
-<pubDate>Mon, 14 Dec 2026 19:27:40 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>jammy</category>
-<category>pkg:openrefine</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>openrefine</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9801-1 · Issued: December 14, 2026</p>
-<p>OpenRefine could be made to expose sensitive information over the network.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.5 · CVE-2022-41401 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> openrefine 3.5.2-1ubuntu0.1~esm2 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · opencv · resolute, noble, jammy · CVSS 5.5</title>
-<link>https://ubuntu.com/security/notices/USN-9799-1</link>
-<guid isPermaLink="false">USN-9799-1</guid>
-<pubDate>Mon, 14 Dec 2026 19:18:02 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:opencv</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>opencv</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9799-1 · Issued: December 14, 2026</p>
-<p>Several security issues were fixed in OpenCV.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-135290 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-137083 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> opencv 4.10.0+dfsg-7ubuntu5+esm1 (resolute), opencv 4.6.0+dfsg-13.1ubuntu1+esm1 (noble), opencv 4.5.4+dfsg-9ubuntu4+esm2 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

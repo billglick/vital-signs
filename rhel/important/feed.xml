@@ -4,7 +4,27 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 18:47:56 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:47:27 +0000</lastBuildDate>
+<item>
+<title>Important · dovecot · RHEL 9.6 EUS · CVSS 9.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:120675</link>
+<guid isPermaLink="false">RHSA-2026:120675</guid>
+<pubDate>Mon, 21 Dec 2026 19:11:51 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:dovecot</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dovecot</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:120675 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.1 · CVE-2026-42007 — dovecot: Dovecot: Arbitrary Code Execution via Sieve editheader use-after-free</li>
+<li>CVSS 7.5 · CVE-2026-27852 — dovecot: Dovecot: Denial of service via crafted email headers</li>
+<li>CVSS 7.5 · CVE-2026-33605 — dovecot: Dovecot: Denial of Service in ManageSieve login process</li>
+<li>CVSS 7.5 · CVE-2026-40019 — dovecot: Dovecot: Denial of Service via truncated quoted argument in ManageSieve</li>
+<li>CVSS 7.5 · CVE-2026-42391 — dovecot: Dovecot: Denial of Service via IMAP ID command with excessive parameters</li>
+</ul>
+<p class="cve-more">…and 3 more CVEs</p>
+<p><strong>Fixed packages:</strong> dovecot 2.3.16-15.el9_6.9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · sqlite · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:120656</link>
