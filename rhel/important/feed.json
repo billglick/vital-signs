@@ -1,5 +1,79 @@
 [
  {
+  "title": "Important \u00b7 samba \u00b7 RHEL 8.10 \u00b7 CVSS 8.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119885 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a> \u2014 samba: SMB reauthentication can change the user of an existing session</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a> \u2014 samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a> \u2014 samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 4.19.4-18.el8_10</p>",
+  "id": "RHSA-2026:119885",
+  "severity": "Important",
+  "synopsis": "samba security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119885",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Mon, 21 Dec 2026 08:56:26 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-120972",
+    "title": "samba: SMB reauthentication can change the user of an existing session",
+    "cvss": 8.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120972"
+   },
+   {
+    "id": "CVE-2026-126983",
+    "title": "samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-126983"
+   },
+   {
+    "id": "CVE-2026-120378",
+    "title": "samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup",
+    "cvss": 4.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120378"
+   }
+  ],
+  "worst_cvss": 8.3,
+  "fixed_packages": [
+   "samba 4.19.4-18.el8_10"
+  ],
+  "summary": "An update for samba is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "samba",
+  "cve_total": 3
+ },
+ {
+  "title": "Important \u00b7 container-tools:rhel8 \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>container-tools:rhel8</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119882 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78669\">CVE-2026-78669</a> \u2014 net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95508\">CVE-2026-95508</a> \u2014 libslirp: libslirp: heap buffer overflow in DHCPv6/TFTP response builders on small interface MTU</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120830\">CVE-2026-120830</a> \u2014 libslirp: libslirp: out-of-bounds heap read in icmp_forward_error() leading to information disclosure</li>\n</ul>",
+  "id": "RHSA-2026:119882",
+  "severity": "Important",
+  "synopsis": "container-tools:rhel8 security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:119882",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Mon, 21 Dec 2026 08:47:02 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-78669",
+    "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+   },
+   {
+    "id": "CVE-2026-95508",
+    "title": "libslirp: libslirp: heap buffer overflow in DHCPv6/TFTP response builders on small interface MTU",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-95508"
+   },
+   {
+    "id": "CVE-2026-120830",
+    "title": "libslirp: libslirp: out-of-bounds heap read in icmp_forward_error() leading to information disclosure",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120830"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [],
+  "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "container-tools:rhel8",
+  "cve_total": 3
+ },
+ {
   "title": "Important \u00b7 buildah \u00b7 RHEL 10.3 \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Important</strong> security update for <strong>buildah</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119898 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116591\">CVE-2026-116591</a> \u2014 github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input</li>\n</ul>\n<p><strong>Fixed packages:</strong> buildah 1.45.2-2.el10_3</p>",
   "id": "RHSA-2026:119898",

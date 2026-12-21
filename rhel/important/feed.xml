@@ -4,7 +4,39 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 08:47:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:47:30 +0000</lastBuildDate>
+<item>
+<title>Important · samba · RHEL 8.10 · CVSS 8.3</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119885</link>
+<guid isPermaLink="false">RHSA-2026:119885</guid>
+<pubDate>Mon, 21 Dec 2026 08:56:26 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:samba</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>samba</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119885 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.3 · CVE-2026-120972 — samba: SMB reauthentication can change the user of an existing session</li>
+<li>CVSS 7.4 · CVE-2026-126983 — samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>
+<li>CVSS 4.9 · CVE-2026-120378 — samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>
+</ul>
+<p><strong>Fixed packages:</strong> samba 4.19.4-18.el8_10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · container-tools:rhel8 · RHEL 8.10 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:119882</link>
+<guid isPermaLink="false">RHSA-2026:119882</guid>
+<pubDate>Mon, 21 Dec 2026 08:47:02 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>container-tools:rhel8</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119882 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-78669 — net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>
+<li>CVSS 7.4 · CVE-2026-95508 — libslirp: libslirp: heap buffer overflow in DHCPv6/TFTP response builders on small interface MTU</li>
+<li>CVSS 7.4 · CVE-2026-120830 — libslirp: libslirp: out-of-bounds heap read in icmp_forward_error() leading to information disclosure</li>
+</ul>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · buildah · RHEL 10.3 · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:119898</link>

@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 21 Dec 2026 07:48:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:47:52 +0000</lastBuildDate>
 <item>
 <title>Medium · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
 <link>https://ubuntu.com/security/notices/USN-9886-1</link>
@@ -1130,64 +1130,6 @@
 <li>CVSS 7.7 · CVE-2026-95619 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> gcc-11 11.5.0-11ubuntu2.2 (resolute), gcc-11 11.5.0-1ubuntu1~24.04.3 (noble), gcc-11 11.4.0-1ubuntu1~22.04.5 (jammy), gcc-12 12.3.0-1ubuntu1~22.04.5 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · samba · noble, jammy · CVSS 7.5</title>
-<link>https://ubuntu.com/security/notices/USN-9791-1</link>
-<guid isPermaLink="false">USN-9791-1</guid>
-<pubDate>Mon, 14 Dec 2026 09:03:49 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:samba</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>samba</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9791-1 · Issued: December 14, 2026</p>
-<p>Samba could be made to crash if it received specially crafted network traffic.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-125628 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> samba 2:4.19.5+dfsg-4ubuntu9.10 (noble), samba 2:4.15.13+dfsg-0ubuntu1.15 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · libva · resolute, noble, jammy · CVSS 6.7</title>
-<link>https://ubuntu.com/security/notices/USN-9790-1</link>
-<guid isPermaLink="false">USN-9790-1</guid>
-<pubDate>Mon, 14 Dec 2026 08:54:31 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:libva</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libva</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9790-1 · Issued: December 14, 2026</p>
-<p>Several security issues were fixed in libva.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.7 · CVE-2023-39929 — Ubuntu priority: medium</li>
-<li>CVE-2026-56438 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> libva 2.23.0-1ubuntu1.1 (resolute), libva 2.20.0-2ubuntu0.2+esm1 (noble), libva 2.14.0-1ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · uriparser · resolute, noble, jammy · CVSS 5.1</title>
-<link>https://ubuntu.com/security/notices/USN-9789-1</link>
-<guid isPermaLink="false">USN-9789-1</guid>
-<pubDate>Mon, 14 Dec 2026 08:53:57 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:uriparser</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>uriparser</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9789-1 · Issued: December 14, 2026</p>
-<p>Several security issues were fixed in uriparser.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.1 · CVE-2026-42371 — Ubuntu priority: medium</li>
-<li>CVSS 2.9 · CVE-2026-44928 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> uriparser 0.9.8+dfsg-2ubuntu0.1~esm1 (resolute), uriparser 0.9.7+dfsg-2ubuntu0.1~esm3 (noble), uriparser 0.9.6+dfsg-1ubuntu0.1~esm3 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
