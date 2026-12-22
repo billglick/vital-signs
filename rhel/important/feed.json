@@ -1,5 +1,31 @@
 [
  {
+  "title": "Important \u00b7 libtalloc \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libtalloc</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121482 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a> \u2014 libtalloc: talloc array functions truncate large element counts to 32 bits</li>\n</ul>\n<p><strong>Fixed packages:</strong> libtalloc 2.4.2-106.el10_0.1</p>",
+  "id": "RHSA-2026:121482",
+  "severity": "Important",
+  "synopsis": "libtalloc security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121482",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 13:36:29 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-151236",
+    "title": "libtalloc: talloc array functions truncate large element counts to 32 bits",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151236"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "libtalloc 2.4.2-106.el10_0.1"
+  ],
+  "summary": "An update for libtalloc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "libtalloc",
+  "cve_total": 1
+ },
+ {
   "title": "Important \u00b7 insights-core \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
   "body_html": "<p><strong>Important</strong> security update for <strong>insights-core</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121418 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85041\">CVE-2026-85041</a> \u2014 insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes</li>\n</ul>\n<p><strong>Fixed packages:</strong> insights-core 3.8.9-1.el9_9</p>",
   "id": "RHSA-2026:121418",
