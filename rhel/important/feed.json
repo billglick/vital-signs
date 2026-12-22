@@ -1,5 +1,71 @@
 [
  {
+  "title": "Important \u00b7 nodejs:22 \u00b7 RHEL 8.10 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nodejs:22</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121965 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154739\">CVE-2026-154739</a> \u2014 sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154740\">CVE-2026-154740</a> \u2014 sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>\n</ul>",
+  "id": "RHSA-2026:121965",
+  "severity": "Important",
+  "synopsis": "nodejs:22 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121965",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Tue, 22 Dec 2026 23:28:19 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-154739",
+    "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154739"
+   },
+   {
+    "id": "CVE-2026-154740",
+    "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154740"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [],
+  "summary": "An update for the nodejs:22 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "nodejs:22",
+  "cve_total": 2
+ },
+ {
+  "title": "Important \u00b7 nodejs:26 \u00b7 RHEL 8.10 \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nodejs:26</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121964 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143945\">CVE-2026-143945</a> \u2014 nodejs: Node.js: Arbitrary code execution via malformed JSON parsing</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154739\">CVE-2026-154739</a> \u2014 sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154740\">CVE-2026-154740</a> \u2014 sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>\n</ul>",
+  "id": "RHSA-2026:121964",
+  "severity": "Important",
+  "synopsis": "nodejs:26 security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121964",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Tue, 22 Dec 2026 22:55:03 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-143945",
+    "title": "nodejs: Node.js: Arbitrary code execution via malformed JSON parsing",
+    "cvss": 8.1,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143945"
+   },
+   {
+    "id": "CVE-2026-154739",
+    "title": "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154739"
+   },
+   {
+    "id": "CVE-2026-154740",
+    "title": "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-154740"
+   }
+  ],
+  "worst_cvss": 8.1,
+  "fixed_packages": [],
+  "summary": "An update for the nodejs:26 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "nodejs:26",
+  "cve_total": 3
+ },
+ {
   "title": "Important \u00b7 dbus \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.8",
   "body_html": "<p><strong>Important</strong> security update for <strong>dbus</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121649 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143951\">CVE-2026-143951</a> \u2014 dbus: dbus: privilege escalation via forged replies in libdbus</li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.12.20-8.el9_6.1</p>",
   "id": "RHSA-2026:121649",
@@ -49,6 +115,32 @@
   "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10.2 Extended Update Support",
   "package": "gstreamer1",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 dbus \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dbus</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121645 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143951\">CVE-2026-143951</a> \u2014 dbus: dbus: privilege escalation via forged replies in libdbus</li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.12.20-8.el9_8.1</p>",
+  "id": "RHSA-2026:121645",
+  "severity": "Important",
+  "synopsis": "dbus security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121645",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 19:25:08 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-143951",
+    "title": "dbus: dbus: privilege escalation via forged replies in libdbus",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143951"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "dbus 1.12.20-8.el9_8.1"
+  ],
+  "summary": "An update for dbus is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "dbus",
   "cve_total": 1
  },
  {
