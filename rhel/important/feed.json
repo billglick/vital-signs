@@ -1,5 +1,81 @@
 [
  {
+  "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121371 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145199\">CVE-2026-145199</a> \u2014 gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>\n</ul>\n<p><strong>Fixed packages:</strong> gstreamer1 1.24.11-1.el10_0.2</p>",
+  "id": "RHSA-2026:121371",
+  "severity": "Important",
+  "synopsis": "gstreamer1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121371",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 07:15:40 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145199",
+    "title": "gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145199"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "gstreamer1 1.24.11-1.el10_0.2"
+  ],
+  "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "gstreamer1",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 tigervnc \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>tigervnc</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121338 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-109091\">CVE-2026-109091</a> \u2014 xorg: X.Org Server EDID DS_RANGES Out-Of-Bounds Write</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-109092\">CVE-2026-109092</a> \u2014 xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-109093\">CVE-2026-109093</a> \u2014 xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-109094\">CVE-2026-109094</a> \u2014 xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-109096\">CVE-2026-109096</a> \u2014 xorg: X.Org Server XvPutImage Negative Image Size Length Bypass</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> tigervnc 1.14.1-11.el9_6.2</p>",
+  "id": "RHSA-2026:121338",
+  "severity": "Important",
+  "synopsis": "tigervnc security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121338",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 06:55:20 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-109091",
+    "title": "xorg: X.Org Server EDID DS_RANGES Out-Of-Bounds Write",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-109091"
+   },
+   {
+    "id": "CVE-2026-109092",
+    "title": "xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-109092"
+   },
+   {
+    "id": "CVE-2026-109093",
+    "title": "xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-109093"
+   },
+   {
+    "id": "CVE-2026-109094",
+    "title": "xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-109094"
+   },
+   {
+    "id": "CVE-2026-109096",
+    "title": "xorg: X.Org Server XvPutImage Negative Image Size Length Bypass",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-109096"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "tigervnc 1.14.1-11.el9_6.2"
+  ],
+  "summary": "An update for tigervnc is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "tigervnc",
+  "cve_total": 7
+ },
+ {
   "title": "Important \u00b7 sssd \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
   "body_html": "<p><strong>Important</strong> security update for <strong>sssd</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121305 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146567\">CVE-2026-146567</a> \u2014 sssd: Idp provider maps Entra ID groups by displayName, allowing tenant members to match privileged local groups</li>\n</ul>\n<p><strong>Fixed packages:</strong> sssd 2.12.0-3.el10_2.3</p>",
   "id": "RHSA-2026:121305",
