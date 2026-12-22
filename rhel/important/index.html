@@ -10,39 +10,42 @@
 <meta property="og:description" content="The current Red Hat Enterprise Linux Important alerts in the Vital Signs feed, newest first; each links to the official Red Hat errata page.">
 <meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
 <meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B1712" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0E1319" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="../../branding/concept-a_icon.svg">
 <link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
 <style>
   :root {
     color-scheme: light dark;
-    /* Night Monitor — light presentation: Paper / Ink / Trace Deep */
+    /* Slate Monitor — light presentation: Paper / Slate Ink / Signal Blue.
+       No green anywhere (Bill, 2026-12-22): on a security site green reads
+       as "safe", so the default accent, links and logo trace are blue and
+       the neutrals are slate grays. */
     --bg: #F7F2E7;
     --panel: #FFFDF6;
-    --text: #14231B;
-    --muted: #4C5B52;
-    --accent: #0B7A55;          /* Trace Deep — links & trace accents on light */
+    --text: #1B2430;
+    --muted: #4B5766;
+    --accent: #1D4ED8;          /* Signal Blue — links & trace accents on light */
     --accent-hover-text: #F7F2E7;
     --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
     --critical-hover-text: #F7F2E7;
     --major: #8C6A00;           /* Golden Deep — second-highest tier ONLY (RHEL Important / Ubuntu High) */
     --major-hover-text: #F7F2E7;
-    --border: rgba(20, 35, 27, .18);
-    --code-bg: rgba(20, 35, 27, .07);
+    --border: rgba(27, 36, 48, .18);
+    --code-bg: rgba(27, 36, 48, .07);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      /* Night Monitor — dark presentation: Monitor / Paper / Phosphor */
-      --bg: #0B1712;
-      --panel: #132219;
+      /* Slate Monitor — dark presentation: Slate Monitor / Paper / Signal Blue Light */
+      --bg: #0E1319;
+      --panel: #171F29;
       --text: #F7F2E7;
-      --muted: #9DB4A8;
-      --accent: #2FE6A7;        /* Phosphor — never on Paper (1.45:1) */
-      --accent-hover-text: #0B1712;
+      --muted: #9AA8B8;
+      --accent: #6EA8FF;        /* Signal Blue Light — never on Paper */
+      --accent-hover-text: #0E1319;
       --critical: #FF5147;      /* Critical — Critical severity ONLY */
-      --critical-hover-text: #0B1712;
+      --critical-hover-text: #0E1319;
       --major: #FFDF3D;         /* Golden — second-highest tier ONLY (RHEL Important / Ubuntu High) */
-      --major-hover-text: #0B1712;
+      --major-hover-text: #0E1319;
       --border: rgba(247, 242, 231, .18);
       --code-bg: rgba(247, 242, 231, .09);
     }

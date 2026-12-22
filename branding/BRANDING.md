@@ -41,39 +41,44 @@ SVG font stack: `Archivo, Montserrat, 'Noto Sans', 'Liberation Sans', 'DejaVu Sa
 
 Site/body type recommendation: the same stack — headings in the wordmark sans, body in Noto Sans / system sans, advisory data (RHSA IDs, package versions) in a monospace (DejaVu Sans Mono / ui-monospace) where alignment helps scanning.
 
-## Palette 1 — Night Monitor *(recommended)*
+## Palette 1 — Slate Monitor *(in use)*
 
-Dark-first, straight off the patient monitor: near-black green, phosphor trace, a red reserved for Critical only, and the warm cream paper tone that runs through Bill's other brands (Flag Register, Covered Cart).
+Dark-first, straight off the patient monitor: blue-black slate, a blue trace, a red reserved for Critical only, a golden yellow for the second-highest tier, and the warm cream paper tone that runs through Bill's other brands (Flag Register, Covered Cart).
+
+This palette replaced the original green "Night Monitor" palette on 2026-12-22 at Bill's direction: on a security-advisory site, green accents risk reading as "everything is good and safe," so the default accent, links, and logo trace are blue and the neutrals are slate grays. **No green anywhere in the site palette.**
 
 | Colour | Hex | Role |
 |---|---|---|
-| Monitor | `#0B1712` | Deep base — dark-mode background, badge tile |
-| Panel | `#132219` | Raised surface on Monitor |
-| Phosphor | `#2FE6A7` | The trace on dark; primary accent on dark |
-| Trace Deep | `#0B7A55` | The trace on light (Phosphor is too light for paper) |
+| Slate Monitor | `#0E1319` | Deep base — dark-mode background, badge tile |
+| Panel | `#171F29` | Raised surface on Slate Monitor |
+| Signal Blue Light | `#6EA8FF` | The trace on dark; primary accent on dark |
+| Signal Blue | `#1D4ED8` | The trace and links on light (Signal Blue Light is too light for paper) |
 | Critical | `#FF5147` | Alert accent on dark — Critical severity only |
 | Critical Deep | `#BC241B` | Alert text/buttons on light — Critical only |
+| Golden | `#FFDF3D` | Second-highest tier on dark (RHEL Important / Ubuntu High) |
+| Golden Deep | `#8C6A00` | Second-highest tier on light |
 | Paper | `#F7F2E7` | Warm cream — light-mode background, text on dark |
-| Ink | `#14231B` | Text on Paper |
-| Muted (light / dark) | `#4C5B52` / `#9DB4A8` | Secondary text |
+| Slate Ink | `#1B2430` | Text on Paper |
+| Muted (light / dark) | `#4B5766` / `#9AA8B8` | Secondary text |
 
-**Usage:** Dark presentation: Monitor background, Paper text, Phosphor trace/accents, Critical for Critical items only. Light presentation: Paper background, Ink text, Trace Deep for the trace and links, Critical Deep for Critical items only. The red is a severity signal, never decoration — if everything is red, nothing is.
+**Usage:** Dark presentation: Slate Monitor background, Paper text, Signal Blue Light trace/accents, Critical for Critical items only, Golden for the second-highest tier only. Light presentation: Paper background, Slate Ink text, Signal Blue for the trace and links, Critical Deep for Critical items only, Golden Deep for the second-highest tier only. Red and gold are severity signals, never decoration.
 
 **WCAG contrast (computed):**
 
 | Pairing | Ratio | Grade |
 |---|---|---|
-| Paper on Monitor | 16.42 | AAA |
-| Ink on Paper | 14.63 | AAA |
-| Phosphor on Monitor | 11.35 | AAA |
-| Monitor on Phosphor (badge text) | 11.35 | AAA |
-| Muted-dark on Monitor | 8.32 | AAA |
-| Muted-light on Paper | 6.43 | AA |
-| Critical on Monitor | 5.69 | AA |
+| Paper on Slate Monitor | 16.71 | AAA |
+| Slate Ink on Paper | 14.02 | AAA |
+| Signal Blue Light on Slate Monitor | 7.73 | AAA |
+| Slate Monitor on Signal Blue Light (badge text) | 7.73 | AAA |
+| Muted-dark on Slate Monitor | 7.70 | AAA |
+| Muted-light on Paper | 6.59 | AA |
+| Critical on Slate Monitor | 5.79 | AA |
 | Critical Deep on Paper | 5.52 | AA |
 | Paper on Critical Deep (button) | 5.52 | AA |
-| Trace Deep on Paper | 4.79 | AA |
-| ⚠ Phosphor on Paper | 1.45 | **Fail — never use; use Trace Deep on light** |
+| Signal Blue on Paper | 6.00 | AA |
+| Golden on Slate Monitor | 14.10 | AAA |
+| Golden Deep on Paper | 4.50 | AA |
 
 ## Palette 2 — Telemetry
 
