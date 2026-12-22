@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 14:51:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · awscli2 · RHEL 10.0 EUS</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121562</link>
@@ -3192,36 +3192,6 @@
 <li>CVSS 5.9 · CVE-2026-146716 — rsyslog: rsyslog: heap buffer overflow in RainerScript replace() and three-argument wrap() via a 32-bit length wrap</li>
 </ul>
 <p><strong>Fixed packages:</strong> rsyslog 8.2510.0-5.el10_2.4</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-bad-free · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:114997</link>
-<guid isPermaLink="false">RHSA-2026:114997</guid>
-<pubDate>Tue, 15 Dec 2026 15:44:30 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:gstreamer1-plugins-bad-free</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:114997 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.16.1-11.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · emacs · RHEL 9.9 · CVSS 7.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115145</link>
-<guid isPermaLink="false">RHSA-2026:115145</guid>
-<pubDate>Tue, 15 Dec 2026 15:42:44 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:emacs</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>emacs</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:115145 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.1 · CVE-2026-77219 — emacs: GNU Emacs: Heap over-read leading to information disclosure via crafted image</li>
-</ul>
-<p><strong>Fixed packages:</strong> emacs 27.2-18.el9_9.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

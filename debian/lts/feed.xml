@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 14:51:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:47:35 +0000</lastBuildDate>
 <item>
 <title>LTS · djangorestframework · bookworm · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5002-1</link>
