@@ -1,5 +1,48 @@
 [
  {
+  "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 9.6 EUS",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121387 \u00b7 Issued: December 22, 2026</p>",
+  "id": "RHSA-2026:121387",
+  "severity": "Important",
+  "synopsis": "gstreamer1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121387",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 09:17:27 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "gstreamer1",
+  "cve_total": 0
+ },
+ {
+  "title": "Important \u00b7 libtalloc \u00b7 RHEL 9.9 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libtalloc</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121381 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a> \u2014 libtalloc: talloc array functions truncate large element counts to 32 bits</li>\n</ul>\n<p><strong>Fixed packages:</strong> libtalloc 2.4.4-2.el9_9</p>",
+  "id": "RHSA-2026:121381",
+  "severity": "Important",
+  "synopsis": "libtalloc security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121381",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 22 Dec 2026 08:54:22 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-151236",
+    "title": "libtalloc: talloc array functions truncate large element counts to 32 bits",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151236"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "libtalloc 2.4.4-2.el9_9"
+  ],
+  "summary": "An update for libtalloc is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "libtalloc",
+  "cve_total": 1
+ },
+ {
   "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121372 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145199\">CVE-2026-145199</a> \u2014 gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>\n</ul>\n<p><strong>Fixed packages:</strong> gstreamer1 1.22.12-3.el9_8.2</p>",
   "id": "RHSA-2026:121372",
@@ -100,6 +143,23 @@
   "product_short": "RHEL 9.6 Extended Update Support",
   "package": "tigervnc",
   "cve_total": 7
+ },
+ {
+  "title": "Important \u00b7 tigervnc \u00b7 RHEL 9.8 EUS",
+  "body_html": "<p><strong>Important</strong> security update for <strong>tigervnc</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121334 \u00b7 Issued: December 22, 2026</p>",
+  "id": "RHSA-2026:121334",
+  "severity": "Important",
+  "synopsis": "tigervnc security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121334",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 06:52:55 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "tigervnc",
+  "cve_total": 0
  },
  {
   "title": "Important \u00b7 sssd \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
