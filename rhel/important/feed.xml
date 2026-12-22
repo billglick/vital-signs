@@ -4,15 +4,76 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 09:47:35 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:47:52 +0000</lastBuildDate>
 <item>
-<title>Important · gstreamer1 · RHEL 9.6 EUS</title>
+<title>Important · kernel · RHEL 10.2 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121397</link>
+<guid isPermaLink="false">RHSA-2026:121397</guid>
+<pubDate>Tue, 22 Dec 2026 10:45:34 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121397 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-89793 — kernel: ublk: clear VM_MAYWRITE on read-only ublk char device mmap</li>
+<li>CVSS 7.8 · CVE-2026-143466 — kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling</li>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+<li>CVSS 7.5 · CVE-2026-68158 — kernel: libceph: Fix multiplication overflow in decode_new_up_state_weight()</li>
+<li>CVSS 7.5 · CVE-2026-99304 — kernel: kernel: Denial of Service via integer overflow in Ceph snap trace bounds check</li>
+</ul>
+<p class="cve-more">…and 5 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel 6.12.0-211.86.1.el10_2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel · RHEL 9.6 EUS · CVSS 8.4</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121392</link>
+<guid isPermaLink="false">RHSA-2026:121392</guid>
+<pubDate>Tue, 22 Dec 2026 10:35:02 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121392 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.4 · CVE-2026-98232 — kernel: kernel: arbitrary code execution via out-of-bounds stack access in scsi_cdl_enable()</li>
+<li>CVSS 7.8 · CVE-2026-99227 — kernel: kernel: Privilege escalation via reference counter wrap in io_uring</li>
+<li>CVSS 7.8 · CVE-2026-143113 — kernel: kernel: Out-of-bounds write via malformed RSA CRT key parameters in CAAM driver</li>
+<li>CVSS 7.8 · CVE-2026-143204 — kernel: kernel: Denial of service via invalid TCP socket state transitions</li>
+<li>CVSS 7.8 · CVE-2026-143466 — kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling</li>
+</ul>
+<p class="cve-more">…and 10 more CVEs</p>
+<p><strong>Fixed packages:</strong> kernel 5.14.0-570.169.1.el9_6</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel · RHEL 9.8 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121393</link>
+<guid isPermaLink="false">RHSA-2026:121393</guid>
+<pubDate>Tue, 22 Dec 2026 10:20:07 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121393 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-143466 — kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling</li>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kernel 5.14.0-687.78.1.el9_8</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · gstreamer1 · RHEL 9.6 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121387</link>
 <guid isPermaLink="false">RHSA-2026:121387</guid>
 <pubDate>Tue, 22 Dec 2026 09:17:27 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.6 EUS</category>
+<category>pkg:gstreamer1</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121387 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-145199 — gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>
+</ul>
+<p><strong>Fixed packages:</strong> gstreamer1 1.22.12-3.el9_6.2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -81,13 +142,23 @@
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · tigervnc · RHEL 9.8 EUS</title>
+<title>Important · tigervnc · RHEL 9.8 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121334</link>
 <guid isPermaLink="false">RHSA-2026:121334</guid>
 <pubDate>Tue, 22 Dec 2026 06:52:55 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.8 EUS</category>
+<category>pkg:tigervnc</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>tigervnc</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121334 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-109091 — xorg: X.Org Server EDID DS_RANGES Out-Of-Bounds Write</li>
+<li>CVSS 7.8 · CVE-2026-109092 — xorg: X.Org Server XvShmPutImage Shared-Memory Bounds Overflow</li>
+<li>CVSS 7.8 · CVE-2026-109093 — xorg: X.Org Server XTestFakeInput Valuator Stack Out-Of-Bounds Write</li>
+<li>CVSS 7.8 · CVE-2026-109094 — xorg: X.Org Server XRes QueryResourceBytes Swap Path Size Overflow</li>
+<li>CVSS 7.8 · CVE-2026-109096 — xorg: X.Org Server XvPutImage Negative Image Size Length Bypass</li>
+</ul>
+<p class="cve-more">…and 2 more CVEs</p>
+<p><strong>Fixed packages:</strong> tigervnc 1.15.0-7.el9_8.4</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
