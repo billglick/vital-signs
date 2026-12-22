@@ -1,5 +1,49 @@
 [
  {
+  "title": "Latest \u00b7 mediawiki \u00b7 trixie \u00b7 CVSS 8.7",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>mediawiki</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6729-1 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151292\">CVE-2026-151292</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151291\">CVE-2026-151291</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151261\">CVE-2026-151261</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151265\">CVE-2026-151265</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151274\">CVE-2026-151274</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> mediawiki 1:1.43.14+dfsg-1~deb13u1 (trixie)</p>",
+  "id": "DSA-6729-1",
+  "stream": "DSA",
+  "package": "mediawiki",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:1.43.14+dfsg-1~deb13u1"
+  },
+  "fixed_packages": [
+   "mediawiki 1:1.43.14+dfsg-1~deb13u1 (trixie)"
+  ],
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6729-1",
+  "cves": [
+   {
+    "id": "CVE-2026-151292",
+    "cvss": 8.7
+   },
+   {
+    "id": "CVE-2026-151291",
+    "cvss": 8.5
+   },
+   {
+    "id": "CVE-2026-151261",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-151265",
+    "cvss": 6.9
+   },
+   {
+    "id": "CVE-2026-151274",
+    "cvss": 6.9
+   }
+  ],
+  "worst_cvss": 8.7,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 18
+ },
+ {
   "title": "Latest \u00b7 webkit2gtk \u00b7 trixie \u00b7 CVSS 8.8",
   "body_html": "<p><strong>Latest</strong> security update for <strong>webkit2gtk</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6728-1 \u00b7 Issued: December 21, 2026</p>\n<p>The following vulnerabilities have been discovered in the WebKitGTK web engine:</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-113949\">CVE-2026-113949</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154236\">CVE-2026-154236</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146739\">CVE-2026-146739</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112702\">CVE-2026-112702</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132500\">CVE-2026-132500</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> webkit2gtk 2.54.5-1~deb13u1 (trixie)</p>",
   "id": "DSA-6728-1",

@@ -1,5 +1,31 @@
 [
  {
+  "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121372 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145199\">CVE-2026-145199</a> \u2014 gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>\n</ul>\n<p><strong>Fixed packages:</strong> gstreamer1 1.22.12-3.el9_8.2</p>",
+  "id": "RHSA-2026:121372",
+  "severity": "Important",
+  "synopsis": "gstreamer1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121372",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 07:57:00 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145199",
+    "title": "gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145199"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "gstreamer1 1.22.12-3.el9_8.2"
+  ],
+  "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "gstreamer1",
+  "cve_total": 1
+ },
+ {
   "title": "Important \u00b7 gstreamer1 \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Important</strong> security update for <strong>gstreamer1</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121371 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145199\">CVE-2026-145199</a> \u2014 gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>\n</ul>\n<p><strong>Fixed packages:</strong> gstreamer1 1.24.11-1.el10_0.2</p>",
   "id": "RHSA-2026:121371",
@@ -4712,6 +4738,50 @@
   "product_short": "RHEL 8",
   "package": "libxml2",
   "cve_total": 5
+ },
+ {
+  "title": "Important \u00b7 libxml2 \u00b7 RHEL 10.3 \u00b7 CVSS 5.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libxml2</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:117426 \u00b7 Issued: December 16, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137067\">CVE-2026-137067</a> \u2014 libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse</li>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137068\">CVE-2026-137068</a> \u2014 libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader</li>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137072\">CVE-2026-137072</a> \u2014 libxml2: libxml2: Denial of Service via use-after-free in XML reader</li>\n<li>CVSS 5.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137073\">CVE-2026-137073</a> \u2014 libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>\n</ul>\n<p><strong>Fixed packages:</strong> libxml2 2.12.5-15.el10_3.3</p>",
+  "id": "RHSA-2026:117426",
+  "severity": "Important",
+  "synopsis": "libxml2 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:117426",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Wed, 16 Dec 2026 23:15:38 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-137067",
+    "title": "libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137067"
+   },
+   {
+    "id": "CVE-2026-137068",
+    "title": "libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137068"
+   },
+   {
+    "id": "CVE-2026-137072",
+    "title": "libxml2: libxml2: Denial of Service via use-after-free in XML reader",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137072"
+   },
+   {
+    "id": "CVE-2026-137073",
+    "title": "libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()",
+    "cvss": 5.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-137073"
+   }
+  ],
+  "worst_cvss": 5.8,
+  "fixed_packages": [
+   "libxml2 2.12.5-15.el10_3.3"
+  ],
+  "summary": "An update for libxml2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "libxml2",
+  "cve_total": 4
  },
  {
   "title": "Important \u00b7 mod_security \u00b7 RHEL 8.10 \u00b7 CVSS 8.6",

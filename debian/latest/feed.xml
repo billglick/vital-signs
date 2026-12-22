@@ -4,7 +4,28 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 07:47:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 08:47:46 +0000</lastBuildDate>
+<item>
+<title>Latest · mediawiki · trixie · CVSS 8.7</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6729-1</link>
+<guid isPermaLink="false">DSA-6729-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:mediawiki</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>mediawiki</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6729-1 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.7 · CVE-2026-151292</li>
+<li>CVSS 8.5 · CVE-2026-151291</li>
+<li>CVSS 6.9 · CVE-2026-151261</li>
+<li>CVSS 6.9 · CVE-2026-151265</li>
+<li>CVSS 6.9 · CVE-2026-151274</li>
+</ul>
+<p class="cve-more">…and 13 more CVEs</p>
+<p><strong>Fixed packages:</strong> mediawiki 1:1.43.14+dfsg-1~deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · webkit2gtk · trixie · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6728-1</link>
