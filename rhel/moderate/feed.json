@@ -1,5 +1,31 @@
 [
  {
+  "title": "Moderate \u00b7 kbd \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Moderate</strong> security update for <strong>kbd</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121517 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-72693\">CVE-2026-72693</a> \u2014 kbd: Local privilege escalation in openvt via incorrect process owner verification allowing passwordless root login</li>\n</ul>\n<p><strong>Fixed packages:</strong> kbd 2.4.0-11.el9_6.1</p>",
+  "id": "RHSA-2026:121517",
+  "severity": "Moderate",
+  "synopsis": "kbd security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121517",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 14:29:27 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-72693",
+    "title": "kbd: Local privilege escalation in openvt via incorrect process owner verification allowing passwordless root login",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-72693"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kbd 2.4.0-11.el9_6.1"
+  ],
+  "summary": "An update for kbd is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "kbd",
+  "cve_total": 1
+ },
+ {
   "title": "Moderate \u00b7 tar \u00b7 RHEL 10.0 EUS \u00b7 CVSS 5.0",
   "body_html": "<p><strong>Moderate</strong> security update for <strong>tar</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121516 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-5704\">CVE-2026-5704</a> \u2014 tar: tar: Hidden file injection via crafted archives</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18477\">CVE-2026-18477</a> \u2014 tar: tar: TOCTOU in incremental dumpdir &#x27;X&#x27; rename handling allows restore path escape</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18508\">CVE-2026-18508</a> \u2014 tar: tar: --one-top-level hardlink targets not confined to top-level directory enabling arbitrary file overwrite</li>\n</ul>\n<p><strong>Fixed packages:</strong> tar 1.35-7.el10_0.3</p>",
   "id": "RHSA-2026:121516",

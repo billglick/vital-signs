@@ -25,6 +25,8 @@
     --accent-hover-text: #F7F2E7;
     --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
     --critical-hover-text: #F7F2E7;
+    --major: #B45309;           /* Amber Deep — second-highest tier ONLY (RHEL Important / Ubuntu High) */
+    --major-hover-text: #F7F2E7;
     --border: rgba(20, 35, 27, .18);
     --code-bg: rgba(20, 35, 27, .07);
   }
@@ -39,6 +41,8 @@
       --accent-hover-text: #0B1712;
       --critical: #FF5147;      /* Critical — Critical severity ONLY */
       --critical-hover-text: #0B1712;
+      --major: #FFB224;         /* Amber — second-highest tier ONLY (RHEL Important / Ubuntu High) */
+      --major-hover-text: #0B1712;
       --border: rgba(247, 242, 231, .18);
       --code-bg: rgba(247, 242, 231, .09);
     }
@@ -111,6 +115,7 @@
                  border-top: 3px solid var(--accent); border-radius: .6rem;
                  margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
   section.feed.critical { border-top-color: var(--critical); }
+  section.feed.major { border-top-color: var(--major); }
 
   .note { font-size: .85rem; color: var(--muted); }
   code { background: var(--code-bg); padding: .1em .35em; border-radius: .25em;
@@ -121,6 +126,8 @@
   a.button:hover { background: var(--accent); color: var(--accent-hover-text); }
   section.feed.critical a.button { border-color: var(--critical); color: var(--critical); }
   section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
+  section.feed.major a.button { border-color: var(--major); color: var(--major); }
+  section.feed.major a.button:hover { background: var(--major); color: var(--major-hover-text); }
   footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
            border-top: 1px solid var(--border); padding-top: 1rem; }
 
@@ -188,7 +195,7 @@
 })();
 </script>
 
-<section class="feed">
+<section class="feed major">
   <h2>Ubuntu High alerts</h2>
 
   <p>

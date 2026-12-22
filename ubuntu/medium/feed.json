@@ -1,5 +1,49 @@
 [
  {
+  "title": "Medium \u00b7 libcaca \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 6.1",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>libcaca</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9890-1 \u00b7 Issued: December 22, 2026</p>\n<p>libcaca could be made to crash or expose sensitive information if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150133\">CVE-2026-150133</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150132\">CVE-2026-150132</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150134\">CVE-2026-150134</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> libcaca 0.99.beta20-8ubuntu0.1 (stonking), libcaca 0.99.beta20-6ubuntu2.2 (resolute), libcaca 0.99.beta20-4ubuntu0.3 (noble), libcaca 0.99.beta19-2.2ubuntu4.3 (jammy)</p>",
+  "id": "USN-9890-1",
+  "package": "libcaca",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "libcaca 0.99.beta20-8ubuntu0.1 (stonking)",
+   "libcaca 0.99.beta20-6ubuntu2.2 (resolute)",
+   "libcaca 0.99.beta20-4ubuntu0.3 (noble)",
+   "libcaca 0.99.beta19-2.2ubuntu4.3 (jammy)"
+  ],
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 13:47:29 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9890-1",
+  "cves": [
+   {
+    "id": "CVE-2026-150133",
+    "priority": "medium",
+    "cvss": 6.1
+   },
+   {
+    "id": "CVE-2026-150132",
+    "priority": "medium",
+    "cvss": 6.1
+   },
+   {
+    "id": "CVE-2026-150134",
+    "priority": "medium",
+    "cvss": 3.3
+   }
+  ],
+  "worst_cvss": 6.1,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "libcaca could be made to crash or expose sensitive information if it opened a specially crafted file.",
+  "cve_total": 3
+ },
+ {
   "title": "Medium \u00b7 liberror-perl \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Medium</strong> security update for <strong>liberror-perl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9889-1 \u00b7 Issued: December 22, 2026</p>\n<p>Applications using Error.pm could become unresponsive when processing specially crafted exception messages.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119252\">CVE-2026-119252</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> liberror-perl 0.17030-1ubuntu0.26.10.1 (stonking), liberror-perl 0.17030-1ubuntu0.26.04.1 (resolute), liberror-perl 0.17029-2ubuntu0.1 (noble), liberror-perl 0.17029-1ubuntu0.22.04.1 (jammy)</p>",
   "id": "USN-9889-1",
