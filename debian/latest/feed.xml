@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 11:47:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:02:44 +0000</lastBuildDate>
 <item>
 <title>Latest · mediawiki · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6729-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:mediawiki</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>mediawiki</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6729-1 · Issued: December 22, 2026</p>
+<p>Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in information disclosure, clickjacking, open redirects, authorisation bypass, cross-site scripting or denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.7 · CVE-2026-151292</li>
 <li>CVSS 8.5 · CVE-2026-151291</li>

@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 mediawiki \u00b7 trixie \u00b7 CVSS 8.7",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>mediawiki</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6729-1 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151292\">CVE-2026-151292</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151291\">CVE-2026-151291</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151261\">CVE-2026-151261</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151265\">CVE-2026-151265</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151274\">CVE-2026-151274</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> mediawiki 1:1.43.14+dfsg-1~deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>mediawiki</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6729-1 \u00b7 Issued: December 22, 2026</p>\n<p>Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in information disclosure, clickjacking, open redirects, authorisation bypass, cross-site scripting or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151292\">CVE-2026-151292</a></li>\n<li>CVSS 8.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151291\">CVE-2026-151291</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151261\">CVE-2026-151261</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151265\">CVE-2026-151265</a></li>\n<li>CVSS 6.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151274\">CVE-2026-151274</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> mediawiki 1:1.43.14+dfsg-1~deb13u1 (trixie)</p>",
   "id": "DSA-6729-1",
   "stream": "DSA",
   "package": "mediawiki",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 8.7,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in information disclosure, clickjacking, open redirects, authorisation bypass, cross-site scripting or denial of service.",
   "cve_total": 18
  },
  {
