@@ -137,7 +137,7 @@
   .alert-body li { padding: .15rem 0; border-bottom: none; }
   .alert-body .cve-more { color: var(--muted); }
 
-  /* Shared collection-detail block: identical on product + alert pages. */
+  /* Collection-detail block: product pages only (Bill, 2026-12-22). */
   section.collection-detail { background: var(--panel); border: 1px solid var(--border);
                  border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
 </style>
@@ -197,7 +197,7 @@ details you need to act. Every item links to the original advisory.</p>
 
 <p>Four sets of alerts for RHEL — one for each of Red Hat's severity
 ratings. Full detail on what is collected is on the
-<a href="./rhel/">RHEL product page</a> and on each alert list page.</p>
+<a href="./rhel/">RHEL product page</a>.</p>
 
 <section class="feed critical" id="redhat-rhel-critical">
   <h3>Critical alerts</h3>
@@ -253,8 +253,7 @@ International License</a>; full attribution is on the product and alert pages.</
 <p>Two sets of alerts for Debian, following Debian's own advisory
 streams: Latest (DSA, for the current stable release) and LTS (DLA, for
 the release in long-term support). Full detail on what is collected is
-on the <a href="./debian/">Debian product page</a> and on each alert
-list page.</p>
+on the <a href="./debian/">Debian product page</a>.</p>
 
 <section class="feed" id="debian-latest">
   <h3>Latest alerts</h3>
@@ -281,8 +280,7 @@ list page.</p>
 <p class="note">Source data: Debian Security Advisories (Debian Security Team /
 Debian LTS Team) via the Debian Security Tracker; CVE scores from the U.S.
 National Vulnerability Database, shown for information only. Debian
-assigns no severity ratings; full detail is on the product and alert
-pages.</p>
+assigns no severity ratings; full detail is on the product page.</p>
 
 <h2>Ubuntu</h2>
 
@@ -290,7 +288,7 @@ pages.</p>
 priority levels (critical, high, medium, low, negligible), plus
 Unclassified for notices whose CVEs carry no priority yet. Full detail
 on what is collected is on the
-<a href="./ubuntu/">Ubuntu product page</a> and on each alert list page.</p>
+<a href="./ubuntu/">Ubuntu product page</a>.</p>
 
 <section class="feed critical" id="ubuntu-critical">
   <h3>Critical alerts</h3>
@@ -362,7 +360,7 @@ on what is collected is on the
 (Canonical), via the canonical/ubuntu-security-notices data mirror,
 licensed under CC BY-SA 4.0. The sets mirror Ubuntu's own CVE priority
 ratings exactly — a notice's set is the highest priority among its
-CVEs; full detail is on the product and alert pages.</p>
+CVEs; full detail is on the product page.</p>
 
 <footer>
   <p>Vital Signs is an unofficial, personal project: a filtered view of the

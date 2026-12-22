@@ -137,7 +137,7 @@
   .alert-body li { padding: .15rem 0; border-bottom: none; }
   .alert-body .cve-more { color: var(--muted); }
 
-  /* Shared collection-detail block: identical on product + alert pages. */
+  /* Collection-detail block: product pages only (Bill, 2026-12-22). */
   section.collection-detail { background: var(--panel); border: 1px solid var(--border);
                  border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
 </style>
@@ -195,78 +195,6 @@
     <a class="button" href="./feed.xml">Subscribe — RSS feed</a>
     <a class="button" href="./feed.json">JSON version</a>
   </p>
-
-<section class="collection-detail">
-  <h3>What is being collected</h3>
-
-  <h3>Critical alerts</h3>
-
-  <p>Red Hat Enterprise Linux security advisories
-  rated <strong>Critical</strong> (Red Hat's highest severity rating), enriched
-  from Red Hat's RHSA feed and CSAF records.</p>
-
-  <ul>
-    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
-        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
-    <li><strong>Severity:</strong> Critical only — stated in every title and as a
-        filterable category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
-        do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
-        and the fixed package versions</li>
-  </ul>
-
-  <h3>Important alerts</h3>
-
-  <p>Red Hat Enterprise Linux security advisories
-  rated <strong>Important</strong> — the severity one step below Critical in
-  Red Hat's rating scale — enriched from Red Hat's RHSA feed and CSAF records.</p>
-
-  <ul>
-    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
-        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
-    <li><strong>Severity:</strong> Important only — stated in every title and as a
-        filterable category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
-        do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
-        and the fixed package versions</li>
-  </ul>
-
-  <h3>Moderate alerts</h3>
-
-  <p>Red Hat Enterprise Linux security advisories
-  rated <strong>Moderate</strong> — the severity one step below Important in
-  Red Hat's rating scale — enriched from Red Hat's RHSA feed and CSAF records.</p>
-
-  <ul>
-    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
-        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
-    <li><strong>Severity:</strong> Moderate only — stated in every title and as a
-        filterable category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
-        do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
-        and the fixed package versions</li>
-  </ul>
-
-  <h3>Low alerts</h3>
-
-  <p>Red Hat Enterprise Linux security advisories
-  rated <strong>Low</strong> — Red Hat's lowest severity rating — enriched
-  from Red Hat's RHSA feed and CSAF records.</p>
-
-  <ul>
-    <li><strong>Streams:</strong> RHEL 8.10 · RHEL 9.6 EUS · RHEL 9.8 EUS · RHEL 9.9 ·
-        RHEL 10.0 EUS · RHEL 10.2 EUS · RHEL 10.3</li>
-    <li><strong>Severity:</strong> Low only — stated in every title and as a
-        filterable category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; severity and stream
-        do the narrowing</li>
-    <li><strong>Enrichment:</strong> per-CVE plain-language descriptions with CVSS scores
-        and the fixed package versions</li>
-  </ul>
-</section>
 
   <p>Every alert in this set from the last 12 months, newest first; use
   the controls to page through them. The RSS feed carries roughly the

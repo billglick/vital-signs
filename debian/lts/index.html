@@ -137,7 +137,7 @@
   .alert-body li { padding: .15rem 0; border-bottom: none; }
   .alert-body .cve-more { color: var(--muted); }
 
-  /* Shared collection-detail block: identical on product + alert pages. */
+  /* Collection-detail block: product pages only (Bill, 2026-12-22). */
   section.collection-detail { background: var(--panel); border: 1px solid var(--border);
                  border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
 </style>
@@ -195,45 +195,6 @@
     <a class="button" href="./feed.xml">Subscribe — RSS feed</a>
     <a class="button" href="./feed.json">JSON version</a>
   </p>
-
-<section class="collection-detail">
-  <h3>What is being collected</h3>
-
-  <p>Debian security advisories from both of Debian's advisory streams:
-  <strong>DSA</strong> (Debian Security Advisories, issued by the Debian
-  Security Team for the current stable release) and <strong>DLA</strong>
-  (Debian LTS Advisories, issued by the Debian LTS Team for the release
-  in long-term support). Scope follows the roles, not the codenames:
-  whichever release is stable or in LTS at build time is the one
-  collected.</p>
-
-  <p><strong>Debian assigns no severity ratings of its own</strong>,
-  so the sets follow Debian's own structure instead: one set per
-  advisory stream. <strong>Latest</strong> carries the DSA stream
-  (current stable release) and <strong>LTS</strong> carries the DLA
-  stream (the release in long-term support). CVE scores from the U.S.
-  National Vulnerability Database (NVD) are shown in the titles and
-  CVE lists for information only — they do not decide which set an
-  advisory belongs to.</p>
-
-  <h3>Latest alerts</h3>
-
-  <ul>
-    <li><strong>Stream:</strong> DSA — current stable release (Debian 13 (trixie))</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the advisory's own summary text, its CVE list
-        with per-CVE NVD scores, and the fixed package versions</li>
-  </ul>
-
-  <h3>LTS alerts</h3>
-
-  <ul>
-    <li><strong>Stream:</strong> DLA — current LTS release (Debian 12 (bookworm))</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the advisory's own summary text, its CVE list
-        with per-CVE NVD scores where available, and the fixed package versions</li>
-  </ul>
-</section>
 
   <p>Every alert in this set from the last 12 months, newest first; use
   the controls to page through them. The RSS feed carries roughly the

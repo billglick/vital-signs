@@ -137,7 +137,7 @@
   .alert-body li { padding: .15rem 0; border-bottom: none; }
   .alert-body .cve-more { color: var(--muted); }
 
-  /* Shared collection-detail block: identical on product + alert pages. */
+  /* Collection-detail block: product pages only (Bill, 2026-12-22). */
   section.collection-detail { background: var(--panel); border: 1px solid var(--border);
                  border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
 </style>
@@ -195,104 +195,6 @@
     <a class="button" href="./feed.xml">Subscribe — RSS feed</a>
     <a class="button" href="./feed.json">JSON version</a>
   </p>
-
-<section class="collection-detail">
-  <h3>What is being collected</h3>
-
-  <p>Ubuntu Security Notices (USNs) for the <strong>standard-support
-  Ubuntu releases only</strong>: Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy). The scope is resolved
-  at build time from the notices' own support tags — the current
-  interim release and the LTS releases in standard support. Notices
-  that only touch <strong>ESM</strong> releases (Ubuntu Pro extended
-  security maintenance, the analogue of Debian's paid ELTS stream)
-  are outside this scope and are not collected.</p>
-
-  <p><strong>The sets mirror Ubuntu's own priority ratings
-  exactly.</strong> The Ubuntu Security Team assigns every CVE a
-  priority — negligible, low, medium, high, critical — as a
-  fix-ordering judgement, explicitly distinct from CVSS. There is
-  one set per priority level: a notice's set is the <strong>highest
-  priority among its CVEs</strong>. Notices whose CVEs carry no
-  priority yet sit in <strong>Unclassified</strong> and move to
-  their priority set on their own when a priority is published.
-  CVSS scores are shown for detail only; they do not decide the
-  set.</p>
-
-  <h3>Critical alerts</h3>
-
-  <ul>
-    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Priority:</strong> critical — the highest CVE priority among
-        the notice's CVEs, stated in every title and as a filterable
-        category on every item</li>
-    <li><strong>Packages:</strong> all of them — no package filter; the
-        priority does the narrowing</li>
-    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with per-CVE Ubuntu priorities and CVSS scores, and the
-        fixed package versions per release</li>
-  </ul>
-
-  <h3>High alerts</h3>
-
-  <ul>
-    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Priority:</strong> high — the highest CVE priority among
-        the notice's CVEs</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with per-CVE Ubuntu priorities and CVSS scores, and the
-        fixed package versions per release</li>
-  </ul>
-
-  <h3>Medium alerts</h3>
-
-  <ul>
-    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Priority:</strong> medium — the highest CVE priority among
-        the notice's CVEs</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with per-CVE Ubuntu priorities and CVSS scores, and the
-        fixed package versions per release</li>
-  </ul>
-
-  <h3>Low alerts</h3>
-
-  <ul>
-    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Priority:</strong> low — the highest CVE priority among
-        the notice's CVEs</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with per-CVE Ubuntu priorities and CVSS scores, and the
-        fixed package versions per release</li>
-  </ul>
-
-  <h3>Negligible alerts</h3>
-
-  <ul>
-    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Priority:</strong> negligible — the highest CVE priority
-        among the notice's CVEs</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with per-CVE Ubuntu priorities and CVSS scores, and the
-        fixed package versions per release</li>
-  </ul>
-
-  <h3>Unclassified alerts</h3>
-
-  <ul>
-    <li><strong>Releases:</strong> Ubuntu 26.10 (stonking) · Ubuntu 26.04 LTS (resolute) · Ubuntu 24.04 LTS (noble) · Ubuntu 22.04 LTS (jammy)</li>
-    <li><strong>Priority:</strong> none published yet — no CVE of the
-        notice carries an Ubuntu priority; the notice moves to its
-        priority set when one is published</li>
-    <li><strong>Packages:</strong> all of them — no package filter</li>
-    <li><strong>Enrichment:</strong> the notice's own summary text, its CVE
-        list with CVSS scores where available, and the fixed package
-        versions per release</li>
-  </ul>
-</section>
 
   <p>Every alert in this set from the last 12 months, newest first; use
   the controls to page through them. The RSS feed carries roughly the

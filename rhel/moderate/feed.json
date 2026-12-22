@@ -1,5 +1,43 @@
 [
  {
+  "title": "Moderate \u00b7 tar \u00b7 RHEL 10.0 EUS \u00b7 CVSS 5.0",
+  "body_html": "<p><strong>Moderate</strong> security update for <strong>tar</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121516 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-5704\">CVE-2026-5704</a> \u2014 tar: tar: Hidden file injection via crafted archives</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18477\">CVE-2026-18477</a> \u2014 tar: tar: TOCTOU in incremental dumpdir &#x27;X&#x27; rename handling allows restore path escape</li>\n<li>CVSS 4.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-18508\">CVE-2026-18508</a> \u2014 tar: tar: --one-top-level hardlink targets not confined to top-level directory enabling arbitrary file overwrite</li>\n</ul>\n<p><strong>Fixed packages:</strong> tar 1.35-7.el10_0.3</p>",
+  "id": "RHSA-2026:121516",
+  "severity": "Moderate",
+  "synopsis": "tar security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121516",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 14:19:44 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-5704",
+    "title": "tar: tar: Hidden file injection via crafted archives",
+    "cvss": 5.0,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-5704"
+   },
+   {
+    "id": "CVE-2026-18477",
+    "title": "tar: tar: TOCTOU in incremental dumpdir 'X' rename handling allows restore path escape",
+    "cvss": 4.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-18477"
+   },
+   {
+    "id": "CVE-2026-18508",
+    "title": "tar: tar: --one-top-level hardlink targets not confined to top-level directory enabling arbitrary file overwrite",
+    "cvss": 4.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-18508"
+   }
+  ],
+  "worst_cvss": 5.0,
+  "fixed_packages": [
+   "tar 1.35-7.el10_0.3"
+  ],
+  "summary": "An update for tar is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Moderate. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "tar",
+  "cve_total": 3
+ },
+ {
   "title": "Moderate \u00b7 NetworkManager \u00b7 RHEL 8.10 \u00b7 CVSS 6.5",
   "body_html": "<p><strong>Moderate</strong> security update for <strong>NetworkManager</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120605 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135229\">CVE-2026-135229</a> \u2014 networkmanager: NetworkManager: Denial of service via DHCPv6 duplicate address detection handling</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132787\">CVE-2026-132787</a> \u2014 NetworkManager: NetworkManager: Denial of Service via malformed DHCP packets</li>\n</ul>\n<p><strong>Fixed packages:</strong> NetworkManager 1.40.16-22.el8_10</p>",
   "id": "RHSA-2026:120605",
