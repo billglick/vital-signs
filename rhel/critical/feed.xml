@@ -4,7 +4,7 @@
 <title>RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 15:47:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:47:24 +0000</lastBuildDate>
 <item>
 <title>Critical · kernel live patch (kpatch) · RHEL 9.9 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118890</link>
@@ -177,41 +177,6 @@
 </ul>
 <p class="cve-more">…and 4 more CVEs</p>
 <p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-16.el9_8, kpatch-patch-5_14_0-687_42_1 1-7.el9_8, kpatch-patch-5_14_0-687_69_1 1-1.el9_8</p>
-<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Critical · kernel live patch (kpatch) · RHEL 8.10 · CVSS 9.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115026</link>
-<guid isPermaLink="false">RHSA-2026:115026</guid>
-<pubDate>Tue, 15 Dec 2026 16:26:38 +0000</pubDate>
-<category>Critical</category>
-<category>RHEL 8.10</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:115026 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.4 · CVE-2026-99362 — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
-<li>CVSS 8.8 · CVE-2026-52924 — kernel: sctp: purge outqueue on stale COOKIE-ECHO handling</li>
-<li>CVSS 8.8 · CVE-2026-74669 — kernel: ipvs: clear IPv4 options after rebasing tunnel ICMP errors</li>
-<li>CVSS 7.8 · CVE-2026-80714 — kernel: ipvs: do not propagate one-packet flag to synced conns</li>
-<li>CVSS 7.5 · CVE-2026-99288 — kernel: kernel: Denial of Service via race condition in TCP socket lookup</li>
-</ul>
-<p class="cve-more">…and 6 more CVEs</p>
-<p><strong>Fixed packages:</strong> kpatch-patch-4_18_0-553_109_1 1-19.el8_10, kpatch-patch-4_18_0-553_125_1 1-16.el8_10, kpatch-patch-4_18_0-553_158_1 1-8.el8_10, kpatch-patch-4_18_0-553_189_1 1-1.el8_10, kpatch-patch-4_18_0-553_85_1 1-21.el8_10</p>
-<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Critical · kernel live patch (kpatch) · RHEL 10.3 · CVSS 9.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115172</link>
-<guid isPermaLink="false">RHSA-2026:115172</guid>
-<pubDate>Tue, 15 Dec 2026 16:06:04 +0000</pubDate>
-<category>Critical</category>
-<category>RHEL 10.3</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:115172 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.4 · CVE-2026-99362 — kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests</li>
-</ul>
-<p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-264_20_1 1-2.el10_3</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
