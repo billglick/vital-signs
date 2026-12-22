@@ -4,7 +4,37 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 10:47:52 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:47:29 +0000</lastBuildDate>
+<item>
+<title>Important · insights-core · RHEL 9.9 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121418</link>
+<guid isPermaLink="false">RHSA-2026:121418</guid>
+<pubDate>Tue, 22 Dec 2026 11:12:43 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:insights-core</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>insights-core</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121418 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-85041 — insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes</li>
+</ul>
+<p><strong>Fixed packages:</strong> insights-core 3.8.9-1.el9_9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · insights-core · RHEL 10.3 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121419</link>
+<guid isPermaLink="false">RHSA-2026:121419</guid>
+<pubDate>Tue, 22 Dec 2026 10:53:19 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:insights-core</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>insights-core</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:121419 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-85041 — insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes</li>
+</ul>
+<p><strong>Fixed packages:</strong> insights-core 3.8.9-1.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · kernel · RHEL 10.2 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121397</link>
@@ -3150,25 +3180,6 @@
 <li>CVSS 7.1 · CVE-2026-77219 — emacs: GNU Emacs: Heap over-read leading to information disclosure via crafted image</li>
 </ul>
 <p><strong>Fixed packages:</strong> emacs 27.2-18.el9_9.3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs22 · RHEL 10.0 EUS · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115025</link>
-<guid isPermaLink="false">RHSA-2026:115025</guid>
-<pubDate>Tue, 15 Dec 2026 10:51:10 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:nodejs22</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs22</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:115025 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-123872 — nodejs: Node.js: Client certificate authentication bypass via TLS renegotiation</li>
-<li>CVSS 7.5 · CVE-2026-123865 — nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown</li>
-<li>CVSS 7.5 · CVE-2026-123866 — nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown</li>
-<li>CVSS 7.4 · CVE-2026-116592 — undici: undici: Cache poisoning via intermediate redirect hops</li>
-<li>CVSS 7.4 · CVE-2026-123864 — nodejs: nodejs: Information disclosure via HTTPS parser re-entrancy</li>
-</ul>
-<p><strong>Fixed packages:</strong> nodejs22 22.23.5-1.el10_0</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

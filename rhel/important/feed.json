@@ -1,5 +1,57 @@
 [
  {
+  "title": "Important \u00b7 insights-core \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>insights-core</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121418 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85041\">CVE-2026-85041</a> \u2014 insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes</li>\n</ul>\n<p><strong>Fixed packages:</strong> insights-core 3.8.9-1.el9_9</p>",
+  "id": "RHSA-2026:121418",
+  "severity": "Important",
+  "synopsis": "insights-core security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121418",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 22 Dec 2026 11:12:43 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-85041",
+    "title": "insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-85041"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "insights-core 3.8.9-1.el9_9"
+  ],
+  "summary": "An update for insights-core is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "insights-core",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 insights-core \u00b7 RHEL 10.3 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>insights-core</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:121419 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85041\">CVE-2026-85041</a> \u2014 insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes</li>\n</ul>\n<p><strong>Fixed packages:</strong> insights-core 3.8.9-1.el10_3</p>",
+  "id": "RHSA-2026:121419",
+  "severity": "Important",
+  "synopsis": "insights-core security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121419",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Tue, 22 Dec 2026 10:53:19 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-85041",
+    "title": "insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-85041"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "insights-core 3.8.9-1.el10_3"
+  ],
+  "summary": "An update for insights-core is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "insights-core",
+  "cve_total": 1
+ },
+ {
   "title": "Important \u00b7 kernel \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
   "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121397 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89793\">CVE-2026-89793</a> \u2014 kernel: ublk: clear VM_MAYWRITE on read-only ublk char device mmap</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143466\">CVE-2026-143466</a> \u2014 kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68158\">CVE-2026-68158</a> \u2014 kernel: libceph: Fix multiplication overflow in decode_new_up_state_weight()</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99304\">CVE-2026-99304</a> \u2014 kernel: kernel: Denial of Service via integer overflow in Ceph snap trace bounds check</li>\n</ul>\n<p class=\"cve-more\">\u2026and 5 more CVEs</p>\n<p><strong>Fixed packages:</strong> kernel 6.12.0-211.86.1.el10_2</p>",
   "id": "RHSA-2026:121397",

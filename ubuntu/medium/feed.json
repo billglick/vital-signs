@@ -1,5 +1,39 @@
 [
  {
+  "title": "Medium \u00b7 liberror-perl \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>liberror-perl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9889-1 \u00b7 Issued: December 22, 2026</p>\n<p>Applications using Error.pm could become unresponsive when processing specially crafted exception messages.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119252\">CVE-2026-119252</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> liberror-perl 0.17030-1ubuntu0.26.10.1 (stonking), liberror-perl 0.17030-1ubuntu0.26.04.1 (resolute), liberror-perl 0.17029-2ubuntu0.1 (noble), liberror-perl 0.17029-1ubuntu0.22.04.1 (jammy)</p>",
+  "id": "USN-9889-1",
+  "package": "liberror-perl",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "liberror-perl 0.17030-1ubuntu0.26.10.1 (stonking)",
+   "liberror-perl 0.17030-1ubuntu0.26.04.1 (resolute)",
+   "liberror-perl 0.17029-2ubuntu0.1 (noble)",
+   "liberror-perl 0.17029-1ubuntu0.22.04.1 (jammy)"
+  ],
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 09:48:05 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9889-1",
+  "cves": [
+   {
+    "id": "CVE-2026-119252",
+    "priority": "medium",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Applications using Error.pm could become unresponsive when processing specially crafted exception messages.",
+  "cve_total": 1
+ },
+ {
   "title": "Medium \u00b7 jq \u00b7 noble \u00b7 CVSS 6.2",
   "body_html": "<p><strong>Medium</strong> security update for <strong>jq</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9782-2 \u00b7 Issued: December 21, 2026</p>\n<p>Several security issues were fixed in jq.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-43894\">CVE-2026-43894</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-40612\">CVE-2026-40612</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-54679\">CVE-2026-54679</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-47770\">CVE-2026-47770</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 3.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-9403\">CVE-2025-9403</a> \u2014 Ubuntu priority: negligible</li>\n</ul>\n<p><strong>Fixed packages:</strong> jq 1.7.1-3ubuntu0.24.04.4 (noble)</p>",
   "id": "USN-9782-2",
