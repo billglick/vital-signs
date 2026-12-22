@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:47:44 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:48:34 +0000</lastBuildDate>
 <item>
 <title>Medium · jq · noble · CVSS 6.2</title>
 <link>https://ubuntu.com/security/notices/USN-9782-2</link>
@@ -1017,28 +1017,6 @@
 <li>CVSS 5.3 · CVE-2026-40558 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> perl 5.40.1-7ubuntu0.6 (resolute), perl 5.38.2-3.2ubuntu0.8 (noble), perl 5.34.0-3ubuntu1.12 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · sudo · stonking, resolute, noble, jammy · CVSS 7.5</title>
-<link>https://ubuntu.com/security/notices/USN-9804-1</link>
-<guid isPermaLink="false">USN-9804-1</guid>
-<pubDate>Tue, 15 Dec 2026 00:38:03 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:sudo</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>sudo</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9804-1 · Issued: December 15, 2026</p>
-<p>Several security issues were fixed in Sudo.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-150135 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-149763 — Ubuntu priority: medium</li>
-<li>CVSS 7.0 · CVE-2015-8239 — Ubuntu priority: low</li>
-</ul>
-<p><strong>Fixed packages:</strong> sudo 1.9.17p2-7ubuntu5.1 (stonking), sudo 1.9.17p2-1ubuntu3.3 (resolute), sudo 1.9.15p5-3ubuntu5.24.04.5 (noble), sudo 1.9.9-1ubuntu2.8 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

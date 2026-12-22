@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 webkit2gtk \u00b7 trixie \u00b7 CVSS 8.8",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>webkit2gtk</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6728-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-113949\">CVE-2026-113949</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154236\">CVE-2026-154236</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146739\">CVE-2026-146739</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112702\">CVE-2026-112702</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132500\">CVE-2026-132500</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> webkit2gtk 2.54.5-1~deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>webkit2gtk</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6728-1 \u00b7 Issued: December 21, 2026</p>\n<p>The following vulnerabilities have been discovered in the WebKitGTK web engine:</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-113949\">CVE-2026-113949</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154236\">CVE-2026-154236</a></li>\n<li>CVSS 6.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146739\">CVE-2026-146739</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-112702\">CVE-2026-112702</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132500\">CVE-2026-132500</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> webkit2gtk 2.54.5-1~deb13u1 (trixie)</p>",
   "id": "DSA-6728-1",
   "stream": "DSA",
   "package": "webkit2gtk",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 8.8,
   "severity": "Latest",
-  "summary": "",
+  "summary": "The following vulnerabilities have been discovered in the WebKitGTK web engine:\n\nCVE-2026-112702\n\nMichael Townley, kaffeindecaf, Tristan Madani, Sridhar P and an anonymous researcher discovered that processing maliciously crafted web content may lead to an unexpected process termination.\n\nCVE-2026-113949\n\nAn anonymous researcher discovered that processing maliciously crafted web content may lead to memory corruption.\n\nCVE-2026-132500\n\nKaixuan Li discovered that processing maliciously crafted web content may lead to memory corruption.\n\nCVE-2026-146739\n\n_uqicu discovered that dragging and dropping 'javascript:' URIs onto a target page may lead to arbitrary JavaScript execution across origins.\n\nCVE-2026-154236\n\nMohamed Atef Sarhan discovered that opening local 'file:' documents or cross-origin 'blob:' popups may lead to Cross-Site Request Forgery or bypass of third-party cookie restrictions.",
   "cve_total": 5
  },
  {
@@ -335,8 +335,8 @@
   "cve_total": 15
  },
  {
-  "title": "Latest \u00b7 samba \u00b7 trixie \u00b7 CVSS 8.1",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>samba</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6719-1 \u00b7 Issued: December 17, 2026</p>\n<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125628\">CVE-2026-125628</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125627\">CVE-2026-125627</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125635\">CVE-2026-125635</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120375\">CVE-2026-120375</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>",
+  "title": "Latest \u00b7 samba \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>samba</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6719-1 \u00b7 Issued: December 17, 2026</p>\n<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125628\">CVE-2026-125628</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125627\">CVE-2026-125627</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125635\">CVE-2026-125635</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120375\">CVE-2026-120375</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>",
   "id": "DSA-6719-1",
   "stream": "DSA",
   "package": "samba",
@@ -354,7 +354,7 @@
   "cves": [
    {
     "id": "CVE-2026-151236",
-    "cvss": 8.1
+    "cvss": 7.5
    },
    {
     "id": "CVE-2026-125628",
@@ -373,7 +373,7 @@
     "cvss": null
    }
   ],
-  "worst_cvss": 8.1,
+  "worst_cvss": 7.5,
   "severity": "Latest",
   "summary": "Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.\n\nDetails can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html",
   "cve_total": 18

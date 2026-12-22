@@ -4,7 +4,25 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:47:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:48:29 +0000</lastBuildDate>
+<item>
+<title>LTS · djangorestframework · bookworm · CVSS 7.5</title>
+<link>https://security-tracker.debian.org/tracker/DLA-5002-1</link>
+<guid isPermaLink="false">DLA-5002-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>LTS</category>
+<category>DLA</category>
+<category>bookworm</category>
+<category>pkg:djangorestframework</category>
+<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>djangorestframework</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5002-1 · Issued: December 21, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-114136</li>
+<li>CVSS 7.5 · CVE-2026-114138</li>
+<li>CVSS 7.4 · CVE-2026-114137</li>
+</ul>
+<p><strong>Fixed packages:</strong> djangorestframework 3.14.0-2+deb12u2 (bookworm)</p>
+<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>LTS · libwebsockets · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5001-1</link>
@@ -227,67 +245,6 @@
 </ul>
 <p class="cve-more">…and 229 more CVEs</p>
 <p><strong>Fixed packages:</strong> linux 6.1.195-1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · shadow · bookworm · CVSS 8.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4990-1</link>
-<guid isPermaLink="false">DLA-4990-1</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:shadow</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>shadow</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4990-1 · Issued: December 15, 2026</p>
-<p>Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-150246</li>
-</ul>
-<p><strong>Fixed packages:</strong> shadow 1:4.13.1+dfsg1-0+deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · linux-6.12 · bookworm · CVSS 9.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4989-1</link>
-<guid isPermaLink="false">DLA-4989-1</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:linux-6.12</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>linux-6.12</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4989-1 · Issued: December 15, 2026</p>
-<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-99894</li>
-<li>CVSS 9.8 · CVE-2026-139112</li>
-<li>CVSS 9.8 · CVE-2026-139113</li>
-<li>CVSS 9.8 · CVE-2026-139115</li>
-<li>CVSS 9.8 · CVE-2026-139121</li>
-</ul>
-<p class="cve-more">…and 1154 more CVEs</p>
-<p><strong>Fixed packages:</strong> linux-6.12 6.12.121-1~deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · bluez · bookworm · CVSS 7.6</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4988-1</link>
-<guid isPermaLink="false">DLA-4988-1</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:bluez</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>bluez</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4988-1 · Issued: December 15, 2026</p>
-<p>Several memory-safety flaws were found in BlueZ, the Linux Bluetooth stack. A nearby device can overflow a stack buffer while a codec capability is stored and while a remote name is parsed, and it can drive an out-of-bounds write or an out-of-bounds read in AVRCP.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.6 · CVE-2026-80186</li>
-<li>CVSS 7.1 · CVE-2026-19774</li>
-<li>CVSS 6.3 · CVE-2026-75032</li>
-<li>CVSS 5.7 · CVE-2026-80185</li>
-<li>CVSS 5.5 · CVE-2026-105460</li>
-</ul>
-<p class="cve-more">…and 1 more CVE</p>
-<p><strong>Fixed packages:</strong> bluez 5.66-1+deb12u3 (bookworm)</p>
 <p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

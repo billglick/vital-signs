@@ -1,5 +1,131 @@
 [
  {
+  "title": "Important \u00b7 samba \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121102 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a> \u2014 samba: SMB reauthentication can change the user of an existing session</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a> \u2014 samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a> \u2014 samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 4.23.5-111.el10_2.1</p>",
+  "id": "RHSA-2026:121102",
+  "severity": "Important",
+  "synopsis": "samba security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121102",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 01:29:58 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-120972",
+    "title": "samba: SMB reauthentication can change the user of an existing session",
+    "cvss": 8.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120972"
+   },
+   {
+    "id": "CVE-2026-126983",
+    "title": "samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-126983"
+   },
+   {
+    "id": "CVE-2026-120378",
+    "title": "samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup",
+    "cvss": 4.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120378"
+   }
+  ],
+  "worst_cvss": 8.3,
+  "fixed_packages": [
+   "samba 4.23.5-111.el10_2.1"
+  ],
+  "summary": "An update for samba is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "samba",
+  "cve_total": 3
+ },
+ {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 9.9 \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121034 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139120\">CVE-2026-139120</a> \u2014 kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146213\">CVE-2026-146213</a> \u2014 kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89656\">CVE-2026-89656</a> \u2014 kernel: libceph: reject buckets with mismatched CRUSH ids</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99890\">CVE-2026-99890</a> \u2014 kernel: kernel: Denial of Service via integer overflow in Ceph metadata reply handling</li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100100\">CVE-2026-100100</a> \u2014 kernel: kernel: Authentication bypass in NVMe target via unauthenticated property set commands</li>\n</ul>\n<p class=\"cve-more\">\u2026and 40 more CVEs</p>\n<p><strong>Fixed packages:</strong> kernel 5.14.0-741.38.1.el9_9</p>",
+  "id": "RHSA-2026:121034",
+  "severity": "Important",
+  "synopsis": "kernel security, bug fix, and enhancement update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121034",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 22 Dec 2026 01:28:47 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-139120",
+    "title": "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization",
+    "cvss": 9.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-139120"
+   },
+   {
+    "id": "CVE-2026-146213",
+    "title": "kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling",
+    "cvss": 9.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-146213"
+   },
+   {
+    "id": "CVE-2026-89656",
+    "title": "kernel: libceph: reject buckets with mismatched CRUSH ids",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-89656"
+   },
+   {
+    "id": "CVE-2026-99890",
+    "title": "kernel: kernel: Denial of Service via integer overflow in Ceph metadata reply handling",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-99890"
+   },
+   {
+    "id": "CVE-2026-100100",
+    "title": "kernel: kernel: Authentication bypass in NVMe target via unauthenticated property set commands",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-100100"
+   }
+  ],
+  "worst_cvss": 9.8,
+  "fixed_packages": [
+   "kernel 5.14.0-741.38.1.el9_9"
+  ],
+  "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "kernel",
+  "cve_total": 45
+ },
+ {
+  "title": "Important \u00b7 samba \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121098 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a> \u2014 samba: SMB reauthentication can change the user of an existing session</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a> \u2014 samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a> \u2014 samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 4.21.3-114.el10_0.2</p>",
+  "id": "RHSA-2026:121098",
+  "severity": "Important",
+  "synopsis": "samba security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121098",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 00:47:53 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-120972",
+    "title": "samba: SMB reauthentication can change the user of an existing session",
+    "cvss": 8.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120972"
+   },
+   {
+    "id": "CVE-2026-126983",
+    "title": "samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-126983"
+   },
+   {
+    "id": "CVE-2026-120378",
+    "title": "samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup",
+    "cvss": 4.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120378"
+   }
+  ],
+  "worst_cvss": 8.3,
+  "fixed_packages": [
+   "samba 4.21.3-114.el10_0.2"
+  ],
+  "summary": "An update for samba is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "samba",
+  "cve_total": 3
+ },
+ {
   "title": "Important \u00b7 kernel \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.4",
   "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:120884 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-98232\">CVE-2026-98232</a> \u2014 kernel: kernel: arbitrary code execution via out-of-bounds stack access in scsi_cdl_enable()</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-53262\">CVE-2026-53262</a> \u2014 kernel: l2tp: pppol2tp: hold reference to session in pppol2tp_ioctl()</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-64034\">CVE-2026-64034</a> \u2014 kernel: net: mana: Fix TOCTOU double-fetch of hwc_msg_id from DMA buffer</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68398\">CVE-2026-68398</a> \u2014 kernel: Linux kernel: PPP over L2TP Use-After-Free vulnerability</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-80921\">CVE-2026-80921</a> \u2014 kernel: KVM: s390: vsie: zero stale crypto bits</li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> kernel 6.12.0-55.128.1.el10_0</p>",
   "id": "RHSA-2026:120884",

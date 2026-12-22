@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:47:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:48:29 +0000</lastBuildDate>
 <item>
 <title>Latest · webkit2gtk · trixie · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6728-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:webkit2gtk</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>webkit2gtk</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6728-1 · Issued: December 21, 2026</p>
+<p>The following vulnerabilities have been discovered in the WebKitGTK web engine:</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2026-113949</li>
 <li>CVSS 6.5 · CVE-2026-154236</li>
@@ -181,7 +182,7 @@
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Latest · samba · trixie · CVSS 8.1</title>
+<title>Latest · samba · trixie · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6719-1</link>
 <guid isPermaLink="false">DSA-6719-1</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -192,7 +193,7 @@
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>samba</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6719-1 · Issued: December 17, 2026</p>
 <p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-151236</li>
+<li>CVSS 7.5 · CVE-2026-151236</li>
 <li>CVSS 7.5 · CVE-2026-125628</li>
 <li>CVSS 6.5 · CVE-2026-125627</li>
 <li>CVSS 4.3 · CVE-2026-125635</li>
@@ -256,40 +257,6 @@
 </ul>
 <p class="cve-more">…and 116 more CVEs</p>
 <p><strong>Fixed packages:</strong> linux 6.12.122-1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · wpa · trixie · CVSS 6.5</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6715-1</link>
-<guid isPermaLink="false">DSA-6715-1</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:wpa</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>wpa</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6715-1 · Issued: December 15, 2026</p>
-<p>Several vulnerabilities were discovered in wpasupplicant, a userspace daemon handling connection and authentication in wireless and wired networks, which could result in local privilege escalation or denial of service.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.5 · CVE-2026-149800</li>
-</ul>
-<p><strong>Fixed packages:</strong> wpa 2:2.10-24+deb13u2 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · shadow · trixie · CVSS 8.8</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6714-1</link>
-<guid isPermaLink="false">DSA-6714-1</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:shadow</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>shadow</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6714-1 · Issued: December 15, 2026</p>
-<p>Matko Zlatic discovered that incorrect parsing of some command-line options in utilities from the shadow-utils tools suite, could result in local privilege escalation when exploited in combination with a root daemon such as AccountsService.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-150246</li>
-</ul>
-<p><strong>Fixed packages:</strong> shadow 1:4.17.5-0+deb13u1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

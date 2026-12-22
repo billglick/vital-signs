@@ -1,5 +1,41 @@
 [
  {
+  "title": "LTS \u00b7 djangorestframework \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>djangorestframework</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5002-1 \u00b7 Issued: December 21, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-114136\">CVE-2026-114136</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-114138\">CVE-2026-114138</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-114137\">CVE-2026-114137</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> djangorestframework 3.14.0-2+deb12u2 (bookworm)</p>",
+  "id": "DLA-5002-1",
+  "stream": "DLA",
+  "package": "djangorestframework",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "3.14.0-2+deb12u2"
+  },
+  "fixed_packages": [
+   "djangorestframework 3.14.0-2+deb12u2 (bookworm)"
+  ],
+  "date": "2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5002-1",
+  "cves": [
+   {
+    "id": "CVE-2026-114136",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-114138",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-114137",
+    "cvss": 7.4
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 3
+ },
+ {
   "title": "LTS \u00b7 libwebsockets \u00b7 bookworm \u00b7 CVSS 9.8",
   "body_html": "<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 \u00b7 Issued: December 21, 2026</p>\n<p>Multiple vulnerabilities were found in libwebsockets, a lightweight C library for WebSocket and HTTP clients and servers, which could result in denial of service or possibly the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-19773\">CVE-2026-19773</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11678\">CVE-2025-11678</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95114\">CVE-2026-95114</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-95115\">CVE-2026-95115</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11677\">CVE-2025-11677</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 1 more CVE</p>\n<p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>",
   "id": "DLA-5001-1",
