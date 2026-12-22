@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 18:47:40 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:47:28 +0000</lastBuildDate>
 <item>
 <title>Important · dbus · RHEL 10.0 EUS · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121647</link>
@@ -2978,26 +2978,6 @@
 <li>CVSS 7.8 · CVE-2026-99567 — kernel: kernel: assoc_array: type confusion via consecutive shortcut nodes in assoc_array_insert_into_terminal_node()</li>
 </ul>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-55.125.1.el10_0</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 10.3 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115622</link>
-<guid isPermaLink="false">RHSA-2026:115622</guid>
-<pubDate>Tue, 15 Dec 2026 19:28:49 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:115622 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
-<li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
-<li>CVSS 8.1 · CVE-2026-143286 — kernel: kernel: Authentication bypass in NVMe target via host key update failure</li>
-<li>CVSS 7.8 · CVE-2026-52910 — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
-<li>CVSS 7.8 · CVE-2026-53262 — kernel: l2tp: pppol2tp: hold reference to session in pppol2tp_ioctl()</li>
-</ul>
-<p class="cve-more">…and 46 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 6.12.0-264.27.1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
