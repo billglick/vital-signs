@@ -4,7 +4,28 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 16:47:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:48:13 +0000</lastBuildDate>
+<item>
+<title>Latest · lemonldap-ng · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6730-1</link>
+<guid isPermaLink="false">DSA-6730-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:lemonldap-ng</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>lemonldap-ng</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6730-1 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-129497</li>
+<li>CVE-2026-129498</li>
+<li>CVE-2026-129499</li>
+<li>CVE-2026-135672</li>
+<li>CVE-2026-135680</li>
+</ul>
+<p class="cve-more">…and 12 more CVEs</p>
+<p><strong>Fixed packages:</strong> lemonldap-ng 2.21.2+ds-1+deb13u6 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · mediawiki · trixie · CVSS 8.7</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6729-1</link>

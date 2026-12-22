@@ -4,7 +4,37 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 16:47:24 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:47:33 +0000</lastBuildDate>
+<item>
+<title>Important · shadow-utils · RHEL 8.10</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121604</link>
+<guid isPermaLink="false">RHSA-2026:121604</guid>
+<pubDate>Tue, 22 Dec 2026 17:45:55 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>shadow-utils</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121604 · Issued: December 22, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · rust-sequoia-sqv · RHEL 10.0 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121578</link>
+<guid isPermaLink="false">RHSA-2026:121578</guid>
+<pubDate>Tue, 22 Dec 2026 16:30:51 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>rust-sequoia-sqv</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121578 · Issued: December 22, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · awscli2 · RHEL 9.6 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121563</link>
+<guid isPermaLink="false">RHSA-2026:121563</guid>
+<pubDate>Tue, 22 Dec 2026 15:53:57 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>awscli2</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121563 · Issued: December 22, 2026</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · awscli2 · RHEL 10.0 EUS</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121562</link>
@@ -15,6 +45,21 @@
 <category>pkg:awscli2</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>awscli2</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121562 · Issued: December 22, 2026</p>
 <p><strong>Fixed packages:</strong> awscli2 2.27.0-1.el10_0.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · libtalloc · RHEL 9.8 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121483</link>
+<guid isPermaLink="false">RHSA-2026:121483</guid>
+<pubDate>Tue, 22 Dec 2026 14:10:09 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:libtalloc</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libtalloc</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121483 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-151236 — libtalloc: talloc array functions truncate large element counts to 32 bits</li>
+</ul>
+<p><strong>Fixed packages:</strong> libtalloc 2.4.3-1.el9_8.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -2938,109 +2983,6 @@
 </ul>
 <p class="cve-more">…and 23 more CVEs</p>
 <p><strong>Fixed packages:</strong> postgresql 13.23-6.el9_8.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · mod_md · RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115442</link>
-<guid isPermaLink="false">RHSA-2026:115442</guid>
-<pubDate>Tue, 15 Dec 2026 17:43:47 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:mod_md</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>mod_md</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:115442 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-106023 — mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md</li>
-</ul>
-<p><strong>Fixed packages:</strong> mod_md 2.4.26-4.el9_9.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs:22 · RHEL 9.6 EUS · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115437</link>
-<guid isPermaLink="false">RHSA-2026:115437</guid>
-<pubDate>Tue, 15 Dec 2026 17:42:37 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:22</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:115437 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-123872 — nodejs: Node.js: Client certificate authentication bypass via TLS renegotiation</li>
-<li>CVSS 7.8 · CVE-2026-119374 — sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index</li>
-<li>CVSS 7.8 · CVE-2026-119379 — sqlite: sqlite: Arbitrary code execution via crafted session changesets</li>
-<li>CVSS 7.5 · CVE-2026-87018 — undici: undici: Denial of Service via TLS renegotiation with mismatched certificate</li>
-<li>CVSS 7.5 · CVE-2026-109869 — undici: undici: Denial of Service via unhandled stream error on excessive content encodings</li>
-</ul>
-<p class="cve-more">…and 8 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · fontforge · RHEL 9.9 · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115009</link>
-<guid isPermaLink="false">RHSA-2026:115009</guid>
-<pubDate>Tue, 15 Dec 2026 17:26:12 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:fontforge</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>fontforge</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:115009 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-135295 — fontforge: FontForge: Arbitrary code execution via crafted PCF font file</li>
-</ul>
-<p><strong>Fixed packages:</strong> fontforge 20201107-8.el9_9.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · buildah · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:114974</link>
-<guid isPermaLink="false">RHSA-2026:114974</guid>
-<pubDate>Tue, 15 Dec 2026 17:05:09 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:buildah</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>buildah</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:114974 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-78669 — net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames</li>
-</ul>
-<p><strong>Fixed packages:</strong> buildah 1.43.4-3.el9_8</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 10.2 EUS · CVSS 9.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115014</link>
-<guid isPermaLink="false">RHSA-2026:115014</guid>
-<pubDate>Tue, 15 Dec 2026 17:04:49 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:115014 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-139120 — kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization</li>
-<li>CVSS 8.8 · CVE-2026-68156 — kernel: libceph: refresh auth-&gt;authorizer_buf{,_len} after authorizer update</li>
-<li>CVSS 8.8 · CVE-2026-74476 — kernel: veth: convert frag_list skbs before running XDP</li>
-<li>CVSS 8.6 · CVE-2026-80725 — kernel: net: gro: properly validate BIG TCP aggregation criteria</li>
-<li>CVSS 8.4 · CVE-2026-90399 — kernel: wifi: ath12k: fix stride mismatch in mac_phy_caps_parse()</li>
-</ul>
-<p class="cve-more">…and 34 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 6.12.0-211.82.1.el10_2</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 8.10 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115319</link>
-<guid isPermaLink="false">RHSA-2026:115319</guid>
-<pubDate>Tue, 15 Dec 2026 16:59:59 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:115319 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
-<li>CVSS 8.8 · CVE-2026-89652 — kernel: ceph: bound copied dentry name length in NFS export get_name</li>
-<li>CVSS 8.8 · CVE-2026-143070 — kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames</li>
-<li>CVSS 8.1 · CVE-2026-43304 — kernel: libceph: define and enforce CEPH_MAX_KEY_LEN</li>
-<li>CVSS 8.1 · CVE-2026-68160 — kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps()</li>
-</ul>
-<p class="cve-more">…and 14 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 4.18.0-553.199.1.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

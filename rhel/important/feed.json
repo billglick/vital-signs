@@ -1,5 +1,56 @@
 [
  {
+  "title": "Important \u00b7 shadow-utils \u00b7 RHEL 8.10",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shadow-utils</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121604 \u00b7 Issued: December 22, 2026</p>",
+  "id": "RHSA-2026:121604",
+  "severity": "Important",
+  "synopsis": "shadow-utils security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121604",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Tue, 22 Dec 2026 17:45:55 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 8",
+  "package": "shadow-utils",
+  "cve_total": 0
+ },
+ {
+  "title": "Important \u00b7 rust-sequoia-sqv \u00b7 RHEL 10.0 EUS",
+  "body_html": "<p><strong>Important</strong> security update for <strong>rust-sequoia-sqv</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121578 \u00b7 Issued: December 22, 2026</p>",
+  "id": "RHSA-2026:121578",
+  "severity": "Important",
+  "synopsis": "rust-sequoia-sqv security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121578",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 16:30:51 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "rust-sequoia-sqv",
+  "cve_total": 0
+ },
+ {
+  "title": "Important \u00b7 awscli2 \u00b7 RHEL 9.6 EUS",
+  "body_html": "<p><strong>Important</strong> security update for <strong>awscli2</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121563 \u00b7 Issued: December 22, 2026</p>",
+  "id": "RHSA-2026:121563",
+  "severity": "Important",
+  "synopsis": "awscli2 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121563",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 15:53:57 +0000",
+  "cves": [],
+  "worst_cvss": null,
+  "fixed_packages": [],
+  "summary": "",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "awscli2",
+  "cve_total": 0
+ },
+ {
   "title": "Important \u00b7 awscli2 \u00b7 RHEL 10.0 EUS",
   "body_html": "<p><strong>Important</strong> security update for <strong>awscli2</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121562 \u00b7 Issued: December 22, 2026</p>\n<p><strong>Fixed packages:</strong> awscli2 2.27.0-1.el10_0.1</p>",
   "id": "RHSA-2026:121562",
@@ -17,6 +68,32 @@
   "product_short": "RHEL 10.0 Extended Update Support",
   "package": "awscli2",
   "cve_total": 0
+ },
+ {
+  "title": "Important \u00b7 libtalloc \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>libtalloc</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121483 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a> \u2014 libtalloc: talloc array functions truncate large element counts to 32 bits</li>\n</ul>\n<p><strong>Fixed packages:</strong> libtalloc 2.4.3-1.el9_8.1</p>",
+  "id": "RHSA-2026:121483",
+  "severity": "Important",
+  "synopsis": "libtalloc security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121483",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 14:10:09 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-151236",
+    "title": "libtalloc: talloc array functions truncate large element counts to 32 bits",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-151236"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "libtalloc 2.4.3-1.el9_8.1"
+  ],
+  "summary": "An update for libtalloc is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "libtalloc",
+  "cve_total": 1
  },
  {
   "title": "Important \u00b7 libtalloc \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.5",
