@@ -4,25 +4,111 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 17:47:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 18:47:40 +0000</lastBuildDate>
 <item>
-<title>Important · shadow-utils · RHEL 8.10</title>
+<title>Important · dbus · RHEL 10.0 EUS · CVSS 8.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121647</link>
+<guid isPermaLink="false">RHSA-2026:121647</guid>
+<pubDate>Tue, 22 Dec 2026 18:40:43 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:dbus</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dbus</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121647 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-143951 — dbus: dbus: privilege escalation via forged replies in libdbus</li>
+</ul>
+<p><strong>Fixed packages:</strong> dbus 1.14.10-5.el10_0.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · dbus · RHEL 10.2 EUS · CVSS 8.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121626</link>
+<guid isPermaLink="false">RHSA-2026:121626</guid>
+<pubDate>Tue, 22 Dec 2026 18:03:28 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:dbus</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>dbus</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121626 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-143951 — dbus: dbus: privilege escalation via forged replies in libdbus</li>
+</ul>
+<p><strong>Fixed packages:</strong> dbus 1.14.10-5.el10_2.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · shadow-utils · RHEL 8.10 · CVSS 8.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121604</link>
 <guid isPermaLink="false">RHSA-2026:121604</guid>
 <pubDate>Tue, 22 Dec 2026 17:45:55 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 8.10</category>
+<category>pkg:shadow-utils</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>shadow-utils</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121604 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-150246 — shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root</li>
+</ul>
+<p><strong>Fixed packages:</strong> shadow-utils 4.6-24.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Important · rust-sequoia-sqv · RHEL 10.0 EUS</title>
+<title>Important · nss · RHEL 9.6 EUS · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121553</link>
+<guid isPermaLink="false">RHSA-2026:121553</guid>
+<pubDate>Tue, 22 Dec 2026 17:09:02 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:nss</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nss</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121553 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
+</ul>
+<p><strong>Fixed packages:</strong> nss 3.124.0-8.el9_6</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · nss · RHEL 8.10 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121554</link>
+<guid isPermaLink="false">RHSA-2026:121554</guid>
+<pubDate>Tue, 22 Dec 2026 16:36:06 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:nss</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nss</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121554 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
+</ul>
+<p><strong>Fixed packages:</strong> nss 3.124.0-9.el8_10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · rust-sequoia-sqv · RHEL 10.0 EUS · CVSS 7.4</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121578</link>
 <guid isPermaLink="false">RHSA-2026:121578</guid>
 <pubDate>Tue, 22 Dec 2026 16:30:51 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 10.0 EUS</category>
+<category>pkg:rust-sequoia-sqv</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>rust-sequoia-sqv</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121578 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.4 · CVE-2026-42784 — sequoia-openpgp: sequoia-openpgp: Cryptographic integrity compromise via key flag confusion</li>
+</ul>
+<p><strong>Fixed packages:</strong> rust-sequoia-sqv 1.3.0-2.el10_0.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · nss · RHEL 9.8 EUS, RHEL 9.9 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121541</link>
+<guid isPermaLink="false">RHSA-2026:121541</guid>
+<pubDate>Tue, 22 Dec 2026 16:26:41 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>RHEL 9.9</category>
+<category>pkg:nss</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nss</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121541 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
+</ul>
+<p><strong>Fixed packages:</strong> nss 3.124.0-8.el9_8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -32,7 +118,25 @@
 <pubDate>Tue, 22 Dec 2026 15:53:57 +0000</pubDate>
 <category>Important</category>
 <category>RHEL 9.6 EUS</category>
+<category>pkg:awscli2</category>
 <content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>awscli2</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121563 · Issued: December 22, 2026</p>
+<p><strong>Fixed packages:</strong> awscli2 2.15.31-3.el9_6.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · nss · RHEL 10.2 EUS, RHEL 10.3 · CVSS 7.5</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121539</link>
+<guid isPermaLink="false">RHSA-2026:121539</guid>
+<pubDate>Tue, 22 Dec 2026 15:25:34 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>RHEL 10.3</category>
+<category>pkg:nss</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nss</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support, Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:121539 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
+</ul>
+<p><strong>Fixed packages:</strong> nss 3.124.0-8.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
@@ -2894,95 +2998,6 @@
 </ul>
 <p class="cve-more">…and 46 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-264.27.1.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel-rt · RHEL 8.10 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115621</link>
-<guid isPermaLink="false">RHSA-2026:115621</guid>
-<pubDate>Tue, 15 Dec 2026 18:39:43 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:kernel-rt</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel-rt</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:115621 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
-<li>CVSS 8.8 · CVE-2026-89652 — kernel: ceph: bound copied dentry name length in NFS export get_name</li>
-<li>CVSS 8.8 · CVE-2026-143070 — kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames</li>
-<li>CVSS 8.1 · CVE-2026-43304 — kernel: libceph: define and enforce CEPH_MAX_KEY_LEN</li>
-<li>CVSS 8.1 · CVE-2026-68160 — kernel: ceph: fix pre-auth out-of-bounds read on snaptrace in ceph_handle_caps()</li>
-</ul>
-<p class="cve-more">…and 14 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel-rt 4.18.0-553.199.1.rt7.540.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · freeradius · RHEL 9.6 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115520</link>
-<guid isPermaLink="false">RHSA-2026:115520</guid>
-<pubDate>Tue, 15 Dec 2026 18:33:58 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:freeradius</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>freeradius</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:115520 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-127029 — freeradius: Stack-based buffer overflow via unbounded EAP-SIM identity length</li>
-<li>CVSS 7.5 · CVE-2026-127030 — freeradius: Stack buffer overflow via unchecked EAP-FAST SessionTicket length</li>
-</ul>
-<p><strong>Fixed packages:</strong> freeradius 3.0.21-44.el9_6.2</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · postgresql:15 · RHEL 9.8 EUS · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115030</link>
-<guid isPermaLink="false">RHSA-2026:115030</guid>
-<pubDate>Tue, 15 Dec 2026 18:15:27 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql:15</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:115030 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-6460 — postgresql: postgresql: Arbitrary code execution via type confusion in data definition commands</li>
-<li>CVSS 8.8 · CVE-2026-18447 — postgresql: postgresql: Arbitrary code execution via type confusion in SQL-language functions</li>
-<li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
-<li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-</ul>
-<p class="cve-more">…and 25 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · libfontenc · RHEL 10.0 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115519</link>
-<guid isPermaLink="false">RHSA-2026:115519</guid>
-<pubDate>Tue, 15 Dec 2026 18:10:26 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:libfontenc</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libfontenc</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:115519 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-109908 — libfontenc: libfontenc File Parsing Validation Failure</li>
-</ul>
-<p><strong>Fixed packages:</strong> libfontenc 1.1.7-5.el10_0.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · postgresql · RHEL 9.8 EUS · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115439</link>
-<guid isPermaLink="false">RHSA-2026:115439</guid>
-<pubDate>Tue, 15 Dec 2026 18:09:52 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:postgresql</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:115439 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-6460 — postgresql: postgresql: Arbitrary code execution via type confusion in data definition commands</li>
-<li>CVSS 8.8 · CVE-2026-18447 — postgresql: postgresql: Arbitrary code execution via type confusion in SQL-language functions</li>
-<li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
-<li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-</ul>
-<p class="cve-more">…and 23 more CVEs</p>
-<p><strong>Fixed packages:</strong> postgresql 13.23-6.el9_8.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

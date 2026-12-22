@@ -4,7 +4,7 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 17:47:33 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 18:47:40 +0000</lastBuildDate>
 <item>
 <title>Moderate · kbd · RHEL 9.6 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121517</link>
@@ -165,21 +165,6 @@
 <li>CVSS 5.0 · CVE-2026-113495 — cockpit-machines: cockpit-appstream: RHSM access-token disclosure through image helper command-line arguments</li>
 </ul>
 <p><strong>Fixed packages:</strong> cockpit-appstream 310.10-2.el8_10</p>
-<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Moderate · patch · RHEL 9.9 · CVSS 5.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115469</link>
-<guid isPermaLink="false">RHSA-2026:115469</guid>
-<pubDate>Tue, 15 Dec 2026 18:32:48 +0000</pubDate>
-<category>Moderate</category>
-<category>RHEL 9.9</category>
-<category>pkg:patch</category>
-<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>patch</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:115469 · Issued: December 15, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-115207 — patch: Filename validation bypass in reversal fallback allows file creation outside the working directory</li>
-</ul>
-<p><strong>Fixed packages:</strong> patch 2.7.6-16.el9_9.1</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

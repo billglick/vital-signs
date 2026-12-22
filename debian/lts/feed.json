@@ -1,5 +1,28 @@
 [
  {
+  "title": "LTS \u00b7 crash \u00b7 bookworm",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>crash</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5004-1 \u00b7 Issued: December 22, 2026</p>\n<p><strong>Fixed packages:</strong> crash 8.0.2-1+deb12u1 (bookworm)</p>",
+  "id": "DLA-5004-1",
+  "stream": "DLA",
+  "package": "crash",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "8.0.2-1+deb12u1"
+  },
+  "fixed_packages": [
+   "crash 8.0.2-1+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5004-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 0
+ },
+ {
   "title": "LTS \u00b7 lemonldap-ng \u00b7 bookworm",
   "body_html": "<p><strong>LTS</strong> security update for <strong>lemonldap-ng</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5003-1 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129497\">CVE-2026-129497</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129498\">CVE-2026-129498</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129499\">CVE-2026-129499</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135672\">CVE-2026-135672</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135680\">CVE-2026-135680</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> lemonldap-ng 2.16.1+ds-deb12u11 (bookworm)</p>",
   "id": "DLA-5003-1",

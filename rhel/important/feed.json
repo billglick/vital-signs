@@ -1,41 +1,189 @@
 [
  {
-  "title": "Important \u00b7 shadow-utils \u00b7 RHEL 8.10",
-  "body_html": "<p><strong>Important</strong> security update for <strong>shadow-utils</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121604 \u00b7 Issued: December 22, 2026</p>",
+  "title": "Important \u00b7 dbus \u00b7 RHEL 10.0 EUS \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dbus</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121647 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143951\">CVE-2026-143951</a> \u2014 dbus: dbus: privilege escalation via forged replies in libdbus</li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.14.10-5.el10_0.1</p>",
+  "id": "RHSA-2026:121647",
+  "severity": "Important",
+  "synopsis": "dbus security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121647",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 18:40:43 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-143951",
+    "title": "dbus: dbus: privilege escalation via forged replies in libdbus",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143951"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "dbus 1.14.10-5.el10_0.1"
+  ],
+  "summary": "An update for dbus is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "dbus",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 dbus \u00b7 RHEL 10.2 EUS \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>dbus</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121626 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143951\">CVE-2026-143951</a> \u2014 dbus: dbus: privilege escalation via forged replies in libdbus</li>\n</ul>\n<p><strong>Fixed packages:</strong> dbus 1.14.10-5.el10_2.1</p>",
+  "id": "RHSA-2026:121626",
+  "severity": "Important",
+  "synopsis": "dbus security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121626",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 18:03:28 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-143951",
+    "title": "dbus: dbus: privilege escalation via forged replies in libdbus",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143951"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "dbus 1.14.10-5.el10_2.1"
+  ],
+  "summary": "An update for dbus is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "dbus",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 shadow-utils \u00b7 RHEL 8.10 \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shadow-utils</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121604 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150246\">CVE-2026-150246</a> \u2014 shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root</li>\n</ul>\n<p><strong>Fixed packages:</strong> shadow-utils 4.6-24.el8_10</p>",
   "id": "RHSA-2026:121604",
   "severity": "Important",
   "synopsis": "shadow-utils security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:121604",
   "product": "Red Hat Enterprise Linux 8",
   "pubDate": "Tue, 22 Dec 2026 17:45:55 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-150246",
+    "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150246"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "shadow-utils 4.6-24.el8_10"
+  ],
+  "summary": "An update for shadow-utils is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 8",
   "package": "shadow-utils",
-  "cve_total": 0
+  "cve_total": 1
  },
  {
-  "title": "Important \u00b7 rust-sequoia-sqv \u00b7 RHEL 10.0 EUS",
-  "body_html": "<p><strong>Important</strong> security update for <strong>rust-sequoia-sqv</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121578 \u00b7 Issued: December 22, 2026</p>",
+  "title": "Important \u00b7 nss \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nss</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121553 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149235\">CVE-2026-149235</a> \u2014 nss: Race condition, use-after-free in the Libraries component in NSS</li>\n</ul>\n<p><strong>Fixed packages:</strong> nss 3.124.0-8.el9_6</p>",
+  "id": "RHSA-2026:121553",
+  "severity": "Important",
+  "synopsis": "nss security and bug fix update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121553",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 17:09:02 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-149235",
+    "title": "nss: Race condition, use-after-free in the Libraries component in NSS",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-149235"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "nss 3.124.0-8.el9_6"
+  ],
+  "summary": "nss security and bug fix update",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "nss",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 nss \u00b7 RHEL 8.10 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nss</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121554 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149235\">CVE-2026-149235</a> \u2014 nss: Race condition, use-after-free in the Libraries component in NSS</li>\n</ul>\n<p><strong>Fixed packages:</strong> nss 3.124.0-9.el8_10</p>",
+  "id": "RHSA-2026:121554",
+  "severity": "Important",
+  "synopsis": "nss security and bug fix update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121554",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Tue, 22 Dec 2026 16:36:06 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-149235",
+    "title": "nss: Race condition, use-after-free in the Libraries component in NSS",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-149235"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "nss 3.124.0-9.el8_10"
+  ],
+  "summary": "nss security and bug fix update",
+  "product_short": "RHEL 8",
+  "package": "nss",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 rust-sequoia-sqv \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.4",
+  "body_html": "<p><strong>Important</strong> security update for <strong>rust-sequoia-sqv</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121578 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-42784\">CVE-2026-42784</a> \u2014 sequoia-openpgp: sequoia-openpgp: Cryptographic integrity compromise via key flag confusion</li>\n</ul>\n<p><strong>Fixed packages:</strong> rust-sequoia-sqv 1.3.0-2.el10_0.1</p>",
   "id": "RHSA-2026:121578",
   "severity": "Important",
   "synopsis": "rust-sequoia-sqv security update",
   "link": "https://access.redhat.com/errata/RHSA-2026:121578",
   "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
   "pubDate": "Tue, 22 Dec 2026 16:30:51 +0000",
-  "cves": [],
-  "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "cves": [
+   {
+    "id": "CVE-2026-42784",
+    "title": "sequoia-openpgp: sequoia-openpgp: Cryptographic integrity compromise via key flag confusion",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-42784"
+   }
+  ],
+  "worst_cvss": 7.4,
+  "fixed_packages": [
+   "rust-sequoia-sqv 1.3.0-2.el10_0.1"
+  ],
+  "summary": "An update for rust-sequoia-sqv is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 10.0 Extended Update Support",
   "package": "rust-sequoia-sqv",
-  "cve_total": 0
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 nss \u00b7 RHEL 9.8 EUS, RHEL 9.9 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nss</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121541 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149235\">CVE-2026-149235</a> \u2014 nss: Race condition, use-after-free in the Libraries component in NSS</li>\n</ul>\n<p><strong>Fixed packages:</strong> nss 3.124.0-8.el9_8</p>",
+  "id": "RHSA-2026:121541",
+  "severity": "Important",
+  "synopsis": "nss security and bug fix update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121541",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 22 Dec 2026 16:26:41 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-149235",
+    "title": "nss: Race condition, use-after-free in the Libraries component in NSS",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-149235"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "nss 3.124.0-8.el9_8"
+  ],
+  "summary": "nss security and bug fix update",
+  "product_short": "RHEL 9.8 Extended Update Support, RHEL 9",
+  "package": "nss",
+  "cve_total": 1
  },
  {
   "title": "Important \u00b7 awscli2 \u00b7 RHEL 9.6 EUS",
-  "body_html": "<p><strong>Important</strong> security update for <strong>awscli2</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121563 \u00b7 Issued: December 22, 2026</p>",
+  "body_html": "<p><strong>Important</strong> security update for <strong>awscli2</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121563 \u00b7 Issued: December 22, 2026</p>\n<p><strong>Fixed packages:</strong> awscli2 2.15.31-3.el9_6.1</p>",
   "id": "RHSA-2026:121563",
   "severity": "Important",
   "synopsis": "awscli2 security update",
@@ -44,11 +192,39 @@
   "pubDate": "Tue, 22 Dec 2026 15:53:57 +0000",
   "cves": [],
   "worst_cvss": null,
-  "fixed_packages": [],
-  "summary": "",
+  "fixed_packages": [
+   "awscli2 2.15.31-3.el9_6.1"
+  ],
+  "summary": "An update for awscli2 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
   "product_short": "RHEL 9.6 Extended Update Support",
   "package": "awscli2",
   "cve_total": 0
+ },
+ {
+  "title": "Important \u00b7 nss \u00b7 RHEL 10.2 EUS, RHEL 10.3 \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Important</strong> security update for <strong>nss</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support, Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:121539 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149235\">CVE-2026-149235</a> \u2014 nss: Race condition, use-after-free in the Libraries component in NSS</li>\n</ul>\n<p><strong>Fixed packages:</strong> nss 3.124.0-8.el10_2</p>",
+  "id": "RHSA-2026:121539",
+  "severity": "Important",
+  "synopsis": "nss security and bug fix update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121539",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support, Red Hat Enterprise Linux 10",
+  "pubDate": "Tue, 22 Dec 2026 15:25:34 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-149235",
+    "title": "nss: Race condition, use-after-free in the Libraries component in NSS",
+    "cvss": 7.5,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-149235"
+   }
+  ],
+  "worst_cvss": 7.5,
+  "fixed_packages": [
+   "nss 3.124.0-8.el10_2"
+  ],
+  "summary": "nss security and bug fix update",
+  "product_short": "RHEL 10.2 Extended Update Support, RHEL 10",
+  "package": "nss",
+  "cve_total": 1
  },
  {
   "title": "Important \u00b7 awscli2 \u00b7 RHEL 10.0 EUS",
