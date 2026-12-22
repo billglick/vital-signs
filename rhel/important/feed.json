@@ -1,5 +1,43 @@
 [
  {
+  "title": "Important \u00b7 samba \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.3",
+  "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121289 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a> \u2014 samba: SMB reauthentication can change the user of an existing session</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a> \u2014 samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a> \u2014 samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 4.21.3-14.el9_6.2</p>",
+  "id": "RHSA-2026:121289",
+  "severity": "Important",
+  "synopsis": "samba security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121289",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 03:55:41 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-120972",
+    "title": "samba: SMB reauthentication can change the user of an existing session",
+    "cvss": 8.3,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120972"
+   },
+   {
+    "id": "CVE-2026-126983",
+    "title": "samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session",
+    "cvss": 7.4,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-126983"
+   },
+   {
+    "id": "CVE-2026-120378",
+    "title": "samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup",
+    "cvss": 4.9,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-120378"
+   }
+  ],
+  "worst_cvss": 8.3,
+  "fixed_packages": [
+   "samba 4.21.3-14.el9_6.2"
+  ],
+  "summary": "An update for samba is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "samba",
+  "cve_total": 3
+ },
+ {
   "title": "Important \u00b7 samba \u00b7 RHEL 9.8 EUS \u00b7 CVSS 8.3",
   "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:121100 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a> \u2014 samba: SMB reauthentication can change the user of an existing session</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a> \u2014 samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a> \u2014 samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 4.23.5-12.el9_8.1</p>",
   "id": "RHSA-2026:121100",
