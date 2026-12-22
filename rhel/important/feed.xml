@@ -4,7 +4,19 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 14:36:59 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:47:29 +0000</lastBuildDate>
+<item>
+<title>Important · awscli2 · RHEL 10.0 EUS</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121562</link>
+<guid isPermaLink="false">RHSA-2026:121562</guid>
+<pubDate>Tue, 22 Dec 2026 14:46:11 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:awscli2</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>awscli2</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121562 · Issued: December 22, 2026</p>
+<p><strong>Fixed packages:</strong> awscli2 2.27.0-1.el10_0.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · libtalloc · RHEL 10.2 EUS · CVSS 7.5</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121481</link>
