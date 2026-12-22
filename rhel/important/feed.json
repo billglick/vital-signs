@@ -1,5 +1,89 @@
 [
  {
+  "title": "Important \u00b7 sssd \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>sssd</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121305 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146567\">CVE-2026-146567</a> \u2014 sssd: Idp provider maps Entra ID groups by displayName, allowing tenant members to match privileged local groups</li>\n</ul>\n<p><strong>Fixed packages:</strong> sssd 2.12.0-3.el10_2.3</p>",
+  "id": "RHSA-2026:121305",
+  "severity": "Important",
+  "synopsis": "sssd security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121305",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 05:23:39 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-146567",
+    "title": "sssd: Idp provider maps Entra ID groups by displayName, allowing tenant members to match privileged local groups",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-146567"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "sssd 2.12.0-3.el10_2.3"
+  ],
+  "summary": "An update for sssd is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "sssd",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 shadow-utils \u00b7 RHEL 9.9 \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>shadow-utils</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121299 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-150246\">CVE-2026-150246</a> \u2014 shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root</li>\n</ul>\n<p><strong>Fixed packages:</strong> shadow-utils 4.9-17.el9_9.1</p>",
+  "id": "RHSA-2026:121299",
+  "severity": "Important",
+  "synopsis": "shadow-utils security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121299",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Tue, 22 Dec 2026 05:19:39 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-150246",
+    "title": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root",
+    "cvss": 8.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-150246"
+   }
+  ],
+  "worst_cvss": 8.8,
+  "fixed_packages": [
+   "shadow-utils 4.9-17.el9_9.1"
+  ],
+  "summary": "An update for shadow-utils is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "shadow-utils",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 kernel \u00b7 RHEL 10.0 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel</strong> \u2014 Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121297 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143466\">CVE-2026-143466</a> \u2014 kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kernel 6.12.0-55.129.1.el10_0</p>",
+  "id": "RHSA-2026:121297",
+  "severity": "Important",
+  "synopsis": "kernel security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:121297",
+  "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+  "pubDate": "Tue, 22 Dec 2026 04:55:06 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-143466",
+    "title": "kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-143466"
+   },
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kernel 6.12.0-55.129.1.el10_0"
+  ],
+  "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.0 Extended Update Support",
+  "package": "kernel",
+  "cve_total": 2
+ },
+ {
   "title": "Important \u00b7 samba \u00b7 RHEL 9.6 EUS \u00b7 CVSS 8.3",
   "body_html": "<p><strong>Important</strong> security update for <strong>samba</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121289 \u00b7 Issued: December 22, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a> \u2014 samba: SMB reauthentication can change the user of an existing session</li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-126983\">CVE-2026-126983</a> \u2014 samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session</li>\n<li>CVSS 4.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120378\">CVE-2026-120378</a> \u2014 samba: A domain controller can crash winbindd with an invalid domain index in a group member lookup</li>\n</ul>\n<p><strong>Fixed packages:</strong> samba 4.21.3-14.el9_6.2</p>",
   "id": "RHSA-2026:121289",

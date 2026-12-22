@@ -4,7 +4,53 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 04:47:34 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 05:47:28 +0000</lastBuildDate>
+<item>
+<title>Important · sssd · RHEL 10.2 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121305</link>
+<guid isPermaLink="false">RHSA-2026:121305</guid>
+<pubDate>Tue, 22 Dec 2026 05:23:39 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:sssd</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>sssd</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:121305 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-146567 — sssd: Idp provider maps Entra ID groups by displayName, allowing tenant members to match privileged local groups</li>
+</ul>
+<p><strong>Fixed packages:</strong> sssd 2.12.0-3.el10_2.3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · shadow-utils · RHEL 9.9 · CVSS 8.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121299</link>
+<guid isPermaLink="false">RHSA-2026:121299</guid>
+<pubDate>Tue, 22 Dec 2026 05:19:39 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:shadow-utils</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>shadow-utils</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121299 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-150246 — shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root</li>
+</ul>
+<p><strong>Fixed packages:</strong> shadow-utils 4.9-17.el9_9.1</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel · RHEL 10.0 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121297</link>
+<guid isPermaLink="false">RHSA-2026:121297</guid>
+<pubDate>Tue, 22 Dec 2026 04:55:06 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.0 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121297 · Issued: December 22, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-143466 — kernel: kernel: Denial of Service via IPV6_ADDRFORM socket option handling</li>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kernel 6.12.0-55.129.1.el10_0</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · samba · RHEL 9.6 EUS · CVSS 8.3</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121289</link>
