@@ -4,7 +4,7 @@
 <title>RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 10:47:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:47:24 +0000</lastBuildDate>
 <item>
 <title>Critical · kernel live patch (kpatch) · RHEL 9.9 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118890</link>
@@ -105,38 +105,6 @@
 <li>CVSS 7.8 · CVE-2026-72255 — kernel: netfilter: nf_queue: pin bridge device while NFQUEUE holds fake dst</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-4_18_0-553_109_1 1-20.el8_10, kpatch-patch-4_18_0-553_125_1 1-17.el8_10, kpatch-patch-4_18_0-553_158_1 1-9.el8_10, kpatch-patch-4_18_0-553_189_1 1-2.el8_10, kpatch-patch-4_18_0-553_85_1 1-22.el8_10</p>
-<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Critical · 389-ds-base · RHEL 10.3 · CVSS 9.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116552</link>
-<guid isPermaLink="false">RHSA-2026:116552</guid>
-<pubDate>Wed, 16 Dec 2026 11:08:50 +0000</pubDate>
-<category>Critical</category>
-<category>RHEL 10.3</category>
-<category>pkg:389-ds-base</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>389-ds-base</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:116552 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-137554 — 389-ds-base: 389-ds-base: dynamic-certificate backend allows unauthenticated modification of the NSS certificate trust store</li>
-<li>CVSS 7.5 · CVE-2026-18663 — 389-ds-base: 389-ds-base: pre-authentication double-free in get_ldapmessage_controls_ext() via critical Session Tracking control</li>
-</ul>
-<p><strong>Fixed packages:</strong> 389-ds-base 3.3.0-7.el10_3</p>
-<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Critical · 389-ds-base · RHEL 10.2 EUS · CVSS 9.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116551</link>
-<guid isPermaLink="false">RHSA-2026:116551</guid>
-<pubDate>Wed, 16 Dec 2026 11:08:49 +0000</pubDate>
-<category>Critical</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:389-ds-base</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>389-ds-base</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:116551 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-137554 — 389-ds-base: 389-ds-base: dynamic-certificate backend allows unauthenticated modification of the NSS certificate trust store</li>
-<li>CVSS 7.5 · CVE-2026-18663 — 389-ds-base: 389-ds-base: pre-authentication double-free in get_ldapmessage_controls_ext() via critical Session Tracking control</li>
-</ul>
-<p><strong>Fixed packages:</strong> 389-ds-base 3.2.0-15.el10_2</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
