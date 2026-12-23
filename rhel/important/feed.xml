@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 03:47:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:47:27 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -3028,41 +3028,6 @@
 </ul>
 <p class="cve-more">…and 26 more CVEs</p>
 <p><strong>Fixed packages:</strong> postgresql16 16.16-1.el10_0</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 9.9 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116455</link>
-<guid isPermaLink="false">RHSA-2026:116455</guid>
-<pubDate>Wed, 16 Dec 2026 04:16:21 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:116455 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
-<li>CVSS 8.8 · CVE-2026-143063 — kernel: kernel: Denial of service via use-after-free in mac80211 wireless subsystem</li>
-<li>CVSS 8.8 · CVE-2026-143069 — kernel: kernel: Use-after-free in mac80211 via MLO link setup rollback</li>
-<li>CVSS 8.8 · CVE-2026-143070 — kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames</li>
-<li>CVSS 8.1 · CVE-2026-99590 — kernel: kernel: Ceph: out-of-bounds write via oversized inline data</li>
-</ul>
-<p class="cve-more">…and 18 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 5.14.0-741.36.1.el9_9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · skopeo · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116463</link>
-<guid isPermaLink="false">RHSA-2026:116463</guid>
-<pubDate>Wed, 16 Dec 2026 04:01:18 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:skopeo</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>skopeo</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:116463 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-116591 — github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input</li>
-</ul>
-<p><strong>Fixed packages:</strong> skopeo 1.22.2-11.el9_8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

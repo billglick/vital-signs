@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 03:47:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:47:35 +0000</lastBuildDate>
 <item>
 <title>Latest · lemonldap-ng · trixie</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6730-1</link>

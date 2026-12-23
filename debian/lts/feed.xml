@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 03:47:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:47:35 +0000</lastBuildDate>
 <item>
 <title>LTS · network-manager-sstp · bookworm · CVSS 7.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5005-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:network-manager-sstp</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>network-manager-sstp</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5005-1 · Issued: December 22, 2026</p>
+<p>Andres Berbescu discovered a vulnerability in the SSTP connection plugin of Network Manager which allows a local user permitted to create / activate personal VPN connections to escalate their privileges to root.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.8 · CVE-2026-91838</li>
 </ul>

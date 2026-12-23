@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 03:47:40 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:47:40 +0000</lastBuildDate>
 <item>
 <title>Medium · libcaca · stonking, resolute, noble, jammy · CVSS 6.1</title>
 <link>https://ubuntu.com/security/notices/USN-9890-1</link>
@@ -938,25 +938,6 @@
 <li>CVSS 5.5 · CVE-2026-91094 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> dpkg 1.23.7ubuntu2.1 (stonking), dpkg 1.23.7ubuntu1.1 (resolute), dpkg 1.22.6ubuntu6.7 (noble), dpkg 1.21.1ubuntu2.7 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · uriparser · resolute, noble, jammy · CVSS 2.9</title>
-<link>https://ubuntu.com/security/notices/USN-9813-1</link>
-<guid isPermaLink="false">USN-9813-1</guid>
-<pubDate>Wed, 16 Dec 2026 04:24:23 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:uriparser</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>uriparser</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9813-1 · Issued: December 16, 2026</p>
-<p>uriparser could produce incorrect results when processing very large URIs.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 2.9 · CVE-2026-44927 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> uriparser 0.9.8+dfsg-2ubuntu0.1~esm2 (resolute), uriparser 0.9.7+dfsg-2ubuntu0.1~esm4 (noble), uriparser 0.9.6+dfsg-1ubuntu0.1~esm4 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
