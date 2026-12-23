@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 13:47:51 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:47:47 +0000</lastBuildDate>
 <item>
 <title>Medium · libcaca · stonking, resolute, noble, jammy · CVSS 6.1</title>
 <link>https://ubuntu.com/security/notices/USN-9890-1</link>
@@ -665,124 +665,6 @@
 </ul>
 <p class="cve-more">…and 25 more CVEs</p>
 <p><strong>Fixed packages:</strong> sssd 2.12.0-1ubuntu5.8 (resolute), sssd 2.9.4-1.1ubuntu6.12 (noble), sssd 2.6.3-1ubuntu3.11 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · gdk-pixbuf · noble, jammy · CVSS 4.7</title>
-<link>https://ubuntu.com/security/notices/USN-9842-1</link>
-<guid isPermaLink="false">USN-9842-1</guid>
-<pubDate>Wed, 16 Dec 2026 14:46:19 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:gdk-pixbuf</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gdk-pixbuf</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9842-1 · Issued: December 16, 2026</p>
-<p>GDK-PixBuf could be made to crash or run programs if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 4.7 · CVE-2026-81893 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> gdk-pixbuf 2.42.10+dfsg-3ubuntu3.4 (noble), gdk-pixbuf 2.42.8+dfsg-1ubuntu0.6 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · avahi · stonking, resolute, noble, jammy · CVSS 5.5</title>
-<link>https://ubuntu.com/security/notices/USN-9841-1</link>
-<guid isPermaLink="false">USN-9841-1</guid>
-<pubDate>Wed, 16 Dec 2026 14:38:59 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:avahi</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>avahi</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9841-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in Avahi.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-59987 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2024-52616 — Ubuntu priority: low</li>
-</ul>
-<p><strong>Fixed packages:</strong> avahi 0.8-18ubuntu1.1.26.10.1 (stonking), avahi 0.8-18ubuntu1.1.26.04.1 (resolute), avahi 0.8-13ubuntu6.3 (noble), avahi 0.8-5ubuntu5.6 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · setuptools · stonking, resolute, noble, jammy · CVSS 6.1</title>
-<link>https://ubuntu.com/security/notices/USN-9840-1</link>
-<guid isPermaLink="false">USN-9840-1</guid>
-<pubDate>Wed, 16 Dec 2026 14:25:59 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:setuptools</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>setuptools</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9840-1 · Issued: December 16, 2026</p>
-<p>Setuptools could be made to expose sensitive information.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.1 · CVE-2026-59890 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> setuptools 78.1.1-0.1ubuntu0.26.10.1 (stonking), setuptools 78.1.1-0.1ubuntu0.26.04.1 (resolute), setuptools 68.1.2-2ubuntu1.3 (noble), setuptools 59.6.0-1.2ubuntu0.22.04.4 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · jpeg-xl · stonking, resolute, noble · CVSS 5.4</title>
-<link>https://ubuntu.com/security/notices/USN-9839-1</link>
-<guid isPermaLink="false">USN-9839-1</guid>
-<pubDate>Wed, 16 Dec 2026 14:15:06 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>pkg:jpeg-xl</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>jpeg-xl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9839-1 · Issued: December 16, 2026</p>
-<p>A security issue was fixed in libjxl.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.4 · CVE-2026-82522 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> jpeg-xl 0.11.2-5.1ubuntu1.1 (stonking), jpeg-xl 0.11.1-6ubuntu4.4 (resolute), jpeg-xl 0.7.0-10.2ubuntu6.1+esm1 (noble)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · libgd2 · resolute, noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9838-1</link>
-<guid isPermaLink="false">USN-9838-1</guid>
-<pubDate>Wed, 16 Dec 2026 14:03:35 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:libgd2</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libgd2</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9838-1 · Issued: December 16, 2026</p>
-<p>GD Graphics Library could be made to expose sensitive information if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-9672 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> libgd2 2.3.3-13ubuntu2.1 (resolute), libgd2 2.3.3-9ubuntu5.1 (noble), libgd2 2.3.0-2ubuntu2.4 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · redis · resolute, noble, jammy · CVSS 7.5</title>
-<link>https://ubuntu.com/security/notices/USN-9828-1</link>
-<guid isPermaLink="false">USN-9828-1</guid>
-<pubDate>Wed, 16 Dec 2026 13:52:18 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:redis</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>redis</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9828-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in Redis.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2021-32628 — Ubuntu priority: medium</li>
-<li>CVSS 3.3 · CVE-2022-24736 — Ubuntu priority: medium</li>
-<li>CVSS 3.1 · CVE-2025-49112 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> redis 5:8.0.5-1ubuntu0.1+esm2 (resolute), redis 5:7.0.15-1ubuntu0.24.04.6+esm1 (noble), redis 5:6.0.16-1ubuntu1.2+esm3 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

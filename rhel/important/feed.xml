@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 13:47:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:47:29 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -2780,22 +2780,6 @@
 </ul>
 <p class="cve-more">…and 26 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel-rt 4.18.0-553.200.1.rt7.541.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · iperf3 · RHEL 10.3 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116719</link>
-<guid isPermaLink="false">RHSA-2026:116719</guid>
-<pubDate>Wed, 16 Dec 2026 13:50:01 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:iperf3</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>iperf3</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:116719 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-101276 — iperf3: iperf3: heap use-after-free in server watchdog timer</li>
-<li>CVSS 8.1 · CVE-2026-101283 — iperf3: iperf3: pre-auth heap buffer overflow in decrypt_rsa_message()</li>
-</ul>
-<p><strong>Fixed packages:</strong> iperf3 3.21-2.el10_3.2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
