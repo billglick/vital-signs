@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 19:48:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:48:51 +0000</lastBuildDate>
 <item>
 <title>Medium · libcaca · stonking, resolute, noble, jammy · CVSS 6.1</title>
 <link>https://ubuntu.com/security/notices/USN-9890-1</link>
@@ -446,60 +446,6 @@
 <li>CVSS 8.6 · CVE-2022-39254 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> python-matrix-nio 0.19.0-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · pydrive2 · noble · CVSS 3.3</title>
-<link>https://ubuntu.com/security/notices/USN-9862-1</link>
-<guid isPermaLink="false">USN-9862-1</guid>
-<pubDate>Wed, 16 Dec 2026 20:46:24 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>noble</category>
-<category>pkg:pydrive2</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pydrive2</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9862-1 · Issued: December 16, 2026</p>
-<p>PyDrive2 could be made to run programs as your login if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 3.3 · CVE-2023-49297 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> pydrive2 1.15.0-3ubuntu0.1~esm1 (noble)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · python-wcmatch · resolute, noble · CVSS 5.9</title>
-<link>https://ubuntu.com/security/notices/USN-9861-1</link>
-<guid isPermaLink="false">USN-9861-1</guid>
-<pubDate>Wed, 16 Dec 2026 19:57:30 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>pkg:python-wcmatch</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-wcmatch</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9861-1 · Issued: December 16, 2026</p>
-<p>wcmatch could be made to consume excessive resources if it received specially crafted input.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.9 · CVE-2026-132276 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> python-wcmatch 10.0-1ubuntu0.26.04.1~esm1 (resolute), python-wcmatch 8.4-2ubuntu0.1+esm1 (noble)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · python-semver · resolute, noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9860-1</link>
-<guid isPermaLink="false">USN-9860-1</guid>
-<pubDate>Wed, 16 Dec 2026 19:56:26 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:python-semver</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-semver</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9860-1 · Issued: December 16, 2026</p>
-<p>python-semver could be made to consume excessive resources if it received specially crafted input.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-140095 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> python-semver 3.0.2-1ubuntu0.26.04.1 (resolute), python-semver 2.10.2-3ubuntu0.24.04.1~esm1 (noble), python-semver 2.10.2-3ubuntu0.22.04.1~esm1 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

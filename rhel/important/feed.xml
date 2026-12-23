@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 19:47:43 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:47:26 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2679,21 +2679,6 @@
 <li>CVSS 5.8 · CVE-2026-137073 — libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>
 </ul>
 <p><strong>Fixed packages:</strong> libxml2 2.12.5-15.el10_3.3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · mod_security · RHEL 8.10 · CVSS 8.6</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117267</link>
-<guid isPermaLink="false">RHSA-2026:117267</guid>
-<pubDate>Wed, 16 Dec 2026 19:52:57 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:mod_security</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>mod_security</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117267 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.6 · CVE-2026-104269 — modsecurity: mod_security: ModSecurity: Security inspection bypass via multipart filename parameter discrepancy</li>
-</ul>
-<p><strong>Fixed packages:</strong> mod_security 2.9.6-2.el8_10.2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 19:47:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:47:36 +0000</lastBuildDate>
 <item>
 <title>LTS · sssd · bookworm · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5008-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:sssd</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>sssd</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5008-1 · Issued: December 23, 2026</p>
+<p>Several security vulnerabilities have been discovered in SSSD (System Security Services Daemon), which provides authentication and identity management services on Linux systems.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 8.8 · CVE-2025-11561</li>
 <li>CVSS 8.8 · CVE-2026-14474</li>
