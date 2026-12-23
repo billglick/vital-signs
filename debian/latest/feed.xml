@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 23:47:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:47:33 +0000</lastBuildDate>
 <item>
 <title>Latest · lemonldap-ng · trixie</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6730-1</link>
@@ -245,62 +245,6 @@
 </ul>
 <p class="cve-more">…and 13 more CVEs</p>
 <p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · ark · trixie</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6718-1</link>
-<guid isPermaLink="false">DSA-6718-1</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:ark</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>ark</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6718-1 · Issued: December 16, 2026</p>
-<p>Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-131961</li>
-</ul>
-<p><strong>Fixed packages:</strong> ark 4:25.04.3-1+deb13u1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · puppetserver · trixie · CVSS 7.1</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6717-1</link>
-<guid isPermaLink="false">DSA-6717-1</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:puppetserver</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>puppetserver</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6717-1 · Issued: December 16, 2026</p>
-<p>It was discovered that the CA service of the Puppet configuration management system performed incomplete validation of certificate names, which could result in spoofing.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.1 · CVE-2026-137807</li>
-</ul>
-<p><strong>Fixed packages:</strong> puppetserver 8.7.0-5+deb13u1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · linux · trixie · CVSS 9.3</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6716-1</link>
-<guid isPermaLink="false">DSA-6716-1</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:linux</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>linux</strong> — Debian (trixie).<br/>Advisory: DSA-6716-1 · Issued: December 16, 2026</p>
-<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.3 · CVE-2026-145923</li>
-<li>CVSS 8.8 · CVE-2026-143506</li>
-<li>CVSS 8.8 · CVE-2026-145925</li>
-<li>CVSS 8.8 · CVE-2026-145927</li>
-<li>CVSS 8.4 · CVE-2026-145924</li>
-</ul>
-<p class="cve-more">…and 116 more CVEs</p>
-<p><strong>Fixed packages:</strong> linux 6.12.122-1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

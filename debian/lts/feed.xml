@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 22 Dec 2026 23:47:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:47:33 +0000</lastBuildDate>
 <item>
 <title>LTS · crash · bookworm</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5004-1</link>
@@ -238,50 +238,6 @@
 </ul>
 <p class="cve-more">…and 10 more CVEs</p>
 <p><strong>Fixed packages:</strong> php8.2 8.2.37-1~deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · strongswan · bookworm</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4992-1</link>
-<guid isPermaLink="false">DLA-4992-1</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:strongswan</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>strongswan</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4992-1 · Issued: December 16, 2026</p>
-<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-132811</li>
-<li>CVE-2026-132812</li>
-<li>CVE-2026-132813</li>
-<li>CVE-2026-132815</li>
-<li>CVE-2026-132816</li>
-</ul>
-<p class="cve-more">…and 5 more CVEs</p>
-<p><strong>Fixed packages:</strong> strongswan 5.9.8-5+deb12u7 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · linux · bookworm · CVSS 9.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4991-1</link>
-<guid isPermaLink="false">DLA-4991-1</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:linux</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>linux</strong> — Debian (bookworm).<br/>Advisory: DLA-4991-1 · Issued: December 16, 2026</p>
-<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-89708</li>
-<li>CVSS 9.4 · CVE-2026-146174</li>
-<li>CVSS 9.3 · CVE-2026-145923</li>
-<li>CVSS 8.8 · CVE-2026-143786</li>
-<li>CVSS 8.8 · CVE-2026-145925</li>
-</ul>
-<p class="cve-more">…and 229 more CVEs</p>
-<p><strong>Fixed packages:</strong> linux 6.1.195-1 (bookworm)</p>
 <p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
