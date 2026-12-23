@@ -4,7 +4,7 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 17:47:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:33:58 +0000</lastBuildDate>
 <item>
 <title>Moderate · kbd · RHEL 9.6 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121517</link>
@@ -100,21 +100,6 @@
 <li>CVSS 3.6 · CVE-2026-137075 — libxml2: libxml2: Information disclosure via missing buffer termination in xmlBufferAddHead</li>
 </ul>
 <p><strong>Fixed packages:</strong> libxml2 2.9.13-18.el9_9.2</p>
-<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Moderate · libreswan · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117143</link>
-<guid isPermaLink="false">RHSA-2026:117143</guid>
-<pubDate>Wed, 16 Dec 2026 18:13:43 +0000</pubDate>
-<category>Moderate</category>
-<category>RHEL 8.10</category>
-<category>pkg:libreswan</category>
-<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>libreswan</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117143 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-110339 — libreswan: Denial of Service via empty PKCS#7 certificate payload</li>
-</ul>
-<p><strong>Fixed packages:</strong> libreswan 4.12-2.el8_10.8</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

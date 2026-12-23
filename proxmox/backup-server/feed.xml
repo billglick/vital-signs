@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Proxmox Backup Server Security Advisories</title>
+<link>https://forum.proxmox.com/</link>
+<description>Proxmox Security Advisories (PSA) affecting Proxmox Backup Server, issued by Proxmox Server Solutions GmbH on the Proxmox Support Forum. Proxmox assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD), where an advisory mentions CVE IDs, are shown for information only. Unofficial filtered view. Source data: Proxmox Security Advisories via the Proxmox Support Forum; each item links to the original advisory.</description>
+<lastBuildDate>Wed, 23 Dec 2026 18:34:37 +0000</lastBuildDate>
+<item>
+<title>Proxmox Backup Server · proxmox-backup-server, librust-proxmox-shared-cache-dev</title>
+<link>https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878888</link>
+<guid isPermaLink="false">PSA-2026-00143-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox Backup Server</category>
+<category>line:PBS</category>
+<category>pkg:proxmox-backup-server</category>
+<category>pkg:librust-proxmox-shared-cache-dev</category>
+<content:encoded><![CDATA[<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Proxmox Backup Server Denial of Service via serde_json</strong>.<br/>Advisory: PSA-2026-00143-1 · Issued: December 22, 2026 · Affects: Proxmox Backup Server</p>
+<p>Proxmox Backup Server was vulnerable to RUSTSEC-2026-0650, allowing an unauthenticated attacker to crash proxmox-backup-proxy or proxmox-backup-api by sending malicious payloads.</p>
+<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.16-1, librust-proxmox-shared-cache-dev &gt;= 1.0.1-1</p>
+<p><em>Set: Proxmox Backup Server. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox Backup Server · libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881</link>
+<guid isPermaLink="false">PSA-2026-00140-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox Backup Server</category>
+<category>line:VE</category>
+<category>line:PBS</category>
+<category>line:PMG</category>
+<category>line:PDM</category>
+<category>pkg:libpve-access-control</category>
+<category>pkg:pmg-api</category>
+<category>pkg:librust-proxmox-auth-api-dev</category>
+<category>pkg:proxmox-backup-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Handling of passwordless or expired PAM accounts</strong>.<br/>Advisory: PSA-2026-00140-1 · Issued: December 22, 2026 · Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>
+<p>Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file).</p>
+<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.5, pmg-api &gt;= 9.1.11, librust-proxmox-auth-api-dev &gt;= 1.0.6-1, proxmox-backup-server &gt;= 4.2.16-3, proxmox-datacenter-manager &gt;= 1.2.2</p>
+<p><em>Set: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox Backup Server · libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107</link>
+<guid isPermaLink="false">PSA-2026-00126-1</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox Backup Server</category>
+<category>line:VE</category>
+<category>line:PBS</category>
+<category>line:PMG</category>
+<category>line:PDM</category>
+<category>pkg:libpve-access-control</category>
+<category>pkg:proxmox-datacenter-manager</category>
+<category>pkg:pmg-api</category>
+<category>pkg:proxmox-backup-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing protection of TFA of root@pam user</strong>.<br/>Advisory: PSA-2026-00126-1 · Issued: December 10, 2026 · Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>
+<p>The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry.</p>
+<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.4 (Proxmox VE), proxmox-datacenter-manager &gt;= 1.1.12 (Proxmox Datacenter Manager), pmg-api &gt;= 9.1.9 (Proxmox Mailgateway), proxmox-backup-server &gt;= 4.2.15 (Proxmox Backup Server), Edit 2026-12-11: added reporter credit which was originally missing</p>
+<p><em>Set: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox Backup Server · librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager</title>
+<link>https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877004</link>
+<guid isPermaLink="false">PSA-2026-00118-1</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+<category>Proxmox Backup Server</category>
+<category>line:PBS</category>
+<category>line:PDM</category>
+<category>pkg:librust-proxmox-ldap-dev</category>
+<category>pkg:proxmox-backup-server</category>
+<category>pkg:proxmox-datacenter-manager</category>
+<content:encoded><![CDATA[<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Empty passwords forwarded to LDAP/AD servers</strong>.<br/>Advisory: PSA-2026-00118-1 · Issued: November 27, 2026 · Affects: Proxmox Backup Server, Proxmox Datacenter Manager</p>
+<p>Empty passwords were forwarded to the LDAP/AD server when authenticating against an LDAP/AD-backed realm. LDAP servers normally reject such authentication requests, but some LDAP server software can be configured to treat them as unauthenticated binds, in which case logins using an empty passwords…</p>
+<p><strong>Fixed packages:</strong> librust-proxmox-ldap-dev &gt;= 1.1.2-1, proxmox-backup-server &gt;= 4.2.9-1, proxmox-datacenter-manager &gt;= 1.1.10</p>
+<p><em>Set: Proxmox Backup Server, Proxmox Datacenter Manager. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox Backup Server · libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000</link>
+<guid isPermaLink="false">PSA-2026-00117-1</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+<category>Proxmox Backup Server</category>
+<category>line:VE</category>
+<category>line:PBS</category>
+<category>line:PMG</category>
+<category>line:PDM</category>
+<category>pkg:libpve-common-perl</category>
+<category>pkg:libpve-network-api-perl</category>
+<category>pkg:proxmox-backup-manager</category>
+<category>pkg:proxmox-datacenter-manager</category>
+<content:encoded><![CDATA[<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Newline injection in network configuration via parser misalignment</strong>.<br/>Advisory: PSA-2026-00117-1 · Issued: November 27, 2026 · Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>
+<p>Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.</p>
+<p><strong>Fixed packages:</strong> libpve-common-perl &gt;= 9.2.9, libpve-network-api-perl &gt;= 1.6.9, proxmox-backup-server &gt;= 4.2.12-1, proxmox-datacenter-manager &gt;= 1.1.10, pmg-api &gt;= 9.1.7</p>
+<p><em>Set: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Proxmox VE Security Advisories</title>
+<link>https://forum.proxmox.com/</link>
+<description>Proxmox Security Advisories (PSA) affecting Proxmox VE, issued by Proxmox Server Solutions GmbH on the Proxmox Support Forum. Proxmox assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD), where an advisory mentions CVE IDs, are shown for information only. Unofficial filtered view. Source data: Proxmox Security Advisories via the Proxmox Support Forum; each item links to the original advisory.</description>
+<lastBuildDate>Wed, 23 Dec 2026 18:34:37 +0000</lastBuildDate>
+<item>
+<title>Proxmox VE · pve-qemu-kvm · CVSS 8.2</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-879002</link>
+<guid isPermaLink="false">PSA-2026-00148-1</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:pve-qemu-kvm</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>QEMU guest to host escape via vhost-net</strong>.<br/>Advisory: PSA-2026-00148-1 · Issued: December 23, 2026 · Affects: Proxmox VE</p>
+<p>A bug in QEMU&#x27;s handling of vhost-net buffers shared between the guest and host could be exploited to modify arbitrary memory of the QEMU process, resulting in code execution as root on the host.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.2 · CVE-2026-137688</li>
+</ul>
+<p><strong>Fixed packages:</strong> pve-qemu-kvm &gt;= 11.1.3-5</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · spiceterm, vncterm · CVSS 9.9</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878896</link>
+<guid isPermaLink="false">PSA-2026-00144-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:spiceterm</category>
+<category>pkg:vncterm</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>spiceterm and vncterm code execution vulnerabilities</strong>.<br/>Advisory: PSA-2026-00144-1 · Issued: December 22, 2026 · Affects: Proxmox VE</p>
+<p>Multiple issues were found in spiceterm and vncterm, the code reponsible for providing virtual consoles via VNC and SPICE.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.9 · CVE-2026-157312</li>
+<li>CVSS 9.8 · CVE-2026-157866</li>
+<li>CVSS 9.1 · CVE-2026-157310</li>
+<li>CVSS 9.1 · CVE-2026-157311</li>
+<li>CVSS 6.4 · CVE-2026-157313</li>
+</ul>
+<p><strong>Fixed packages:</strong> spiceterm &gt;= 3.4.3, vncterm &gt;= 1.9.3</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · librust-perlmod-dev, libpve-rs-perl, libpmg-rs-perl</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878886</link>
+<guid isPermaLink="false">PSA-2026-00142-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>line:PMG</category>
+<category>pkg:librust-perlmod-dev</category>
+<category>pkg:libpve-rs-perl</category>
+<category>pkg:libpmg-rs-perl</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Missing validation of values in perlmod String conversions</strong>.<br/>Advisory: PSA-2026-00142-1 · Issued: December 22, 2026 · Affects: Proxmox VE, Proxmox Mail Gateway</p>
+<p>The perlmod library used for integrating Rust code into perl applications, which is used by Proxmox VE and Proxmox Mailgateway, passed perl UTF-8 strings to Rust's std::rs::from_utf8_unchecked.</p>
+<p><strong>Fixed packages:</strong> librust-perlmod-dev &gt;= 0.15.0-1, libpve-rs-perl &gt;= 0.16.9, libpmg-rs-perl &gt;= 0.8.6</p>
+<p><em>Set: Proxmox VE, Proxmox Mail Gateway. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · libpve-access-control</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878885</link>
+<guid isPermaLink="false">PSA-2026-00141-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:libpve-access-control</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>PAM authentication error handling</strong>.<br/>Advisory: PSA-2026-00141-1 · Issued: December 22, 2026 · Affects: Proxmox VE</p>
+<p>Missing handling of some error conditions during PAM authentication might allow an attacker to obtain an authentication ticket for arbitrary enabled users in the PAM realm.</p>
+<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.6</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881</link>
+<guid isPermaLink="false">PSA-2026-00140-1</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>line:PBS</category>
+<category>line:PMG</category>
+<category>line:PDM</category>
+<category>pkg:libpve-access-control</category>
+<category>pkg:pmg-api</category>
+<category>pkg:librust-proxmox-auth-api-dev</category>
+<category>pkg:proxmox-backup-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Handling of passwordless or expired PAM accounts</strong>.<br/>Advisory: PSA-2026-00140-1 · Issued: December 22, 2026 · Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>
+<p>Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file).</p>
+<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.5, pmg-api &gt;= 9.1.11, librust-proxmox-auth-api-dev &gt;= 1.0.6-1, proxmox-backup-server &gt;= 4.2.16-3, proxmox-datacenter-manager &gt;= 1.2.2</p>
+<p><em>Set: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · qemu-server</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878813</link>
+<guid isPermaLink="false">PSA-2026-00138-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:qemu-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Missing VM.PowerMgmt privilege check for live-restore</strong>.<br/>Advisory: PSA-2026-00138-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>Live-restoring a VM backup implies starting it. The corresponding API endpoint lacked privilege checks for VM.PowerMgmt, allowing an authenticated attacker lacking this privilege to start the restored VM.</p>
+<p><strong>Fixed packages:</strong> qemu-server &gt;= 9.2.25</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · qemu-server</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878812</link>
+<guid isPermaLink="false">PSA-2026-00137-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:qemu-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Incomplete checks for clearing template flag of VMs</strong>.<br/>Advisory: PSA-2026-00137-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>Clearing a template flag of VMs did not require the same privileges as converting a VM to a template, and was missing checks for linked clone existence. An attacker with VM.Config.Options privileges could remove the template flag of a template VM.</p>
+<p><strong>Fixed packages:</strong> qemu-server &gt;= 9.2.25</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · libpve-network-api-perl</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878811</link>
+<guid isPermaLink="false">PSA-2026-00136-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:libpve-network-api-perl</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Command injection via inconsistent parsing of subnet identifier</strong>.<br/>Advisory: PSA-2026-00136-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>Different splitting behaviour in different parsers handling PVE SDN subnet identifiers could be abused to trick a PVE host into executing arbitrary commands. A privilege level of PVESDNAdmin or equivalent is needed to execute such an attack.</p>
+<p><strong>Fixed packages:</strong> libpve-network-api-perl &gt;= 1.6.16</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · qemu-server</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878810</link>
+<guid isPermaLink="false">PSA-2026-00135-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:qemu-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Missing permission checks in legacy tar VM backup restore path</strong>.<br/>Advisory: PSA-2026-00135-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>The restore code for VM backups in the legacy tar format was missing ACL checks for the target storage.</p>
+<p><strong>Fixed packages:</strong> qemu-server &gt;= 9.2.25</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · pve-container</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878809</link>
+<guid isPermaLink="false">PSA-2026-00134-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:pve-container</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Missing protections against symlink attacks via malicious container backup archive</strong>.<br/>Advisory: PSA-2026-00134-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>An attacker with raw access to non-PBS backup storage could prepare and restore a container backup archive in .tar format containing specially crafted symlinks. Missing protections against path escapes could lead to information leaks.</p>
+<p><strong>Fixed packages:</strong> pve-container &gt;= 6.1.30</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · qemu-server</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878808</link>
+<guid isPermaLink="false">PSA-2026-00133-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:qemu-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Arbitrary host file/blockdev write via remote migration</strong>.<br/>Advisory: PSA-2026-00133-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>Incomplete validation of the NBD URI returned by the target of a remote migration could trick the source node into writing VM disk contents into arbitrary host paths.</p>
+<p><strong>Fixed packages:</strong> qemu-server &gt;= 9.2.25</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · pve-container</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878807</link>
+<guid isPermaLink="false">PSA-2026-00132-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:pve-container</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Arbitrary file write via host-managed DHCP integration for containers</strong>.<br/>Advisory: PSA-2026-00132-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>Missing protetions against symlinks planted by a malicious container during the execution of the DHCP client for containers using host-managed DHCP could allow an attacker to write the container&#x27;s /etc/resolv.conf contents to arbitrary host files.</p>
+<p><strong>Fixed packages:</strong> lxc-pve &gt;= 7.0.0-3, pve-container &gt;= 6.1.30</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · pve-container</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878806</link>
+<guid isPermaLink="false">PSA-2026-00131-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:pve-container</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Arbitrary host file write via suspend mode container backup</strong>.<br/>Advisory: PSA-2026-00131-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>Missing protections against symlinks planted by a malicious container during the execution of a suspend mode backup could be used to write the container config to arbitrary host paths.</p>
+<p><strong>Fixed packages:</strong> pve-container &gt;= 6.1.30</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Proxmox VE · qemu-server</title>
+<link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878805</link>
+<guid isPermaLink="false">PSA-2026-00130-1</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Proxmox VE</category>
+<category>line:VE</category>
+<category>pkg:qemu-server</category>
+<content:encoded><![CDATA[<p><strong>Proxmox VE</strong> security advisory: <strong>Code execution through manipulated snapshot state</strong>.<br/>Advisory: PSA-2026-00130-1 · Issued: December 21, 2026 · Affects: Proxmox VE</p>
+<p>A user with permissions to create snapshots with state and modify the guest configuration on a Qemu guest, could create a snapshot and attach the volume containing the state to the guest. Inside the guest they could manipulate the state, which would be read when rolling back to the snapshot.</p>
+<p><strong>Fixed packages:</strong> qemu-server &gt;= 9.2.25</p>
+<p><em>Set: Proxmox VE. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+</channel></rss>

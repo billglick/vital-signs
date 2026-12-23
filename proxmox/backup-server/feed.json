@@ -1,0 +1,969 @@
+[
+ {
+  "id": "PSA-2026-00143-1",
+  "subject": "Proxmox Backup Server Denial of Service via serde_json",
+  "packages": [
+   "proxmox-backup-server",
+   "librust-proxmox-shared-cache-dev"
+  ],
+  "package": "proxmox-backup-server, librust-proxmox-shared-cache-dev",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-878888",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878888"
+   }
+  },
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878888",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Proxmox Backup Server was vulnerable to RUSTSEC-2026-0650, allowing an unauthenticated attacker to crash proxmox-backup-proxy or proxmox-backup-api by sending malicious payloads.\n\nThis issue was reported privately by Jakob-Tobias Winter <tobias@stuttgart.de>.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.16-1",
+   "librust-proxmox-shared-cache-dev >= 1.0.1-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server, librust-proxmox-shared-cache-dev",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Proxmox Backup Server Denial of Service via serde_json</strong>.<br/>Advisory: PSA-2026-00143-1 \u00b7 Issued: December 22, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Proxmox Backup Server was vulnerable to RUSTSEC-2026-0650, allowing an unauthenticated attacker to crash proxmox-backup-proxy or proxmox-backup-api by sending malicious payloads.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.16-1, librust-proxmox-shared-cache-dev &gt;= 1.0.1-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00140-1",
+  "subject": "Handling of passwordless or expired PAM accounts",
+  "packages": [
+   "libpve-access-control",
+   "pmg-api",
+   "librust-proxmox-auth-api-dev",
+   "proxmox-backup-server",
+   "proxmox-datacenter-manager"
+  ],
+  "package": "libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878881",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881"
+   },
+   "PBS": {
+    "post": "post-878884",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878884"
+   },
+   "PMG": {
+    "post": "post-878882",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878882"
+   },
+   "PDM": {
+    "post": "post-878883",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-878883"
+   }
+  },
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file). For Proxmox Mailgateway, only the root@pam user can be enabled this way.\n\nPAM allows setting an account passwordless (via passwd -d), which does not disable the account. PAM also allows locking an account (via passwd -l), which sets an invalid password hash, disabling password-based logins as a result. PAM also allows setting an expiry date for accounts. None of these options are exposed via product APIs, they require manual calls to passwd or other manual modifications of the PAM database.\n\nNote: Regular, active PAM accounts, locked PAM accounts or PAM accounts not enabled in the product's user configuration (such as system accounts) are not affected by any of the issues described below.\n\nProxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager accepted logins for PAM accounts using arbitrary passwords if *all of the following conditions were met*:\n\n- a user entry corresponding to the PAM account must be explicitly configured in PVE/PBS/PMG/PDM's user configuration\n\n- the PAM account must exist\n\n- the PAM account must be set \"passwordless\" at the PAM level\n\nAdditionally, Proxmox Backup Server and Proxmox Datacenter Manager did not verify expiry settings at the PAM level, allowing logins for configured PAM accounts that had expired (e.g., via passwd -e <user> or passwd -i <days> <user>). This issue only affected expiration set at the PAM level, the expiration settings in PBS/PDM which are available for configuration over the API/UI were not affected, and checked first.\n\nThe issue with passwordless accounts was reported as public bug report. The second issue for Proxmox Backup Server and Proxmox Datacenter Manager was found internally.\n\nMiikie <miikieyes@proton.me> reported the issue based on changes in git while the fixes were being rolled out.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.5",
+   "pmg-api >= 9.1.11",
+   "librust-proxmox-auth-api-dev >= 1.0.6-1",
+   "proxmox-backup-server >= 4.2.16-3",
+   "proxmox-datacenter-manager >= 1.2.2"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Handling of passwordless or expired PAM accounts</strong>.<br/>Advisory: PSA-2026-00140-1 \u00b7 Issued: December 22, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file).</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.5, pmg-api &gt;= 9.1.11, librust-proxmox-auth-api-dev &gt;= 1.0.6-1, proxmox-backup-server &gt;= 4.2.16-3, proxmox-datacenter-manager &gt;= 1.2.2</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00126-1",
+  "subject": "Missing protection of TFA of root@pam user",
+  "packages": [
+   "libpve-access-control",
+   "proxmox-datacenter-manager",
+   "pmg-api",
+   "proxmox-backup-server"
+  ],
+  "package": "libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878107",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107"
+   },
+   "PBS": {
+    "post": "post-878109",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878109"
+   },
+   "PMG": {
+    "post": "post-878108",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878108"
+   },
+   "PDM": {
+    "post": "post-878110",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-878110"
+   }
+  },
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry. It was then automatically added back to the user configuration without two-factor authentication.\n\nThis issue was reported privately by Nathan Xavier Golez.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.4 (Proxmox VE)",
+   "proxmox-datacenter-manager >= 1.1.12 (Proxmox Datacenter Manager)",
+   "pmg-api >= 9.1.9 (Proxmox Mailgateway)",
+   "proxmox-backup-server >= 4.2.15 (Proxmox Backup Server)",
+   "Edit 2026-12-11: added reporter credit which was originally missing"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing protection of TFA of root@pam user</strong>.<br/>Advisory: PSA-2026-00126-1 \u00b7 Issued: December 10, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry.</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.4 (Proxmox VE), proxmox-datacenter-manager &gt;= 1.1.12 (Proxmox Datacenter Manager), pmg-api &gt;= 9.1.9 (Proxmox Mailgateway), proxmox-backup-server &gt;= 4.2.15 (Proxmox Backup Server), Edit 2026-12-11: added reporter credit which was originally missing</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00118-1",
+  "subject": "Empty passwords forwarded to LDAP/AD servers",
+  "packages": [
+   "librust-proxmox-ldap-dev",
+   "proxmox-backup-server",
+   "proxmox-datacenter-manager"
+  ],
+  "package": "librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "products": [
+   "PBS",
+   "PDM"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-877004",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877004"
+   },
+   "PDM": {
+    "post": "post-877005",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-877005"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877004",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Empty passwords were forwarded to the LDAP/AD server when authenticating against an LDAP/AD-backed realm. LDAP servers normally reject such authentication requests, but some LDAP server software can be configured to treat them as unauthenticated binds, in which case logins using an empty passwords were treated as valid logins by PBS/PDM. AD servers default to allowing unauthenticated binds, and need to be configured to reject them.\n\nA related issue was independently reported privately by Michael Stochl of ICT IronByte for Proxmox VE, which is not affected because the LDAP library used there rejects such bind attempts before they reach the server.",
+  "fixed_packages": [
+   "librust-proxmox-ldap-dev >= 1.1.2-1",
+   "proxmox-backup-server >= 4.2.9-1",
+   "proxmox-datacenter-manager >= 1.1.10"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Empty passwords forwarded to LDAP/AD servers</strong>.<br/>Advisory: PSA-2026-00118-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox Backup Server, Proxmox Datacenter Manager</p>\n<p>Empty passwords were forwarded to the LDAP/AD server when authenticating against an LDAP/AD-backed realm. LDAP servers normally reject such authentication requests, but some LDAP server software can be configured to treat them as unauthenticated binds, in which case logins using an empty passwords\u2026</p>\n<p><strong>Fixed packages:</strong> librust-proxmox-ldap-dev &gt;= 1.1.2-1, proxmox-backup-server &gt;= 4.2.9-1, proxmox-datacenter-manager &gt;= 1.1.10</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00117-1",
+  "subject": "Newline injection in network configuration via parser misalignment",
+  "packages": [
+   "libpve-common-perl",
+   "libpve-network-api-perl",
+   "proxmox-backup-manager",
+   "proxmox-datacenter-manager",
+   "pmg-api"
+  ],
+  "package": "libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-877000",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000"
+   },
+   "PBS": {
+    "post": "post-877001",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877001"
+   },
+   "PMG": {
+    "post": "post-876999",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876999"
+   },
+   "PDM": {
+    "post": "post-877002",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-877002"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.\n\nAs additional defense in depth the meta-characters used by the optional mako templating support in ifupdown2 were also forbidden inside comments for network interfaces. Templating is not used for the network configuration files in Proxmox products, but could be activated by installing the python3-mako package.",
+  "fixed_packages": [
+   "libpve-common-perl >= 9.2.9",
+   "libpve-network-api-perl >= 1.6.9",
+   "proxmox-backup-server >= 4.2.12-1",
+   "proxmox-datacenter-manager >= 1.1.10",
+   "pmg-api >= 9.1.7"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Newline injection in network configuration via parser misalignment</strong>.<br/>Advisory: PSA-2026-00117-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.</p>\n<p><strong>Fixed packages:</strong> libpve-common-perl &gt;= 9.2.9, libpve-network-api-perl &gt;= 1.6.9, proxmox-backup-server &gt;= 4.2.12-1, proxmox-datacenter-manager &gt;= 1.1.10, pmg-api &gt;= 9.1.7</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00116-1",
+  "subject": "incomplete privilege checks for API token creation",
+  "packages": [
+   "pve-access-control"
+  ],
+  "package": "pve-access-control",
+  "products": [
+   "VE",
+   "PBS",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-876996",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876996"
+   },
+   "PBS": {
+    "post": "post-876997",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876997"
+   },
+   "PDM": {
+    "post": "post-876998",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-876998"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876996",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "For Proxmox VE, a user with privileges which allow modification of all existing users could create privilege-separated API tokens or regenerate the secret of existing tokens for arbitrary users. If such a user lacks Permissions.Modify privileges, this allowed them to escalate their privileges by creating a privilege-separated API token for a higher-privileged user, or regenerating the secret of a highly privileged API token.\n\nFor Proxmox Backup Server and Proxmox Datacenter Manager, a user with privileges which allow modification of all existing users could regenerate the secret of existing tokens for arbitrary users. If such a user lacks Permissions.Modify privileges, this allowed them to escalate their privileges by regenerating the secret of a highly privileged API token.\n\nThis issue was reported privately for Proxmox VE by Geoffrey McClinsey <geoffrey.mcclinsey@gmail.com>, and independently by both Project Loupe and Michael Stochl of ICT IronByte.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.1",
+   "proxmox-backup-server >= 4.2.12-1",
+   "proxmox-datacenter-manager >= 1.1.10"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 pve-access-control",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>incomplete privilege checks for API token creation</strong>.<br/>Advisory: PSA-2026-00116-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Datacenter Manager</p>\n<p>For Proxmox VE, a user with privileges which allow modification of all existing users could create privilege-separated API tokens or regenerate the secret of existing tokens for arbitrary users.</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.1, proxmox-backup-server &gt;= 4.2.12-1, proxmox-datacenter-manager &gt;= 1.1.10</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00110-1",
+  "subject": "XSS in certificate information view",
+  "packages": [
+   "pmg-gui",
+   "proxmox-backup-server",
+   "pve-manager",
+   "proxmox-widget-toolkit"
+  ],
+  "package": "pmg-gui, proxmox-backup-server, pve-manager, proxmox-widget-toolkit",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-876873",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876873"
+   },
+   "PBS": {
+    "post": "post-876875",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876875"
+   },
+   "PMG": {
+    "post": "post-876874",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876874"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876873",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing encoding of the Subject/Issuer DNs allowed an attacker with sufficient access to upload/configure attacker-controlled certificates to execute an XSS exploit on the web UI.",
+  "fixed_packages": [
+   "pve-manager >= 9.2.27",
+   "proxmox-widget-toolkit >= 5.2.13",
+   "pmg-gui >= 5.2.5",
+   "proxmox-backup-server >= 4.2.11-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 pmg-gui, proxmox-backup-server, pve-manager, proxmox-widget-toolkit",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>XSS in certificate information view</strong>.<br/>Advisory: PSA-2026-00110-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway</p>\n<p>Missing encoding of the Subject/Issuer DNs allowed an attacker with sufficient access to upload/configure attacker-controlled certificates to execute an XSS exploit on the web UI.</p>\n<p><strong>Fixed packages:</strong> pve-manager &gt;= 9.2.27, proxmox-widget-toolkit &gt;= 5.2.13, pmg-gui &gt;= 5.2.5, proxmox-backup-server &gt;= 4.2.11-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00101-1",
+  "subject": "DoS/OOM via malformed catalog file",
+  "packages": [
+   "proxmox-backup-server",
+   "proxmox-backup-client",
+   "proxmox-backup-client-static"
+  ],
+  "package": "proxmox-backup-server, proxmox-backup-client, proxmox-backup-client-static",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-876538",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876538"
+   }
+  },
+  "date": "2026-11-24",
+  "pubDate": "Tue, 24 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876538",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing validation of a size field inside PBS catalog files allows an attacker\n\nwith privileges to create backup snapshots to trigger arbitrarily large memory\n\nallocations by proxmox-backup-proxy, triggering OOM conditions resulting in a\n\ndenial of service.\n\nThis issue was found internally.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.10-1",
+   "proxmox-backup-client(-static) >= 4.2.10-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server, proxmox-backup-client, proxmox-backup-client-static",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>DoS/OOM via malformed catalog file</strong>.<br/>Advisory: PSA-2026-00101-1 \u00b7 Issued: November 24, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Missing validation of a size field inside PBS catalog files allows an attacker</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.10-1, proxmox-backup-client(-static) &gt;= 4.2.10-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00099-1",
+  "subject": "Incomplete validation of UPID when handling \"stop task\" API requests",
+  "packages": [
+   "proxmox-backup",
+   "proxmox-datacenter-manager",
+   "proxmox-rest-server"
+  ],
+  "package": "proxmox-backup, proxmox-datacenter-manager, proxmox-rest-server",
+  "products": [
+   "PBS",
+   "PDM"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-875387",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875387"
+   },
+   "PDM": {
+    "post": "post-875386",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875386"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875387",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "A forged UPID value could be used to trick the API handling daemons into stopping a task worker that does not belong to the requesting user.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "librust-proxmox-rest-server-dev >= 1.1.1-1",
+   "proxmox-backup-server >= 4.2.7-1",
+   "proxmox-datacenter-manager >= 1.1.8"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup, proxmox-datacenter-manager, proxmox-rest-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Incomplete validation of UPID when handling &quot;stop task&quot; API requests</strong>.<br/>Advisory: PSA-2026-00099-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Backup Server, Proxmox Datacenter Manager</p>\n<p>A forged UPID value could be used to trick the API handling daemons into stopping a task worker that does not belong to the requesting user.</p>\n<p><strong>Fixed packages:</strong> librust-proxmox-rest-server-dev &gt;= 1.1.1-1, proxmox-backup-server &gt;= 4.2.7-1, proxmox-datacenter-manager &gt;= 1.1.8</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00087-1",
+  "subject": "Missing privilege check in sync-job modification allows denial of service",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-875367",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875367"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875367",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "A missing check for the current owner allowed a different user to take over a sync-job by pointing source and target to datastores or namespaces they have access to, effectively removing the sync-job for the original owner.\n\nThe effect is limited to a denial of service, no access to or exfiltration of data that the attacker is not allowed to access is possible.\n\nAn attacker would also need to guess or know the job id for modification, which is random by default.\n\nThe issue was privately reported by Yuliang Xiao <xyl1509410143@outlook.com>.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.9-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing privilege check in sync-job modification allows denial of service</strong>.<br/>Advisory: PSA-2026-00087-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>A missing check for the current owner allowed a different user to take over a sync-job by pointing source and target to datastores or namespaces they have access to, effectively removing the sync-job for the original owner.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.9-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00086-1",
+  "subject": "Missing protections against bogus snapshot creation",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-875365",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875365"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875365",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "An attacker that only has \"Datastore.Backup\" privileges on a datastore could create bogus snapshots in a group they own. Independently executed prune tasks (such as by a scheduled job or administrator with higher privileges) would treat such bogus snapshots as legitimate.\n\nThese two issues combined could be exploited to trigger a pruning of all legitimate snapshots in such an accessible group, thwarting the ransomware protection guards usually associated with only giving \"Datastore.Backup\" privileges to a user/token.\n\nCreating such bogus snapshots is now restricted.\n\nThese issues were discovered internally, and independently reported by Richard DEMONGEOT - Rdem Systems <richard@rdem-systems.com>.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.9-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing protections against bogus snapshot creation</strong>.<br/>Advisory: PSA-2026-00086-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>An attacker that only has &quot;Datastore.Backup&quot; privileges on a datastore could create bogus snapshots in a group they own. Independently executed prune tasks (such as by a scheduled job or administrator with higher privileges) would treat such bogus snapshots as legitimate.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.9-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00062-1",
+  "subject": "Missing privilege checks when configuring scheduled tape backup jobs",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872195",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872195"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872195",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "A user with sufficient privileges to set up a tape backup job could reference any datastore or tape media pool/drive in the created job config.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.7-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing privilege checks when configuring scheduled tape backup jobs</strong>.<br/>Advisory: PSA-2026-00062-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>A user with sufficient privileges to set up a tape backup job could reference any datastore or tape media pool/drive in the created job config.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.7-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00061-1",
+  "subject": "Missing validation of chunk sizes during pull sync",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872194",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872194"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872194",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "An attacker with control over a pull source (or its raw index contents) could trick the pull target into storing an index file with an invalid reference to a valid chunk. Subsequent verification of that index will treat the chunk as corrupt, breaking availability of other valid snapshots referencing it.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.8-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing validation of chunk sizes during pull sync</strong>.<br/>Advisory: PSA-2026-00061-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>An attacker with control over a pull source (or its raw index contents) could trick the pull target into storing an index file with an invalid reference to a valid chunk.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.8-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00060-1",
+  "subject": "Missing privilege checks when removing namespace from prune job",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872193",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872193"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872193",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The required privileges were not checked correctly when removing the configured namespace from an existing prune job.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.8-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing privilege checks when removing namespace from prune job</strong>.<br/>Advisory: PSA-2026-00060-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>The required privileges were not checked correctly when removing the configured namespace from an existing prune job.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.8-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00059-1",
+  "subject": "pxar/container restore target rootfs escape",
+  "packages": [
+   "pve-container",
+   "proxmox-backup-client",
+   "rust-pxar"
+  ],
+  "package": "pve-container, proxmox-backup-client, rust-pxar",
+  "products": [
+   "VE",
+   "PBS"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-872192",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-872192"
+   },
+   "PBS": {
+    "post": "post-872191",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872191"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-872192",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "An attacker with direct access to a PBS datastore configured as storage on a Proxmox VE host can construct and upload a malicious pxar archive with two root entries.\n\nWhen such a backup archive was restored by pve-container, the archive contents were written outside of the target rootfs mountpoint. If a container is restored as privileged container, the extraction runs as root.\n\nproxmox-backup-client will now refuse to follow symlinks during extraction of directories or hardlinks.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-client >= 4.2.7-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 pve-container, proxmox-backup-client, rust-pxar",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>pxar/container restore target rootfs escape</strong>.<br/>Advisory: PSA-2026-00059-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server</p>\n<p>An attacker with direct access to a PBS datastore configured as storage on a Proxmox VE host can construct and upload a malicious pxar archive with two root entries.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-client &gt;= 4.2.7-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00058-1",
+  "subject": "S3-Refresh path escape issue",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872190",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872190"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872190",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Incomplete validation of an S3 object key returned by a configured S3 endpoint allowed an attacker with control over the S3 server to overwrite arbitrary host paths as user/group backup when an S3-refresh is triggered.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.7-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>S3-Refresh path escape issue</strong>.<br/>Advisory: PSA-2026-00058-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Incomplete validation of an S3 object key returned by a configured S3 endpoint allowed an attacker with control over the S3 server to overwrite arbitrary host paths as user/group backup when an S3-refresh is triggered.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.7-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00057-1",
+  "subject": "Missing privilege checks for local sync jobs",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872189",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872189"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872189",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "An attacker with highly privileged access to one datastore + namespace could set up a \"local\" sync job pulling from arbitrary datastores.\n\nThis issue was discovered internally and independently by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.8-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing privilege checks for local sync jobs</strong>.<br/>Advisory: PSA-2026-00057-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>An attacker with highly privileged access to one datastore + namespace could set up a &quot;local&quot; sync job pulling from arbitrary datastores.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.8-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00056-1",
+  "subject": "Missing privilege checks in GC status API",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872188",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872188"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872188",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing privilege checks in the GC status API endpoint at /api2/json/admin/gc/{store} allowed an authenticated attacker without sufficient privileges to know about a datastore's existence and its GC status.\n\nThis issue was discovered internally.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.8-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Missing privilege checks in GC status API</strong>.<br/>Advisory: PSA-2026-00056-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Missing privilege checks in the GC status API endpoint at /api2/json/admin/gc/{store} allowed an authenticated attacker without sufficient privileges to know about a datastore&#x27;s existence and its GC status.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.8-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00055-1",
+  "subject": "Incomplete validation of sync encryption/decryption key access",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872187",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872187"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872187",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "An attacker with Datastore.Modify or Datastore.Read on a datastore + namespace can configure sync jobs with arbitrary owners. The sync job's owner was used to validate whether a configured encryption/decryption key is allowed to be used by a sync job. This allowed leveraging high-level access on a datastore to use arbitrary configured encryption keys, instead of limiting access based on the configuring user/token.\n\nThis issue was found internally, and independently by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.8-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Incomplete validation of sync encryption/decryption key access</strong>.<br/>Advisory: PSA-2026-00055-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>An attacker with Datastore.Modify or Datastore.Read on a datastore + namespace can configure sync jobs with arbitrary owners. The sync job's owner was used to validate whether a configured encryption/decryption key is allowed to be used by a sync job.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.8-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00054-1",
+  "subject": "Out-of-bounds read when processing malformed fixed-size index file",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-872186",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872186"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-872186",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing overflow checks when handling the index and chunk size of a fixed-size index could cause a wrong size to be used for mapping the index file, triggering a segfault/crash of proxmox-backup-proxy.\n\nThis issue was not exploitable via index files created via the backup API, it requires direct access to a PBS datastore to be triggered.\n\nFixed-size index files are now restricted to a chunk size of 4MB in the index reader, not just in the backup API.\n\nThis issue was found internally.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.8-1, proxmox-backup-client >= 4.2.8-1"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Out-of-bounds read when processing malformed fixed-size index file</strong>.<br/>Advisory: PSA-2026-00054-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Missing overflow checks when handling the index and chunk size of a fixed-size index could cause a wrong size to be used for mapping the index file, triggering a segfault/crash of proxmox-backup-proxy.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.8-1, proxmox-backup-client &gt;= 4.2.8-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00051-1",
+  "subject": "integrity bypass of encrypted backups on an untrusted PBS instance",
+  "packages": [
+   "proxmox-backup-client",
+   "proxmox-backup-file-restore",
+   "libproxmox-backup-qemu0"
+  ],
+  "package": "proxmox-backup-client, proxmox-backup-file-restore, libproxmox-backup-qemu0",
+  "products": [
+   "VE",
+   "PBS"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-870817",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-870817"
+   },
+   "PBS": {
+    "post": "post-870818",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-870818"
+   }
+  },
+  "date": "2026-09-24",
+  "pubDate": "Thu, 24 Sep 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-870817",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "When a PBS client is configured with an encryption/signing key, it silently accepted a backup manifest that carried no signature. An attacker with write access to the PBS server could replace a signed manifest with an unsigned one, defeating the integrity guarantee that client-side encryption and signatures are meant to provide when interacting with an untrusted server/storage.\n\nThis is an integrity-only issue: the attacker never learns the encryption key or original plaintext, so confidentiality of the encrypted backup itself is not affected.\n\nWhenever a client is configured with an encryption/signing key, it will now only trust signed manifests, unless explicitly overridden using a newly introduced flag.\n\nNote: The Proxmox VE storage integration currently does not provide an override to allow accessing unsigned backups if a PBS storage is configured with an encryption key. To access plain text backups made before setting up encryption, or synced without encryption from another source on the PBS side, move or sync such backups to a different namespace and configure that namespace as additional PBS storage.\n\nThis issue was reported privately by Shaun Mirani, and later independently by Project Loupe.",
+  "fixed_packages": [
+   "proxmox-backup-client(-static), proxmox-backup-file-restore >= 4.2.6-1",
+   "libproxmox-backup-qemu0 >= 2.0.3"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-client, proxmox-backup-file-restore, libproxmox-backup-qemu0",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>integrity bypass of encrypted backups on an untrusted PBS instance</strong>.<br/>Advisory: PSA-2026-00051-1 \u00b7 Issued: September 24, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server</p>\n<p>When a PBS client is configured with an encryption/signing key, it silently accepted a backup manifest that carried no signature.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-client(-static), proxmox-backup-file-restore &gt;= 4.2.6-1, libproxmox-backup-qemu0 &gt;= 2.0.3</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00045-1",
+  "subject": "ACME directory ToS URL XSS",
+  "packages": [
+   "proxmox-backup",
+   "proxmox-widget-toolkit"
+  ],
+  "package": "proxmox-backup, proxmox-widget-toolkit",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-868986",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-868986"
+   }
+  },
+  "date": "2026-09-10",
+  "pubDate": "Thu, 10 Sep 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-868986",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The terms of service URL returned by an ACME directory was not escaped properly when displaying it on the web UI. An attacker with privileges to register an ACME account using a custom directory could use this field for an XSS attack.\n\nA related issue that requires root privileges was privately reported by Nguyen Van Thuy <nvthuy37@gmail.com> and Luong Huynh Minh Kien <lhminhkien1992@outlook.com> for Proxmox VE.",
+  "fixed_packages": [
+   "proxmox-widget-toolkit >= 5.2.8 (PBS 4.x)"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup, proxmox-widget-toolkit",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>ACME directory ToS URL XSS</strong>.<br/>Advisory: PSA-2026-00045-1 \u00b7 Issued: September 10, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>The terms of service URL returned by an ACME directory was not escaped properly when displaying it on the web UI. An attacker with privileges to register an ACME account using a custom directory could use this field for an XSS attack.</p>\n<p><strong>Fixed packages:</strong> proxmox-widget-toolkit &gt;= 5.2.8 (PBS 4.x)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00041-1",
+  "subject": "missing filename reference validation in backup manifests",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-865700",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-865700"
+   }
+  },
+  "date": "2026-08-13",
+  "pubDate": "Thu, 13 Aug 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-865700",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing validation of a backup manifest's archive/blob filename references allowed a malicious pull source to trigger reads or writes of arbitrary files with specific extensions (.blob/.fidx/.didx) as user/group backup.\n\nMissing validation of a backup manifest's archive/blob filename references allowed a push task to trigger reads of arbitrary files with specific extensions (.blob/.fidx/.didx) as user/group backup.\n\nMissing validation of a backup manifest's contents during backup tasks allowed a malicious client to upload invalid backup manifests.\n\nThe pull and push aspects of this issue were privately reported by Geoffrey McClinsey <geoffrey.mcclinsey@gmail.com>.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 4.2.5-1 (PBS 4.x)",
+   "proxmox-backup-server >= 3.4.9-1 (PBS 3.x)"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>missing filename reference validation in backup manifests</strong>.<br/>Advisory: PSA-2026-00041-1 \u00b7 Issued: August 13, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Missing validation of a backup manifest&#x27;s archive/blob filename references allowed a malicious pull source to trigger reads or writes of arbitrary files with specific extensions (.blob/.fidx/.didx) as user/group backup.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 4.2.5-1 (PBS 4.x), proxmox-backup-server &gt;= 3.4.9-1 (PBS 3.x)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00010-1",
+  "subject": "\"Crackarmor\" apparmor vulnerabilities",
+  "packages": [
+   "proxmox-kernel-*"
+  ],
+  "package": "proxmox-kernel-*",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-843161",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-843161"
+   },
+   "PBS": {
+    "post": "post-843162",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-843162"
+   },
+   "PMG": {
+    "post": "post-843164",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-843164"
+   },
+   "PDM": {
+    "post": "post-843165",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-843165"
+   }
+  },
+  "date": "2026-03-13",
+  "pubDate": "Fri, 13 Mar 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-843161",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Qualys discovered several vulnerabilities in the AppArmor LSM (Linux Security Module) code of the Linux kernel, which are being referred to as \"Crackarmor\".\n\nAll of the vulnerabilities require unprivileged local user access. The impact of these vulnerabilities ranges from denial of service, kernel memory information leak, removing security controls, local privilege escalation to root user to potential container escapes.\n\nRefer to the upstream advisories linked below for more details.",
+  "fixed_packages": [
+   "proxmox-kernel-6.8.12-20-pve(-signed) (Bookworm based releases)",
+   "proxmox-kernel-6.14.11-6-bpo12-pve(-signed) (Bookworm based releases)",
+   "proxmox-kernel-6.14.11-6-pve(-signed) (Trixie based releases)",
+   "proxmox-kernel-6.17.13-2-pve(-signed) (Trixie based releases)"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-kernel-*",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>&quot;Crackarmor&quot; apparmor vulnerabilities</strong>.<br/>Advisory: PSA-2026-00010-1 \u00b7 Issued: March 13, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Qualys discovered several vulnerabilities in the AppArmor LSM (Linux Security Module) code of the Linux kernel, which are being referred to as &quot;Crackarmor&quot;.</p>\n<p><strong>Fixed packages:</strong> proxmox-kernel-6.8.12-20-pve(-signed) (Bookworm based releases), proxmox-kernel-6.14.11-6-bpo12-pve(-signed) (Bookworm based releases), proxmox-kernel-6.14.11-6-pve(-signed) (Trixie based releases), proxmox-kernel-6.17.13-2-pve(-signed) (Trixie based releases)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00009-1",
+  "subject": "Log poisoning via crafted HTTP Forwarded header",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-841346",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-841346"
+   }
+  },
+  "date": "2026-03-03",
+  "pubDate": "Tue, 03 Mar 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-841346",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Clients could inject arbitrary IP addresses into Proxmox Backup Server authentication logs by adding Forwarded HTTP headers to their requests.\n\nSystems behinded a reverse-proxy that require the client's IP address to be included in logs can revert to the previous behaviour by setting the PROXY_REAL_IP_HEADER and PROXY_REAL_IP_ALLOW_FROM environment variables for the proxmox-backup-proxy systemd unit according to their proxy configuration.",
+  "fixed_packages": [
+   "proxmox-backup-server 4.1.4-1 (PBS 4.x)",
+   "proxmox-backup-server 3.4.8-3 (PBS 3.x)"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Log poisoning via crafted HTTP Forwarded header</strong>.<br/>Advisory: PSA-2026-00009-1 \u00b7 Issued: March 3, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Clients could inject arbitrary IP addresses into Proxmox Backup Server authentication logs by adding Forwarded HTTP headers to their requests.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server 4.1.4-1 (PBS 4.x), proxmox-backup-server 3.4.8-3 (PBS 3.x)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00008-1",
+  "subject": "User Enumeration Vulnerability in Proxmox Backup Server API Token Authentication",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-841345",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-841345"
+   }
+  },
+  "date": "2026-03-03",
+  "pubDate": "Tue, 03 Mar 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-841345",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Different user-facing error messages were returned in case of an API token authentication failing because the owning user being invalid, or the token itself being invalid. These error messages leaked information about the user existing or not.\n\nThis issue does not affect the security of API tokens themselves, but leaking the existence of valid usernames might allow collecting sensitive information about users and their infrastructure.",
+  "fixed_packages": [
+   "proxmox-backup-server 4.1.4-1 (PBS 4.x)",
+   "proxmox-backup-server 3.4.8-3 (PBS 3.x)"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>User Enumeration Vulnerability in Proxmox Backup Server API Token Authentication</strong>.<br/>Advisory: PSA-2026-00008-1 \u00b7 Issued: March 3, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Different user-facing error messages were returned in case of an API token authentication failing because the owning user being invalid, or the token itself being invalid. These error messages leaked information about the user existing or not.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server 4.1.4-1 (PBS 4.x), proxmox-backup-server 3.4.8-3 (PBS 3.x)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00003-1",
+  "subject": "Authenticated Remote Code Execution via shell injection",
+  "packages": [
+   "proxmox-backup-server"
+  ],
+  "package": "proxmox-backup-server",
+  "products": [
+   "PBS"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-831056",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-831056"
+   }
+  },
+  "date": "2026-01-13",
+  "pubDate": "Tue, 13 Jan 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-831056",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing separation between options and package name arguments in an apt-get invocation exposed over the API allowed an authenticated attacker with Sys.Modify privileges to inject arbitrary options into the resulting apt-get command line. Such an attacker could inject certain dpkg options that trigger arbitrary code execution as root user.\n\nOnly authenticated admin users with relatively powerful Sys.Modify privileges can access the vulnerable API endpoint.\n\nKevin Joensen <kevin@baldur.dk> of Baldur Security first reported this issue affecting the Proxmox Mail Gateway (PSA-2026-00001-1), our security team expanded the scope to the other projects.",
+  "fixed_packages": [
+   "proxmox-backup-server >= 3.4.8-2 (Proxmox Backup Server 3)",
+   "proxmox-backup-server >= 4.1.1-1 (Proxmox Backup Server 4)"
+  ],
+  "severity": "Proxmox Backup Server",
+  "title": "Proxmox Backup Server \u00b7 proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Backup Server</strong> security advisory: <strong>Authenticated Remote Code Execution via shell injection</strong>.<br/>Advisory: PSA-2026-00003-1 \u00b7 Issued: January 13, 2026 \u00b7 Affects: Proxmox Backup Server</p>\n<p>Missing separation between options and package name arguments in an apt-get invocation exposed over the API allowed an authenticated attacker with Sys.Modify privileges to inject arbitrary options into the resulting apt-get command line.</p>\n<p><strong>Fixed packages:</strong> proxmox-backup-server &gt;= 3.4.8-2 (Proxmox Backup Server 3), proxmox-backup-server &gt;= 4.1.1-1 (Proxmox Backup Server 4)</p>",
+  "cve_total": 0
+ }
+]

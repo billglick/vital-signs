@@ -1,0 +1,448 @@
+[
+ {
+  "id": "PSA-2026-00140-1",
+  "subject": "Handling of passwordless or expired PAM accounts",
+  "packages": [
+   "libpve-access-control",
+   "pmg-api",
+   "librust-proxmox-auth-api-dev",
+   "proxmox-backup-server",
+   "proxmox-datacenter-manager"
+  ],
+  "package": "libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878881",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881"
+   },
+   "PBS": {
+    "post": "post-878884",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878884"
+   },
+   "PMG": {
+    "post": "post-878882",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878882"
+   },
+   "PDM": {
+    "post": "post-878883",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-878883"
+   }
+  },
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file). For Proxmox Mailgateway, only the root@pam user can be enabled this way.\n\nPAM allows setting an account passwordless (via passwd -d), which does not disable the account. PAM also allows locking an account (via passwd -l), which sets an invalid password hash, disabling password-based logins as a result. PAM also allows setting an expiry date for accounts. None of these options are exposed via product APIs, they require manual calls to passwd or other manual modifications of the PAM database.\n\nNote: Regular, active PAM accounts, locked PAM accounts or PAM accounts not enabled in the product's user configuration (such as system accounts) are not affected by any of the issues described below.\n\nProxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager accepted logins for PAM accounts using arbitrary passwords if *all of the following conditions were met*:\n\n- a user entry corresponding to the PAM account must be explicitly configured in PVE/PBS/PMG/PDM's user configuration\n\n- the PAM account must exist\n\n- the PAM account must be set \"passwordless\" at the PAM level\n\nAdditionally, Proxmox Backup Server and Proxmox Datacenter Manager did not verify expiry settings at the PAM level, allowing logins for configured PAM accounts that had expired (e.g., via passwd -e <user> or passwd -i <days> <user>). This issue only affected expiration set at the PAM level, the expiration settings in PBS/PDM which are available for configuration over the API/UI were not affected, and checked first.\n\nThe issue with passwordless accounts was reported as public bug report. The second issue for Proxmox Backup Server and Proxmox Datacenter Manager was found internally.\n\nMiikie <miikieyes@proton.me> reported the issue based on changes in git while the fixes were being rolled out.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.5",
+   "pmg-api >= 9.1.11",
+   "librust-proxmox-auth-api-dev >= 1.0.6-1",
+   "proxmox-backup-server >= 4.2.16-3",
+   "proxmox-datacenter-manager >= 1.2.2"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>Handling of passwordless or expired PAM accounts</strong>.<br/>Advisory: PSA-2026-00140-1 \u00b7 Issued: December 22, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file).</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.5, pmg-api &gt;= 9.1.11, librust-proxmox-auth-api-dev &gt;= 1.0.6-1, proxmox-backup-server &gt;= 4.2.16-3, proxmox-datacenter-manager &gt;= 1.2.2</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00126-1",
+  "subject": "Missing protection of TFA of root@pam user",
+  "packages": [
+   "libpve-access-control",
+   "proxmox-datacenter-manager",
+   "pmg-api",
+   "proxmox-backup-server"
+  ],
+  "package": "libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878107",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107"
+   },
+   "PBS": {
+    "post": "post-878109",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878109"
+   },
+   "PMG": {
+    "post": "post-878108",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878108"
+   },
+   "PDM": {
+    "post": "post-878110",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-878110"
+   }
+  },
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry. It was then automatically added back to the user configuration without two-factor authentication.\n\nThis issue was reported privately by Nathan Xavier Golez.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.4 (Proxmox VE)",
+   "proxmox-datacenter-manager >= 1.1.12 (Proxmox Datacenter Manager)",
+   "pmg-api >= 9.1.9 (Proxmox Mailgateway)",
+   "proxmox-backup-server >= 4.2.15 (Proxmox Backup Server)",
+   "Edit 2026-12-11: added reporter credit which was originally missing"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>Missing protection of TFA of root@pam user</strong>.<br/>Advisory: PSA-2026-00126-1 \u00b7 Issued: December 10, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry.</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.4 (Proxmox VE), proxmox-datacenter-manager &gt;= 1.1.12 (Proxmox Datacenter Manager), pmg-api &gt;= 9.1.9 (Proxmox Mailgateway), proxmox-backup-server &gt;= 4.2.15 (Proxmox Backup Server), Edit 2026-12-11: added reporter credit which was originally missing</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00118-1",
+  "subject": "Empty passwords forwarded to LDAP/AD servers",
+  "packages": [
+   "librust-proxmox-ldap-dev",
+   "proxmox-backup-server",
+   "proxmox-datacenter-manager"
+  ],
+  "package": "librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "products": [
+   "PBS",
+   "PDM"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-877004",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877004"
+   },
+   "PDM": {
+    "post": "post-877005",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-877005"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877004",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Empty passwords were forwarded to the LDAP/AD server when authenticating against an LDAP/AD-backed realm. LDAP servers normally reject such authentication requests, but some LDAP server software can be configured to treat them as unauthenticated binds, in which case logins using an empty passwords were treated as valid logins by PBS/PDM. AD servers default to allowing unauthenticated binds, and need to be configured to reject them.\n\nA related issue was independently reported privately by Michael Stochl of ICT IronByte for Proxmox VE, which is not affected because the LDAP library used there rejects such bind attempts before they reach the server.",
+  "fixed_packages": [
+   "librust-proxmox-ldap-dev >= 1.1.2-1",
+   "proxmox-backup-server >= 4.2.9-1",
+   "proxmox-datacenter-manager >= 1.1.10"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 librust-proxmox-ldap-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>Empty passwords forwarded to LDAP/AD servers</strong>.<br/>Advisory: PSA-2026-00118-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox Backup Server, Proxmox Datacenter Manager</p>\n<p>Empty passwords were forwarded to the LDAP/AD server when authenticating against an LDAP/AD-backed realm. LDAP servers normally reject such authentication requests, but some LDAP server software can be configured to treat them as unauthenticated binds, in which case logins using an empty passwords\u2026</p>\n<p><strong>Fixed packages:</strong> librust-proxmox-ldap-dev &gt;= 1.1.2-1, proxmox-backup-server &gt;= 4.2.9-1, proxmox-datacenter-manager &gt;= 1.1.10</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00117-1",
+  "subject": "Newline injection in network configuration via parser misalignment",
+  "packages": [
+   "libpve-common-perl",
+   "libpve-network-api-perl",
+   "proxmox-backup-manager",
+   "proxmox-datacenter-manager",
+   "pmg-api"
+  ],
+  "package": "libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-877000",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000"
+   },
+   "PBS": {
+    "post": "post-877001",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877001"
+   },
+   "PMG": {
+    "post": "post-876999",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876999"
+   },
+   "PDM": {
+    "post": "post-877002",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-877002"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.\n\nAs additional defense in depth the meta-characters used by the optional mako templating support in ifupdown2 were also forbidden inside comments for network interfaces. Templating is not used for the network configuration files in Proxmox products, but could be activated by installing the python3-mako package.",
+  "fixed_packages": [
+   "libpve-common-perl >= 9.2.9",
+   "libpve-network-api-perl >= 1.6.9",
+   "proxmox-backup-server >= 4.2.12-1",
+   "proxmox-datacenter-manager >= 1.1.10",
+   "pmg-api >= 9.1.7"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>Newline injection in network configuration via parser misalignment</strong>.<br/>Advisory: PSA-2026-00117-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.</p>\n<p><strong>Fixed packages:</strong> libpve-common-perl &gt;= 9.2.9, libpve-network-api-perl &gt;= 1.6.9, proxmox-backup-server &gt;= 4.2.12-1, proxmox-datacenter-manager &gt;= 1.1.10, pmg-api &gt;= 9.1.7</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00116-1",
+  "subject": "incomplete privilege checks for API token creation",
+  "packages": [
+   "pve-access-control"
+  ],
+  "package": "pve-access-control",
+  "products": [
+   "VE",
+   "PBS",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-876996",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876996"
+   },
+   "PBS": {
+    "post": "post-876997",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876997"
+   },
+   "PDM": {
+    "post": "post-876998",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-876998"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876996",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "For Proxmox VE, a user with privileges which allow modification of all existing users could create privilege-separated API tokens or regenerate the secret of existing tokens for arbitrary users. If such a user lacks Permissions.Modify privileges, this allowed them to escalate their privileges by creating a privilege-separated API token for a higher-privileged user, or regenerating the secret of a highly privileged API token.\n\nFor Proxmox Backup Server and Proxmox Datacenter Manager, a user with privileges which allow modification of all existing users could regenerate the secret of existing tokens for arbitrary users. If such a user lacks Permissions.Modify privileges, this allowed them to escalate their privileges by regenerating the secret of a highly privileged API token.\n\nThis issue was reported privately for Proxmox VE by Geoffrey McClinsey <geoffrey.mcclinsey@gmail.com>, and independently by both Project Loupe and Michael Stochl of ICT IronByte.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.1",
+   "proxmox-backup-server >= 4.2.12-1",
+   "proxmox-datacenter-manager >= 1.1.10"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 pve-access-control",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>incomplete privilege checks for API token creation</strong>.<br/>Advisory: PSA-2026-00116-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Datacenter Manager</p>\n<p>For Proxmox VE, a user with privileges which allow modification of all existing users could create privilege-separated API tokens or regenerate the secret of existing tokens for arbitrary users.</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.1, proxmox-backup-server &gt;= 4.2.12-1, proxmox-datacenter-manager &gt;= 1.1.10</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00099-1",
+  "subject": "Incomplete validation of UPID when handling \"stop task\" API requests",
+  "packages": [
+   "proxmox-backup",
+   "proxmox-datacenter-manager",
+   "proxmox-rest-server"
+  ],
+  "package": "proxmox-backup, proxmox-datacenter-manager, proxmox-rest-server",
+  "products": [
+   "PBS",
+   "PDM"
+  ],
+  "posts": {
+   "PBS": {
+    "post": "post-875387",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875387"
+   },
+   "PDM": {
+    "post": "post-875386",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875386"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-875387",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "A forged UPID value could be used to trick the API handling daemons into stopping a task worker that does not belong to the requesting user.\n\nThis issue was reported privately by Project Loupe.",
+  "fixed_packages": [
+   "librust-proxmox-rest-server-dev >= 1.1.1-1",
+   "proxmox-backup-server >= 4.2.7-1",
+   "proxmox-datacenter-manager >= 1.1.8"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 proxmox-backup, proxmox-datacenter-manager, proxmox-rest-server",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>Incomplete validation of UPID when handling &quot;stop task&quot; API requests</strong>.<br/>Advisory: PSA-2026-00099-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Backup Server, Proxmox Datacenter Manager</p>\n<p>A forged UPID value could be used to trick the API handling daemons into stopping a task worker that does not belong to the requesting user.</p>\n<p><strong>Fixed packages:</strong> librust-proxmox-rest-server-dev &gt;= 1.1.1-1, proxmox-backup-server &gt;= 4.2.7-1, proxmox-datacenter-manager &gt;= 1.1.8</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00098-1",
+  "subject": "PDM: Incomplete privilege checks for syncing users in external realms",
+  "packages": [
+   "proxmox-datacenter-manager"
+  ],
+  "package": "proxmox-datacenter-manager",
+  "products": [
+   "PDM"
+  ],
+  "posts": {
+   "PDM": {
+    "post": "post-875385",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875385"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875385",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Due to a conflicting interpretation of the used privilege-bits it was possible for a user having Access.Audit privileges to trigger a sync of a configured authentication realm.\n\nThe issue is addressed by only allowing to sync realms with the permissions needed for other modification on users - Access.Modify.\n\nThis issue was found internally.",
+  "fixed_packages": [
+   "proxmox-datacenter-manager >= 1.1.9"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>PDM: Incomplete privilege checks for syncing users in external realms</strong>.<br/>Advisory: PSA-2026-00098-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Datacenter Manager</p>\n<p>Due to a conflicting interpretation of the used privilege-bits it was possible for a user having Access.Audit privileges to trigger a sync of a configured authentication realm.</p>\n<p><strong>Fixed packages:</strong> proxmox-datacenter-manager &gt;= 1.1.9</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00097-1",
+  "subject": "PDM: Authenticated SSRF via ACME Directory URL",
+  "packages": [
+   "proxmox-datacenter-manager"
+  ],
+  "package": "proxmox-datacenter-manager",
+  "products": [
+   "PDM"
+  ],
+  "posts": {
+   "PDM": {
+    "post": "post-875384",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875384"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875384",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Fetching an ACME provider's terms of service (tos) is done by the api-server. The API call was accessible by all authenticated users, allowing users with few privileges to trigger an HTTP request to a supplied URL from the Proxmox Datacenter Manager machine.\n\nThe issue is addressed by requiring System.Modify on /system/certificates as for all other ACME account endpoints.\n\nThis issue was found internally.",
+  "fixed_packages": [
+   "proxmox-datacenter-manager >= 1.1.9"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>PDM: Authenticated SSRF via ACME Directory URL</strong>.<br/>Advisory: PSA-2026-00097-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Datacenter Manager</p>\n<p>Fetching an ACME provider&#x27;s terms of service (tos) is done by the api-server. The API call was accessible by all authenticated users, allowing users with few privileges to trigger an HTTP request to a supplied URL from the Proxmox Datacenter Manager machine.</p>\n<p><strong>Fixed packages:</strong> proxmox-datacenter-manager &gt;= 1.1.9</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00096-1",
+  "subject": "PDM: token secrets file writable by unprivileged API daemon user",
+  "packages": [
+   "proxmox-datacenter-manager"
+  ],
+  "package": "proxmox-datacenter-manager",
+  "products": [
+   "PDM"
+  ],
+  "posts": {
+   "PDM": {
+    "post": "post-875383",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875383"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-875383",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The file /etc/proxmox-datacenter-manager/token.shadow keeps the securely hashed token secrets, and needs to be readable by the unprivileged API daemon, running as www-data. The file was also writable by www-data and would thus allow modifications, in case an attacker gained access as www-data due to a different security issue.\n\nThe issue is addressed by creating the file with owner root, and changing the ownership for existing installation on upgrade.\n\nAdditionally the ownership of the configuration directory /etc/proxmox-datacenter-manager was similarly changed to root as additional future-proofing.\n\nThis issue was found internally.",
+  "fixed_packages": [
+   "proxmox-datacenter-manager >= 1.1.9"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>PDM: token secrets file writable by unprivileged API daemon user</strong>.<br/>Advisory: PSA-2026-00096-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Datacenter Manager</p>\n<p>The file /etc/proxmox-datacenter-manager/token.shadow keeps the securely hashed token secrets, and needs to be readable by the unprivileged API daemon, running as www-data.</p>\n<p><strong>Fixed packages:</strong> proxmox-datacenter-manager &gt;= 1.1.9</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00010-1",
+  "subject": "\"Crackarmor\" apparmor vulnerabilities",
+  "packages": [
+   "proxmox-kernel-*"
+  ],
+  "package": "proxmox-kernel-*",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-843161",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-843161"
+   },
+   "PBS": {
+    "post": "post-843162",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-843162"
+   },
+   "PMG": {
+    "post": "post-843164",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-843164"
+   },
+   "PDM": {
+    "post": "post-843165",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-843165"
+   }
+  },
+  "date": "2026-03-13",
+  "pubDate": "Fri, 13 Mar 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-843161",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Qualys discovered several vulnerabilities in the AppArmor LSM (Linux Security Module) code of the Linux kernel, which are being referred to as \"Crackarmor\".\n\nAll of the vulnerabilities require unprivileged local user access. The impact of these vulnerabilities ranges from denial of service, kernel memory information leak, removing security controls, local privilege escalation to root user to potential container escapes.\n\nRefer to the upstream advisories linked below for more details.",
+  "fixed_packages": [
+   "proxmox-kernel-6.8.12-20-pve(-signed) (Bookworm based releases)",
+   "proxmox-kernel-6.14.11-6-bpo12-pve(-signed) (Bookworm based releases)",
+   "proxmox-kernel-6.14.11-6-pve(-signed) (Trixie based releases)",
+   "proxmox-kernel-6.17.13-2-pve(-signed) (Trixie based releases)"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 proxmox-kernel-*",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>&quot;Crackarmor&quot; apparmor vulnerabilities</strong>.<br/>Advisory: PSA-2026-00010-1 \u00b7 Issued: March 13, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Qualys discovered several vulnerabilities in the AppArmor LSM (Linux Security Module) code of the Linux kernel, which are being referred to as &quot;Crackarmor&quot;.</p>\n<p><strong>Fixed packages:</strong> proxmox-kernel-6.8.12-20-pve(-signed) (Bookworm based releases), proxmox-kernel-6.14.11-6-bpo12-pve(-signed) (Bookworm based releases), proxmox-kernel-6.14.11-6-pve(-signed) (Trixie based releases), proxmox-kernel-6.17.13-2-pve(-signed) (Trixie based releases)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00004-1",
+  "subject": "Authenticated Remote Code Execution via shell injection",
+  "packages": [
+   "proxmox-datacenter-manager"
+  ],
+  "package": "proxmox-datacenter-manager",
+  "products": [
+   "PDM"
+  ],
+  "posts": {
+   "PDM": {
+    "post": "post-831057",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-831057"
+   }
+  },
+  "date": "2026-01-13",
+  "pubDate": "Tue, 13 Jan 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-831057",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing separation between options and package name arguments in an apt-get invocation exposed over the API allowed an authenticated attacker with Sys.Modify privileges to inject arbitrary options into the resulting apt-get command line. Such an attacker could inject certain dpkg options that trigger arbitrary code execution as root user.\n\nOnly authenticated admin users with relatively powerful Sys.Modify privileges can access the vulnerable API endpoint.\n\nKevin Joensen <kevin@baldur.dk> of Baldur Security first reported this issue affecting the Proxmox Mail Gateway (PSA-2026-00001-1), our security team expanded the scope to the other projects.",
+  "fixed_packages": [
+   "proxmox-datacenter-manager >= 1.0.2"
+  ],
+  "severity": "Proxmox Datacenter Manager",
+  "title": "Proxmox Datacenter Manager \u00b7 proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Datacenter Manager</strong> security advisory: <strong>Authenticated Remote Code Execution via shell injection</strong>.<br/>Advisory: PSA-2026-00004-1 \u00b7 Issued: January 13, 2026 \u00b7 Affects: Proxmox Datacenter Manager</p>\n<p>Missing separation between options and package name arguments in an apt-get invocation exposed over the API allowed an authenticated attacker with Sys.Modify privileges to inject arbitrary options into the resulting apt-get command line.</p>\n<p><strong>Fixed packages:</strong> proxmox-datacenter-manager &gt;= 1.0.2</p>",
+  "cve_total": 0
+ }
+]

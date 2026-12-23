@@ -1,0 +1,1044 @@
+[
+ {
+  "id": "PSA-2026-00147-1",
+  "subject": "PMG: Several vulnerabilities found in SpamAssassin",
+  "packages": [
+   "proxmox-spamassassin"
+  ],
+  "package": "proxmox-spamassassin",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878989",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878989"
+   }
+  },
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878989",
+  "cves": [
+   {
+    "id": "CVE-2026-116373",
+    "cvss": 10.0
+   },
+   {
+    "id": "CVE-2026-133529",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-133550",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-138228",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-145774",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 10.0,
+  "summary": "Multiple vulnerabilities were discovered in SpamAssassin, the software providing the spam detection for Promxox Mail Gateway: CVE-2026-92866, CVE-2026-92875, CVE-2026-115939, CVE-2026-115944, CVE-2026-116373, CVE-2026-117480, CVE-2026-117481, CVE-2026-117482, CVE-2026-117483, CVE-2026-117484, CVE-2026-118362, CVE-2026-118416, CVE-2026-118473, CVE-2026-118980, CVE-2026-119454, CVE-2026-119455, CVE-2026-119456, CVE-2026-119464, CVE-2026-120137, CVE-2026-120181, CVE-2026-120182, CVE-2026-120183, CVE-2026-120193, CVE-2026-120392, CVE-2026-120393, CVE-2026-120395, CVE-2026-120396, CVE-2026-133485, CVE-2026-133506, CVE-2026-133529, CVE-2026-133550, CVE-2026-133962, CVE-2026-134621, CVE-2026-134653, CVE-2026-134723, CVE-2026-134724, CVE-2026-134726, CVE-2026-134736, CVE-2026-134737, CVE-2026-134738, CVE-2026-134926, CVE-2026-137282, CVE-2026-137332, CVE-2026-137712, CVE-2026-137808, CVE-2026-138116, CVE-2026-138228, CVE-2026-138233, CVE-2026-138234, CVE-2026-138260, CVE-2026-138548, CVE-2026-138587, CVE-2026-138601, CVE-2026-138680, CVE-2026-140344, CVE-2026-140458, CVE-2026-141153, CVE-2026-145765, CVE-2026-145774, CVE-2026-150048\n\nThe issues were addressed by shipping the new upstream version 4.0.3 of SpamAssassin in the proxmox-spamassassin package.",
+  "fixed_packages": [
+   "proxmox-spamassassin >= 4.0.3-1"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 proxmox-spamassassin \u00b7 CVSS 10.0",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Several vulnerabilities found in SpamAssassin</strong>.<br/>Advisory: PSA-2026-00147-1 \u00b7 Issued: December 23, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>Multiple vulnerabilities were discovered in SpamAssassin, the software providing the spam detection for Promxox Mail Gateway: <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92866\">CVE-2026-92866</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-92875\">CVE-2026-92875</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115939\">CVE-2026-115939</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-115944\">CVE-2026-115944</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116373\">CVE-2026-116373</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117480\">CVE-2026-117480</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117481\">CVE-2026-117481</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117482\">CVE-2026-117482</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117483\">CVE-2026-117483</a>, <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-117484\">CVE-2026-117484</a>,\u2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116373\">CVE-2026-116373</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133529\">CVE-2026-133529</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133550\">CVE-2026-133550</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138228\">CVE-2026-138228</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145774\">CVE-2026-145774</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 55 more CVEs</p>\n<p><strong>Fixed packages:</strong> proxmox-spamassassin &gt;= 4.0.3-1</p>",
+  "cve_total": 60
+ },
+ {
+  "id": "PSA-2026-00146-1",
+  "subject": "PMG: local privilege escalation through Razor config generation",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878978",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878978"
+   }
+  },
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878978",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The unprivileged pmg-smtp-filter user can delete the registered identity of the Razor agent. This triggered a registration run by root. By manipulating the config files for razor the attacker could cause root to write arbitrary files, resulting in privilege escalation from pmg-smtp-filter to root.\n\nThis issue was privately reported by Kai Huang of Armadin.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.12"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: local privilege escalation through Razor config generation</strong>.<br/>Advisory: PSA-2026-00146-1 \u00b7 Issued: December 23, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The unprivileged pmg-smtp-filter user can delete the registered identity of the Razor agent. This triggered a registration run by root. By manipulating the config files for razor the attacker could cause root to write arbitrary files, resulting in privilege escalation from pmg-smtp-filter to root.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.12</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00145-1",
+  "subject": "PMG: Insufficient filename sanitization while parsing mails on disk",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878977",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878977"
+   }
+  },
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878977",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "pmg-api used MIME::Parser::parse_open which passes it's argument to perl's open function, without explicitly providing a MODE argument, this made it possible to construct an archive with a filename that got interpreted as command-string and executed as pmg-smtp-filter user.\n\nThe issue was addressed by opening the provided filenames for reading, without the possibility for running commands.\n\nAdditional hardening was added for handling data writeable by the unprivileged pmg-smtp-filter user.\n\nThis issue was privately reported by Kai Huang of Armadin.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.12"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Insufficient filename sanitization while parsing mails on disk</strong>.<br/>Advisory: PSA-2026-00145-1 \u00b7 Issued: December 23, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>pmg-api used MIME::Parser::parse_open which passes it&#x27;s argument to perl&#x27;s open function, without explicitly providing a MODE argument, this made it possible to construct an archive with a filename that got interpreted as command-string and executed as pmg-smtp-filter user.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.12</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00142-1",
+  "subject": "Missing validation of values in perlmod String conversions",
+  "packages": [
+   "librust-perlmod-dev",
+   "libpve-rs-perl",
+   "libpmg-rs-perl"
+  ],
+  "package": "librust-perlmod-dev, libpve-rs-perl, libpmg-rs-perl",
+  "products": [
+   "VE",
+   "PMG"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878886",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878886"
+   },
+   "PMG": {
+    "post": "post-878887",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878887"
+   }
+  },
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878886",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The perlmod library used for integrating Rust code into perl applications, which is used by Proxmox VE and Proxmox Mailgateway, passed perl UTF-8 strings to Rust's std::rs::from_utf8_unchecked. perl's internal UTF-8 representation allows byte sequences which are not valid UTF-8 for Rust, which could be abused to trigger panics in the Rust code made available via perlmod.\n\nThis issue was reported privately by ozgun kultekin, wakefield (wakefield.co).",
+  "fixed_packages": [
+   "librust-perlmod-dev >= 0.15.0-1",
+   "libpve-rs-perl >= 0.16.9",
+   "libpmg-rs-perl >= 0.8.6"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 librust-perlmod-dev, libpve-rs-perl, libpmg-rs-perl",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Missing validation of values in perlmod String conversions</strong>.<br/>Advisory: PSA-2026-00142-1 \u00b7 Issued: December 22, 2026 \u00b7 Affects: Proxmox VE, Proxmox Mail Gateway</p>\n<p>The perlmod library used for integrating Rust code into perl applications, which is used by Proxmox VE and Proxmox Mailgateway, passed perl UTF-8 strings to Rust's std::rs::from_utf8_unchecked.</p>\n<p><strong>Fixed packages:</strong> librust-perlmod-dev &gt;= 0.15.0-1, libpve-rs-perl &gt;= 0.16.9, libpmg-rs-perl &gt;= 0.8.6</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00140-1",
+  "subject": "Handling of passwordless or expired PAM accounts",
+  "packages": [
+   "libpve-access-control",
+   "pmg-api",
+   "librust-proxmox-auth-api-dev",
+   "proxmox-backup-server",
+   "proxmox-datacenter-manager"
+  ],
+  "package": "libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878881",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881"
+   },
+   "PBS": {
+    "post": "post-878884",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878884"
+   },
+   "PMG": {
+    "post": "post-878882",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878882"
+   },
+   "PDM": {
+    "post": "post-878883",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-878883"
+   }
+  },
+  "date": "2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file). For Proxmox Mailgateway, only the root@pam user can be enabled this way.\n\nPAM allows setting an account passwordless (via passwd -d), which does not disable the account. PAM also allows locking an account (via passwd -l), which sets an invalid password hash, disabling password-based logins as a result. PAM also allows setting an expiry date for accounts. None of these options are exposed via product APIs, they require manual calls to passwd or other manual modifications of the PAM database.\n\nNote: Regular, active PAM accounts, locked PAM accounts or PAM accounts not enabled in the product's user configuration (such as system accounts) are not affected by any of the issues described below.\n\nProxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager accepted logins for PAM accounts using arbitrary passwords if *all of the following conditions were met*:\n\n- a user entry corresponding to the PAM account must be explicitly configured in PVE/PBS/PMG/PDM's user configuration\n\n- the PAM account must exist\n\n- the PAM account must be set \"passwordless\" at the PAM level\n\nAdditionally, Proxmox Backup Server and Proxmox Datacenter Manager did not verify expiry settings at the PAM level, allowing logins for configured PAM accounts that had expired (e.g., via passwd -e <user> or passwd -i <days> <user>). This issue only affected expiration set at the PAM level, the expiration settings in PBS/PDM which are available for configuration over the API/UI were not affected, and checked first.\n\nThe issue with passwordless accounts was reported as public bug report. The second issue for Proxmox Backup Server and Proxmox Datacenter Manager was found internally.\n\nMiikie <miikieyes@proton.me> reported the issue based on changes in git while the fixes were being rolled out.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.5",
+   "pmg-api >= 9.1.11",
+   "librust-proxmox-auth-api-dev >= 1.0.6-1",
+   "proxmox-backup-server >= 4.2.16-3",
+   "proxmox-datacenter-manager >= 1.2.2"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Handling of passwordless or expired PAM accounts</strong>.<br/>Advisory: PSA-2026-00140-1 \u00b7 Issued: December 22, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file).</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.5, pmg-api &gt;= 9.1.11, librust-proxmox-auth-api-dev &gt;= 1.0.6-1, proxmox-backup-server &gt;= 4.2.16-3, proxmox-datacenter-manager &gt;= 1.2.2</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00139-1",
+  "subject": "PMG: missing encoding of list items for quarantine users",
+  "packages": [
+   "proxmox-widget-toolkit"
+  ],
+  "package": "proxmox-widget-toolkit",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878820",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878820"
+   }
+  },
+  "date": "2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878820",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The combobox widget listing all users with items in their Spam Quarantine, and the widget listing users with entries in their User Block-/Welcomelist did not properly encode the e-mail address rendered, allowing for XSS.\n\nThis issue was reported privately by ozgun kultekin, wakefield (wakefield.co).",
+  "fixed_packages": [
+   "proxmox-widget-toolkit >= 5.2.24"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 proxmox-widget-toolkit",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: missing encoding of list items for quarantine users</strong>.<br/>Advisory: PSA-2026-00139-1 \u00b7 Issued: December 21, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The combobox widget listing all users with items in their Spam Quarantine, and the widget listing users with entries in their User Block-/Welcomelist did not properly encode the e-mail address rendered, allowing for XSS.</p>\n<p><strong>Fixed packages:</strong> proxmox-widget-toolkit &gt;= 5.2.24</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00129-1",
+  "subject": "Authentication bypass in ticket/TFA handling",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878506",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878506"
+   }
+  },
+  "date": "2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878506",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "An issue in the authentication flow of PMG was discovered that allowed partially bypassing authentication for non-quarantine users:\n\n- bypass of the first factor/password for users with configured TFA, only requiring the second factor for successful authentication\n\n- denial of service for users with configured TFA via invalid TFA values, by triggering a TFA lockout via unsucessful authentication attempts\n\nThis issue was reported privately by ozgun kultekin, wakefield (wakefield.co).",
+  "fixed_packages": [
+   "pmg-api >= 9.1.10"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Authentication bypass in ticket/TFA handling</strong>.<br/>Advisory: PSA-2026-00129-1 \u00b7 Issued: December 16, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>An issue in the authentication flow of PMG was discovered that allowed partially bypassing authentication for non-quarantine users:</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.10</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00126-1",
+  "subject": "Missing protection of TFA of root@pam user",
+  "packages": [
+   "libpve-access-control",
+   "proxmox-datacenter-manager",
+   "pmg-api",
+   "proxmox-backup-server"
+  ],
+  "package": "libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-878107",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107"
+   },
+   "PBS": {
+    "post": "post-878109",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-878109"
+   },
+   "PMG": {
+    "post": "post-878108",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878108"
+   },
+   "PDM": {
+    "post": "post-878110",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-878110"
+   }
+  },
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878107",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry. It was then automatically added back to the user configuration without two-factor authentication.\n\nThis issue was reported privately by Nathan Xavier Golez.",
+  "fixed_packages": [
+   "libpve-access-control >= 9.2.4 (Proxmox VE)",
+   "proxmox-datacenter-manager >= 1.1.12 (Proxmox Datacenter Manager)",
+   "pmg-api >= 9.1.9 (Proxmox Mailgateway)",
+   "proxmox-backup-server >= 4.2.15 (Proxmox Backup Server)",
+   "Edit 2026-12-11: added reporter credit which was originally missing"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 libpve-access-control, proxmox-datacenter-manager, pmg-api, proxmox-backup-server",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Missing protection of TFA of root@pam user</strong>.<br/>Advisory: PSA-2026-00126-1 \u00b7 Issued: December 10, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>The root@pam user is always added to user.cfg, even when missing. If the root@pam user was configured with two-factor-authentication enabled, an attacker with user admin rights could strip the second factor by deleting the root@pam user entry.</p>\n<p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.4 (Proxmox VE), proxmox-datacenter-manager &gt;= 1.1.12 (Proxmox Datacenter Manager), pmg-api &gt;= 9.1.9 (Proxmox Mailgateway), proxmox-backup-server &gt;= 4.2.15 (Proxmox Backup Server), Edit 2026-12-11: added reporter credit which was originally missing</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00121-1",
+  "subject": "User config newline injection via OIDC claims",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878102",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878102"
+   }
+  },
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878102",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The firstName and lastName claims returned by an OIDC IdP could contain newlines which were stored as-is in user.cfg, allowing injection of arbitrary user.cfg entries.\n\nNote: Most IdPs do not allow inserting newlines into arbitrary attributes. Malicious IdPs could exploit this issue, but IdPs are trusted by design.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.9"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>User config newline injection via OIDC claims</strong>.<br/>Advisory: PSA-2026-00121-1 \u00b7 Issued: December 10, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The firstName and lastName claims returned by an OIDC IdP could contain newlines which were stored as-is in user.cfg, allowing injection of arbitrary user.cfg entries.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.9</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00119-1",
+  "subject": "PMG: XSS through consent-text admin option",
+  "packages": [
+   "pmg-gui",
+   "pmg-api"
+  ],
+  "package": "pmg-gui, pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-878100",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878100"
+   }
+  },
+  "date": "2026-12-10",
+  "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878100",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The consent-text setting in the admin section of pmg.conf (settable by users with the Administrator role) was vulnerable to crafted values allowing a stored XSS attack.",
+  "fixed_packages": [
+   "pmg-gui (>= 5.2.4)",
+   "pmg-api (>= 9.1.8)"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-gui, pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: XSS through consent-text admin option</strong>.<br/>Advisory: PSA-2026-00119-1 \u00b7 Issued: December 10, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The consent-text setting in the admin section of pmg.conf (settable by users with the Administrator role) was vulnerable to crafted values allowing a stored XSS attack.</p>\n<p><strong>Fixed packages:</strong> pmg-gui (&gt;= 5.2.4), pmg-api (&gt;= 9.1.8)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00117-1",
+  "subject": "Newline injection in network configuration via parser misalignment",
+  "packages": [
+   "libpve-common-perl",
+   "libpve-network-api-perl",
+   "proxmox-backup-manager",
+   "proxmox-datacenter-manager",
+   "pmg-api"
+  ],
+  "package": "libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-877000",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000"
+   },
+   "PBS": {
+    "post": "post-877001",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-877001"
+   },
+   "PMG": {
+    "post": "post-876999",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876999"
+   },
+   "PDM": {
+    "post": "post-877002",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-877002"
+   }
+  },
+  "date": "2026-11-27",
+  "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-877000",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.\n\nAs additional defense in depth the meta-characters used by the optional mako templating support in ifupdown2 were also forbidden inside comments for network interfaces. Templating is not used for the network configuration files in Proxmox products, but could be activated by installing the python3-mako package.",
+  "fixed_packages": [
+   "libpve-common-perl >= 9.2.9",
+   "libpve-network-api-perl >= 1.6.9",
+   "proxmox-backup-server >= 4.2.12-1",
+   "proxmox-datacenter-manager >= 1.1.10",
+   "pmg-api >= 9.1.7"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 libpve-common-perl, libpve-network-api-perl, proxmox-backup-manager, proxmox-datacenter-manager, pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Newline injection in network configuration via parser misalignment</strong>.<br/>Advisory: PSA-2026-00117-1 \u00b7 Issued: November 27, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Inconsistent handling of CR bytes in API parameters/network configuration options allowed an authenticated attacker with privileges that allow modifying the host network configuration to inject options that are interpreted as arbitrary additional lines by ifupdown2.</p>\n<p><strong>Fixed packages:</strong> libpve-common-perl &gt;= 9.2.9, libpve-network-api-perl &gt;= 1.6.9, proxmox-backup-server &gt;= 4.2.12-1, proxmox-datacenter-manager &gt;= 1.1.10, pmg-api &gt;= 9.1.7</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00115-1",
+  "subject": "PMG: Bypass of mail filters by crafted Content-Transfer-Encoding headers",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-876891",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876891"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876891",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Adding certain Content-Transfer-Encoding headers for an attachment can cause the rule system to not analyze it based on file-magic or provided filename.\n\nA crafted mail can bypass the content-type filters and be delivered to a mailbox.\n\nThe issue was found internally.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.6"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Bypass of mail filters by crafted Content-Transfer-Encoding headers</strong>.<br/>Advisory: PSA-2026-00115-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>Adding certain Content-Transfer-Encoding headers for an attachment can cause the rule system to not analyze it based on file-magic or provided filename.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.6</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00114-1",
+  "subject": "PMG: Defective privilege checks for accessing content in virus-/attachment-quarantine",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-876890",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876890"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876890",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The quarantine interface allows users to manage their spam quarantine and user block-/welcomelists. The privilege for this access is included in the quser role. The virus quarantine and attachment quarantine is restricted to backend-users, having a role with more privileges than quser - this means any role of admin, audit, qmanager. The API restricted only the listing of the quarantined mails, but allowed access to the mail content for quser.\n\nThe issue was found internally.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.6"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Defective privilege checks for accessing content in virus-/attachment-quarantine</strong>.<br/>Advisory: PSA-2026-00114-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The quarantine interface allows users to manage their spam quarantine and user block-/welcomelists. The privilege for this access is included in the quser role.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.6</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00113-1",
+  "subject": "PMG: Defective privilege checks when editing user block-/welcomelists",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-876889",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876889"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876889",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "pmg-api allowed users with the read-only 'Auditor' role to add and remove entries in an arbitrary user's block- or welcomelist.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.6"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Defective privilege checks when editing user block-/welcomelists</strong>.<br/>Advisory: PSA-2026-00113-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>pmg-api allowed users with the read-only &#x27;Auditor&#x27; role to add and remove entries in an arbitrary user&#x27;s block- or welcomelist.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.6</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00112-1",
+  "subject": "PMG: XSS in download of text/html parts of quarantined mails",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-876888",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876888"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876888",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The /json/quarantine/download API used information from the Content-Type header when sending a mail part for downloading. For text/html part this resulted in the contents being rendered inline in the same origin as the API, allowing for XSS. The affected route is not directly reachable by interaction with the GUI alone, so the victim would need to click on a link, after having logged in.\n\nThe issue was found internally and later independently reported by the SecureLayer7.net team.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.6"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: XSS in download of text/html parts of quarantined mails</strong>.<br/>Advisory: PSA-2026-00112-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The /json/quarantine/download API used information from the Content-Type header when sending a mail part for downloading. For text/html part this resulted in the contents being rendered inline in the same origin as the API, allowing for XSS.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.6</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00110-1",
+  "subject": "XSS in certificate information view",
+  "packages": [
+   "pmg-gui",
+   "proxmox-backup-server",
+   "pve-manager",
+   "proxmox-widget-toolkit"
+  ],
+  "package": "pmg-gui, proxmox-backup-server, pve-manager, proxmox-widget-toolkit",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-876873",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876873"
+   },
+   "PBS": {
+    "post": "post-876875",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-876875"
+   },
+   "PMG": {
+    "post": "post-876874",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876874"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876873",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing encoding of the Subject/Issuer DNs allowed an attacker with sufficient access to upload/configure attacker-controlled certificates to execute an XSS exploit on the web UI.",
+  "fixed_packages": [
+   "pve-manager >= 9.2.27",
+   "proxmox-widget-toolkit >= 5.2.13",
+   "pmg-gui >= 5.2.5",
+   "proxmox-backup-server >= 4.2.11-1"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-gui, proxmox-backup-server, pve-manager, proxmox-widget-toolkit",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>XSS in certificate information view</strong>.<br/>Advisory: PSA-2026-00110-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway</p>\n<p>Missing encoding of the Subject/Issuer DNs allowed an attacker with sufficient access to upload/configure attacker-controlled certificates to execute an XSS exploit on the web UI.</p>\n<p><strong>Fixed packages:</strong> pve-manager &gt;= 9.2.27, proxmox-widget-toolkit &gt;= 5.2.13, pmg-gui &gt;= 5.2.5, proxmox-backup-server &gt;= 4.2.11-1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00108-1",
+  "subject": "rrdcached arbitrary file write",
+  "packages": [
+   "rrdcached"
+  ],
+  "package": "rrdcached",
+  "products": [
+   "VE",
+   "PMG"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-876870",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876870"
+   },
+   "PMG": {
+    "post": "post-876871",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-876871"
+   }
+  },
+  "date": "2026-11-26",
+  "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-876870",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The rrdcached systemd integration used by Proxmox VE and Proxmox Mailgateway allowed arbitrary local users to write to the rrdcached socket, and the rrdcached instance was not configured with a basepath restriction in place. These two issues combined allowed local users to overwrite arbitrary host paths with RRD content as root.",
+  "fixed_packages": [
+   "rrdcached >= 1.7.2-4.2+pve5"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 rrdcached",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>rrdcached arbitrary file write</strong>.<br/>Advisory: PSA-2026-00108-1 \u00b7 Issued: November 26, 2026 \u00b7 Affects: Proxmox VE, Proxmox Mail Gateway</p>\n<p>The rrdcached systemd integration used by Proxmox VE and Proxmox Mailgateway allowed arbitrary local users to write to the rrdcached socket, and the rrdcached instance was not configured with a basepath restriction in place.</p>\n<p><strong>Fixed packages:</strong> rrdcached &gt;= 1.7.2-4.2+pve5</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00091-1",
+  "subject": "PMG: Several issues in libmime-tools-perl",
+  "packages": [
+   "libmime-tools-perl",
+   "pmg-api"
+  ],
+  "package": "libmime-tools-perl, pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-875372",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-875372"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-875372",
+  "cves": [
+   {
+    "id": "CVE-2026-116267",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116268",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116270",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116273",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-116271",
+    "cvss": 7.0
+   }
+  ],
+  "worst_cvss": 7.5,
+  "summary": "The MIME::Tools package is used for parsing mails in Proxmox Mail Gateway. Recently two new releases for MIME::Tools were released upstream, fixing several issues, including 10, which were assigned CVE identifiers.\n\nThe issues can result in bypassing certain mail-filter rules similar to issues PSA-2026-00005-1 and PSA-2026-00049-1.\n\nAdditionally parsing certain messages could result in spending an excessive amount of CPU time by pmg-smtp-filter. PMG used the Max files setting of the Virus detector as general limit on the maximal number of parts in a mail since at least version 5.0. This effectively limited the effect of the unlimited CPU time.\n\nThe fixes for the issues were backported and are available in version 5.515-1+pmg3 of libmime-tools-perl.\n\nAdditionally a hard-coded limit on the nesting level of MIME parts was added as defense-in-depth.\n\nWe'd like to thank Dianne Skoll <dianne@skoll.ca> for notifying us about releases and the issues that were fixed.",
+  "fixed_packages": [
+   "libmime-tools-perl (>= 5.515-1+pmg3)",
+   "pmg-api (>= 9.1.5)"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 libmime-tools-perl, pmg-api \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Several issues in libmime-tools-perl</strong>.<br/>Advisory: PSA-2026-00091-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The MIME::Tools package is used for parsing mails in Proxmox Mail Gateway. Recently two new releases for MIME::Tools were released upstream, fixing several issues, including 10, which were assigned CVE identifiers.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116267\">CVE-2026-116267</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116268\">CVE-2026-116268</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116270\">CVE-2026-116270</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116273\">CVE-2026-116273</a></li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116271\">CVE-2026-116271</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 5 more CVEs</p>\n<p><strong>Fixed packages:</strong> libmime-tools-perl (&gt;= 5.515-1+pmg3), pmg-api (&gt;= 9.1.5)</p>",
+  "cve_total": 10
+ },
+ {
+  "id": "PSA-2026-00090-1",
+  "subject": "PMG: XSS in content-type display in quarantine views",
+  "packages": [
+   "pmg-gui"
+  ],
+  "package": "pmg-gui",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-875371",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-875371"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-875371",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The Filetype field in the AttachementGrid component shown in the quarantine views takes the data from the Content-Type header of the quarantined mail. The display field was not HTML-encoded allowing for an attacker to launch an XSS attack by sending a mail with prepared attachments.\n\nThe issue was found internally.",
+  "fixed_packages": [
+   "pmg-gui (>= 5.2.4)"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-gui",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: XSS in content-type display in quarantine views</strong>.<br/>Advisory: PSA-2026-00090-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The Filetype field in the AttachementGrid component shown in the quarantine views takes the data from the Content-Type header of the quarantined mail. The display field was not HTML-encoded allowing for an attacker to launch an XSS attack by sending a mail with prepared attachments.</p>\n<p><strong>Fixed packages:</strong> pmg-gui (&gt;= 5.2.4)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00089-1",
+  "subject": "Several issues in libpve-http-server-perl",
+  "packages": [
+   "libpve-http-server-perl"
+  ],
+  "package": "libpve-http-server-perl",
+  "products": [
+   "VE",
+   "PMG"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-875370",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-875370"
+   },
+   "PMG": {
+    "post": "post-875390",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-875390"
+   }
+  },
+  "date": "2026-11-10",
+  "pubDate": "Tue, 10 Nov 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-875370",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Several issues were found and fixed in the Perl HTTP server used by Proxmox VE and Proxmox Mail Gateway.\n\nThe access log handling was improved to avoid interleaved writes to the log file and injection of unescaped special values in log lines.\n\nThe request handling was improved to reject duplicate Content-Length, Host or Cookie HTTP header values, to avoid mapping underscores to hyphens in HTTP header names and to reject requests with extremely long query strings.\n\nThe duplicate header value issue was reported privately by Apo - CSB Raccoon Labs <csb-raccoon@protonmail.com>, the rest was found internally.",
+  "fixed_packages": [
+   "libpve-http-server-perl >= 6.0.6"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 libpve-http-server-perl",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Several issues in libpve-http-server-perl</strong>.<br/>Advisory: PSA-2026-00089-1 \u00b7 Issued: November 10, 2026 \u00b7 Affects: Proxmox VE, Proxmox Mail Gateway</p>\n<p>Several issues were found and fixed in the Perl HTTP server used by Proxmox VE and Proxmox Mail Gateway.</p>\n<p><strong>Fixed packages:</strong> libpve-http-server-perl &gt;= 6.0.6</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00065-1",
+  "subject": "PMG: Bypass DMARC check by spoofed envelope sender header",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-872199",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-872199"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-872199",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Adding a X-Proxmox-Envelope-From header to a mail confuses pmg-smtp-filter into using the mail-address there, instead of the actual envelope sender for the DMARC alignment check. Sending a mail with valid SPF result from one domain can yield a pass result for the strict DMARC policy of a different domain, effectively bypassing DMARC.\n\nThe issue is addressed, by passing the envelope sender address directly to SpamAssassin instead of by adding a X-Proxmox-Envelope-From header before parsing. This also modifies the template for SpamAssassin's local.cf configuration file. If you have a modified /etc/pmg/templates/local.cf.in make sure to adapt it to the removal of envelope_sender_header X-Proxmox-Envelope-From.\n\nThe issue was privately reported by Gabriele Caniglia, NetRelay <proxmox@netrelay.it>.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.3"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Bypass DMARC check by spoofed envelope sender header</strong>.<br/>Advisory: PSA-2026-00065-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>Adding a X-Proxmox-Envelope-From header to a mail confuses pmg-smtp-filter into using the mail-address there, instead of the actual envelope sender for the DMARC alignment check.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.3</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00064-1",
+  "subject": "PMG: Administrator to root privilege escalation via private keys in backup",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-872197",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-872197"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-872197",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "A user with Administrator role could create and download a backup, which includes the private key material for the API server. This can be used to forge a session as the root@pam user.\n\nSince the host where a backup is being restored already has its own set of authentication keys, and any derived values are only valid temporarily, not including them in the backup both improves post-restore behaviour of the system, and prevents leaking of the keys used by the backed-up system.\n\nThe issue was privately reported by \u0110i\u1ec1m from VNPT-VCI.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.3"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Administrator to root privilege escalation via private keys in backup</strong>.<br/>Advisory: PSA-2026-00064-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>A user with Administrator role could create and download a backup, which includes the private key material for the API server. This can be used to forge a session as the root@pam user.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.3</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00063-1",
+  "subject": "PMG: Administrator to root privilege escalation via http_proxy configuration setting",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-872196",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-872196"
+   }
+  },
+  "date": "2026-10-07",
+  "pubDate": "Wed, 07 Oct 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-872196",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Insufficient input validation for the http_proxy configuration setting allowed an attacker with Administrator role to inject arbitrary contents into the /etc/apt/apt.conf.d/76pmgproxy configuration file. In particular, an APT::Update::Pre-Invoke setting is executed as the root user during package update, allowing for arbitrary command execution as root.\n\nThe issue was addressed by restricting setting http_proxy to root@pam and by parsing the setting more strictly.\n\nThis issue was privately reported by: Vo Van Phuc - VNPT Cyber Immunity (VCI) Diem - VNPT Cyber Immunity (VCI)",
+  "fixed_packages": [
+   "pmg-api >= 9.1.3"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Administrator to root privilege escalation via http_proxy configuration setting</strong>.<br/>Advisory: PSA-2026-00063-1 \u00b7 Issued: October 7, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>Insufficient input validation for the http_proxy configuration setting allowed an attacker with Administrator role to inject arbitrary contents into the /etc/apt/apt.conf.d/76pmgproxy configuration file.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.3</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00049-1",
+  "subject": "PMG: Bypass of mail filters by crafted boundary parameters",
+  "packages": [
+   "pmg-api",
+   "libmime-tools-perl"
+  ],
+  "package": "pmg-api, libmime-tools-perl",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-870407",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-870407"
+   }
+  },
+  "date": "2026-09-21",
+  "pubDate": "Mon, 21 Sep 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-870407",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Certain problematic strings used as Content-Type boundaries were not covered by the fixes for PSA-2026-00005-1. With a fitting boundary the parser could be tricked into treating a malicious attachment as epilogue to a multipart message and skipping the checks on the part.\n\nSome mail user agents display such parts hidden in the epilogue as attachments, potentially exposing users to unwanted and dangerous content.\n\nThis issue was privately reported by Artem Danilov of Positive Technologies.",
+  "fixed_packages": [
+   "libmime-tools-perl >= 5.515-1+pmg2"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api, libmime-tools-perl",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: Bypass of mail filters by crafted boundary parameters</strong>.<br/>Advisory: PSA-2026-00049-1 \u00b7 Issued: September 21, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>Certain problematic strings used as Content-Type boundaries were not covered by the fixes for PSA-2026-00005-1. With a fitting boundary the parser could be tricked into treating a malicious attachment as epilogue to a multipart message and skipping the checks on the part.</p>\n<p><strong>Fixed packages:</strong> libmime-tools-perl &gt;= 5.515-1+pmg2</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00048-1",
+  "subject": "PMG: XSS in filename display in attachment quarantine",
+  "packages": [
+   "pmg-gui"
+  ],
+  "package": "pmg-gui",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-870405",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-870405"
+   }
+  },
+  "date": "2026-09-21",
+  "pubDate": "Mon, 21 Sep 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-870405",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The filename field in the AttachementGrid component shown in the Attachment Quarantine view takes its data from the Content-Disposition header of the quarantined mail. The display field was not HTML-encoded allowing for an attacker to launch an XSS attack by sending a mail with prepared attachments.\n\nThe issue was privately reported by \u0110i\u1ec1m from VNPT-VCI.",
+  "fixed_packages": [
+   "pmg-gui >= 5.2.3"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-gui",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: XSS in filename display in attachment quarantine</strong>.<br/>Advisory: PSA-2026-00048-1 \u00b7 Issued: September 21, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The filename field in the AttachementGrid component shown in the Attachment Quarantine view takes its data from the Content-Disposition header of the quarantined mail. The display field was not HTML-encoded allowing for an attacker to launch an XSS attack by sending a mail with prepared attachments.</p>\n<p><strong>Fixed packages:</strong> pmg-gui &gt;= 5.2.3</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00033-1",
+  "subject": "Authenticated Remote Code Execution via custom_check_path setting",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-864206",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-864206"
+   }
+  },
+  "date": "2026-08-03",
+  "pubDate": "Mon, 03 Aug 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-864206",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The custom_check_path setting could be set by any user with 'Administrator' role. This script is executed for every mail received, with the path to the mail contents as argument, potentially leading to a privilege escalation to root for pmg-api versions < 9.1.0, or the local pmg-smtp-filter user for pmg-api >= 9.1.0.\n\nAs uploading scripts is not part of the PMG API, the issue only allows executing pre-existing executables on the system, without controlling their enviroment or arguments, which effectively limits the usefulness of the missed permission check.\n\nTo prevent exploiting the issue the custom_check_path setting was changed to be only settable by root@pam.",
+  "fixed_packages": [
+   "pmg-api >= 9.1.1 (PMG 9.x)",
+   "pmg-api >= 8.2.12 (PMG 8.x)"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Authenticated Remote Code Execution via custom_check_path setting</strong>.<br/>Advisory: PSA-2026-00033-1 \u00b7 Issued: August 3, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The custom_check_path setting could be set by any user with 'Administrator' role. This script is executed for every mail received, with the path to the mail contents as argument, potentially leading to a privilege escalation to root for pmg-api versions &lt; 9.1.0, or the local pmg-smtp-filter user\u2026</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 9.1.1 (PMG 9.x), pmg-api &gt;= 8.2.12 (PMG 8.x)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00010-1",
+  "subject": "\"Crackarmor\" apparmor vulnerabilities",
+  "packages": [
+   "proxmox-kernel-*"
+  ],
+  "package": "proxmox-kernel-*",
+  "products": [
+   "VE",
+   "PBS",
+   "PMG",
+   "PDM"
+  ],
+  "posts": {
+   "VE": {
+    "post": "post-843161",
+    "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-843161"
+   },
+   "PBS": {
+    "post": "post-843162",
+    "url": "https://forum.proxmox.com/threads/proxmox-backup-server-security-advisories.149332/post-843162"
+   },
+   "PMG": {
+    "post": "post-843164",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-843164"
+   },
+   "PDM": {
+    "post": "post-843165",
+    "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-security-advisories.179160/post-843165"
+   }
+  },
+  "date": "2026-03-13",
+  "pubDate": "Fri, 13 Mar 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-843161",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Qualys discovered several vulnerabilities in the AppArmor LSM (Linux Security Module) code of the Linux kernel, which are being referred to as \"Crackarmor\".\n\nAll of the vulnerabilities require unprivileged local user access. The impact of these vulnerabilities ranges from denial of service, kernel memory information leak, removing security controls, local privilege escalation to root user to potential container escapes.\n\nRefer to the upstream advisories linked below for more details.",
+  "fixed_packages": [
+   "proxmox-kernel-6.8.12-20-pve(-signed) (Bookworm based releases)",
+   "proxmox-kernel-6.14.11-6-bpo12-pve(-signed) (Bookworm based releases)",
+   "proxmox-kernel-6.14.11-6-pve(-signed) (Trixie based releases)",
+   "proxmox-kernel-6.17.13-2-pve(-signed) (Trixie based releases)"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 proxmox-kernel-*",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>&quot;Crackarmor&quot; apparmor vulnerabilities</strong>.<br/>Advisory: PSA-2026-00010-1 \u00b7 Issued: March 13, 2026 \u00b7 Affects: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager</p>\n<p>Qualys discovered several vulnerabilities in the AppArmor LSM (Linux Security Module) code of the Linux kernel, which are being referred to as &quot;Crackarmor&quot;.</p>\n<p><strong>Fixed packages:</strong> proxmox-kernel-6.8.12-20-pve(-signed) (Bookworm based releases), proxmox-kernel-6.14.11-6-bpo12-pve(-signed) (Bookworm based releases), proxmox-kernel-6.14.11-6-pve(-signed) (Trixie based releases), proxmox-kernel-6.17.13-2-pve(-signed) (Trixie based releases)</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00005-1",
+  "subject": "Bypass of mail filters through confusion of the MIME Parser",
+  "packages": [
+   "pmg-api",
+   "libmime-tools-perl"
+  ],
+  "package": "pmg-api, libmime-tools-perl",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-838667",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-838667"
+   }
+  },
+  "date": "2026-02-17",
+  "pubDate": "Tue, 17 Feb 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-838667",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "The parser initially processing e-mails for further analysis was set to not cause an error on non-standard and ambiguous information in the 'Content-Type' header:\n\n- multiple occurrences of a 'Content-Type' header\n\n- mulitple boundary parameters for multipart messages\n\n- backslash as part of the boundary parameter for multipart messages\n\n- non-printable and non ASCII characters as part of the boundary parameter for multipart messages\n\nAccepting such messages can lead to unwanted content to be delivered to a mailbox, where the mail client interprets the ambiguous information differently. This made it effectively possible to construct a mail with an unwanted attachment, passing the filter, which was then accessible to the end-user.\n\nThe issue was addressed by rejecting mails with ambiguous content, and other errors in their structure by default. The default setting can be changed with the accept-broken-mime setting in the pmg.conf configuration file to ensure compatibility with trusted systems which send out mails with ambiguous structure. If accept-broken-mime is enabled, mails which have problematic content are logged and additionally a X-Proxmox-Broken-Message header is added, which can used for matching in the rule system (through a 'Match-Field' What Object).\n\nThis issue was initially reported by Artem Danilov of Positive Technologies.\n\nAdditionally, an issue with the treatment of an empty boundary parameter was identified and fixed in the perl MIME::Tools package. We'd like to thank Dianne Skoll <dianne@skoll.ca>, for reviewing the fix and cooperating with us.",
+  "fixed_packages": [
+   "Proxmox Mail Gateway 8: pmg-api >= 8.2.10, libmime-tools-perl >= 5.515-1+pmg1~bpo12+1",
+   "Proxmox Mail Gateway 9: pmg-api >= 9.0.6, libmime-tools-perl >= 5.515-1+pmg1"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api, libmime-tools-perl",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Bypass of mail filters through confusion of the MIME Parser</strong>.<br/>Advisory: PSA-2026-00005-1 \u00b7 Issued: February 17, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>The parser initially processing e-mails for further analysis was set to not cause an error on non-standard and ambiguous information in the &#x27;Content-Type&#x27; header:</p>\n<p><strong>Fixed packages:</strong> Proxmox Mail Gateway 8: pmg-api &gt;= 8.2.10, libmime-tools-perl &gt;= 5.515-1+pmg1~bpo12+1, Proxmox Mail Gateway 9: pmg-api &gt;= 9.0.6, libmime-tools-perl &gt;= 5.515-1+pmg1</p>",
+  "cve_total": 0
+ },
+ {
+  "id": "PSA-2026-00001-1",
+  "subject": "Authenticated Remote Code Execution via shell injection",
+  "packages": [
+   "pmg-api"
+  ],
+  "package": "pmg-api",
+  "products": [
+   "PMG"
+  ],
+  "posts": {
+   "PMG": {
+    "post": "post-831054",
+    "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-831054"
+   }
+  },
+  "date": "2026-01-13",
+  "pubDate": "Tue, 13 Jan 2026 00:00:00 +0000",
+  "link": "https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-831054",
+  "cves": [],
+  "worst_cvss": null,
+  "summary": "Missing separation between options and package name arguments in an apt-get invocation exposed over the API allowed an authenticated attacker with Sys.Audit privileges to inject arbitrary options into the resulting apt-get command line. Such an attacker could inject options that trigger arbitrary code execution as www-data.\n\nThe vulnerable API endpoint is only available to authenticated admin users, quarantine-level access does not allow exploiting it.\n\nThis issue was found and reported by Kevin Joensen <kevin@baldur.dk> from Baldur Security.",
+  "fixed_packages": [
+   "pmg-api >= 8.2.7 (PMG 8.x)",
+   "pmg-api >= 9.0.3 (PMG 9.x)"
+  ],
+  "severity": "Proxmox Mail Gateway",
+  "title": "Proxmox Mail Gateway \u00b7 pmg-api",
+  "body_html": "<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>Authenticated Remote Code Execution via shell injection</strong>.<br/>Advisory: PSA-2026-00001-1 \u00b7 Issued: January 13, 2026 \u00b7 Affects: Proxmox Mail Gateway</p>\n<p>Missing separation between options and package name arguments in an apt-get invocation exposed over the API allowed an authenticated attacker with Sys.Audit privileges to inject arbitrary options into the resulting apt-get command line.</p>\n<p><strong>Fixed packages:</strong> pmg-api &gt;= 8.2.7 (PMG 8.x), pmg-api &gt;= 9.0.3 (PMG 9.x)</p>",
+  "cve_total": 0
+ }
+]

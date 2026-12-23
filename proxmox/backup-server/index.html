@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vital Signs — Proxmox Backup Server alerts</title>
+<meta name="description" content="The current Proxmox Backup Server security alerts in the Vital Signs feed, newest first; each links to the advisory&#x27;s post on the Proxmox Support Forum.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vital Signs — Proxmox Backup Server alerts">
+<meta property="og:description" content="The current Proxmox Backup Server security alerts in the Vital Signs feed, newest first; each links to the advisory&#x27;s post on the Proxmox Support Forum.">
+<meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1319" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../../branding/concept-a_icon.svg">
+<link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Slate Monitor — light presentation: Paper / Slate Ink / Signal Blue.
+       No green anywhere (Bill, 2026-12-22): on a security site green reads
+       as "safe", so the default accent, links and logo trace are blue and
+       the neutrals are slate grays. */
+    --bg: #F7F2E7;
+    --panel: #FFFDF6;
+    --text: #1B2430;
+    --muted: #4B5766;
+    --accent: #1D4ED8;          /* Signal Blue — links & trace accents on light */
+    --accent-hover-text: #F7F2E7;
+    --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
+    --critical-hover-text: #F7F2E7;
+    --major: #8C6A00;           /* Golden Deep — second-highest tier ONLY (RHEL Important / Ubuntu High) */
+    --major-hover-text: #F7F2E7;
+    --border: rgba(27, 36, 48, .18);
+    --code-bg: rgba(27, 36, 48, .07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Slate Monitor — dark presentation: Slate Monitor / Paper / Signal Blue Light */
+      --bg: #0E1319;
+      --panel: #171F29;
+      --text: #F7F2E7;
+      --muted: #9AA8B8;
+      --accent: #6EA8FF;        /* Signal Blue Light — never on Paper */
+      --accent-hover-text: #0E1319;
+      --critical: #FF5147;      /* Critical — Critical severity ONLY */
+      --critical-hover-text: #0E1319;
+      --major: #FFDF3D;         /* Golden — second-highest tier ONLY (RHEL Important / Ubuntu High) */
+      --major-hover-text: #0E1319;
+      --border: rgba(247, 242, 231, .18);
+      --code-bg: rgba(247, 242, 231, .09);
+    }
+  }
+  body { font-family: Archivo, Montserrat, "Noto Sans", "Liberation Sans", "DejaVu Sans",
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 44rem; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.55;
+         background: var(--bg); color: var(--text); }
+  a { color: var(--accent); }
+  a:focus-visible, .brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Header — Concept A badge + real-text wordmark; the banner links home. */
+  .site-header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.2rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); }
+  .brand-icon { width: 48px; height: 48px; flex: none; }
+  .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: .6rem 0 0; }
+
+  /* Header navigation (Bill, 2026-12-19): ONE "Products" dropdown
+     in the top-right of the header on every page — a real button
+     (aria-haspopup / aria-expanded) opening a list of the three
+     product links, the current page's product marked aria-current.
+     The header script collapses the list; without JavaScript it
+     stays open as plain links. (This replaced the 2026-12-18 header
+     menu and search form; search was removed entirely.) */
+  .site-header-top { display: flex; justify-content: space-between;
+                     align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+  .products-menu { position: relative; padding-top: .8rem; }
+  .products-button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .products-button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  .products-list { position: absolute; right: 0; top: 100%; z-index: 10;
+                   list-style: none; margin: .4rem 0 0; padding: .4rem;
+                   min-width: 11rem; background: var(--panel);
+                   border: 1px solid var(--border); border-radius: .6rem;
+                   box-shadow: 0 .4rem 1.2rem rgba(0, 0, 0, .18); }
+  .products-list[hidden] { display: none; }
+  .products-list a { display: block; padding: .45rem .6rem; font-weight: 600;
+                     text-decoration: none; border-radius: .4rem; }
+  .products-list a:hover { text-decoration: underline; }
+  .products-list a[aria-current="page"] { color: var(--text); text-decoration: underline;
+                                          text-underline-offset: .25em; }
+  .pager select {
+    font: inherit; color: var(--text); background: var(--panel);
+    border: 1px solid var(--border); border-radius: .4rem; padding: .45rem .6rem; }
+  .pager button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .pager button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  .pager button:disabled { opacity: .45; cursor: default; }
+  .pager button:disabled:hover { background: none; color: var(--accent); }
+  input:focus-visible, select:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* Pagination controls on the alert-list pages (site package). */
+  .pager { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin: .9rem 0; }
+  .pager-info { color: var(--muted); font-size: .9rem; }
+  .alert-highlight { background: var(--code-bg); border-radius: .4rem; }
+
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
+
+  /* Feed sections as panels; the top rule carries the severity accent. */
+  section.feed { background: var(--panel); border: 1px solid var(--border);
+                 border-top: 3px solid var(--accent); border-radius: .6rem;
+                 margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+  section.feed.critical { border-top-color: var(--critical); }
+  section.feed.major { border-top-color: var(--major); }
+
+  .note { font-size: .85rem; color: var(--muted); }
+  code { background: var(--code-bg); padding: .1em .35em; border-radius: .25em;
+         font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: .92em; }
+  a.button { display: inline-block; margin: .4rem .4rem .4rem 0; padding: .5rem .9rem;
+             border: 1px solid var(--accent); color: var(--accent); border-radius: .4rem;
+             text-decoration: none; font-weight: 600; }
+  a.button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  section.feed.critical a.button { border-color: var(--critical); color: var(--critical); }
+  section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
+  section.feed.major a.button { border-color: var(--major); color: var(--major); }
+  section.feed.major a.button:hover { background: var(--major); color: var(--major-hover-text); }
+  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
+           border-top: 1px solid var(--border); padding-top: 1rem; }
+
+  /* Alert lists (Phase 2 list pages): title links out, date rides along. */
+  ul.alerts { list-style: none; padding: 0; margin: .6rem 0 .4rem; }
+  ul.alerts li { padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  ul.alerts li:last-child { border-bottom: none; }
+  .alert-date { color: var(--muted); font-size: .88rem; white-space: nowrap; margin-left: .5rem; }
+
+  /* Per-item feed description under each alert title (refinement, 2026-12-18). */
+  .alert-body { font-size: .95rem; margin: .35rem 0 .2rem; }
+  .alert-body p { margin: .45rem 0; }
+  .alert-body ul { margin: .3rem 0 .45rem; padding-left: 1.3rem; }
+  .alert-body li { padding: .15rem 0; border-bottom: none; }
+  .alert-body .cve-more { color: var(--muted); }
+
+  /* Collection-detail block: product pages only (Bill, 2026-12-22). */
+  section.collection-detail { background: var(--panel); border: 1px solid var(--border);
+                 border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-top">
+    <a class="brand" href="../../" aria-label="Vital Signs — home">
+      <img class="brand-icon" src="../../branding/concept-a_icon.svg" alt="" width="48" height="48">
+      <h1>Vital Signs</h1>
+    </a>
+    <div class="products-menu">
+      <button type="button" class="products-button" aria-haspopup="true"
+              aria-expanded="false" aria-controls="products-list">Products
+        <span aria-hidden="true">&#9662;</span></button>
+      <ul class="products-list" id="products-list">
+        <li><a href="../../rhel/">RHEL</a></li>
+        <li><a href="../../ubuntu/">Ubuntu</a></li>
+        <li><a href="../../debian/">Debian</a></li>
+        <li><a href="../../proxmox/" aria-current="page">Proxmox</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+<script>
+(function () {
+  var btn = document.querySelector('.products-button');
+  var list = document.getElementById('products-list');
+  if (!btn || !list) return;
+  list.hidden = true;
+  function close() {
+    list.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+  }
+  btn.addEventListener('click', function () {
+    if (list.hidden) {
+      list.hidden = false;
+      btn.setAttribute('aria-expanded', 'true');
+    } else {
+      close();
+    }
+  });
+  document.addEventListener('click', function (ev) {
+    if (!list.hidden && !ev.target.closest('.products-menu')) close();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !list.hidden) { close(); btn.focus(); }
+  });
+})();
+</script>
+
+<section class="feed">
+  <h2>Proxmox Backup Server alerts</h2>
+
+  <p>
+    <a class="button" href="./feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./feed.json">JSON version</a>
+  </p>
+
+  <p>Every alert in this set from the last 12 months, newest first; use
+  the controls to page through them. The RSS feed carries roughly the
+  last week of alerts (never fewer than the newest five); this page
+  and the JSON version carry the full set. Each entry links to the
+  advisory's post on the Proxmox Support Forum.</p>
+
+<div class="pager">
+    <label>Alerts per page
+      <select id="page-size">
+        <option value="10">10</option>
+        <option value="25" selected>25</option>
+        <option value="50">50</option>
+        <option value="100">100</option>
+      </select>
+    </label>
+    <button type="button" class="pager-prev">&larr; Previous</button>
+    <button type="button" class="pager-next">Next &rarr;</button>
+    <span class="pager-info" aria-live="polite">Loading alerts&hellip;</span>
+  </div>
+
+  <ul class="alerts" id="alert-list"></ul>
+
+<div class="pager">
+    <button type="button" class="pager-prev">&larr; Previous</button>
+    <button type="button" class="pager-next">Next &rarr;</button>
+    <span class="pager-info" aria-live="polite"></span>
+  </div>
+
+  <noscript><p class="note">This list is paged with JavaScript; without it,
+  the <a href="./feed.json">JSON version</a> carries the same alerts in
+  full.</p></noscript>
+</section>
+
+<p class="note">Source data for the Proxmox alert sets: Proxmox Security
+Advisories published by Proxmox Server Solutions GmbH on the
+<a href="https://forum.proxmox.com/">Proxmox Support Forum</a>; CVE scores
+from the U.S. <a href="https://nvd.nist.gov/">National Vulnerability
+Database</a>. These alerts are a modified, filtered view of that data,
+published with attribution; each item links to the original advisory
+post. Not an official Proxmox product and not affiliated with or
+endorsed by Proxmox Server Solutions GmbH. Proxmox is a registered
+trademark of Proxmox Server Solutions GmbH.</p>
+
+<script>
+(function () {
+  var listEl = document.getElementById('alert-list');
+  var infoEls = document.querySelectorAll('.pager-info');
+  var sizeSel = document.getElementById('page-size');
+  var prevBtns = document.querySelectorAll('.pager-prev');
+  var nextBtns = document.querySelectorAll('.pager-next');
+  var records = [];
+  var page = 0;
+  var SIZE_KEY = 'vital-signs-page-size';
+  var SIZES = ['10', '25', '50', '100'];
+  function restoreSize() {
+    try {
+      var v = window.localStorage.getItem(SIZE_KEY);
+      if (v !== null && SIZES.indexOf(v) !== -1) sizeSel.value = v;
+    } catch (e) { /* storage unavailable: keep the default 25 */ }
+  }
+  function saveSize() {
+    try { window.localStorage.setItem(SIZE_KEY, sizeSel.value); } catch (e) {}
+  }
+  restoreSize();
+  function fmtDate(rfc) {
+    var d = new Date(rfc);
+    if (isNaN(d)) return rfc;
+    return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+  function pageSize() { return parseInt(sizeSel.value, 10) || 25; }
+  function pageCount() { return Math.max(1, Math.ceil(records.length / pageSize())); }
+  // Bodies arrive already trimmed from the builder (Bill,
+  // 2026-12-19): the top-5 CVE presentation — opening prose only,
+  // first five CVEs, a "…and X more CVEs" line — is applied at emit
+  // time to the web, RSS, and JSON alike (trim_emitted_body in the
+  // builder), so the page renders each record's body_html exactly
+  // as it stands.
+  function render() {
+    var n = pageCount();
+    if (page > n - 1) page = n - 1;
+    if (page < 0) page = 0;
+    var start = page * pageSize();
+    listEl.textContent = '';
+    records.slice(start, start + pageSize()).forEach(function (rec) {
+      var li = document.createElement('li');
+      li.id = 'adv-' + rec.id;
+      var h = document.createElement('h3');
+      h.className = 'alert-title';
+      var a = document.createElement('a');
+      a.href = rec.link;
+      a.textContent = rec.title;
+      var span = document.createElement('span');
+      span.className = 'alert-date';
+      span.textContent = fmtDate(rec.pubDate);
+      h.appendChild(a);
+      h.appendChild(span);
+      var div = document.createElement('div');
+      div.className = 'alert-body';
+      div.innerHTML = rec.body_html || '';
+      li.appendChild(h);
+      li.appendChild(div);
+      listEl.appendChild(li);
+    });
+    var text = records.length
+      ? 'Page ' + (page + 1) + ' of ' + n + ' \u00b7 ' + records.length + ' alerts'
+      : 'No alerts in this set yet.';
+    infoEls.forEach(function (el) { el.textContent = text; });
+    prevBtns.forEach(function (b) { b.disabled = page <= 0; });
+    nextBtns.forEach(function (b) { b.disabled = page >= n - 1; });
+  }
+  function goToId(id) {
+    var i = records.findIndex(function (r) { return r.id === id; });
+    if (i < 0) return;
+    page = Math.floor(i / pageSize());
+    render();
+    var el = document.getElementById('adv-' + id);
+    if (el) {
+      el.scrollIntoView();
+      el.classList.add('alert-highlight');
+    }
+  }
+  prevBtns.forEach(function (b) {
+    b.addEventListener('click', function () { page -= 1; render(); listEl.scrollIntoView(); });
+  });
+  nextBtns.forEach(function (b) {
+    b.addEventListener('click', function () { page += 1; render(); listEl.scrollIntoView(); });
+  });
+  sizeSel.addEventListener('change', function () { page = 0; saveSize(); render(); });
+  window.addEventListener('hashchange', function () {
+    if (location.hash.indexOf('#adv-') === 0) goToId(location.hash.slice(5));
+  });
+  fetch('./feed.json').then(function (r) { return r.json(); }).then(function (data) {
+    records = data || [];
+    render();
+    if (location.hash.indexOf('#adv-') === 0) goToId(location.hash.slice(5));
+  }).catch(function () {
+    infoEls.forEach(function (el) {
+      el.textContent = 'The alert list could not be loaded; the JSON version linked above carries the same alerts.';
+    });
+  });
+})();
+</script>
+
+<footer>
+  <p>Vital Signs is an unofficial, personal project: a filtered view of the
+  vendors' own published advisories, not a product of any vendor named here.</p>
+</footer>
+</body>
+</html>

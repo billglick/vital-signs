@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vital Signs — Proxmox alerts</title>
+<meta name="description" content="Proxmox security alerts from Vital Signs: one set per product line — Proxmox VE, Backup Server, Mail Gateway and Datacenter Manager — filtered and enriched.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vital Signs — Proxmox alerts">
+<meta property="og:description" content="Proxmox security alerts from Vital Signs: one set per product line — Proxmox VE, Backup Server, Mail Gateway and Datacenter Manager — filtered and enriched.">
+<meta property="og:image" content="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<meta name="theme-color" content="#F7F2E7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1319" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../branding/concept-a_icon.svg">
+<link rel="apple-touch-icon" href="https://billglick.github.io/vital-signs/branding/avatar-badge.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Slate Monitor — light presentation: Paper / Slate Ink / Signal Blue.
+       No green anywhere (Bill, 2026-12-22): on a security site green reads
+       as "safe", so the default accent, links and logo trace are blue and
+       the neutrals are slate grays. */
+    --bg: #F7F2E7;
+    --panel: #FFFDF6;
+    --text: #1B2430;
+    --muted: #4B5766;
+    --accent: #1D4ED8;          /* Signal Blue — links & trace accents on light */
+    --accent-hover-text: #F7F2E7;
+    --critical: #BC241B;        /* Critical Deep — Critical severity ONLY */
+    --critical-hover-text: #F7F2E7;
+    --major: #8C6A00;           /* Golden Deep — second-highest tier ONLY (RHEL Important / Ubuntu High) */
+    --major-hover-text: #F7F2E7;
+    --border: rgba(27, 36, 48, .18);
+    --code-bg: rgba(27, 36, 48, .07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Slate Monitor — dark presentation: Slate Monitor / Paper / Signal Blue Light */
+      --bg: #0E1319;
+      --panel: #171F29;
+      --text: #F7F2E7;
+      --muted: #9AA8B8;
+      --accent: #6EA8FF;        /* Signal Blue Light — never on Paper */
+      --accent-hover-text: #0E1319;
+      --critical: #FF5147;      /* Critical — Critical severity ONLY */
+      --critical-hover-text: #0E1319;
+      --major: #FFDF3D;         /* Golden — second-highest tier ONLY (RHEL Important / Ubuntu High) */
+      --major-hover-text: #0E1319;
+      --border: rgba(247, 242, 231, .18);
+      --code-bg: rgba(247, 242, 231, .09);
+    }
+  }
+  body { font-family: Archivo, Montserrat, "Noto Sans", "Liberation Sans", "DejaVu Sans",
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+         max-width: 44rem; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.55;
+         background: var(--bg); color: var(--text); }
+  a { color: var(--accent); }
+  a:focus-visible, .brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Header — Concept A badge + real-text wordmark; the banner links home. */
+  .site-header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.2rem; }
+  .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); }
+  .brand-icon { width: 48px; height: 48px; flex: none; }
+  .brand h1 { font-size: 1.6rem; margin: 0; font-weight: 700; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: .6rem 0 0; }
+
+  /* Header navigation (Bill, 2026-12-19): ONE "Products" dropdown
+     in the top-right of the header on every page — a real button
+     (aria-haspopup / aria-expanded) opening a list of the three
+     product links, the current page's product marked aria-current.
+     The header script collapses the list; without JavaScript it
+     stays open as plain links. (This replaced the 2026-12-18 header
+     menu and search form; search was removed entirely.) */
+  .site-header-top { display: flex; justify-content: space-between;
+                     align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+  .products-menu { position: relative; padding-top: .8rem; }
+  .products-button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .products-button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  .products-list { position: absolute; right: 0; top: 100%; z-index: 10;
+                   list-style: none; margin: .4rem 0 0; padding: .4rem;
+                   min-width: 11rem; background: var(--panel);
+                   border: 1px solid var(--border); border-radius: .6rem;
+                   box-shadow: 0 .4rem 1.2rem rgba(0, 0, 0, .18); }
+  .products-list[hidden] { display: none; }
+  .products-list a { display: block; padding: .45rem .6rem; font-weight: 600;
+                     text-decoration: none; border-radius: .4rem; }
+  .products-list a:hover { text-decoration: underline; }
+  .products-list a[aria-current="page"] { color: var(--text); text-decoration: underline;
+                                          text-underline-offset: .25em; }
+  .pager select {
+    font: inherit; color: var(--text); background: var(--panel);
+    border: 1px solid var(--border); border-radius: .4rem; padding: .45rem .6rem; }
+  .pager button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: none; color: var(--accent);
+    border: 1px solid var(--accent); border-radius: .4rem; padding: .45rem .9rem; }
+  .pager button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  .pager button:disabled { opacity: .45; cursor: default; }
+  .pager button:disabled:hover { background: none; color: var(--accent); }
+  input:focus-visible, select:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* Pagination controls on the alert-list pages (site package). */
+  .pager { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin: .9rem 0; }
+  .pager-info { color: var(--muted); font-size: .9rem; }
+  .alert-highlight { background: var(--code-bg); border-radius: .4rem; }
+
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.05rem; margin: .2rem 0 .4rem; }
+
+  /* Feed sections as panels; the top rule carries the severity accent. */
+  section.feed { background: var(--panel); border: 1px solid var(--border);
+                 border-top: 3px solid var(--accent); border-radius: .6rem;
+                 margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+  section.feed.critical { border-top-color: var(--critical); }
+  section.feed.major { border-top-color: var(--major); }
+
+  .note { font-size: .85rem; color: var(--muted); }
+  code { background: var(--code-bg); padding: .1em .35em; border-radius: .25em;
+         font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: .92em; }
+  a.button { display: inline-block; margin: .4rem .4rem .4rem 0; padding: .5rem .9rem;
+             border: 1px solid var(--accent); color: var(--accent); border-radius: .4rem;
+             text-decoration: none; font-weight: 600; }
+  a.button:hover { background: var(--accent); color: var(--accent-hover-text); }
+  section.feed.critical a.button { border-color: var(--critical); color: var(--critical); }
+  section.feed.critical a.button:hover { background: var(--critical); color: var(--critical-hover-text); }
+  section.feed.major a.button { border-color: var(--major); color: var(--major); }
+  section.feed.major a.button:hover { background: var(--major); color: var(--major-hover-text); }
+  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted);
+           border-top: 1px solid var(--border); padding-top: 1rem; }
+
+  /* Alert lists (Phase 2 list pages): title links out, date rides along. */
+  ul.alerts { list-style: none; padding: 0; margin: .6rem 0 .4rem; }
+  ul.alerts li { padding: .5rem 0; border-bottom: 1px solid var(--border); }
+  ul.alerts li:last-child { border-bottom: none; }
+  .alert-date { color: var(--muted); font-size: .88rem; white-space: nowrap; margin-left: .5rem; }
+
+  /* Per-item feed description under each alert title (refinement, 2026-12-18). */
+  .alert-body { font-size: .95rem; margin: .35rem 0 .2rem; }
+  .alert-body p { margin: .45rem 0; }
+  .alert-body ul { margin: .3rem 0 .45rem; padding-left: 1.3rem; }
+  .alert-body li { padding: .15rem 0; border-bottom: none; }
+  .alert-body .cve-more { color: var(--muted); }
+
+  /* Collection-detail block: product pages only (Bill, 2026-12-22). */
+  section.collection-detail { background: var(--panel); border: 1px solid var(--border);
+                 border-radius: .6rem; margin-top: 1.6rem; padding: 1rem 1.1rem .8rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-top">
+    <a class="brand" href="../" aria-label="Vital Signs — home">
+      <img class="brand-icon" src="../branding/concept-a_icon.svg" alt="" width="48" height="48">
+      <h1>Vital Signs</h1>
+    </a>
+    <div class="products-menu">
+      <button type="button" class="products-button" aria-haspopup="true"
+              aria-expanded="false" aria-controls="products-list">Products
+        <span aria-hidden="true">&#9662;</span></button>
+      <ul class="products-list" id="products-list">
+        <li><a href="../rhel/">RHEL</a></li>
+        <li><a href="../ubuntu/">Ubuntu</a></li>
+        <li><a href="../debian/">Debian</a></li>
+        <li><a href="../proxmox/" aria-current="page">Proxmox</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+<script>
+(function () {
+  var btn = document.querySelector('.products-button');
+  var list = document.getElementById('products-list');
+  if (!btn || !list) return;
+  list.hidden = true;
+  function close() {
+    list.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+  }
+  btn.addEventListener('click', function () {
+    if (list.hidden) {
+      list.hidden = false;
+      btn.setAttribute('aria-expanded', 'true');
+    } else {
+      close();
+    }
+  });
+  document.addEventListener('click', function (ev) {
+    if (!list.hidden && !ev.target.closest('.products-menu')) close();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !list.hidden) { close(); btn.focus(); }
+  });
+})();
+</script>
+
+<h2>Proxmox</h2>
+
+<p>Four sets of alerts for Proxmox — one for each product line. An
+advisory that affects several product lines appears in each of their
+sets:</p>
+
+<section class="feed" id="proxmox-ve">
+  <h3>Proxmox VE alerts</h3>
+
+  <p><a href="./ve/">View the Proxmox VE alerts list</a></p>
+
+  <p>
+    <a class="button" href="./ve/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./ve/feed.json">JSON version</a>
+  </p>
+</section>
+
+<section class="feed" id="proxmox-backup-server">
+  <h3>Proxmox Backup Server alerts</h3>
+
+  <p><a href="./backup-server/">View the Proxmox Backup Server alerts list</a></p>
+
+  <p>
+    <a class="button" href="./backup-server/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./backup-server/feed.json">JSON version</a>
+  </p>
+</section>
+
+<section class="feed" id="proxmox-mail-gateway">
+  <h3>Proxmox Mail Gateway alerts</h3>
+
+  <p><a href="./mail-gateway/">View the Proxmox Mail Gateway alerts list</a></p>
+
+  <p>
+    <a class="button" href="./mail-gateway/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./mail-gateway/feed.json">JSON version</a>
+  </p>
+</section>
+
+<section class="feed" id="proxmox-datacenter-manager">
+  <h3>Proxmox Datacenter Manager alerts</h3>
+
+  <p><a href="./datacenter-manager/">View the Proxmox Datacenter Manager alerts list</a></p>
+
+  <p>
+    <a class="button" href="./datacenter-manager/feed.xml">Subscribe — RSS feed</a>
+    <a class="button" href="./datacenter-manager/feed.json">JSON version</a>
+  </p>
+</section>
+
+<section class="collection-detail">
+  <h3>What is being collected</h3>
+
+  <p>Proxmox Security Advisories (PSA) — the security announcements
+  of Proxmox Server Solutions GmbH for its four product lines:
+  <strong>Proxmox VE</strong> (Virtual Environment), <strong>Proxmox
+  Backup Server</strong>, <strong>Proxmox Mail Gateway</strong> and
+  <strong>Proxmox Datacenter Manager</strong>. Proxmox publishes
+  advisories only as posts by its ProxmoxSecurityAdvisory account in
+  four standing threads on the
+  <a href="https://forum.proxmox.com/">Proxmox Support Forum</a> —
+  one thread per product line. There is no advisory feed or database
+  to mirror, so the forum threads are the source, collected directly,
+  over a rolling 12-month window.</p>
+
+  <p>Every advisory carries a PSA number — PSA-YYYY-NNNNN-1,
+  numbered in publication order within the year.
+  <strong>Proxmox assigns no severity ratings</strong>, and its
+  advisories usually print no CVE IDs or CVSS scores, so the sets
+  follow the product lines instead of an invented severity split:
+  one set per line, and an advisory that affects several lines
+  appears in each of their sets. Where an advisory's text mentions
+  CVE IDs, they are listed with scores from the U.S. National
+  Vulnerability Database (NVD) for information only — the scores
+  never decide which set an advisory belongs to, and an advisory
+  with no CVEs or no scores is published as it stands.</p>
+
+  <h3>Proxmox VE alerts</h3>
+
+  <ul>
+    <li><strong>Source:</strong> the Proxmox VE security advisories
+        thread on the Proxmox Support Forum</li>
+    <li><strong>Set membership:</strong> every advisory affecting
+        Proxmox VE — an advisory that affects several product lines
+        is posted into each line's thread and appears in each
+        affected line's set</li>
+    <li><strong>Enrichment:</strong> the advisory's own description,
+        its affected packages and fixed package versions, and NVD
+        scores for the CVE IDs it mentions, where available</li>
+  </ul>
+
+  <h3>Proxmox Backup Server alerts</h3>
+
+  <ul>
+    <li><strong>Source:</strong> the Proxmox Backup Server security advisories
+        thread on the Proxmox Support Forum</li>
+    <li><strong>Set membership:</strong> every advisory affecting
+        Proxmox Backup Server — an advisory that affects several product lines
+        is posted into each line's thread and appears in each
+        affected line's set</li>
+    <li><strong>Enrichment:</strong> the advisory's own description,
+        its affected packages and fixed package versions, and NVD
+        scores for the CVE IDs it mentions, where available</li>
+  </ul>
+
+  <h3>Proxmox Mail Gateway alerts</h3>
+
+  <ul>
+    <li><strong>Source:</strong> the Proxmox Mail Gateway security advisories
+        thread on the Proxmox Support Forum</li>
+    <li><strong>Set membership:</strong> every advisory affecting
+        Proxmox Mail Gateway — an advisory that affects several product lines
+        is posted into each line's thread and appears in each
+        affected line's set</li>
+    <li><strong>Enrichment:</strong> the advisory's own description,
+        its affected packages and fixed package versions, and NVD
+        scores for the CVE IDs it mentions, where available</li>
+  </ul>
+
+  <h3>Proxmox Datacenter Manager alerts</h3>
+
+  <ul>
+    <li><strong>Source:</strong> the Proxmox Datacenter Manager security advisories
+        thread on the Proxmox Support Forum</li>
+    <li><strong>Set membership:</strong> every advisory affecting
+        Proxmox Datacenter Manager — an advisory that affects several product lines
+        is posted into each line's thread and appears in each
+        affected line's set</li>
+    <li><strong>Enrichment:</strong> the advisory's own description,
+        its affected packages and fixed package versions, and NVD
+        scores for the CVE IDs it mentions, where available</li>
+  </ul>
+</section>
+
+<p class="note">Source data for the Proxmox alert sets: Proxmox Security
+Advisories published by Proxmox Server Solutions GmbH on the
+<a href="https://forum.proxmox.com/">Proxmox Support Forum</a>; CVE scores
+from the U.S. <a href="https://nvd.nist.gov/">National Vulnerability
+Database</a>. These alerts are a modified, filtered view of that data,
+published with attribution; each item links to the original advisory
+post. Not an official Proxmox product and not affiliated with or
+endorsed by Proxmox Server Solutions GmbH. Proxmox is a registered
+trademark of Proxmox Server Solutions GmbH.</p>
+
+<footer>
+  <p>Vital Signs is an unofficial, personal project: a filtered view of the
+  vendors' own published advisories, not a product of any vendor named here.</p>
+</footer>
+</body>
+</html>

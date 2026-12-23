@@ -1,5 +1,53 @@
 [
  {
+  "title": "Critical \u00b7 linux-nvidia-tegra \u00b7 noble \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-nvidia-tegra</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9922-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139121\">CVE-2026-139121</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139768\">CVE-2026-139768</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99894\">CVE-2026-99894</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99513\">CVE-2026-99513</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1706 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-nvidia-tegra 6.8.0-1043.44 (noble)</p>",
+  "id": "USN-9922-1",
+  "package": "linux-nvidia-tegra",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux-nvidia-tegra 6.8.0-1043.44 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 18:09:56 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9922-1",
+  "cves": [
+   {
+    "id": "CVE-2026-139121",
+    "priority": "low",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139768",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99894",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99513",
+    "priority": "low",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1711
+ },
+ {
   "title": "Critical \u00b7 linux-xilinx-zynqmp \u00b7 jammy \u00b7 CVSS 9.8",
   "body_html": "<p><strong>Critical</strong> security update for <strong>linux-xilinx-zynqmp</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9912-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89972\">CVE-2026-89972</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89485\">CVE-2026-89485</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89655\">CVE-2026-89655</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-97413\">CVE-2026-97413</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89551\">CVE-2026-89551</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2418 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-xilinx-zynqmp 5.15.0-1087.91 (jammy)</p>",
   "id": "USN-9912-1",

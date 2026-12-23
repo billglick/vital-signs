@@ -40,6 +40,19 @@ unchanged: it still reports the RHEL Critical and Important pairs
 only, in the original format, because the promote workflow parses
 exactly those fields.
 
+Proxmox pairs (added 2026-12-23 with the Proxmox product) are
+validated with the analogous checks, adjusted for Proxmox's data:
+advisory IDs are PSA-YYYY-NNNNN-1, links point at the advisory's
+post in one of the four product-line security-advisory threads on
+the Proxmox Support Forum (the link carries no advisory ID, so the
+ID/link equality check does not apply), the JSON title field is
+"title", and — because Proxmox assigns no severity ratings and the
+sets are its four product lines (Bill, 2026-12-23) — a set-purity
+rule replaces the severity-source check: every item in a line's set
+carries that line among its affected lines (JSON: the "products"
+field; XML: a "line:<KEY>" category). NVD scores are display
+enrichment only.
+
 Run by .github/workflows/verify-and-promote.yml on every push to the
 `feed-update` staging branch. Exits 0 only if EVERY feed passes every check:
 
@@ -102,10 +115,12 @@ from email.utils import parsedate_to_datetime
 
 # Every set label any product's items may carry as their severity
 # category / "severity" field (RHEL ratings, Debian stream sets,
-# Ubuntu priority sets).
+# Ubuntu priority sets, Proxmox product-line sets).
 SEVERITY_WORDS = {"Critical", "Important", "Moderate", "Low",
                   "Latest", "LTS",
-                  "High", "Medium", "Negligible", "Unclassified"}
+                  "High", "Medium", "Negligible", "Unclassified",
+                  "Proxmox VE", "Proxmox Backup Server",
+                  "Proxmox Mail Gateway", "Proxmox Datacenter Manager"}
 ID_RE = re.compile(r"^RHSA-\d{4}:\d{4,6}$")
 LINK_RE = re.compile(r"^https://access\.redhat\.com/errata/(RHSA-\d{4}:\d{4,6})$")
 DEB_ID_RE = re.compile(r"^(?:DSA|DLA)-\d+-\d+$")
@@ -123,6 +138,17 @@ UBU_PRIORITY_BY_LABEL = {"Critical": "critical", "High": "high",
                          "Medium": "medium", "Low": "low",
                          "Negligible": "negligible",
                          "Unclassified": None}
+PMX_ID_RE = re.compile(r"^PSA-\d{4}-\d{5}-\d$")
+PMX_LINK_RE = re.compile(
+    r"^https://forum\.proxmox\.com/threads/"
+    r"(proxmox-(?:virtual-environment|backup-server|mail-gateway|"
+    r"datacenter-manager)-security-advisories\.\d+)/post-\d+$")
+# Proxmox set purity (Bill, 2026-12-23): the sets are the product
+# lines — each set holds exactly the advisories affecting its line.
+PMX_LINE_BY_LABEL = {"Proxmox VE": "VE",
+                     "Proxmox Backup Server": "PBS",
+                     "Proxmox Mail Gateway": "PMG",
+                     "Proxmox Datacenter Manager": "PDM"}
 LI_CVSS_RE = re.compile(r"^CVSS (\d+\.\d+)")
 TITLE_CVSS_RE = re.compile(r"CVSS (\d+\.\d+)$")
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
@@ -146,6 +172,10 @@ FEEDS = [
     ("ubuntu/low/feed.xml", "ubuntu/low/feed.json", "Low", "ubuntu"),
     ("ubuntu/negligible/feed.xml", "ubuntu/negligible/feed.json", "Negligible", "ubuntu"),
     ("ubuntu/unclassified/feed.xml", "ubuntu/unclassified/feed.json", "Unclassified", "ubuntu"),
+    ("proxmox/ve/feed.xml", "proxmox/ve/feed.json", "Proxmox VE", "proxmox"),
+    ("proxmox/backup-server/feed.xml", "proxmox/backup-server/feed.json", "Proxmox Backup Server", "proxmox"),
+    ("proxmox/mail-gateway/feed.xml", "proxmox/mail-gateway/feed.json", "Proxmox Mail Gateway", "proxmox"),
+    ("proxmox/datacenter-manager/feed.xml", "proxmox/datacenter-manager/feed.json", "Proxmox Datacenter Manager", "proxmox"),
 ]
 
 errors = []
@@ -175,10 +205,13 @@ def parse_date(value, what):
 
 def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts,
                       id_re=ID_RE, link_re=LINK_RE,
-                      link_desc="https://access.redhat.com/errata/RHSA-..."):
+                      link_desc="https://access.redhat.com/errata/RHSA-...",
+                      link_group_id=True):
     """Checks shared by both formats. Returns parsed pubDate or None.
     The ID/link patterns are per product kind (RHEL defaults; Debian
-    passes its DSA/DLA patterns)."""
+    passes its DSA/DLA patterns). link_group_id=False skips the
+    link-carries-the-advisory-ID equality check (Proxmox: the forum
+    permalink names the thread and post, not the PSA ID)."""
     if not adv_id or not id_re.match(adv_id):
         err(f"{where}: bad or missing advisory ID {adv_id!r}")
     if not title or not title.strip():
@@ -186,7 +219,7 @@ def check_item_common(where, adv_id, title, link, pubdate_raw, cve_texts,
     m = link_re.match(link or "")
     if not m:
         err(f"{where}: link {link!r} does not match {link_desc}")
-    elif adv_id and m.group(1) != adv_id:
+    elif link_group_id and adv_id and m.group(1) != adv_id:
         err(f"{where}: link advisory {m.group(1)} != item advisory {adv_id}")
     pub = parse_date(pubdate_raw, where)
     cves = set()
@@ -209,6 +242,16 @@ def check_debian_purity(where, severity, stream):
     if stream != expected:
         err(f"{where}: stream {stream!r} in the {severity} feed "
             f"(requires {expected})")
+
+
+def check_proxmox_purity(where, severity, line_keys):
+    """Proxmox set purity (Bill, 2026-12-23): the sets are the
+    product lines — an item belongs in a line's set exactly when that
+    line is among the advisory's affected lines."""
+    expected = PMX_LINE_BY_LABEL.get(severity)
+    if expected not in (line_keys or []):
+        err(f"{where}: affected lines {line_keys!r} in the "
+            f"{severity} feed (requires {expected})")
 
 
 def check_ubuntu_purity(where, severity, max_priority):
@@ -325,6 +368,23 @@ def validate_xml(path, severity, kind="rhel"):
                 err(f"{where}: priority categories {pri_cats}, expected "
                     f"exactly one 'priority:<level>' category")
             check_ubuntu_purity(where, severity, max_pri)
+        elif kind == "proxmox":
+            pub = check_item_common(
+                where, guid, item.findtext("title"),
+                (item.findtext("link") or "").strip(),
+                item.findtext("pubDate"), blob,
+                id_re=PMX_ID_RE, link_re=PMX_LINK_RE,
+                link_desc="https://forum.proxmox.com/threads/proxmox-...-security-advisories.NNN/post-NNN",
+                link_group_id=False)
+            # Proxmox XML purity: the advisory's affected product
+            # lines ride as "line:<KEY>" categories; the set's line
+            # must be among them.
+            line_cats = [c[len("line:"):] for c in cats
+                         if c.startswith("line:")]
+            if not line_cats:
+                err(f"{where}: no 'line:<KEY>' categories, expected "
+                    f"at least one affected product line")
+            check_proxmox_purity(where, severity, line_cats)
         else:
             pub = check_item_common(where, guid, item.findtext("title"),
                                     (item.findtext("link") or "").strip(),
@@ -402,6 +462,16 @@ def validate_json(path, severity, kind="rhel"):
             # Ubuntu JSON purity: the record carries its maximum CVE
             # priority.
             check_ubuntu_purity(where, severity, rec.get("max_priority"))
+        elif kind == "proxmox":
+            check_item_common(where, adv_id, rec.get("title"),
+                              (rec.get("link") or "").strip(),
+                              rec.get("pubDate"), cve_texts,
+                              id_re=PMX_ID_RE, link_re=PMX_LINK_RE,
+                              link_desc="https://forum.proxmox.com/threads/proxmox-...-security-advisories.NNN/post-NNN",
+                              link_group_id=False)
+            # Proxmox JSON purity: the record carries its affected
+            # product lines.
+            check_proxmox_purity(where, severity, rec.get("products"))
         else:
             check_item_common(where, adv_id, rec.get("synopsis"),
                               (rec.get("link") or "").strip(),
@@ -522,7 +592,12 @@ def main(argv):
                      "ubuntu/medium/index.html",
                      "ubuntu/low/index.html",
                      "ubuntu/negligible/index.html",
-                     "ubuntu/unclassified/index.html"):
+                     "ubuntu/unclassified/index.html",
+                     "proxmox/index.html",
+                     "proxmox/ve/index.html",
+                     "proxmox/backup-server/index.html",
+                     "proxmox/mail-gateway/index.html",
+                     "proxmox/datacenter-manager/index.html"):
             if not os.path.isfile(page):
                 err(f"missing generated page: {page}")
         # The site search was removed entirely (Bill, 2026-12-19): a
