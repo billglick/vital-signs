@@ -4,7 +4,7 @@
 <title>Ubuntu Low Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is low — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 18:37:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:48:54 +0000</lastBuildDate>
 <item>
 <title>Low · libgeotiff · resolute, noble, jammy · CVSS 3.3</title>
 <link>https://ubuntu.com/security/notices/USN-9837-1</link>
