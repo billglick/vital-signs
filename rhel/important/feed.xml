@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 05:47:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:47:31 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -3008,26 +3008,6 @@
 <li>CVSS 7.5 · CVE-2026-106023 — mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md</li>
 </ul>
 <p><strong>Fixed packages:</strong> mod_md 2.4.26-7.el10_3.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · postgresql16 · RHEL 10.0 EUS · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116469</link>
-<guid isPermaLink="false">RHSA-2026:116469</guid>
-<pubDate>Wed, 16 Dec 2026 06:32:50 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:postgresql16</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>postgresql16</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:116469 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-6460 — postgresql: postgresql: Arbitrary code execution via type confusion in data definition commands</li>
-<li>CVSS 8.8 · CVE-2026-18447 — postgresql: postgresql: Arbitrary code execution via type confusion in SQL-language functions</li>
-<li>CVSS 8.8 · CVE-2026-116304 — postgresql: postgresql: Arbitrary code execution via use-after-free in parallel worker coordination</li>
-<li>CVSS 8.8 · CVE-2026-116306 — postgresql: postgresql: Arbitrary code execution via composite-value field assignment type confusion</li>
-<li>CVSS 8.8 · CVE-2026-116307 — postgresql: postgresql: Arbitrary code execution via use-after-free in plperl</li>
-</ul>
-<p class="cve-more">…and 26 more CVEs</p>
-<p><strong>Fixed packages:</strong> postgresql16 16.16-1.el10_0</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
