@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 15:47:57 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:53:14 +0000</lastBuildDate>
 <item>
 <title>Medium · libcaca · stonking, resolute, noble, jammy · CVSS 6.1</title>
 <link>https://ubuntu.com/security/notices/USN-9890-1</link>
@@ -537,50 +537,6 @@
 <li>CVSS 7.8 · CVE-2026-43958 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> rrdtool 1.9.0-2ubuntu0.2 (resolute), rrdtool 1.7.2-4.1ubuntu3.2 (noble), rrdtool 1.7.2-3ubuntu6.2 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · neatvnc · resolute, noble, jammy · CVSS 9.8</title>
-<link>https://ubuntu.com/security/notices/USN-9853-1</link>
-<guid isPermaLink="false">USN-9853-1</guid>
-<pubDate>Wed, 16 Dec 2026 16:36:35 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:neatvnc</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>neatvnc</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9853-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in Neat VNC.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2024-42458 — Ubuntu priority: medium</li>
-<li>CVE-2026-42859 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> neatvnc 0.9.1+dfsg-1ubuntu0.1~esm1 (resolute), neatvnc 0.7.1+dfsg-2ubuntu0.1~esm1 (noble), neatvnc 0.4.0+dfsg-2ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · python-pip · resolute, noble, jammy · CVSS 7.5</title>
-<link>https://ubuntu.com/security/notices/USN-9852-1</link>
-<guid isPermaLink="false">USN-9852-1</guid>
-<pubDate>Wed, 16 Dec 2026 15:54:47 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:python-pip</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python-pip</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9852-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in pip.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2019-20916 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-97689 — Ubuntu priority: medium</li>
-<li>CVSS 6.5 · CVE-2026-13346 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-44431 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-97688 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 6 more CVEs</p>
-<p><strong>Fixed packages:</strong> python-pip 25.1.1+dfsg-1ubuntu2+esm6 (resolute), python-pip 24.0+dfsg-1ubuntu1.3+esm6 (noble), python-pip 22.0.2+dfsg-1ubuntu0.7+esm6 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

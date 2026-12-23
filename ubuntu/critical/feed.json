@@ -1,5 +1,1001 @@
 [
  {
+  "title": "Critical \u00b7 linux-xilinx-zynqmp \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-xilinx-zynqmp</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9912-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89972\">CVE-2026-89972</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89485\">CVE-2026-89485</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89655\">CVE-2026-89655</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-97413\">CVE-2026-97413</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89551\">CVE-2026-89551</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2418 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-xilinx-zynqmp 5.15.0-1087.91 (jammy)</p>",
+  "id": "USN-9912-1",
+  "package": "linux-xilinx-zynqmp",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-xilinx-zynqmp 5.15.0-1087.91 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:11:09 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9912-1",
+  "cves": [
+   {
+    "id": "CVE-2026-89972",
+    "priority": "low",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-89485",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-89655",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-97413",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-89551",
+    "priority": "high",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 2423
+ },
+ {
+  "title": "Critical \u00b7 linux-nvidia-tegra-igx \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-nvidia-tegra-igx</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9911-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89972\">CVE-2026-89972</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89702\">CVE-2026-89702</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99894\">CVE-2026-99894</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99513\">CVE-2026-99513</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1346 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-nvidia-tegra-igx 5.15.0-1067.67 (jammy)</p>",
+  "id": "USN-9911-1",
+  "package": "linux-nvidia-tegra-igx",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-nvidia-tegra-igx 5.15.0-1067.67 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:08:06 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9911-1",
+  "cves": [
+   {
+    "id": "CVE-2026-89972",
+    "priority": "low",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-89702",
+    "priority": "low",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99894",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99513",
+    "priority": "low",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1351
+ },
+ {
+  "title": "Critical \u00b7 linux-nvidia-tegra \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-nvidia-tegra</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9910-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99858\">CVE-2026-99858</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99362\">CVE-2026-99362</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139115\">CVE-2026-139115</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1009 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-nvidia-tegra 5.15.0-1079.81 (jammy)</p>",
+  "id": "USN-9910-1",
+  "package": "linux-nvidia-tegra",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-nvidia-tegra 5.15.0-1079.81 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:05:47 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9910-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99858",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99362",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139115",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1014
+ },
+ {
+  "title": "Critical \u00b7 linux-intel-iot-realtime, linux-realtime \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-intel-iot-realtime, linux-realtime</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9909-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99858\">CVE-2026-99858</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99362\">CVE-2026-99362</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139115\">CVE-2026-139115</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1021 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-intel-iot-realtime 5.15.0-1117.121 (jammy), linux-realtime 5.15.0-1125.134 (jammy)</p>",
+  "id": "USN-9909-1",
+  "package": "linux-intel-iot-realtime, linux-realtime",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-intel-iot-realtime 5.15.0-1117.121 (jammy)",
+   "linux-realtime 5.15.0-1125.134 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:03:22 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9909-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99858",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99362",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139115",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1026
+ },
+ {
+  "title": "Critical \u00b7 Linux kernel \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>Linux kernel</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9907-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68136\">CVE-2026-68136</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-40074\">CVE-2025-40074</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1008 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 5.15.0-217.227 (jammy), linux-aws-fips 5.15.0-1127.134+fips1 (jammy), linux-azure 5.15.0-1133.142 (jammy), linux-azure-fips 5.15.0-1133.142+fips1 (jammy), linux-fips 5.15.0-217.227+fips1 (jammy), linux-gcp 5.15.0-1128.138 (jammy), linux-gcp-fips 5.15.0-1128.138+fips1 (jammy), linux-gkeop 5.15.0-1112.120 (jammy), linux-ibm 5.15.0-1121.125 (jammy), linux-nvidia 5.15.0-1121.122 (jammy), linux-oracle 5.15.0-1126.132 (jammy)</p>",
+  "id": "USN-9907-1",
+  "package": "Linux kernel",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux 5.15.0-217.227 (jammy)",
+   "linux-aws-fips 5.15.0-1127.134+fips1 (jammy)",
+   "linux-azure 5.15.0-1133.142 (jammy)",
+   "linux-azure-fips 5.15.0-1133.142+fips1 (jammy)",
+   "linux-fips 5.15.0-217.227+fips1 (jammy)",
+   "linux-gcp 5.15.0-1128.138 (jammy)",
+   "linux-gcp-fips 5.15.0-1128.138+fips1 (jammy)",
+   "linux-gkeop 5.15.0-1112.120 (jammy)",
+   "linux-ibm 5.15.0-1121.125 (jammy)",
+   "linux-nvidia 5.15.0-1121.122 (jammy)",
+   "linux-oracle 5.15.0-1126.132 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:01:30 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9907-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-68136",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2025-40074",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1013
+ },
+ {
+  "title": "Critical \u00b7 Linux kernel \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>Linux kernel</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9908-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68136\">CVE-2026-68136</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99304\">CVE-2026-99304</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-40074\">CVE-2025-40074</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 55 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-aws 5.15.0-1127.134 (jammy), linux-azure-fde 5.15.0-1130.139 (jammy), linux-gke 5.15.0-1123.129 (jammy), linux-kvm 5.15.0-1119.124 (jammy), linux-lowlatency 5.15.0-205.215 (jammy)</p>",
+  "id": "USN-9908-1",
+  "package": "Linux kernel",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-aws 5.15.0-1127.134 (jammy)",
+   "linux-azure-fde 5.15.0-1130.139 (jammy)",
+   "linux-gke 5.15.0-1123.129 (jammy)",
+   "linux-kvm 5.15.0-1119.124 (jammy)",
+   "linux-lowlatency 5.15.0-205.215 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:00:50 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9908-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-68136",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99304",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2025-40074",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 60
+ },
+ {
+  "title": "Critical \u00b7 linux-nvidia-6.8 \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-nvidia-6.8</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9906-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99304\">CVE-2026-99304</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1333 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-nvidia-6.8 6.8.0-1073.77~22.04.1 (jammy)</p>",
+  "id": "USN-9906-1",
+  "package": "linux-nvidia-6.8",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-nvidia-6.8 6.8.0-1073.77~22.04.1 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 16:00:12 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9906-1",
+  "cves": [
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99304",
+    "priority": "high",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1338
+ },
+ {
+  "title": "Critical \u00b7 linux-nvidia, linux-nvidia-7.0 \u00b7 resolute, noble \u00b7 CVSS 10.0",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-nvidia, linux-nvidia-7.0</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9891-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74475\">CVE-2026-74475</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74612\">CVE-2026-74612</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74705\">CVE-2026-74705</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89686\">CVE-2026-89686</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89703\">CVE-2026-89703</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p class=\"cve-more\">\u2026and 3391 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-nvidia 7.0.0-1028.29 (resolute), linux-nvidia-7.0 7.0.0-1028.29~24.04.1 (noble)</p>",
+  "id": "USN-9891-1",
+  "package": "linux-nvidia, linux-nvidia-7.0",
+  "releases": [
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux-nvidia 7.0.0-1028.29 (resolute)",
+   "linux-nvidia-7.0 7.0.0-1028.29~24.04.1 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:59:38 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9891-1",
+  "cves": [
+   {
+    "id": "CVE-2026-74475",
+    "priority": "low",
+    "cvss": 10.0
+   },
+   {
+    "id": "CVE-2026-74612",
+    "priority": "low",
+    "cvss": 10.0
+   },
+   {
+    "id": "CVE-2026-74705",
+    "priority": "low",
+    "cvss": 10.0
+   },
+   {
+    "id": "CVE-2026-89686",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-89703",
+    "priority": "low",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 10.0,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 3396
+ },
+ {
+  "title": "Critical \u00b7 Linux kernel \u00b7 noble, jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>Linux kernel</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9900-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139121\">CVE-2026-139121</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139768\">CVE-2026-139768</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99894\">CVE-2026-99894</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99513\">CVE-2026-99513</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1317 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.8.0-163.163 (noble), linux-aws 6.8.0-1076.82 (noble), linux-azure 6.8.0-1078.87 (noble), linux-azure-fde 6.8.0-1076.83 (noble), linux-azure-fips 6.8.0-1078.87+fips1 (noble), linux-gcp 6.8.0-1081.88 (noble), linux-gcp-fips 6.8.0-1081.88+fips1 (noble), linux-gke 6.8.0-1075.85 (noble), linux-gkeop 6.8.0-1060.64 (noble), linux-lowlatency 6.8.0-163.163.1 (noble), linux-nvidia 6.8.0-1073.78 (noble), linux-nvidia-lowlatency 6.8.0-1073.78.1 (noble), linux-azure-6.8 6.8.0-1078.87~22.04.1 (jammy), linux-azure-fde-6.8 6.8.0-1076.83~22.04.1 (jammy), linux-gcp-6.8 6.8.0-1081.88~22.04.1 (jammy), linux-oracle-6.8 6.8.0-1074.78~22.04.1 (jammy)</p>",
+  "id": "USN-9900-1",
+  "package": "Linux kernel",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux 6.8.0-163.163 (noble)",
+   "linux-aws 6.8.0-1076.82 (noble)",
+   "linux-azure 6.8.0-1078.87 (noble)",
+   "linux-azure-fde 6.8.0-1076.83 (noble)",
+   "linux-azure-fips 6.8.0-1078.87+fips1 (noble)",
+   "linux-gcp 6.8.0-1081.88 (noble)",
+   "linux-gcp-fips 6.8.0-1081.88+fips1 (noble)",
+   "linux-gke 6.8.0-1075.85 (noble)",
+   "linux-gkeop 6.8.0-1060.64 (noble)",
+   "linux-lowlatency 6.8.0-163.163.1 (noble)",
+   "linux-nvidia 6.8.0-1073.78 (noble)",
+   "linux-nvidia-lowlatency 6.8.0-1073.78.1 (noble)",
+   "linux-azure-6.8 6.8.0-1078.87~22.04.1 (jammy)",
+   "linux-azure-fde-6.8 6.8.0-1076.83~22.04.1 (jammy)",
+   "linux-gcp-6.8 6.8.0-1081.88~22.04.1 (jammy)",
+   "linux-oracle-6.8 6.8.0-1074.78~22.04.1 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:59:14 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9900-1",
+  "cves": [
+   {
+    "id": "CVE-2026-139121",
+    "priority": "low",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139768",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99894",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99513",
+    "priority": "low",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1322
+ },
+ {
+  "title": "Critical \u00b7 linux-hwe-6.8, linux-lowlatency-hwe-6.8 \u00b7 jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-hwe-6.8, linux-lowlatency-hwe-6.8</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9902-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-64523\">CVE-2026-64523</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1926 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-hwe-6.8 6.8.0-163.163~22.04.1 (jammy), linux-lowlatency-hwe-6.8 6.8.0-163.163.1~22.04.1 (jammy)</p>",
+  "id": "USN-9902-1",
+  "package": "linux-hwe-6.8, linux-lowlatency-hwe-6.8",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-hwe-6.8 6.8.0-163.163~22.04.1 (jammy)",
+   "linux-lowlatency-hwe-6.8 6.8.0-163.163.1~22.04.1 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:58:48 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9902-1",
+  "cves": [
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-64523",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1931
+ },
+ {
+  "title": "Critical \u00b7 linux-realtime \u00b7 noble \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-realtime</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9903-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99304\">CVE-2026-99304</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1333 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-realtime 6.8.1-1069.70 (noble)</p>",
+  "id": "USN-9903-1",
+  "package": "linux-realtime",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux-realtime 6.8.1-1069.70 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:57:30 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9903-1",
+  "cves": [
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99304",
+    "priority": "high",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1338
+ },
+ {
+  "title": "Critical \u00b7 linux-vmware, linux-realtime-6.8 \u00b7 noble, jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-vmware, linux-realtime-6.8</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9904-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99634\">CVE-2026-99634</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99676\">CVE-2026-99676</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99362\">CVE-2026-99362</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 398 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-vmware 6.8.0-1015.15 (noble), linux-realtime-6.8 6.8.1-1069.70~22.04.1 (jammy)</p>",
+  "id": "USN-9904-1",
+  "package": "linux-vmware, linux-realtime-6.8",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-vmware 6.8.0-1015.15 (noble)",
+   "linux-realtime-6.8 6.8.1-1069.70~22.04.1 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:57:29 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9904-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99634",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99676",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99362",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 403
+ },
+ {
+  "title": "Critical \u00b7 Linux kernel \u00b7 noble, jammy \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>Linux kernel</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9901-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99634\">CVE-2026-99634</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99676\">CVE-2026-99676</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99362\">CVE-2026-99362</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 389 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-aws-fips 6.8.0-1076.82+fips1 (noble), linux-fips 6.8.0-163.163+fips1 (noble), linux-ibm 6.8.0-1076.77 (noble), linux-oracle 6.8.0-1074.78 (noble), linux-aws-6.8 6.8.0-1076.82~22.04.1 (jammy), linux-ibm-6.8 6.8.0-1076.77~22.04.1 (jammy)</p>",
+  "id": "USN-9901-1",
+  "package": "Linux kernel",
+  "releases": [
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "linux-aws-fips 6.8.0-1076.82+fips1 (noble)",
+   "linux-fips 6.8.0-163.163+fips1 (noble)",
+   "linux-ibm 6.8.0-1076.77 (noble)",
+   "linux-oracle 6.8.0-1074.78 (noble)",
+   "linux-aws-6.8 6.8.0-1076.82~22.04.1 (jammy)",
+   "linux-ibm-6.8 6.8.0-1076.77~22.04.1 (jammy)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:56:18 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9901-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99634",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99676",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99362",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 394
+ },
+ {
+  "title": "Critical \u00b7 linux-raspi \u00b7 stonking \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-raspi</strong> \u2014 Ubuntu 26.10 (stonking).<br/>Advisory: USN-9894-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143156\">CVE-2026-143156</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99366\">CVE-2026-99366</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 2547 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-raspi 7.3.0-1009.9 (stonking)</p>",
+  "id": "USN-9894-1",
+  "package": "linux-raspi",
+  "releases": [
+   "stonking"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking)",
+  "fixed_packages": [
+   "linux-raspi 7.3.0-1009.9 (stonking)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:55:47 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9894-1",
+  "cves": [
+   {
+    "id": "CVE-2026-143156",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99366",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 2552
+ },
+ {
+  "title": "Critical \u00b7 linux, linux-gcp, linux-oem-7.3 \u00b7 stonking, resolute \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux, linux-gcp, linux-oem-7.3</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute).<br/>Advisory: USN-9893-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143156\">CVE-2026-143156</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139121\">CVE-2026-139121</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139768\">CVE-2026-139768</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143152\">CVE-2026-143152</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139113\">CVE-2026-139113</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1312 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 7.3.0-23.23 (stonking), linux-gcp 7.3.0-1011.11 (stonking), linux-oem-7.3 7.3.0-1008.8 (resolute)</p>",
+  "id": "USN-9893-1",
+  "package": "linux, linux-gcp, linux-oem-7.3",
+  "releases": [
+   "stonking",
+   "resolute"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute)",
+  "fixed_packages": [
+   "linux 7.3.0-23.23 (stonking)",
+   "linux-gcp 7.3.0-1011.11 (stonking)",
+   "linux-oem-7.3 7.3.0-1008.8 (resolute)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:54:16 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9893-1",
+  "cves": [
+   {
+    "id": "CVE-2026-143156",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139121",
+    "priority": "low",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139768",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-143152",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139113",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1317
+ },
+ {
+  "title": "Critical \u00b7 linux-hwe-7.0 \u00b7 noble \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-hwe-7.0</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9898-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99858\">CVE-2026-99858</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99362\">CVE-2026-99362</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99356\">CVE-2026-99356</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 1112 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-hwe-7.0 7.0.0-56.56~24.04.1 (noble)</p>",
+  "id": "USN-9898-1",
+  "package": "linux-hwe-7.0",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux-hwe-7.0 7.0.0-56.56~24.04.1 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:53:43 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9898-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99858",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99362",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99356",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 1117
+ },
+ {
+  "title": "Critical \u00b7 linux-azure-7.0 \u00b7 noble \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-azure-7.0</strong> \u2014 Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9899-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99153\">CVE-2026-99153</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99154\">CVE-2026-99154</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 993 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-azure-7.0 7.0.0-1027.28~24.04.1 (noble)</p>",
+  "id": "USN-9899-1",
+  "package": "linux-azure-7.0",
+  "releases": [
+   "noble"
+  ],
+  "release_label": "Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux-azure-7.0 7.0.0-1027.28~24.04.1 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:53:30 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9899-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99153",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99154",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 998
+ },
+ {
+  "title": "Critical \u00b7 linux-oracle, linux-vmware \u00b7 resolute \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-oracle, linux-vmware</strong> \u2014 Ubuntu 26.04 LTS (resolute).<br/>Advisory: USN-9897-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99306\">CVE-2026-99306</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138816\">CVE-2026-138816</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-100051\">CVE-2026-100051</a> \u2014 Ubuntu priority: high</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99310\">CVE-2026-99310</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99362\">CVE-2026-99362</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p class=\"cve-more\">\u2026and 850 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-oracle 7.0.0-1021.25 (resolute), linux-vmware 7.0.0-1011.11 (resolute)</p>",
+  "id": "USN-9897-1",
+  "package": "linux-oracle, linux-vmware",
+  "releases": [
+   "resolute"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute)",
+  "fixed_packages": [
+   "linux-oracle 7.0.0-1021.25 (resolute)",
+   "linux-vmware 7.0.0-1011.11 (resolute)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:53:18 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9897-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99306",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-138816",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-100051",
+    "priority": "high",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99310",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99362",
+    "priority": "critical",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 855
+ },
+ {
+  "title": "Critical \u00b7 Linux kernel \u00b7 resolute, noble \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>Linux kernel</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9895-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99634\">CVE-2026-99634</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99676\">CVE-2026-99676</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99590\">CVE-2026-99590</a> \u2014 Ubuntu priority: critical</li>\n<li>CVSS 9.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99680\">CVE-2026-99680</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-99679\">CVE-2026-99679</a> \u2014 Ubuntu priority: high</li>\n</ul>\n<p class=\"cve-more\">\u2026and 251 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 7.0.0-56.56 (resolute), linux-azure 7.0.0-1027.28 (resolute), linux-gcp 7.0.0-1022.24 (resolute), linux-gke 7.0.0-1017.18 (resolute), linux-oem-7.0 7.0.0-1025.25 (resolute), linux-gcp-7.0 7.0.0-1022.24~24.04.1 (noble), linux-oracle-7.0 7.0.0-1021.25~24.04.1 (noble)</p>",
+  "id": "USN-9895-1",
+  "package": "Linux kernel",
+  "releases": [
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux 7.0.0-56.56 (resolute)",
+   "linux-azure 7.0.0-1027.28 (resolute)",
+   "linux-gcp 7.0.0-1022.24 (resolute)",
+   "linux-gke 7.0.0-1017.18 (resolute)",
+   "linux-oem-7.0 7.0.0-1025.25 (resolute)",
+   "linux-gcp-7.0 7.0.0-1022.24~24.04.1 (noble)",
+   "linux-oracle-7.0 7.0.0-1021.25~24.04.1 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:52:31 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9895-1",
+  "cves": [
+   {
+    "id": "CVE-2026-99634",
+    "priority": "medium",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99676",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99590",
+    "priority": "critical",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-99680",
+    "priority": "low",
+    "cvss": 9.4
+   },
+   {
+    "id": "CVE-2026-99679",
+    "priority": "high",
+    "cvss": 9.4
+   }
+  ],
+  "worst_cvss": 9.8,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "Several security issues were fixed in the Linux kernel.",
+  "cve_total": 256
+ },
+ {
+  "title": "Critical \u00b7 linux-azure-fde, linux-ibm, linux-azure-fde-7.0 \u00b7 resolute, noble \u00b7 CVSS 9.1",
+  "body_html": "<p><strong>Critical</strong> security update for <strong>linux-azure-fde, linux-ibm, linux-azure-fde-7.0</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9896-1 \u00b7 Issued: December 23, 2026</p>\n<p>A security issue was fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139281\">CVE-2026-139281</a> \u2014 Ubuntu priority: critical</li>\n</ul>\n<p><strong>Fixed packages:</strong> linux-azure-fde 7.0.0-1026.26 (resolute), linux-ibm 7.0.0-1025.25 (resolute), linux-azure-fde-7.0 7.0.0-1026.26~24.04.1 (noble)</p>",
+  "id": "USN-9896-1",
+  "package": "linux-azure-fde, linux-ibm, linux-azure-fde-7.0",
+  "releases": [
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "linux-azure-fde 7.0.0-1026.26 (resolute)",
+   "linux-ibm 7.0.0-1025.25 (resolute)",
+   "linux-azure-fde-7.0 7.0.0-1026.26~24.04.1 (noble)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 15:52:14 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9896-1",
+  "cves": [
+   {
+    "id": "CVE-2026-139281",
+    "priority": "critical",
+    "cvss": 9.1
+   }
+  ],
+  "worst_cvss": 9.1,
+  "max_priority": "critical",
+  "severity": "Critical",
+  "summary": "A security issue was fixed in the Linux kernel.",
+  "cve_total": 1
+ },
+ {
   "title": "Critical \u00b7 linux-nvidia-bos \u00b7 resolute \u00b7 CVSS 10.0",
   "body_html": "<p><strong>Critical</strong> security update for <strong>linux-nvidia-bos</strong> \u2014 Ubuntu 26.04 LTS (resolute).<br/>Advisory: USN-9892-1 \u00b7 Issued: December 22, 2026</p>\n<p>Several security issues were fixed in the Linux kernel.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74475\">CVE-2026-74475</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74612\">CVE-2026-74612</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 10.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74705\">CVE-2026-74705</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89686\">CVE-2026-89686</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89703\">CVE-2026-89703</a> \u2014 Ubuntu priority: low</li>\n</ul>\n<p class=\"cve-more\">\u2026and 3388 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-nvidia-bos 7.0.0-2027.28 (resolute)</p>",
   "id": "USN-9892-1",
