@@ -4,7 +4,36 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 00:47:25 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:47:28 +0000</lastBuildDate>
+<item>
+<title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121963</link>
+<guid isPermaLink="false">RHSA-2026:121963</guid>
+<pubDate>Wed, 23 Dec 2026 01:39:35 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:26</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121963 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.1 · CVE-2026-143945 — nodejs: Node.js: Arbitrary code execution via malformed JSON parsing</li>
+<li>CVSS 7.8 · CVE-2026-154739 — sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>
+<li>CVSS 7.8 · CVE-2026-154740 — sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>
+</ul>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · nodejs:24 · RHEL 9.9 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:121970</link>
+<guid isPermaLink="false">RHSA-2026:121970</guid>
+<pubDate>Wed, 23 Dec 2026 01:39:30 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:24</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121970 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-154739 — sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>
+<li>CVSS 7.8 · CVE-2026-154740 — sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>
+</ul>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · nodejs:24 · RHEL 8.10 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121966</link>
