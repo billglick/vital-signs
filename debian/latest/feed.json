@@ -1,5 +1,28 @@
 [
  {
+  "title": "Latest \u00b7 sudo \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>sudo</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6727-2 \u00b7 Issued: December 23, 2026</p>\n<p>Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.</p>\n<p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u9 (trixie)</p>",
+  "id": "DSA-6727-2",
+  "stream": "DSA",
+  "package": "sudo",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1.9.16p2-3+deb13u9"
+  },
+  "fixed_packages": [
+   "sudo 1.9.16p2-3+deb13u9 (trixie)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6727-2",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.\n\nIssue without CVE ID\n\nnihmune discovered that sudoedit, a program designed to allow specific users to edit files owned by another user, does not correctly handle file names that contain /../ components. An attacker could leverage this to edit arbitrary files if only certain paths are allowed in /etc/sudoers. Depending on the rules present in the sudoers file this might lead to a local privilege escalation.\n\nCVE-2026-149763\n\n0xbbuddha discovered a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage.\n\nCVE-2026-150135\n\nErmenson Junior discovered another NULL pointer dereference in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server.\n\nCVE-2026-155918\n\n0xbuddha discovered a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal.\n\nCVE-2026-155025 0xbuddha discovered a double free in the DSO-based command intercept implementation which allows local users to crash sudo in certain environments.",
+  "cve_total": 0
+ },
+ {
   "title": "Latest \u00b7 lemonldap-ng \u00b7 trixie",
   "body_html": "<p><strong>Latest</strong> security update for <strong>lemonldap-ng</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6730-1 \u00b7 Issued: December 22, 2026</p>\n<p>Multiple vulnerabilities were discovered in LemonLDAP::NG, a Web-SSO system, which may result in authentication bypass, privilege escalation, information disclosure, cross-site scripting, server-side request forgery or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129497\">CVE-2026-129497</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129498\">CVE-2026-129498</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129499\">CVE-2026-129499</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135672\">CVE-2026-135672</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135680\">CVE-2026-135680</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> lemonldap-ng 2.21.2+ds-1+deb13u6 (trixie)</p>",
   "id": "DSA-6730-1",

@@ -4,9 +4,9 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 16:47:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:47:51 +0000</lastBuildDate>
 <item>
-<title>LTS · sssd · bookworm</title>
+<title>LTS · sssd · bookworm · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5008-1</link>
 <guid isPermaLink="false">DLA-5008-1</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
@@ -16,11 +16,11 @@
 <category>pkg:sssd</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>sssd</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5008-1 · Issued: December 23, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2025-11561</li>
-<li>CVE-2026-12610</li>
-<li>CVE-2026-14474</li>
-<li>CVE-2026-14476</li>
-<li>CVE-2026-68742</li>
+<li>CVSS 8.8 · CVE-2025-11561</li>
+<li>CVSS 8.8 · CVE-2026-14474</li>
+<li>CVSS 8.0 · CVE-2026-14476</li>
+<li>CVSS 7.1 · CVE-2026-68743</li>
+<li>CVSS 6.4 · CVE-2026-12610</li>
 </ul>
 <p class="cve-more">…and 2 more CVEs</p>
 <p><strong>Fixed packages:</strong> sssd 2.8.2-4+deb12u2 (bookworm)</p>
