@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 00:47:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:48:24 +0000</lastBuildDate>
 <item>
 <title>Latest · lemonldap-ng · trixie</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6730-1</link>
@@ -226,7 +226,7 @@
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 <item>
-<title>Latest · samba · trixie · CVSS 7.5</title>
+<title>Latest · samba · trixie · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6719-1</link>
 <guid isPermaLink="false">DSA-6719-1</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -237,11 +237,11 @@
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>samba</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6719-1 · Issued: December 17, 2026</p>
 <p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
 <p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2026-135115</li>
 <li>CVSS 7.5 · CVE-2026-151236</li>
 <li>CVSS 7.5 · CVE-2026-125628</li>
+<li>CVSS 7.5 · CVE-2026-125632</li>
 <li>CVSS 6.5 · CVE-2026-125627</li>
-<li>CVSS 4.3 · CVE-2026-125635</li>
-<li>CVE-2026-120375</li>
 </ul>
 <p class="cve-more">…and 13 more CVEs</p>
 <p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>

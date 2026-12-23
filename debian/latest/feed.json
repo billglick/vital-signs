@@ -423,8 +423,8 @@
   "cve_total": 15
  },
  {
-  "title": "Latest \u00b7 samba \u00b7 trixie \u00b7 CVSS 7.5",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>samba</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6719-1 \u00b7 Issued: December 17, 2026</p>\n<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125628\">CVE-2026-125628</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125627\">CVE-2026-125627</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125635\">CVE-2026-125635</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120375\">CVE-2026-120375</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>",
+  "title": "Latest \u00b7 samba \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>samba</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6719-1 \u00b7 Issued: December 17, 2026</p>\n<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135115\">CVE-2026-135115</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125628\">CVE-2026-125628</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125632\">CVE-2026-125632</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125627\">CVE-2026-125627</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>",
   "id": "DSA-6719-1",
   "stream": "DSA",
   "package": "samba",
@@ -441,6 +441,10 @@
   "link": "https://security-tracker.debian.org/tracker/DSA-6719-1",
   "cves": [
    {
+    "id": "CVE-2026-135115",
+    "cvss": 8.8
+   },
+   {
     "id": "CVE-2026-151236",
     "cvss": 7.5
    },
@@ -449,19 +453,15 @@
     "cvss": 7.5
    },
    {
+    "id": "CVE-2026-125632",
+    "cvss": 7.5
+   },
+   {
     "id": "CVE-2026-125627",
     "cvss": 6.5
-   },
-   {
-    "id": "CVE-2026-125635",
-    "cvss": 4.3
-   },
-   {
-    "id": "CVE-2026-120375",
-    "cvss": null
    }
   ],
-  "worst_cvss": 7.5,
+  "worst_cvss": 8.8,
   "severity": "Latest",
   "summary": "Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.\n\nDetails can be found in the upstream advisories at https://www.samba.org/samba/security/CVE-2026-120375.html https://www.samba.org/samba/security/CVE-2026-125632.html https://www.samba.org/samba/security/CVE-2026-125636.html https://www.samba.org/samba/security/CVE-2026-135112.html https://www.samba.org/samba/security/CVE-2026-135113.html https://www.samba.org/samba/security/CVE-2026-135115.html https://www.samba.org/samba/security/CVE-2026-142144.html https://www.samba.org/samba/security/CVE-2026-142145.html https://www.samba.org/samba/security/CVE-2026-142146.html https://www.samba.org/samba/security/CVE-2026-142147.html https://www.samba.org/samba/security/CVE-2026-142149.html https://www.samba.org/samba/security/CVE-2026-151236.html https://www.samba.org/samba/security/CVE-2026-154252.html https://www.samba.org/samba/security/CVE-2026-154253.html https://www.samba.org/samba/security/CVE-2026-154254.html",
   "cve_total": 18
@@ -851,7 +851,7 @@
  },
  {
   "title": "Latest \u00b7 unbound \u00b7 trixie \u00b7 CVSS 7.5",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>unbound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6707-1 \u00b7 Issued: December 12, 2026</p>\n<p>Several vulnerabilities were discovered in unbound, a validating, recursive, caching DNS resolver, which could result in denial of service or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129515\">CVE-2026-129515</a></li>\n<li>CVSS 6.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134909\">CVE-2026-134909</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129554\">CVE-2026-129554</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133572\">CVE-2026-133572</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134904\">CVE-2026-134904</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> unbound 1.26.3-0+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>unbound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6707-1 \u00b7 Issued: December 12, 2026</p>\n<p>Several vulnerabilities were discovered in unbound, a validating, recursive, caching DNS resolver, which could result in denial of service or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129515\">CVE-2026-129515</a></li>\n<li>CVSS 6.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-134909\">CVE-2026-134909</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129554\">CVE-2026-129554</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133572\">CVE-2026-133572</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-137154\">CVE-2026-137154</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> unbound 1.26.3-0+deb13u1 (trixie)</p>",
   "id": "DSA-6707-1",
   "stream": "DSA",
   "package": "unbound",
@@ -884,8 +884,8 @@
     "cvss": 5.9
    },
    {
-    "id": "CVE-2026-134904",
-    "cvss": 5.3
+    "id": "CVE-2026-137154",
+    "cvss": 5.9
    }
   ],
   "worst_cvss": 7.5,
