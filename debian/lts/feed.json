@@ -1,5 +1,33 @@
 [
  {
+  "title": "LTS \u00b7 python-eventlet \u00b7 bookworm \u00b7 CVSS 9.1",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>python-eventlet</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5007-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-58068\">CVE-2025-58068</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> python-eventlet 0.33.1-4+deb12u1 (bookworm)</p>",
+  "id": "DLA-5007-1",
+  "stream": "DLA",
+  "package": "python-eventlet",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "0.33.1-4+deb12u1"
+  },
+  "fixed_packages": [
+   "python-eventlet 0.33.1-4+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5007-1",
+  "cves": [
+   {
+    "id": "CVE-2025-58068",
+    "cvss": 9.1
+   }
+  ],
+  "worst_cvss": 9.1,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 1
+ },
+ {
   "title": "LTS \u00b7 linux-6.12 \u00b7 bookworm \u00b7 CVSS 9.4",
   "body_html": "<p><strong>LTS</strong> security update for <strong>linux-6.12</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5006-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146174\">CVE-2026-146174</a></li>\n<li>CVSS 9.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145923\">CVE-2026-145923</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143506\">CVE-2026-143506</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145925\">CVE-2026-145925</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145927\">CVE-2026-145927</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 287 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux-6.12 6.12.122-1~deb12u1 (bookworm)</p>",
   "id": "DLA-5006-1",
