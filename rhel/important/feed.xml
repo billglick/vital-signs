@@ -4,7 +4,97 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 15:47:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:47:33 +0000</lastBuildDate>
+<item>
+<title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:122207</link>
+<guid isPermaLink="false">RHSA-2026:122207</guid>
+<pubDate>Wed, 23 Dec 2026 16:14:58 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.9</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:122207 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-741_27_1 1-3.el9_9</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel live patch (kpatch) · RHEL 8.10 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:122204</link>
+<guid isPermaLink="false">RHSA-2026:122204</guid>
+<pubDate>Wed, 23 Dec 2026 16:10:58 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 8.10</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:122204 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-4_18_0-553_109_1 1-21.el8_10, kpatch-patch-4_18_0-553_125_1 1-18.el8_10, kpatch-patch-4_18_0-553_158_1 1-10.el8_10, kpatch-patch-4_18_0-553_189_1 1-3.el8_10, kpatch-patch-4_18_0-553_85_1 1-23.el8_10</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel live patch (kpatch) · RHEL 9.6 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:122205</link>
+<guid isPermaLink="false">RHSA-2026:122205</guid>
+<pubDate>Wed, 23 Dec 2026 16:09:03 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.6 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:122205 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-570_116_1 1-19.el9_6, kpatch-patch-5_14_0-570_135_1 1-10.el9_6, kpatch-patch-5_14_0-570_159_1 1-3.el9_6, kpatch-patch-5_14_0-570_66_1 1-24.el9_6, kpatch-patch-5_14_0-570_94_1 1-22.el9_6</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel live patch (kpatch) · RHEL 10.2 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:122208</link>
+<guid isPermaLink="false">RHSA-2026:122208</guid>
+<pubDate>Wed, 23 Dec 2026 16:04:13 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.2 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:122208 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-211_16_1 2-19.el10_2, kpatch-patch-6_12_0-211_49_1 2-10.el10_2, kpatch-patch-6_12_0-211_78_1 1-2.el10_2</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel live patch (kpatch) · RHEL 9.8 EUS · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:122202</link>
+<guid isPermaLink="false">RHSA-2026:122202</guid>
+<pubDate>Wed, 23 Dec 2026 16:00:08 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 9.8 EUS</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:122202 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-18.el9_8, kpatch-patch-5_14_0-687_42_1 1-9.el9_8, kpatch-patch-5_14_0-687_69_1 1-3.el9_8</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Important · kernel live patch (kpatch) · RHEL 10.3 · CVSS 7.8</title>
+<link>https://access.redhat.com/errata/RHSA-2026:122199</link>
+<guid isPermaLink="false">RHSA-2026:122199</guid>
+<pubDate>Wed, 23 Dec 2026 15:50:45 +0000</pubDate>
+<category>Important</category>
+<category>RHEL 10.3</category>
+<category>pkg:kernel</category>
+<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:122199 · Issued: December 23, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-145930 — kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>
+</ul>
+<p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-264_20_1 1-4.el10_3</p>
+<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -2604,130 +2694,6 @@
 <li>CVSS 8.6 · CVE-2026-104269 — modsecurity: mod_security: ModSecurity: Security inspection bypass via multipart filename parameter discrepancy</li>
 </ul>
 <p><strong>Fixed packages:</strong> mod_security 2.9.6-2.el8_10.2</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · cockpit · RHEL 9.6 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117054</link>
-<guid isPermaLink="false">RHSA-2026:117054</guid>
-<pubDate>Wed, 16 Dec 2026 16:42:24 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:cockpit</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>cockpit</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:117054 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-91150 — cockpit: cockpit: Denial of Service via unbounded fragmented WebSocket messages</li>
-<li>CVSS 7.3 · CVE-2026-91151 — cockpit: Cockpit: Local privilege escalation via insecure symlink handling in public key addition helper</li>
-</ul>
-<p><strong>Fixed packages:</strong> cockpit 334.4-1.el9_6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · libfontenc · RHEL 10.2 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117053</link>
-<guid isPermaLink="false">RHSA-2026:117053</guid>
-<pubDate>Wed, 16 Dec 2026 16:31:26 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:libfontenc</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libfontenc</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:117053 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-109908 — libfontenc: libfontenc File Parsing Validation Failure</li>
-</ul>
-<p><strong>Fixed packages:</strong> libfontenc 1.1.7-5.el10_2.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · jws6-tomcat, jws6-tomcat-native · RHEL 8.10, RHEL 9.9, RHEL 10.3 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115488</link>
-<guid isPermaLink="false">RHSA-2026:115488</guid>
-<pubDate>Wed, 16 Dec 2026 16:19:39 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>RHEL 9.9</category>
-<category>RHEL 10.3</category>
-<category>pkg:jws6-tomcat</category>
-<category>pkg:jws6-tomcat-native</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>jws6-tomcat, jws6-tomcat-native</strong> — Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9, and Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:115488 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-118028 — tomcat: Apache Tomcat: RewriteValve [F]/[G]/[R] rule matches do not stop processing</li>
-<li>CVSS 7.5 · CVE-2026-116600 — tomcat: tomcat: Denial of Service via WebSocket memory leak</li>
-<li>CVSS 7.5 · CVE-2026-116830 — tomcat: tomcat: Denial of Service via resource leak in HTTP/2 connection handling</li>
-<li>CVSS 7.5 · CVE-2026-121649 — tomcat: tomcat: Information disclosure via ExpiresFilter cache-control header removal</li>
-<li>CVSS 7.4 · CVE-2026-101296 — tomcat: tomcat: Authentication bypass via non-GSSAPI SASL in JNDI realm</li>
-</ul>
-<p class="cve-more">…and 10 more CVEs</p>
-<p><strong>Fixed packages:</strong> jws6-tomcat 10.1.63-1.redhat_00001.1.el10jws, jws6-tomcat-native 1.3.10-1.redhat_1.el10jws</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · Red Hat JBoss Web Server 6.3.0 release and · RHEL 8.10, RHEL 9.9, RHEL 10.3 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:115493</link>
-<guid isPermaLink="false">RHSA-2026:115493</guid>
-<pubDate>Wed, 16 Dec 2026 16:14:38 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>RHEL 9.9</category>
-<category>RHEL 10.3</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>Red Hat JBoss Web Server 6.3.0 release and</strong> — Red Hat Enterprise Linux 8, Red Hat Enterprise Linux 9, Red Hat Enterprise Linux 10, and Windows Server.<br/>Advisory: RHSA-2026:115493 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-118028 — tomcat: Apache Tomcat: RewriteValve [F]/[G]/[R] rule matches do not stop processing</li>
-<li>CVSS 7.5 · CVE-2026-116600 — tomcat: tomcat: Denial of Service via WebSocket memory leak</li>
-<li>CVSS 7.5 · CVE-2026-116830 — tomcat: tomcat: Denial of Service via resource leak in HTTP/2 connection handling</li>
-<li>CVSS 7.5 · CVE-2026-121649 — tomcat: tomcat: Information disclosure via ExpiresFilter cache-control header removal</li>
-<li>CVSS 7.4 · CVE-2026-101296 — tomcat: tomcat: Authentication bypass via non-GSSAPI SASL in JNDI realm</li>
-</ul>
-<p class="cve-more">…and 10 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · freerdp · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116917</link>
-<guid isPermaLink="false">RHSA-2026:116917</guid>
-<pubDate>Wed, 16 Dec 2026 16:10:56 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:freerdp</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>freerdp</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116917 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-137459 — freerdp: FreeRDP: Denial of Service via unbounded resource consumption in the Progressive codec</li>
-</ul>
-<p><strong>Fixed packages:</strong> freerdp 2.11.7-17.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · evince · RHEL 8.10 · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116919</link>
-<guid isPermaLink="false">RHSA-2026:116919</guid>
-<pubDate>Wed, 16 Dec 2026 16:09:02 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:evince</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>evince</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116919 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-151237 — evince: evince: incomplete CVE-2026-46529 fix allows argument injection via desktop field codes in ev_spawn</li>
-</ul>
-<p><strong>Fixed packages:</strong> evince 3.28.4-19.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 8.10 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117012</link>
-<guid isPermaLink="false">RHSA-2026:117012</guid>
-<pubDate>Wed, 16 Dec 2026 16:07:52 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117012 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-89662 — kernel: NFSD: Prevent lock owner use-after-free during client teardown</li>
-<li>CVSS 7.8 · CVE-2026-72301 — kernel: ASoC: SOF: ipc3-control: Fix TOCTOU in bytes_put and bytes_get</li>
-<li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
-<li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
-<li>CVSS 7.8 · CVE-2026-139388 — kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls</li>
-</ul>
-<p class="cve-more">…and 26 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 4.18.0-553.200.1.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

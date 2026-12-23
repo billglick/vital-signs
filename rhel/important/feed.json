@@ -1,5 +1,173 @@
 [
  {
+  "title": "Important \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.9 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:122207 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-741_27_1 1-3.el9_9</p>",
+  "id": "RHSA-2026:122207",
+  "severity": "Important",
+  "synopsis": "kpatch-patch-5_14_0-741_27_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:122207",
+  "product": "Red Hat Enterprise Linux 9",
+  "pubDate": "Wed, 23 Dec 2026 16:14:58 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kpatch-patch-5_14_0-741_27_1 1-3.el9_9"
+  ],
+  "summary": "An update for kpatch-patch-5_14_0-741_27_1 is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9",
+  "package": "kernel live patch (kpatch)",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 kernel live patch (kpatch) \u00b7 RHEL 8.10 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> \u2014 Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:122204 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kpatch-patch-4_18_0-553_109_1 1-21.el8_10, kpatch-patch-4_18_0-553_125_1 1-18.el8_10, kpatch-patch-4_18_0-553_158_1 1-10.el8_10, kpatch-patch-4_18_0-553_189_1 1-3.el8_10, kpatch-patch-4_18_0-553_85_1 1-23.el8_10</p>",
+  "id": "RHSA-2026:122204",
+  "severity": "Important",
+  "synopsis": "kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:122204",
+  "product": "Red Hat Enterprise Linux 8",
+  "pubDate": "Wed, 23 Dec 2026 16:10:58 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kpatch-patch-4_18_0-553_109_1 1-21.el8_10",
+   "kpatch-patch-4_18_0-553_125_1 1-18.el8_10",
+   "kpatch-patch-4_18_0-553_158_1 1-10.el8_10",
+   "kpatch-patch-4_18_0-553_189_1 1-3.el8_10",
+   "kpatch-patch-4_18_0-553_85_1 1-23.el8_10"
+  ],
+  "summary": "An update for kpatch-patch-4_18_0-553_109_1, kpatch-patch-4_18_0-553_125_1, kpatch-patch-4_18_0-553_158_1, kpatch-patch-4_18_0-553_189_1, and kpatch-patch-4_18_0-553_85_1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 8",
+  "package": "kernel live patch (kpatch)",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.6 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> \u2014 Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:122205 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-570_116_1 1-19.el9_6, kpatch-patch-5_14_0-570_135_1 1-10.el9_6, kpatch-patch-5_14_0-570_159_1 1-3.el9_6, kpatch-patch-5_14_0-570_66_1 1-24.el9_6, kpatch-patch-5_14_0-570_94_1 1-22.el9_6</p>",
+  "id": "RHSA-2026:122205",
+  "severity": "Important",
+  "synopsis": "kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:122205",
+  "product": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+  "pubDate": "Wed, 23 Dec 2026 16:09:03 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kpatch-patch-5_14_0-570_116_1 1-19.el9_6",
+   "kpatch-patch-5_14_0-570_135_1 1-10.el9_6",
+   "kpatch-patch-5_14_0-570_159_1 1-3.el9_6",
+   "kpatch-patch-5_14_0-570_66_1 1-24.el9_6",
+   "kpatch-patch-5_14_0-570_94_1 1-22.el9_6"
+  ],
+  "summary": "An update for kpatch-patch-5_14_0-570_116_1, kpatch-patch-5_14_0-570_135_1, kpatch-patch-5_14_0-570_159_1, kpatch-patch-5_14_0-570_66_1, and kpatch-patch-5_14_0-570_94_1 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.6 Extended Update Support",
+  "package": "kernel live patch (kpatch)",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.2 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> \u2014 Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:122208 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-211_16_1 2-19.el10_2, kpatch-patch-6_12_0-211_49_1 2-10.el10_2, kpatch-patch-6_12_0-211_78_1 1-2.el10_2</p>",
+  "id": "RHSA-2026:122208",
+  "severity": "Important",
+  "synopsis": "kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:122208",
+  "product": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+  "pubDate": "Wed, 23 Dec 2026 16:04:13 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kpatch-patch-6_12_0-211_16_1 2-19.el10_2",
+   "kpatch-patch-6_12_0-211_49_1 2-10.el10_2",
+   "kpatch-patch-6_12_0-211_78_1 1-2.el10_2"
+  ],
+  "summary": "An update for kpatch-patch-6_12_0-211_16_1, kpatch-patch-6_12_0-211_49_1, and kpatch-patch-6_12_0-211_78_1 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10.2 Extended Update Support",
+  "package": "kernel live patch (kpatch)",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 kernel live patch (kpatch) \u00b7 RHEL 9.8 EUS \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> \u2014 Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:122202 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-18.el9_8, kpatch-patch-5_14_0-687_42_1 1-9.el9_8, kpatch-patch-5_14_0-687_69_1 1-3.el9_8</p>",
+  "id": "RHSA-2026:122202",
+  "severity": "Important",
+  "synopsis": "kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:122202",
+  "product": "Red Hat Enterprise Linux 9.8 Extended Update Support",
+  "pubDate": "Wed, 23 Dec 2026 16:00:08 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kpatch-patch-5_14_0-687_10_1 1-18.el9_8",
+   "kpatch-patch-5_14_0-687_42_1 1-9.el9_8",
+   "kpatch-patch-5_14_0-687_69_1 1-3.el9_8"
+  ],
+  "summary": "An update for kpatch-patch-5_14_0-687_10_1, kpatch-patch-5_14_0-687_42_1, and kpatch-patch-5_14_0-687_69_1 is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 9.8 Extended Update Support",
+  "package": "kernel live patch (kpatch)",
+  "cve_total": 1
+ },
+ {
+  "title": "Important \u00b7 kernel live patch (kpatch) \u00b7 RHEL 10.3 \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Important</strong> security update for <strong>kernel live patch (kpatch)</strong> \u2014 Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:122199 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145930\">CVE-2026-145930</a> \u2014 kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking</li>\n</ul>\n<p><strong>Fixed packages:</strong> kpatch-patch-6_12_0-264_20_1 1-4.el10_3</p>",
+  "id": "RHSA-2026:122199",
+  "severity": "Important",
+  "synopsis": "kpatch-patch-6_12_0-264_20_1 security update",
+  "link": "https://access.redhat.com/errata/RHSA-2026:122199",
+  "product": "Red Hat Enterprise Linux 10",
+  "pubDate": "Wed, 23 Dec 2026 15:50:45 +0000",
+  "cves": [
+   {
+    "id": "CVE-2026-145930",
+    "title": "kernel: kernel: Unauthorized modification of read-only file cache contents via improper TLS buffer cursor tracking",
+    "cvss": 7.8,
+    "url": "https://access.redhat.com/security/cve/CVE-2026-145930"
+   }
+  ],
+  "worst_cvss": 7.8,
+  "fixed_packages": [
+   "kpatch-patch-6_12_0-264_20_1 1-4.el10_3"
+  ],
+  "summary": "An update for kpatch-patch-6_12_0-264_20_1 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+  "product_short": "RHEL 10",
+  "package": "kernel live patch (kpatch)",
+  "cve_total": 1
+ },
+ {
   "title": "Important \u00b7 nodejs:26 \u00b7 RHEL 9.9 \u00b7 CVSS 8.1",
   "body_html": "<p><strong>Important</strong> security update for <strong>nodejs:26</strong> \u2014 Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121963 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-143945\">CVE-2026-143945</a> \u2014 nodejs: Node.js: Arbitrary code execution via malformed JSON parsing</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154739\">CVE-2026-154739</a> \u2014 sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154740\">CVE-2026-154740</a> \u2014 sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5</li>\n</ul>",
   "id": "RHSA-2026:121963",
