@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 09:47:31 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:47:26 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -2896,40 +2896,6 @@
 <li>CVSS 7.8 · CVE-2026-135295 — fontforge: FontForge: Arbitrary code execution via crafted PCF font file</li>
 </ul>
 <p><strong>Fixed packages:</strong> fontforge 20230101-15.el10_2.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · openssh · RHEL 10.2 EUS · CVSS 7.0</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116535</link>
-<guid isPermaLink="false">RHSA-2026:116535</guid>
-<pubDate>Wed, 16 Dec 2026 10:35:58 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:openssh</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openssh</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:116535 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.0 · CVE-2026-106583 — openssh: openssh: Command injection via unvalidated command-line username</li>
-<li>CVSS 6.5 · CVE-2026-106585 — openssh: openssh: Denial of service via oversized decompressed packets</li>
-<li>CVSS 5.3 · CVE-2026-106553 — openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication</li>
-<li>CVSS 4.2 · CVE-2026-106552 — openssh: openssh: Arbitrary file write via directory traversal during sftp recursive copy</li>
-<li>CVSS 3.7 · CVE-2026-106582 — openssh: openssh: Information disclosure via shared compression side-channel</li>
-</ul>
-<p><strong>Fixed packages:</strong> openssh 9.9p1-29.el10_2.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · glibc · RHEL 8.10 · CVSS 7.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116483</link>
-<guid isPermaLink="false">RHSA-2026:116483</guid>
-<pubDate>Wed, 16 Dec 2026 10:24:01 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:glibc</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>glibc</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116483 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
-</ul>
-<p><strong>Fixed packages:</strong> glibc 2.28-251.el8_10.55.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

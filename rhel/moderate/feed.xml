@@ -4,7 +4,7 @@
 <title>RHEL Moderate Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Moderate (the severity one step below Important in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 09:47:31 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:47:26 +0000</lastBuildDate>
 <item>
 <title>Moderate · kbd · RHEL 9.6 EUS · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121517</link>
@@ -131,25 +131,6 @@
 <li>CVSS 5.0 · CVE-2026-113496 — cockpit-machines: cockpit-appstream: VNC console password disclosure through virt-xml command-line arguments</li>
 </ul>
 <p><strong>Fixed packages:</strong> cockpit-machines 348.2-1.el9_8</p>
-<p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Moderate · openssh · RHEL 10.0 EUS · CVSS 6.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116534</link>
-<guid isPermaLink="false">RHSA-2026:116534</guid>
-<pubDate>Wed, 16 Dec 2026 10:20:01 +0000</pubDate>
-<category>Moderate</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:openssh</category>
-<content:encoded><![CDATA[<p><strong>Moderate</strong> security update for <strong>openssh</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:116534 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.5 · CVE-2026-106585 — openssh: openssh: Denial of service via oversized decompressed packets</li>
-<li>CVSS 5.9 · CVE-2026-60000 — openssh: OpenSSH: Denial of Service via excessive GSSAPI authentication attempts</li>
-<li>CVSS 5.3 · CVE-2026-106553 — openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication</li>
-<li>CVSS 4.2 · CVE-2026-106552 — openssh: openssh: Arbitrary file write via directory traversal during sftp recursive copy</li>
-<li>CVSS 3.7 · CVE-2026-106582 — openssh: openssh: Information disclosure via shared compression side-channel</li>
-</ul>
-<p><strong>Fixed packages:</strong> openssh 9.9p1-7.el10_0.7</p>
 <p><em>Severity: Moderate (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
