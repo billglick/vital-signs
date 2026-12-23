@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 14:47:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:47:57 +0000</lastBuildDate>
 <item>
 <title>Medium · libcaca · stonking, resolute, noble, jammy · CVSS 6.1</title>
 <link>https://ubuntu.com/security/notices/USN-9890-1</link>
@@ -581,90 +581,6 @@
 </ul>
 <p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> python-pip 25.1.1+dfsg-1ubuntu2+esm6 (resolute), python-pip 24.0+dfsg-1ubuntu1.3+esm6 (noble), python-pip 22.0.2+dfsg-1ubuntu0.7+esm6 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · python3.12 · noble · CVSS 5.5</title>
-<link>https://ubuntu.com/security/notices/USN-9851-1</link>
-<guid isPermaLink="false">USN-9851-1</guid>
-<pubDate>Wed, 16 Dec 2026 15:37:48 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>noble</category>
-<category>pkg:python3.12</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>python3.12</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9851-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in Python.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2026-0864 — Ubuntu priority: medium</li>
-<li>CVE-2026-15310 — Ubuntu priority: medium</li>
-<li>CVE-2026-114583 — Ubuntu priority: medium</li>
-<li>CVE-2026-19672 — Ubuntu priority: medium</li>
-<li>CVE-2026-124249 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 13 more CVEs</p>
-<p><strong>Fixed packages:</strong> python3.12 3.12.3-1ubuntu0.19 (noble)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · vim · stonking, resolute, noble, jammy · CVSS 7.8</title>
-<link>https://ubuntu.com/security/notices/USN-9846-1</link>
-<guid isPermaLink="false">USN-9846-1</guid>
-<pubDate>Wed, 16 Dec 2026 15:21:36 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:vim</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>vim</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9846-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in Vim.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-151185 — Ubuntu priority: medium</li>
-<li>CVSS 3.3 · CVE-2026-134832 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> vim 2:9.2.0858-1ubuntu2.1 (stonking), vim 2:9.1.2141-1ubuntu4.12 (resolute), vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · pkgconf · jammy · CVSS 5.5</title>
-<link>https://ubuntu.com/security/notices/USN-9845-1</link>
-<guid isPermaLink="false">USN-9845-1</guid>
-<pubDate>Wed, 16 Dec 2026 15:03:30 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>jammy</category>
-<category>pkg:pkgconf</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>pkgconf</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9845-1 · Issued: December 16, 2026</p>
-<p>pkgconf could be made to crash or run programs as your login if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.5 · CVE-2023-24056 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> pkgconf 1.8.0-1ubuntu0.1~esm1 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · sssd · resolute, noble, jammy · CVSS 6.2</title>
-<link>https://ubuntu.com/security/notices/USN-9844-1</link>
-<guid isPermaLink="false">USN-9844-1</guid>
-<pubDate>Wed, 16 Dec 2026 14:59:02 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:sssd</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>sssd</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9844-1 · Issued: December 16, 2026</p>
-<p>Several security issues were fixed in SSSD.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.2 · CVE-2026-104044 — Ubuntu priority: medium</li>
-<li>CVSS 6.2 · CVE-2026-104046 — Ubuntu priority: medium</li>
-<li>CVSS 5.9 · CVE-2026-104038 — Ubuntu priority: medium</li>
-<li>CVSS 5.8 · CVE-2026-104036 — Ubuntu priority: medium</li>
-<li>CVSS 5.5 · CVE-2026-104043 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 25 more CVEs</p>
-<p><strong>Fixed packages:</strong> sssd 2.12.0-1ubuntu5.8 (resolute), sssd 2.9.4-1.1ubuntu6.12 (noble), sssd 2.6.3-1ubuntu3.11 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

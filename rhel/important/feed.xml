@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 14:47:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:47:32 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -2728,58 +2728,6 @@
 </ul>
 <p class="cve-more">…and 26 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 4.18.0-553.200.1.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · freerdp · RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116921</link>
-<guid isPermaLink="false">RHSA-2026:116921</guid>
-<pubDate>Wed, 16 Dec 2026 15:37:22 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:freerdp</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>freerdp</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:116921 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-137459 — freerdp: FreeRDP: Denial of Service via unbounded resource consumption in the Progressive codec</li>
-</ul>
-<p><strong>Fixed packages:</strong> freerdp 2.11.7-13.el9_9.6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · thunderbird · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116833</link>
-<guid isPermaLink="false">RHSA-2026:116833</guid>
-<pubDate>Wed, 16 Dec 2026 15:29:30 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:thunderbird</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>thunderbird</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116833 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-144689 — rnp: rnp: Denial of service via heap-based buffer overflow during DSA signature verification</li>
-<li>CVSS 7.5 · CVE-2026-144690 — rnp: RNP: Information disclosure via cryptographic decryption oracle</li>
-<li>CVSS 7.5 · CVE-2026-144697 — rnp: rnp: Denial of service via unbounded decompression of compressed data packets</li>
-</ul>
-<p><strong>Fixed packages:</strong> thunderbird 153.9.0-2.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel-rt · RHEL 8.10 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116973</link>
-<guid isPermaLink="false">RHSA-2026:116973</guid>
-<pubDate>Wed, 16 Dec 2026 15:16:52 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:kernel-rt</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel-rt</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116973 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-89662 — kernel: NFSD: Prevent lock owner use-after-free during client teardown</li>
-<li>CVSS 7.8 · CVE-2026-72301 — kernel: ASoC: SOF: ipc3-control: Fix TOCTOU in bytes_put and bytes_get</li>
-<li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
-<li>CVSS 7.8 · CVE-2026-80702 — kernel: drm/vmwgfx: fix guest_memory_dirty bitfield clobbered as size</li>
-<li>CVSS 7.8 · CVE-2026-139388 — kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls</li>
-</ul>
-<p class="cve-more">…and 26 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel-rt 4.18.0-553.200.1.rt7.541.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

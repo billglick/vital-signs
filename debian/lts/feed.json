@@ -1,5 +1,49 @@
 [
  {
+  "title": "LTS \u00b7 sssd \u00b7 bookworm",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>sssd</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5008-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11561\">CVE-2025-11561</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-12610\">CVE-2026-12610</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-14474\">CVE-2026-14474</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-14476\">CVE-2026-14476</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68742\">CVE-2026-68742</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> sssd 2.8.2-4+deb12u2 (bookworm)</p>",
+  "id": "DLA-5008-1",
+  "stream": "DLA",
+  "package": "sssd",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.8.2-4+deb12u2"
+  },
+  "fixed_packages": [
+   "sssd 2.8.2-4+deb12u2 (bookworm)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5008-1",
+  "cves": [
+   {
+    "id": "CVE-2025-11561",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-12610",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-14474",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-14476",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-68742",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 7
+ },
+ {
   "title": "LTS \u00b7 python-eventlet \u00b7 bookworm \u00b7 CVSS 9.1",
   "body_html": "<p><strong>LTS</strong> security update for <strong>python-eventlet</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5007-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-58068\">CVE-2025-58068</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> python-eventlet 0.33.1-4+deb12u1 (bookworm)</p>",
   "id": "DLA-5007-1",
