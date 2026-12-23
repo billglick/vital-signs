@@ -1,5 +1,28 @@
 [
  {
+  "title": "Latest \u00b7 spip \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>spip</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6731-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>Fixed packages:</strong> spip 4.4.34+dfsg-0+deb13u1 (trixie)</p>",
+  "id": "DSA-6731-1",
+  "stream": "DSA",
+  "package": "spip",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.4.34+dfsg-0+deb13u1"
+  },
+  "fixed_packages": [
+   "spip 4.4.34+dfsg-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6731-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 0
+ },
+ {
   "title": "Latest \u00b7 sudo \u00b7 trixie",
   "body_html": "<p><strong>Latest</strong> security update for <strong>sudo</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6727-2 \u00b7 Issued: December 23, 2026</p>\n<p>Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.</p>\n<p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u9 (trixie)</p>",
   "id": "DSA-6727-2",
