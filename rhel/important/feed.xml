@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 07:47:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -2974,40 +2974,6 @@
 <li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
 </ul>
 <p><strong>Fixed packages:</strong> glibc 2.39-147.el10_3.3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs22 · RHEL 10.2 EUS · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116486</link>
-<guid isPermaLink="false">RHSA-2026:116486</guid>
-<pubDate>Wed, 16 Dec 2026 08:27:59 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:nodejs22</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs22</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:116486 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-123872 — nodejs: Node.js: Client certificate authentication bypass via TLS renegotiation</li>
-<li>CVSS 7.5 · CVE-2026-123865 — nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown</li>
-<li>CVSS 7.5 · CVE-2026-123866 — nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown</li>
-<li>CVSS 7.4 · CVE-2026-116592 — undici: undici: Cache poisoning via intermediate redirect hops</li>
-<li>CVSS 7.4 · CVE-2026-123864 — nodejs: nodejs: Information disclosure via HTTPS parser re-entrancy</li>
-</ul>
-<p><strong>Fixed packages:</strong> nodejs22 22.23.5-1.el10_2</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · mod_md · RHEL 10.3 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116481</link>
-<guid isPermaLink="false">RHSA-2026:116481</guid>
-<pubDate>Wed, 16 Dec 2026 08:10:14 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:mod_md</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>mod_md</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:116481 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-106023 — mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md</li>
-</ul>
-<p><strong>Fixed packages:</strong> mod_md 2.4.26-7.el10_3.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
