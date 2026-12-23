@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 08:47:25 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 09:47:31 +0000</lastBuildDate>
 <item>
 <title>Important · nodejs:26 · RHEL 9.9 · CVSS 8.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:121963</link>
@@ -2930,50 +2930,6 @@
 <li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
 </ul>
 <p><strong>Fixed packages:</strong> glibc 2.28-251.el8_10.55.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1 · RHEL 10.2 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116509</link>
-<guid isPermaLink="false">RHSA-2026:116509</guid>
-<pubDate>Wed, 16 Dec 2026 09:27:29 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:gstreamer1</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:116509 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-125704 — gstreamer: gstreamer: Use-after-free in GStreamer core buffer value deserialization</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1 1.26.7-5.el10_2.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · httpd:2.4 · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116496</link>
-<guid isPermaLink="false">RHSA-2026:116496</guid>
-<pubDate>Wed, 16 Dec 2026 09:25:54 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>httpd:2.4</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:116496 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-106023 — mod_md: httpd: Denial of Service via NULL pointer dereference in mod_md</li>
-<li>CVSS 7.5 · CVE-2026-138782 — mod_http2: mod_http2 method pseudo-header NULL pointer dereference</li>
-</ul>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · glibc · RHEL 10.3 · CVSS 7.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:116484</link>
-<guid isPermaLink="false">RHSA-2026:116484</guid>
-<pubDate>Wed, 16 Dec 2026 09:13:36 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:glibc</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>glibc</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:116484 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.4 · CVE-2026-146838 — glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines</li>
-</ul>
-<p><strong>Fixed packages:</strong> glibc 2.39-147.el10_3.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
