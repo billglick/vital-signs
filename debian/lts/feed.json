@@ -1,5 +1,41 @@
 [
  {
+  "title": "LTS \u00b7 ruby-rack \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>ruby-rack</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5009-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125111\">CVE-2026-125111</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125110\">CVE-2026-125110</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125108\">CVE-2026-125108</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-rack 2.2.22-0+deb12u3 (bookworm)</p>",
+  "id": "DLA-5009-1",
+  "stream": "DLA",
+  "package": "ruby-rack",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2.2.22-0+deb12u3"
+  },
+  "fixed_packages": [
+   "ruby-rack 2.2.22-0+deb12u3 (bookworm)"
+  ],
+  "date": "2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5009-1",
+  "cves": [
+   {
+    "id": "CVE-2026-125111",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-125110",
+    "cvss": 5.3
+   },
+   {
+    "id": "CVE-2026-125108",
+    "cvss": 3.7
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 3
+ },
+ {
   "title": "LTS \u00b7 sssd \u00b7 bookworm \u00b7 CVSS 8.8",
   "body_html": "<p><strong>LTS</strong> security update for <strong>sssd</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5008-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security vulnerabilities have been discovered in SSSD (System Security Services Daemon), which provides authentication and identity management services on Linux systems.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-11561\">CVE-2025-11561</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-14474\">CVE-2026-14474</a></li>\n<li>CVSS 8.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-14476\">CVE-2026-14476</a></li>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-68743\">CVE-2026-68743</a></li>\n<li>CVSS 6.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-12610\">CVE-2026-12610</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 2 more CVEs</p>\n<p><strong>Fixed packages:</strong> sssd 2.8.2-4+deb12u2 (bookworm)</p>",
   "id": "DLA-5008-1",

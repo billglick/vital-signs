@@ -4,7 +4,7 @@
 <title>Ubuntu Critical Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is critical — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 23 Dec 2026 22:47:50 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:49:30 +0000</lastBuildDate>
 <item>
 <title>Critical · linux-xilinx · noble · CVSS 10.0</title>
 <link>https://ubuntu.com/security/notices/USN-9905-1</link>
