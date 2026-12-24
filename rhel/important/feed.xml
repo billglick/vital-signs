@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 10:47:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:47:26 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2535,37 +2535,6 @@
 <li>CVSS 8.8 · CVE-2026-125944 — valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages</li>
 <li>CVSS 7.5 · CVE-2026-125945 — valkey: Valkey Sentinel: Arbitrary code execution via configuration directive injection</li>
 </ul>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · perl-libwww-perl:6.34 · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117816</link>
-<guid isPermaLink="false">RHSA-2026:117816</guid>
-<pubDate>Thu, 17 Dec 2026 11:20:29 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>perl-libwww-perl:6.34</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117816 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-14741 — HTTP::Date: HTTP::Date: Denial of Service via crafted HTTP date headers</li>
-</ul>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs:24 · RHEL 9.8 EUS · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117880</link>
-<guid isPermaLink="false">RHSA-2026:117880</guid>
-<pubDate>Thu, 17 Dec 2026 10:55:59 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:24</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:117880 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-123872 — nodejs: Node.js: Client certificate authentication bypass via TLS renegotiation</li>
-<li>CVSS 7.5 · CVE-2026-123863 — nodejs: Node.js: Denial of Service via improper HTTP/2 session teardown</li>
-<li>CVSS 7.5 · CVE-2026-123865 — nodejs: Node.js: Denial of service via HTTP/2 session resource leak during shutdown</li>
-<li>CVSS 7.5 · CVE-2026-123866 — nodejs: Node.js: Information disclosure via use-after-free during HTTP/2 stream teardown</li>
-<li>CVSS 7.5 · CVE-2026-123874 — nodejs: nodejs: Denial of Service via HTTP/2 use-after-free</li>
-</ul>
-<p class="cve-more">…and 3 more CVEs</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
