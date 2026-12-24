@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 09:47:27 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 10:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2566,62 +2566,6 @@
 <li>CVSS 7.5 · CVE-2026-123874 — nodejs: nodejs: Denial of Service via HTTP/2 use-after-free</li>
 </ul>
 <p class="cve-more">…and 3 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs:22 · RHEL 9.9 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117817</link>
-<guid isPermaLink="false">RHSA-2026:117817</guid>
-<pubDate>Thu, 17 Dec 2026 10:33:02 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:22</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:117817 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143942 — nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>
-<li>CVSS 7.5 · CVE-2026-143941 — nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>
-<li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
-<li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
-<li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-</ul>
-<p class="cve-more">…and 9 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs:22 · RHEL 8.10 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117818</link>
-<guid isPermaLink="false">RHSA-2026:117818</guid>
-<pubDate>Thu, 17 Dec 2026 10:30:35 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:22</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117818 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143942 — nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>
-<li>CVSS 7.5 · CVE-2026-143941 — nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>
-<li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
-<li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
-<li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-</ul>
-<p class="cve-more">…and 9 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs22 · RHEL 10.3 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117814</link>
-<guid isPermaLink="false">RHSA-2026:117814</guid>
-<pubDate>Thu, 17 Dec 2026 10:29:17 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:nodejs22</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs22</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:117814 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143942 — nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>
-<li>CVSS 7.5 · CVE-2026-143941 — nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>
-<li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
-<li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
-<li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-</ul>
-<p class="cve-more">…and 9 more CVEs</p>
-<p><strong>Fixed packages:</strong> nodejs22 22.24.0-1.el10_3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
