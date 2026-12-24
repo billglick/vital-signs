@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Thu, 24 Dec 2026 01:49:31 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:47:44 +0000</lastBuildDate>
 <item>
 <title>Medium · glibc · stonking, resolute, noble, jammy · CVSS 7.4</title>
 <link>https://ubuntu.com/security/notices/USN-9923-1</link>
@@ -313,25 +313,6 @@
 <li>CVE-2026-131915 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> qt6-base 6.10.2+dfsg-7ubuntu0.1~esm3 (resolute), qt6-base 6.4.2+dfsg-21.1ubuntu0.1~esm3 (noble), qt6-base 6.2.4+dfsg-2ubuntu1.1+esm3 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · gstreamer1.0 · resolute, noble, jammy · CVSS 7.5</title>
-<link>https://ubuntu.com/security/notices/USN-9878-1</link>
-<guid isPermaLink="false">USN-9878-1</guid>
-<pubDate>Thu, 17 Dec 2026 02:34:09 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:gstreamer1.0</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>gstreamer1.0</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9878-1 · Issued: December 17, 2026</p>
-<p>GStreamer could be made to crash if it received specially crafted network traffic.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-145199 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1.0 1.28.2-1ubuntu0.2 (resolute), gstreamer1.0 1.24.2-1ubuntu0.3 (noble), gstreamer1.0 1.20.3-0ubuntu1.3 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
