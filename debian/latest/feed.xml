@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 11:47:36 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 12:47:41 +0000</lastBuildDate>
 <item>
 <title>Latest · haproxy · trixie · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6732-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:haproxy</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>haproxy</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6732-1 · Issued: December 24, 2026</p>
+<p>Several vulnerabilities were discovered in HAProxy, a fast and reliable load balancing reverse proxy, which could result in denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-155440</li>
 <li>CVSS 5.9 · CVE-2026-158572</li>
