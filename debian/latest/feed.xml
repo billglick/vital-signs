@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 22:47:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:47:45 +0000</lastBuildDate>
 <item>
 <title>Latest · spip · trixie</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6731-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:spip</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>spip</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6731-1 · Issued: December 23, 2026</p>
+<p>Several vulnerabilities were discovered in SPIP, a website engine for publishing, which could result in cross-site scripting, server-side request forgery, cross-site request forgery, cache poisoning, deserialization of untrusted data and command injection.</p>
 <p><strong>Fixed packages:</strong> spip 4.4.34+dfsg-0+deb13u1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
@@ -194,84 +195,6 @@
 </ul>
 <p class="cve-more">…and 21 more CVEs</p>
 <p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb13u1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · dropbear · trixie · CVSS 8.7</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6722-1</link>
-<guid isPermaLink="false">DSA-6722-1</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:dropbear</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>dropbear</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6722-1 · Issued: December 17, 2026</p>
-<p>Lukas Gerlach discovered that dropbear, a lightweight SSH2 server and client, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.7 · CVE-2026-146431</li>
-</ul>
-<p><strong>Fixed packages:</strong> dropbear 2025.89-1~deb13u2 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · libtomcrypt · trixie · CVSS 8.7</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6721-1</link>
-<guid isPermaLink="false">DSA-6721-1</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:libtomcrypt</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>libtomcrypt</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6721-1 · Issued: December 17, 2026</p>
-<p>Lukas Gerlach discovered that libtomcrypt, a cryptographic toolkit library, is susceptible to network-visible timing variation in ECDSA signing, which could result in the exposure of private keys.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.7 · CVE-2026-146431</li>
-</ul>
-<p><strong>Fixed packages:</strong> libtomcrypt 1.18.2+dfsg-7+deb13u1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · php8.4 · trixie · CVSS 9.3</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6720-1</link>
-<guid isPermaLink="false">DSA-6720-1</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:php8.4</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>php8.4</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6720-1 · Issued: December 17, 2026</p>
-<p>Multiple security issues were found in PHP, a widely-used open source general purpose scripting language which could result in denial of service, information disclosure, SQL injection, cross-site scripting or potentially the execution of arbitrary code.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.3 · CVE-2026-151070</li>
-<li>CVSS 9.2 · CVE-2026-128988</li>
-<li>CVSS 9.2 · CVE-2026-150630</li>
-<li>CVSS 9.2 · CVE-2026-150691</li>
-<li>CVSS 9.2 · CVE-2026-151113</li>
-</ul>
-<p class="cve-more">…and 10 more CVEs</p>
-<p><strong>Fixed packages:</strong> php8.4 8.4.29-1~deb13u1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · samba · trixie · CVSS 8.8</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6719-1</link>
-<guid isPermaLink="false">DSA-6719-1</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:samba</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>samba</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6719-1 · Issued: December 17, 2026</p>
-<p>Several vulnerabilities have been discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which might result in denial of service, domain takeover, information disclosure or privilege escalation.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-135115</li>
-<li>CVSS 7.5 · CVE-2026-151236</li>
-<li>CVSS 7.5 · CVE-2026-125628</li>
-<li>CVSS 7.5 · CVE-2026-125632</li>
-<li>CVSS 6.5 · CVE-2026-125627</li>
-</ul>
-<p class="cve-more">…and 13 more CVEs</p>
-<p><strong>Fixed packages:</strong> samba 2:4.22.11+dfsg-0+deb13u3 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

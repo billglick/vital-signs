@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 23 Dec 2026 22:47:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:47:35 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2642,43 +2642,6 @@
 </ul>
 <p class="cve-more">…and 54 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 5.14.0-741.37.1.el9_9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · libxml2 · RHEL 8.10 · CVSS 5.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117437</link>
-<guid isPermaLink="false">RHSA-2026:117437</guid>
-<pubDate>Wed, 16 Dec 2026 23:42:53 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:libxml2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libxml2</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:117437 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.8 · CVE-2026-137067 — libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse</li>
-<li>CVSS 5.8 · CVE-2026-137068 — libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader</li>
-<li>CVSS 5.8 · CVE-2026-137072 — libxml2: libxml2: Denial of Service via use-after-free in XML reader</li>
-<li>CVSS 5.8 · CVE-2026-137073 — libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>
-<li>CVSS 3.6 · CVE-2026-137075 — libxml2: libxml2: Information disclosure via missing buffer termination in xmlBufferAddHead</li>
-</ul>
-<p><strong>Fixed packages:</strong> libxml2 2.9.7-21.el8_10.11</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · libxml2 · RHEL 10.3 · CVSS 5.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117426</link>
-<guid isPermaLink="false">RHSA-2026:117426</guid>
-<pubDate>Wed, 16 Dec 2026 23:15:38 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:libxml2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>libxml2</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:117426 · Issued: December 16, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.8 · CVE-2026-137067 — libxml2: libxml2: Denial of Service via use-after-free during XML reader reuse</li>
-<li>CVSS 5.8 · CVE-2026-137068 — libxml2: libxml2: Denial of Service via use-after-free in reused XML text reader</li>
-<li>CVSS 5.8 · CVE-2026-137072 — libxml2: libxml2: Denial of Service via use-after-free in XML reader</li>
-<li>CVSS 5.8 · CVE-2026-137073 — libxml2: libxml2: Arbitrary code execution via double free in xmlReaderNewWalker()</li>
-</ul>
-<p><strong>Fixed packages:</strong> libxml2 2.12.5-15.el10_3.3</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
