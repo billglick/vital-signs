@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Thu, 24 Dec 2026 13:47:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:47:50 +0000</lastBuildDate>
 <item>
 <title>Medium · glibc · stonking, resolute, noble, jammy · CVSS 7.4</title>
 <link>https://ubuntu.com/security/notices/USN-9923-1</link>
@@ -290,29 +290,6 @@
 </ul>
 <p class="cve-more">…and 7 more CVEs</p>
 <p><strong>Fixed packages:</strong> qtbase-opensource-src 5.15.18+dfsg-1ubuntu1+esm3 (resolute), qtbase-opensource-src 5.15.13+dfsg-1ubuntu1+esm4 (noble), qtbase-opensource-src 5.15.3+dfsg-2ubuntu0.2+esm6 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · qt6-base · resolute, noble, jammy · CVSS 9.8</title>
-<link>https://ubuntu.com/security/notices/USN-9880-1</link>
-<guid isPermaLink="false">USN-9880-1</guid>
-<pubDate>Thu, 17 Dec 2026 14:30:55 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:qt6-base</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>qt6-base</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9880-1 · Issued: December 17, 2026</p>
-<p>Several security issues were fixed in Qt.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2023-51714 — Ubuntu priority: medium</li>
-<li>CVSS 5.8 · CVE-2025-30348 — Ubuntu priority: medium</li>
-<li>CVE-2026-124650 — Ubuntu priority: medium</li>
-<li>CVE-2026-15037 — Ubuntu priority: medium</li>
-<li>CVE-2026-131915 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> qt6-base 6.10.2+dfsg-7ubuntu0.1~esm3 (resolute), qt6-base 6.4.2+dfsg-21.1ubuntu0.1~esm3 (noble), qt6-base 6.2.4+dfsg-2ubuntu1.1+esm3 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
