@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 16:47:45 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:58:52 +0000</lastBuildDate>
 <item>
 <title>LTS · c-ares · bookworm · CVSS 5.5</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5010-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:c-ares</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>c-ares</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5010-1 · Issued: December 24, 2026</p>
+<p>Several memory-safety flaws in c-ares, a library for asynchronous DNS requests, can crash a process linked to libc-ares2. One of them can also return uninitialized address bytes to the caller, and a DNS reply from the wrong server or UDP port can be accepted as the answer.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.5 · CVE-2024-25629</li>
 </ul>

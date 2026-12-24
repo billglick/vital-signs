@@ -1,5 +1,37 @@
 [
  {
+  "title": "Medium \u00b7 expat \u00b7 resolute, noble, jammy \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>expat</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9925-1 \u00b7 Issued: December 24, 2026</p>\n<p>Expat could be made to crash if it received specially crafted input.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154165\">CVE-2026-154165</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> expat 2.7.4-1ubuntu0.6 (resolute), expat 2.6.1-2ubuntu0.10 (noble), expat 2.4.7-1ubuntu0.14 (jammy)</p>",
+  "id": "USN-9925-1",
+  "package": "expat",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "expat 2.7.4-1ubuntu0.6 (resolute)",
+   "expat 2.6.1-2ubuntu0.10 (noble)",
+   "expat 2.4.7-1ubuntu0.14 (jammy)"
+  ],
+  "date": "2026-12-24",
+  "pubDate": "Thu, 24 Dec 2026 17:04:24 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9925-1",
+  "cves": [
+   {
+    "id": "CVE-2026-154165",
+    "priority": "medium",
+    "cvss": 8.2
+   }
+  ],
+  "worst_cvss": 8.2,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Expat could be made to crash if it received specially crafted input.",
+  "cve_total": 1
+ },
+ {
   "title": "Medium \u00b7 php8.1 \u00b7 jammy",
   "body_html": "<p><strong>Medium</strong> security update for <strong>php8.1</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9924-1 \u00b7 Issued: December 24, 2026</p>\n<p>PHP could be made to run programs if it received specially crafted network traffic.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129289\">CVE-2026-129289</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.31 (jammy)</p>",
   "id": "USN-9924-1",

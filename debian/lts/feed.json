@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 c-ares \u00b7 bookworm \u00b7 CVSS 5.5",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>c-ares</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5010-1 \u00b7 Issued: December 24, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-25629\">CVE-2024-25629</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> c-ares 1.18.1-3+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>c-ares</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5010-1 \u00b7 Issued: December 24, 2026</p>\n<p>Several memory-safety flaws in c-ares, a library for asynchronous DNS requests, can crash a process linked to libc-ares2. One of them can also return uninitialized address bytes to the caller, and a DNS reply from the wrong server or UDP port can be accepted as the answer.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-25629\">CVE-2024-25629</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> c-ares 1.18.1-3+deb12u1 (bookworm)</p>",
   "id": "DLA-5010-1",
   "stream": "DLA",
   "package": "c-ares",
@@ -24,7 +24,7 @@
   ],
   "worst_cvss": 5.5,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Several memory-safety flaws in c-ares, a library for asynchronous DNS requests, can crash a process linked to libc-ares2. One of them can also return uninitialized address bytes to the caller, and a DNS reply from the wrong server or UDP port can be accepted as the answer.\n\nCVE-2024-25629\n\nares__read_line() reads past the end of a configuration line that starts with a NUL byte. An application that parses such a line can crash.\n\nThe CVE identifiers for the following issues are not yet available.\n\nGHSA-cfcv-8v2j-qj6r\n\nares_inet_pton() accepts a prefix length, including on an IPv4-mapped IPv6 address, and leaves the rest of the address buffer uninitialized. A caller that uses the returned address can read those uninitialized bytes.\n\nGHSA-fqh5-3x7m-wp44\n\nA DNS reply that arrives from a different server, or from a UDP port other than the one the query was sent to, can be accepted as the answer for that query.\n\nGHSA-rf6g-ww74-97qh\n\nCanceling lookups from a callback, or destroying the channel from that callback, frees a query the library is still using. The process crashes.\n\nGHSA-wpr3-8q3r-4q8c\n\nCanceling lookups after a connection failure frees the same query twice and corrupts the process heap.\n\nGHSA-97vq-4mxv-7vhm\n\nAfter a server error, the pointer to the next query is kept across the callback and later used after that query has been freed. The process crashes.\n\nGHSA-mw23-pfg6-2x9r\n\nA socket-state callback can replace the server list, after which the library uses the freed server record.",
   "cve_total": 1
  },
  {
