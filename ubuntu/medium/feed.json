@@ -1,5 +1,33 @@
 [
  {
+  "title": "Medium \u00b7 php8.1 \u00b7 jammy",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>php8.1</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9924-1 \u00b7 Issued: December 24, 2026</p>\n<p>PHP could be made to run programs if it received specially crafted network traffic.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129289\">CVE-2026-129289</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.31 (jammy)</p>",
+  "id": "USN-9924-1",
+  "package": "php8.1",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "php8.1 8.1.2-1ubuntu2.31 (jammy)"
+  ],
+  "date": "2026-12-24",
+  "pubDate": "Thu, 24 Dec 2026 12:54:59 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9924-1",
+  "cves": [
+   {
+    "id": "CVE-2026-129289",
+    "priority": "medium",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "PHP could be made to run programs if it received specially crafted network traffic.",
+  "cve_total": 1
+ },
+ {
   "title": "Medium \u00b7 glibc \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.4",
   "body_html": "<p><strong>Medium</strong> security update for <strong>glibc</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9923-1 \u00b7 Issued: December 23, 2026</p>\n<p>Several security issues were fixed in GNU C Library.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146838\">CVE-2026-146838</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146837\">CVE-2026-146837</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 3.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-148716\">CVE-2026-148716</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> glibc 2.44-1ubuntu2.3 (stonking), glibc 2.43-2ubuntu2.9 (resolute), glibc 2.39-0ubuntu8.14 (noble), glibc 2.35-0ubuntu3.20 (jammy)</p>",
   "id": "USN-9923-1",

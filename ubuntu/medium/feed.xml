@@ -4,7 +4,24 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Thu, 24 Dec 2026 14:47:50 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:47:48 +0000</lastBuildDate>
+<item>
+<title>Medium · php8.1 · jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9924-1</link>
+<guid isPermaLink="false">USN-9924-1</guid>
+<pubDate>Thu, 24 Dec 2026 12:54:59 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>jammy</category>
+<category>pkg:php8.1</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>php8.1</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9924-1 · Issued: December 24, 2026</p>
+<p>PHP could be made to run programs if it received specially crafted network traffic.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-129289 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.31 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Medium · glibc · stonking, resolute, noble, jammy · CVSS 7.4</title>
 <link>https://ubuntu.com/security/notices/USN-9923-1</link>
@@ -266,30 +283,6 @@
 <li>CVSS 8.1 · CVE-2026-151236 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> talloc 2.4.2-1ubuntu0.1 (noble), talloc 2.3.3-2ubuntu0.1 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · qtbase-opensource-src · resolute, noble, jammy · CVSS 5.8</title>
-<link>https://ubuntu.com/security/notices/USN-9879-1</link>
-<guid isPermaLink="false">USN-9879-1</guid>
-<pubDate>Thu, 17 Dec 2026 14:51:54 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:qtbase-opensource-src</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>qtbase-opensource-src</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9879-1 · Issued: December 17, 2026</p>
-<p>Several security issues were fixed in Qt.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 5.8 · CVE-2025-30348 — Ubuntu priority: medium</li>
-<li>CVE-2026-11573 — Ubuntu priority: medium</li>
-<li>CVE-2026-105946 — Ubuntu priority: medium</li>
-<li>CVE-2026-15037 — Ubuntu priority: medium</li>
-<li>CVE-2026-131915 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 7 more CVEs</p>
-<p><strong>Fixed packages:</strong> qtbase-opensource-src 5.15.18+dfsg-1ubuntu1+esm3 (resolute), qtbase-opensource-src 5.15.13+dfsg-1ubuntu1+esm4 (noble), qtbase-opensource-src 5.15.3+dfsg-2ubuntu0.2+esm6 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

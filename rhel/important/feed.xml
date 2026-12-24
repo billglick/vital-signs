@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 14:47:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2429,67 +2429,6 @@
 </ul>
 <p class="cve-more">…and 40 more CVEs</p>
 <p><strong>Fixed packages:</strong> kernel 6.12.0-211.84.1.el10_2</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · grafana · RHEL 10.3 · CVSS 7.7</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118076</link>
-<guid isPermaLink="false">RHSA-2026:118076</guid>
-<pubDate>Thu, 17 Dec 2026 15:37:54 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:grafana</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grafana</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:118076 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.7 · CVE-2026-107561 — grafana: Contact point test could leak stored notification credentials</li>
-<li>CVSS 7.4 · CVE-2026-88965 — grafana: Signup could grant pending organization invitations without proof of email ownership</li>
-</ul>
-<p><strong>Fixed packages:</strong> grafana 12.4.3-3.el10_3.15</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · grafana · RHEL 9.9 · CVSS 7.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118077</link>
-<guid isPermaLink="false">RHSA-2026:118077</guid>
-<pubDate>Thu, 17 Dec 2026 15:37:15 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:grafana</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grafana</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:118077 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.4 · CVE-2026-88965 — grafana: Signup could grant pending organization invitations without proof of email ownership</li>
-</ul>
-<p><strong>Fixed packages:</strong> grafana 10.2.6-24.el9_9.14</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · fontforge · RHEL 9.8 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118074</link>
-<guid isPermaLink="false">RHSA-2026:118074</guid>
-<pubDate>Thu, 17 Dec 2026 15:02:53 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:fontforge</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>fontforge</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:118074 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-135295 — fontforge: FontForge: Arbitrary code execution via crafted PCF font file</li>
-</ul>
-<p><strong>Fixed packages:</strong> fontforge 20201107-8.el9_8.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · fontforge · RHEL 9.6 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118079</link>
-<guid isPermaLink="false">RHSA-2026:118079</guid>
-<pubDate>Thu, 17 Dec 2026 14:53:50 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:fontforge</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>fontforge</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:118079 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-135295 — fontforge: FontForge: Arbitrary code execution via crafted PCF font file</li>
-</ul>
-<p><strong>Fixed packages:</strong> fontforge 20201107-8.el9_6.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
