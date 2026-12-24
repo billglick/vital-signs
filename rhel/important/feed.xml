@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 09:05:29 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:47:27 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2622,26 +2622,6 @@
 </ul>
 <p class="cve-more">…and 9 more CVEs</p>
 <p><strong>Fixed packages:</strong> nodejs22 22.24.0-1.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 9.9 · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:117765</link>
-<guid isPermaLink="false">RHSA-2026:117765</guid>
-<pubDate>Thu, 17 Dec 2026 09:37:35 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:117765 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-89729 — kernel: HID: sensor-hub: Fix out-of-bounds write in sensor_hub_get_feature</li>
-<li>CVSS 8.8 · CVE-2026-143511 — kernel: kernel: Out-of-bounds data access via integer overflow in NVMe target file backend</li>
-<li>CVSS 8.1 · CVE-2026-89662 — kernel: NFSD: Prevent lock owner use-after-free during client teardown</li>
-<li>CVSS 8.1 · CVE-2026-99064 — kernel: cipso: adjust cached option offsets when removing CIPSO</li>
-<li>CVSS 8.1 · CVE-2026-138814 — kernel: kernel: mutual authentication bypass in NVMe via unverified controller response</li>
-</ul>
-<p class="cve-more">…and 54 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 5.14.0-741.37.1.el9_9</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
