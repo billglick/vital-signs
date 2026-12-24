@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 22:47:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:47:35 +0000</lastBuildDate>
 <item>
 <title>Latest · haproxy · trixie · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6732-1</link>
