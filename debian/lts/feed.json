@@ -1,7 +1,35 @@
 [
  {
+  "title": "LTS \u00b7 c-ares \u00b7 bookworm \u00b7 CVSS 5.5",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>c-ares</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5010-1 \u00b7 Issued: December 24, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-25629\">CVE-2024-25629</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> c-ares 1.18.1-3+deb12u1 (bookworm)</p>",
+  "id": "DLA-5010-1",
+  "stream": "DLA",
+  "package": "c-ares",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.18.1-3+deb12u1"
+  },
+  "fixed_packages": [
+   "c-ares 1.18.1-3+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-24",
+  "pubDate": "Thu, 24 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5010-1",
+  "cves": [
+   {
+    "id": "CVE-2024-25629",
+    "cvss": 5.5
+   }
+  ],
+  "worst_cvss": 5.5,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 1
+ },
+ {
   "title": "LTS \u00b7 ruby-rack \u00b7 bookworm \u00b7 CVSS 7.5",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>ruby-rack</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5009-1 \u00b7 Issued: December 23, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125111\">CVE-2026-125111</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125110\">CVE-2026-125110</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125108\">CVE-2026-125108</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-rack 2.2.22-0+deb12u3 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>ruby-rack</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5009-1 \u00b7 Issued: December 23, 2026</p>\n<p>Multiple vulnerabilities were discovered in ruby-rack, a modular Ruby webserver interface, which could allow an attacker to cause denial of service through memory exhaustion, bypass path-specific security headers, or trigger parser differentials between Rack and upstream proxies or web application\u2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125111\">CVE-2026-125111</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125110\">CVE-2026-125110</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125108\">CVE-2026-125108</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-rack 2.2.22-0+deb12u3 (bookworm)</p>",
   "id": "DLA-5009-1",
   "stream": "DLA",
   "package": "ruby-rack",
@@ -32,7 +60,7 @@
   ],
   "worst_cvss": 7.5,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple vulnerabilities were discovered in ruby-rack, a modular Ruby webserver interface, which could allow an attacker to cause denial of service through memory exhaustion, bypass path-specific security headers, or trigger parser differentials between Rack and upstream proxies or web application firewalls.\n\nCVE-2026-125108\n\nThe duplicate boundary guard in Rack::Multipart::Parser checked only the portion of the Content-Type header after the extracted boundary and ignored RFC 2231 boundary* parameters. An attacker could send a leading empty or quoted boundary parameter, or a leading or trailing RFC 2231 boundary* parameter, to trigger parser differentials and bypass web application firewalls.\n\nCVE-2026-125110\n\nRack::Static matched header_rules against a URL-decoded path before dot-segment normalization, allowing an unauthenticated attacker to request a protected static file through raw or percent-encoded dot segments and bypass path-specific security headers.\n\nCVE-2026-125111\n\nRack::Multipart::Parser discarded parsed bytes from its internal scan buffer only when a read ended inside a part body, and scanned boundary lines with a backtracking regular expression. An unauthenticated attacker could align chunk boundaries with part headers or send long lines lacking a newline so memory consumption grew sharply, causing denial of service via memory exhaustion.",
   "cve_total": 3
  },
  {

@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 15:47:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:47:28 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2371,64 +2371,6 @@
 </ul>
 <p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> php8.4 8.4.29-1.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · php:8.2 · RHEL 9.9 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118078</link>
-<guid isPermaLink="false">RHSA-2026:118078</guid>
-<pubDate>Thu, 17 Dec 2026 16:28:12 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>php:8.2</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:118078 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-128988 — php: Shell escaping bypass with legacy charsets can lead to command injection</li>
-<li>CVSS 8.1 · CVE-2026-150691 — php: JIT memory corruption after a process is terminated during a compilation</li>
-<li>CVSS 7.5 · CVE-2024-8928 — php: temporary files left behind by aborted requests can fill the disk</li>
-<li>CVSS 7.4 · CVE-2026-151070 — php: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection</li>
-<li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
-</ul>
-<p class="cve-more">…and 6 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs24 · RHEL 10.3 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118084</link>
-<guid isPermaLink="false">RHSA-2026:118084</guid>
-<pubDate>Thu, 17 Dec 2026 16:23:52 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:nodejs24</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs24</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:118084 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143942 — nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>
-<li>CVSS 7.5 · CVE-2026-143941 — nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>
-<li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
-<li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
-<li>CVSS 6.8 · CVE-2026-143937 — nodejs: Node.js: Unauthorized access via improper TLS session resumption</li>
-</ul>
-<p class="cve-more">…and 11 more CVEs</p>
-<p><strong>Fixed packages:</strong> nodejs24 24.24.0-1.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 10.2 EUS · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118085</link>
-<guid isPermaLink="false">RHSA-2026:118085</guid>
-<pubDate>Thu, 17 Dec 2026 16:04:25 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:118085 · Issued: December 17, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
-<li>CVSS 8.8 · CVE-2026-89652 — kernel: ceph: bound copied dentry name length in NFS export get_name</li>
-<li>CVSS 8.8 · CVE-2026-89656 — kernel: libceph: reject buckets with mismatched CRUSH ids</li>
-<li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
-<li>CVSS 7.8 · CVE-2026-72449 — kernel: drm/amdkfd: fix list_del corruption in kfd_criu_resume_svm</li>
-</ul>
-<p class="cve-more">…and 40 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 6.12.0-211.84.1.el10_2</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
