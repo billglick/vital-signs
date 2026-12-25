@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Fri, 25 Dec 2026 01:47:51 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:48:31 +0000</lastBuildDate>
 <item>
 <title>Medium · expat · resolute, noble, jammy · CVSS 8.2</title>
 <link>https://ubuntu.com/security/notices/USN-9925-1</link>
@@ -192,55 +192,6 @@
 </ul>
 <p class="cve-more">…and 1 more CVE</p>
 <p><strong>Fixed packages:</strong> krb5 1.22.1-3ubuntu2.2 (stonking), krb5 1.22.1-2ubuntu4.4 (resolute), krb5 1.20.1-6ubuntu2.13 (noble), krb5 1.19.2-2ubuntu0.13 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · curl · stonking, resolute, noble, jammy · CVSS 9.1</title>
-<link>https://ubuntu.com/security/notices/USN-9886-1</link>
-<guid isPermaLink="false">USN-9886-1</guid>
-<pubDate>Fri, 18 Dec 2026 02:25:54 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:curl</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>curl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9886-1 · Issued: December 18, 2026</p>
-<p>Several security issues were fixed in curl.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-8926 — Ubuntu priority: low</li>
-<li>CVE-2026-111482 — Ubuntu priority: medium</li>
-<li>CVE-2026-124334 — Ubuntu priority: medium</li>
-<li>CVE-2026-111878 — Ubuntu priority: medium</li>
-<li>CVE-2026-124333 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 7 more CVEs</p>
-<p><strong>Fixed packages:</strong> curl 8.20.0-2ubuntu11.2 (stonking), curl 8.18.0-1ubuntu2.9 (resolute), curl 8.5.0-2ubuntu10.17 (noble), curl 7.81.0-1ubuntu1.32 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · samba · resolute, noble, jammy · CVSS 8.8</title>
-<link>https://ubuntu.com/security/notices/USN-9885-1</link>
-<guid isPermaLink="false">USN-9885-1</guid>
-<pubDate>Fri, 18 Dec 2026 02:19:33 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:samba</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>samba</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9885-1 · Issued: December 18, 2026</p>
-<p>Several security issues were fixed in Samba.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-110538 — Ubuntu priority: medium</li>
-<li>CVSS 8.8 · CVE-2022-32744 — Ubuntu priority: medium</li>
-<li>CVSS 8.8 · CVE-2020-25722 — Ubuntu priority: medium</li>
-<li>CVSS 8.8 · CVE-2026-58222 — Ubuntu priority: medium</li>
-<li>CVSS 8.8 · CVE-2026-58221 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 40 more CVEs</p>
-<p><strong>Fixed packages:</strong> samba 2:4.23.6+dfsg-1ubuntu2.8 (resolute), samba 2:4.19.5+dfsg-4ubuntu9.12 (noble), samba 2:4.15.13+dfsg-0ubuntu1.17 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

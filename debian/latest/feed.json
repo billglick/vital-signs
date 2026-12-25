@@ -3524,8 +3524,8 @@
   "cve_total": 3
  },
  {
-  "title": "Latest \u00b7 needrestart \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>needrestart</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6637-1 \u00b7 Issued: November 18, 2026</p>\n<p>Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124757\">CVE-2026-124757</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> needrestart 3.11-1.1~deb13u1 (trixie)</p>",
+  "title": "Latest \u00b7 needrestart \u00b7 trixie \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>needrestart</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6637-1 \u00b7 Issued: November 18, 2026</p>\n<p>Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124757\">CVE-2026-124757</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> needrestart 3.11-1.1~deb13u1 (trixie)</p>",
   "id": "DSA-6637-1",
   "stream": "DSA",
   "package": "needrestart",
@@ -3543,10 +3543,10 @@
   "cves": [
    {
     "id": "CVE-2026-124757",
-    "cvss": null
+    "cvss": 7.8
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 7.8,
   "severity": "Latest",
   "summary": "Armaan Sandh discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, does not properly validate process names and cgroup paths. A local user can take advantage of this flaw for local privilege escalation to root.",
   "cve_total": 1

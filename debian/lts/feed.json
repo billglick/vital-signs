@@ -3197,8 +3197,8 @@
   "cve_total": 1
  },
  {
-  "title": "LTS \u00b7 needrestart \u00b7 bookworm",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>needrestart</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4921-1 \u00b7 Issued: November 20, 2026</p>\n<p>Armaan Sandhu discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, did not validate process names and session cgroup paths, which could allow a local attacker to gain root privileges.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124757\">CVE-2026-124757</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> needrestart 3.6-4+deb12u4 (bookworm)</p>",
+  "title": "LTS \u00b7 needrestart \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>needrestart</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-4921-1 \u00b7 Issued: November 20, 2026</p>\n<p>Armaan Sandhu discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, did not validate process names and session cgroup paths, which could allow a local attacker to gain root privileges.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124757\">CVE-2026-124757</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> needrestart 3.6-4+deb12u4 (bookworm)</p>",
   "id": "DLA-4921-1",
   "stream": "DLA",
   "package": "needrestart",
@@ -3216,10 +3216,10 @@
   "cves": [
    {
     "id": "CVE-2026-124757",
-    "cvss": null
+    "cvss": 7.8
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 7.8,
   "severity": "LTS",
   "summary": "Armaan Sandhu discovered that needrestart, a utility to check which daemons need to be restarted after library upgrades, did not validate process names and session cgroup paths, which could allow a local attacker to gain root privileges.\n\nFor Debian 12 bookworm, this problem has been fixed in version 3.6-4+deb12u4.",
   "cve_total": 1
