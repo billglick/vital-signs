@@ -1,5 +1,33 @@
 [
  {
+  "title": "Unclassified \u00b7 anacron \u00b7 stonking",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>anacron</strong> \u2014 Ubuntu 26.10 (stonking).<br/>Advisory: USN-9926-1 \u00b7 Issued: December 25, 2026</p>\n<p>Anacron could be made to run programs as an administrator.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-159651\">CVE-2026-159651</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> anacron 2.3-50ubuntu1.1 (stonking)</p>",
+  "id": "USN-9926-1",
+  "package": "anacron",
+  "releases": [
+   "stonking"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking)",
+  "fixed_packages": [
+   "anacron 2.3-50ubuntu1.1 (stonking)"
+  ],
+  "date": "2026-12-25",
+  "pubDate": "Fri, 25 Dec 2026 10:15:48 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9926-1",
+  "cves": [
+   {
+    "id": "CVE-2026-159651",
+    "priority": null,
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "Anacron could be made to run programs as an administrator.",
+  "cve_total": 1
+ },
+ {
   "title": "Unclassified \u00b7 vim \u00b7 noble, jammy",
   "body_html": "<p><strong>Unclassified</strong> security update for <strong>vim</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8101-2 \u00b7 Issued: December 16, 2026</p>\n<p>USN-8101-1 introduced a regression in Vim.</p>\n<p><strong>Fixed packages:</strong> vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>",
   "id": "USN-8101-2",
