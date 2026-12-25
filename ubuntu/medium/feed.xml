@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Fri, 25 Dec 2026 19:47:44 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:47:43 +0000</lastBuildDate>
 <item>
 <title>Medium · expat · resolute, noble, jammy · CVSS 8.2</title>
 <link>https://ubuntu.com/security/notices/USN-9925-1</link>
@@ -167,31 +167,6 @@
 </ul>
 <p class="cve-more">…and 10 more CVEs</p>
 <p><strong>Fixed packages:</strong> php8.5 8.5.9-0ubuntu2.5 (stonking), php8.5 8.5.4-0ubuntu1.9 (resolute), php8.3 8.3.6-0ubuntu0.24.04.15 (noble), php8.1 8.1.2-1ubuntu2.30 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · krb5 · stonking, resolute, noble, jammy · CVSS 8.6</title>
-<link>https://ubuntu.com/security/notices/USN-9887-1</link>
-<guid isPermaLink="false">USN-9887-1</guid>
-<pubDate>Fri, 18 Dec 2026 19:56:39 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:krb5</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>krb5</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9887-1 · Issued: December 18, 2026</p>
-<p>Several security issues were fixed in Kerberos.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.6 · CVE-2026-144714 — Ubuntu priority: medium</li>
-<li>CVSS 8.6 · CVE-2026-137717 — Ubuntu priority: medium</li>
-<li>CVSS 8.2 · CVE-2026-144713 — Ubuntu priority: medium</li>
-<li>CVSS 6.3 · CVE-2026-144716 — Ubuntu priority: medium</li>
-<li>CVSS 5.3 · CVE-2026-131918 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 1 more CVE</p>
-<p><strong>Fixed packages:</strong> krb5 1.22.1-3ubuntu2.2 (stonking), krb5 1.22.1-2ubuntu4.4 (resolute), krb5 1.20.1-6ubuntu2.13 (noble), krb5 1.19.2-2ubuntu0.13 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
