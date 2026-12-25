@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 25 Dec 2026 07:47:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -2152,56 +2152,6 @@
 <li>CVSS 6.1 · CVE-2026-150387 — php: PHP-FPM: Cross-Site Scripting via unescaped status page values</li>
 </ul>
 <p class="cve-more">…and 6 more CVEs</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 9.8 EUS · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118674</link>
-<guid isPermaLink="false">RHSA-2026:118674</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:32 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:118674 · Issued: December 18, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
-</ul>
-<p><strong>Fixed packages:</strong> kernel 5.14.0-687.76.1.el9_8</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 9.6 EUS · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118675</link>
-<guid isPermaLink="false">RHSA-2026:118675</guid>
-<pubDate>Fri, 18 Dec 2026 07:52:27 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:118675 · Issued: December 18, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
-</ul>
-<p><strong>Fixed packages:</strong> kernel 5.14.0-570.166.1.el9_6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 10.0 EUS · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118673</link>
-<guid isPermaLink="false">RHSA-2026:118673</guid>
-<pubDate>Fri, 18 Dec 2026 07:48:07 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:118673 · Issued: December 18, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-68156 — kernel: libceph: refresh auth-&gt;authorizer_buf{,_len} after authorizer update</li>
-<li>CVSS 8.8 · CVE-2026-68159 — kernel: Linux kernel: libceph stack out-of-bounds write via crafted OSDMap</li>
-<li>CVSS 8.1 · CVE-2026-143150 — kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing</li>
-<li>CVSS 7.5 · CVE-2026-68131 — kernel: rbd: Reset positive result codes to zero in object map update path</li>
-<li>CVSS 7.3 · CVE-2026-64563 — kernel: rhashtable: clear stale iter-&gt;p on table restart</li>
-</ul>
-<p class="cve-more">…and 4 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 6.12.0-55.127.1.el10_0</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
