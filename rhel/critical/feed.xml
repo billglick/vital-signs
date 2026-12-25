@@ -4,7 +4,7 @@
 <title>RHEL Critical Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Critical (Red Hat's highest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 25 Dec 2026 14:47:29 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:47:24 +0000</lastBuildDate>
 <item>
 <title>Critical · kernel live patch (kpatch) · RHEL 9.9 · CVSS 9.1</title>
 <link>https://access.redhat.com/errata/RHSA-2026:118890</link>
@@ -87,24 +87,6 @@
 <li>CVSS 7.8 · CVE-2026-52910 — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
 </ul>
 <p><strong>Fixed packages:</strong> kpatch-patch-5_14_0-687_10_1 1-17.el9_8, kpatch-patch-5_14_0-687_42_1 1-8.el9_8, kpatch-patch-5_14_0-687_69_1 1-2.el9_8</p>
-<p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Critical · kernel live patch (kpatch) · RHEL 8.10 · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:118765</link>
-<guid isPermaLink="false">RHSA-2026:118765</guid>
-<pubDate>Fri, 18 Dec 2026 15:45:28 +0000</pubDate>
-<category>Critical</category>
-<category>RHEL 8.10</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>kernel live patch (kpatch)</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:118765 · Issued: December 18, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-139281 — kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation</li>
-<li>CVSS 7.8 · CVE-2026-52910 — kernel: bpf: Free reuseport cBPF prog after RCU grace period</li>
-<li>CVSS 7.8 · CVE-2026-52912 — kernel: netfilter: nf_queue: hold bridge skb-&gt;dev while queued</li>
-<li>CVSS 7.8 · CVE-2026-72255 — kernel: netfilter: nf_queue: pin bridge device while NFQUEUE holds fake dst</li>
-</ul>
-<p><strong>Fixed packages:</strong> kpatch-patch-4_18_0-553_109_1 1-20.el8_10, kpatch-patch-4_18_0-553_125_1 1-17.el8_10, kpatch-patch-4_18_0-553_158_1 1-9.el8_10, kpatch-patch-4_18_0-553_189_1 1-2.el8_10, kpatch-patch-4_18_0-553_85_1 1-22.el8_10</p>
 <p><em>Severity: Critical (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

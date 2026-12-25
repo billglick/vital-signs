@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Fri, 25 Dec 2026 14:47:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:47:46 +0000</lastBuildDate>
 <item>
 <title>Medium · expat · resolute, noble, jammy · CVSS 8.2</title>
 <link>https://ubuntu.com/security/notices/USN-9925-1</link>
