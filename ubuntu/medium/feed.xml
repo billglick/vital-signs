@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Thu, 24 Dec 2026 23:47:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:47:52 +0000</lastBuildDate>
 <item>
 <title>Medium · expat · resolute, noble, jammy · CVSS 8.2</title>
 <link>https://ubuntu.com/security/notices/USN-9925-1</link>
@@ -266,24 +266,6 @@
 </ul>
 <p class="cve-more">…and 6 more CVEs</p>
 <p><strong>Fixed packages:</strong> perl 5.42.3-1ubuntu0.2 (stonking), perl 5.40.1-7ubuntu0.7 (resolute), perl 5.38.2-3.2ubuntu0.9 (noble), perl 5.34.0-3ubuntu1.13 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · openexr · noble, jammy · CVSS 3.3</title>
-<link>https://ubuntu.com/security/notices/USN-9883-1</link>
-<guid isPermaLink="false">USN-9883-1</guid>
-<pubDate>Thu, 17 Dec 2026 23:57:56 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:openexr</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>openexr</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9883-1 · Issued: December 17, 2026</p>
-<p>OpenEXR could be made to crash if it opened a specially crafted file.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 3.3 · CVE-2024-31047 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> openexr 3.1.5-5.1ubuntu0.1~esm4 (noble), openexr 2.5.7-1ubuntu0.1~esm5 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

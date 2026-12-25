@@ -4,7 +4,7 @@
 <title>Proxmox Datacenter Manager Security Advisories</title>
 <link>https://forum.proxmox.com/</link>
 <description>Proxmox Security Advisories (PSA) affecting Proxmox Datacenter Manager, issued by Proxmox Server Solutions GmbH on the Proxmox Support Forum. Proxmox assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD), where an advisory mentions CVE IDs, are shown for information only. Unofficial filtered view. Source data: Proxmox Security Advisories via the Proxmox Support Forum; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 24 Dec 2026 23:47:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:48:00 +0000</lastBuildDate>
 <item>
 <title>Proxmox Datacenter Manager · libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager</title>
 <link>https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878881</link>
