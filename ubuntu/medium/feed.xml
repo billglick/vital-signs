@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Fri, 25 Dec 2026 00:47:52 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:47:51 +0000</lastBuildDate>
 <item>
 <title>Medium · expat · resolute, noble, jammy · CVSS 8.2</title>
 <link>https://ubuntu.com/security/notices/USN-9925-1</link>
@@ -241,31 +241,6 @@
 </ul>
 <p class="cve-more">…and 40 more CVEs</p>
 <p><strong>Fixed packages:</strong> samba 2:4.23.6+dfsg-1ubuntu2.8 (resolute), samba 2:4.19.5+dfsg-4ubuntu9.12 (noble), samba 2:4.15.13+dfsg-0ubuntu1.17 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · perl · stonking, resolute, noble, jammy · CVSS 10.0</title>
-<link>https://ubuntu.com/security/notices/USN-9884-1</link>
-<guid isPermaLink="false">USN-9884-1</guid>
-<pubDate>Fri, 18 Dec 2026 01:14:32 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:perl</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>perl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9884-1 · Issued: December 18, 2026</p>
-<p>Several security issues were fixed in Perl.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 10.0 · CVE-2017-20230 — Ubuntu priority: medium</li>
-<li>CVSS 9.8 · CVE-2026-151128 — Ubuntu priority: medium</li>
-<li>CVSS 9.1 · CVE-2026-151129 — Ubuntu priority: medium</li>
-<li>CVSS 7.5 · CVE-2026-148636 — Ubuntu priority: medium</li>
-<li>CVSS 6.2 · CVE-2026-139842 — Ubuntu priority: medium</li>
-</ul>
-<p class="cve-more">…and 6 more CVEs</p>
-<p><strong>Fixed packages:</strong> perl 5.42.3-1ubuntu0.2 (stonking), perl 5.40.1-7ubuntu0.7 (resolute), perl 5.38.2-3.2ubuntu0.9 (noble), perl 5.34.0-3ubuntu1.13 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
