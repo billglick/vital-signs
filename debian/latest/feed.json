@@ -553,8 +553,8 @@
   "cve_total": 18
  },
  {
-  "title": "Latest \u00b7 ark \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>ark</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6718-1 \u00b7 Issued: December 16, 2026</p>\n<p>Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131961\">CVE-2026-131961</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ark 4:25.04.3-1+deb13u1 (trixie)</p>",
+  "title": "Latest \u00b7 ark \u00b7 trixie \u00b7 CVSS 2.5",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>ark</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6718-1 \u00b7 Issued: December 16, 2026</p>\n<p>Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131961\">CVE-2026-131961</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ark 4:25.04.3-1+deb13u1 (trixie)</p>",
   "id": "DSA-6718-1",
   "stream": "DSA",
   "package": "ark",
@@ -572,10 +572,10 @@
   "cves": [
    {
     "id": "CVE-2026-131961",
-    "cvss": null
+    "cvss": 2.5
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 2.5,
   "severity": "Latest",
   "summary": "Victor Calvo discovered that missing validation in the Ark archive utility could result in overwriting files outside the designated target extraction directory.",
   "cve_total": 1
@@ -1570,8 +1570,8 @@
   "cve_total": 5
  },
  {
-  "title": "Latest \u00b7 strongswan \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>strongswan</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6689-2 \u00b7 Issued: December 8, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132821\">CVE-2026-132821</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> strongswan 6.0.1-6+deb13u9 (trixie)</p>",
+  "title": "Latest \u00b7 strongswan \u00b7 trixie \u00b7 CVSS 6.5",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>strongswan</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6689-2 \u00b7 Issued: December 8, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132821\">CVE-2026-132821</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> strongswan 6.0.1-6+deb13u9 (trixie)</p>",
   "id": "DSA-6689-2",
   "stream": "DSA",
   "package": "strongswan",
@@ -1589,10 +1589,10 @@
   "cves": [
    {
     "id": "CVE-2026-132821",
-    "cvss": null
+    "cvss": 6.5
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 6.5,
   "severity": "Latest",
   "summary": "Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.\n\nCVE-2026-132811 EAP Credentials Sent Without Server Authentication\n\nA vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in the disclosure of the client's password or password hash to an unauthenticated server.\n\nCVE-2026-132812 Revocation Bypass Using Stale CRLs\n\nA vulnerability in libcharon, libstrongswan and the revocation plugin related to the handling of CRLs received in CERT payloads can prevent a revoked peer's certificate from being rejected.\n\nCVE-2026-132813 Unbounded PT-TLS Message Length\n\nA vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.\n\nCVE-2026-132815 Unrestricted Fetching of Hash-and-URL Certificates\n\nA vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery or a denial of service.\n\nCVE-2026-132816 IKEv1 SAs Created for Incomplete Fragments Are Never Deleted\n\nA vulnerability in libcharon related to the handling of fragmented initial IKEv1 messages can result in resource exhaustion due to the unlimited creation of IKE SA objects.\n\nCVE-2026-132817 Crash When Handling INFORMATIONAL Requests on Unestablished IKE SAs\n\nA vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.\n\nCVE-2026-132818 Missing Limits for RSA Public Key Parameters",
   "cve_total": 1
@@ -1670,8 +1670,8 @@
   "cve_total": 1
  },
  {
-  "title": "Latest \u00b7 strongswan \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>strongswan</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6689-1 \u00b7 Issued: December 7, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132812\">CVE-2026-132812</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132816\">CVE-2026-132816</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 4 more CVEs</p>\n<p><strong>Fixed packages:</strong> strongswan 6.0.1-6+deb13u8 (trixie)</p>",
+  "title": "Latest \u00b7 strongswan \u00b7 trixie \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>strongswan</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6689-1 \u00b7 Issued: December 7, 2026</p>\n<p>Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132820\">CVE-2026-132820</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132813\">CVE-2026-132813</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132817\">CVE-2026-132817</a></li>\n<li>CVSS 6.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132811\">CVE-2026-132811</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132815\">CVE-2026-132815</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 4 more CVEs</p>\n<p><strong>Fixed packages:</strong> strongswan 6.0.1-6+deb13u8 (trixie)</p>",
   "id": "DSA-6689-1",
   "stream": "DSA",
   "package": "strongswan",
@@ -1688,27 +1688,27 @@
   "link": "https://security-tracker.debian.org/tracker/DSA-6689-1",
   "cves": [
    {
-    "id": "CVE-2026-132811",
-    "cvss": null
-   },
-   {
-    "id": "CVE-2026-132812",
-    "cvss": null
+    "id": "CVE-2026-132820",
+    "cvss": 8.2
    },
    {
     "id": "CVE-2026-132813",
-    "cvss": null
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-132817",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-132811",
+    "cvss": 6.8
    },
    {
     "id": "CVE-2026-132815",
-    "cvss": null
-   },
-   {
-    "id": "CVE-2026-132816",
-    "cvss": null
+    "cvss": 6.5
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 8.2,
   "severity": "Latest",
   "summary": "Multiple vulnerabilities were found in strongSwan, an IKE/IPsec suite.\n\nCVE-2026-132811 EAP Credentials Sent Without Server Authentication\n\nA vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in the disclosure of the client's password or password hash to an unauthenticated server.\n\nCVE-2026-132812 Revocation Bypass Using Stale CRLs\n\nA vulnerability in libcharon, libstrongswan and the revocation plugin related to the handling of CRLs received in CERT payloads can prevent a revoked peer's certificate from being rejected.\n\nCVE-2026-132813 Unbounded PT-TLS Message Length\n\nA vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.\n\nCVE-2026-132815 Unrestricted Fetching of Hash-and-URL Certificates\n\nA vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery or a denial of service.\n\nCVE-2026-132816 IKEv1 SAs Created for Incomplete Fragments Are Never Deleted\n\nA vulnerability in libcharon related to the handling of fragmented initial IKEv1 messages can result in resource exhaustion due to the unlimited creation of IKE SA objects.\n\nCVE-2026-132817 Crash When Handling INFORMATIONAL Requests on Unestablished IKE SAs\n\nA vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.\n\nCVE-2026-132818 Missing Limits for RSA Public Key Parameters",
   "cve_total": 9
@@ -2098,8 +2098,8 @@
   "cve_total": 1
  },
  {
-  "title": "Latest \u00b7 okular \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>okular</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6676-1 \u00b7 Issued: December 1, 2026</p>\n<p>It was discovered that incorrect memory management in the JavaScript support of the Okular document viewer could potentially result in the execution of arbitrary code if a malformed PDF is opened.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124454\">CVE-2026-124454</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> okular 4:25.04.2-1+deb13u2 (trixie)</p>",
+  "title": "Latest \u00b7 okular \u00b7 trixie \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>okular</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6676-1 \u00b7 Issued: December 1, 2026</p>\n<p>It was discovered that incorrect memory management in the JavaScript support of the Okular document viewer could potentially result in the execution of arbitrary code if a malformed PDF is opened.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124454\">CVE-2026-124454</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> okular 4:25.04.2-1+deb13u2 (trixie)</p>",
   "id": "DSA-6676-1",
   "stream": "DSA",
   "package": "okular",
@@ -2117,10 +2117,10 @@
   "cves": [
    {
     "id": "CVE-2026-124454",
-    "cvss": null
+    "cvss": 8.1
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 8.1,
   "severity": "Latest",
   "summary": "It was discovered that incorrect memory management in the JavaScript support of the Okular document viewer could potentially result in the execution of arbitrary code if a malformed PDF is opened.",
   "cve_total": 1
