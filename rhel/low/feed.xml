@@ -4,7 +4,7 @@
 <title>RHEL Low Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Low (Red Hat's lowest severity rating), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 26 Dec 2026 05:47:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:47:27 +0000</lastBuildDate>
 <item>
 <title>Low · gnupg2 · RHEL 9.9 · CVSS 3.6</title>
 <link>https://access.redhat.com/errata/RHSA-2026:113965</link>
