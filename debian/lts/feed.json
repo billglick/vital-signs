@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 freeradius \u00b7 bookworm \u00b7 CVSS 7.5",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>freeradius</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5011-1 \u00b7 Issued: December 26, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127029\">CVE-2026-127029</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127030\">CVE-2026-127030</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> freeradius 3.2.1+dfsg-4+deb12u2 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>freeradius</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5011-1 \u00b7 Issued: December 26, 2026</p>\n<p>Multiple vulnerabilities were discovered in FreeRADIUS, a high-performance and highly configurable Remote Authentication Dial-In User Service (RADIUS) server, which could allow remote attackers to crash the server (denial of service), corrupt stack or heap memory, or compromise Protected Access\u2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127029\">CVE-2026-127029</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127030\">CVE-2026-127030</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> freeradius 3.2.1+dfsg-4+deb12u2 (bookworm)</p>",
   "id": "DLA-5011-1",
   "stream": "DLA",
   "package": "freeradius",
@@ -28,7 +28,7 @@
   ],
   "worst_cvss": 7.5,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple vulnerabilities were discovered in FreeRADIUS, a high-performance and highly configurable Remote Authentication Dial-In User Service (RADIUS) server, which could allow remote attackers to crash the server (denial of service), corrupt stack or heap memory, or compromise Protected Access Credential (PAC) encryption.\n\nCVE-2026-127029\n\nGlen Saunders reported insufficient validation of the identity length in the Extensible Authentication Protocol Subscriber Identity Module (EAP-SIM) implementation. A remote unauthenticated attacker sending a long EAP-SIM identity can overflow a fixed-size stack buffer during SIM key derivation, causing a crash or memory corruption.\n\nCVE-2026-127030\n\nAnthropic and Ada Logics reported improper length validation in the EAP-Flexible Authentication via Secure Tunneling (EAP-FAST) session ticket callback.",
   "cve_total": 2
  },
  {
