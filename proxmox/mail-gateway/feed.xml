@@ -4,7 +4,7 @@
 <title>Proxmox Mail Gateway Security Advisories</title>
 <link>https://forum.proxmox.com/</link>
 <description>Proxmox Security Advisories (PSA) affecting Proxmox Mail Gateway, issued by Proxmox Server Solutions GmbH on the Proxmox Support Forum. Proxmox assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD), where an advisory mentions CVE IDs, are shown for information only. Unofficial filtered view. Source data: Proxmox Security Advisories via the Proxmox Support Forum; each item links to the original advisory.</description>
-<lastBuildDate>Sat, 26 Dec 2026 09:47:50 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:47:55 +0000</lastBuildDate>
 <item>
 <title>Proxmox Mail Gateway · proxmox-spamassassin · CVSS 10.0</title>
 <link>https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878989</link>
