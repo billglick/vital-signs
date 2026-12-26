@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 25 Dec 2026 23:47:34 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:47:31 +0000</lastBuildDate>
 <item>
 <title>LTS · c-ares · bookworm · CVSS 5.5</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5010-1</link>
@@ -269,67 +269,6 @@
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>davical</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4997-1 · Issued: December 20, 2026</p>
 <p>Multiple security issues were discovered in the DAViCal CalDAV server, which could result in information disclosure, bypass of permission checks or privilege escalation.</p>
 <p><strong>Fixed packages:</strong> davical 1.1.12-2+deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · wordpress · bookworm · CVSS 8.9</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4996-1</link>
-<guid isPermaLink="false">DLA-4996-1</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:wordpress</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>wordpress</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4996-1 · Issued: December 19, 2026</p>
-<p>Several vulnerabilities were discovered in wordpress, a web blogging tool, which could result in denial of service, cross-site scripting, SQL injection, information disclosure, privilege escalation or remote code execution.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.9 · CVE-2026-64638</li>
-<li>CVSS 8.8 · CVE-2026-65640</li>
-<li>CVSS 8.1 · CVE-2026-87902</li>
-<li>CVSS 8.1 · CVE-2026-119977</li>
-<li>CVSS 7.1 · CVE-2026-93485</li>
-</ul>
-<p class="cve-more">…and 2 more CVEs</p>
-<p><strong>Fixed packages:</strong> wordpress 6.1.17+dfsg1-0+deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · expat · bookworm · CVSS 8.2</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4995-1</link>
-<guid isPermaLink="false">DLA-4995-1</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:expat</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>expat</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4995-1 · Issued: December 19, 2026</p>
-<p>expat is an XML parsing C library. An attacker who can supply a document can crash the process that parses it, and, according to upstream, possibly corrupt its heap, or make that process spend far more time and memory than the document size suggests.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.2 · CVE-2026-118370</li>
-<li>CVSS 7.5 · CVE-2026-113351</li>
-<li>CVSS 7.5 · CVE-2026-115506</li>
-<li>CVSS 7.5 · CVE-2026-117610</li>
-<li>CVSS 7.5 · CVE-2026-137992</li>
-</ul>
-<p class="cve-more">…and 6 more CVEs</p>
-<p><strong>Fixed packages:</strong> expat 2.5.0-1+deb12u6 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · ruby-graphql · bookworm · CVSS 9.0</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4994-1</link>
-<guid isPermaLink="false">DLA-4994-1</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:ruby-graphql</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>ruby-graphql</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4994-1 · Issued: December 19, 2026</p>
-<p>ruby-graphql is GraphQL language and runtime for Ruby. It was discovered that loading a malicious schema definition in GraphQL::Schema.from_introspection (or GraphQL::Schema::Loader.load) can result in remote code execution.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.0 · CVE-2025-27407</li>
-</ul>
-<p><strong>Fixed packages:</strong> ruby-graphql 1.13.15-1+deb12u1 (bookworm)</p>
 <p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
