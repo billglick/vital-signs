@@ -1,5 +1,45 @@
 [
  {
+  "title": "Latest \u00b7 emacs \u00b7 trixie \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>emacs</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6733-1 \u00b7 Issued: December 27, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-96442\">CVE-2026-96442</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149590\">CVE-2026-149590</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155801\">CVE-2026-155801</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155802\">CVE-2026-155802</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> emacs 1:30.1+1-6+deb13u3 (trixie)</p>",
+  "id": "DSA-6733-1",
+  "stream": "DSA",
+  "package": "emacs",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:30.1+1-6+deb13u3"
+  },
+  "fixed_packages": [
+   "emacs 1:30.1+1-6+deb13u3 (trixie)"
+  ],
+  "date": "2026-12-27",
+  "pubDate": "Sun, 27 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6733-1",
+  "cves": [
+   {
+    "id": "CVE-2026-96442",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-149590",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-155801",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-155802",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": 7.8,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 4
+ },
+ {
   "title": "Latest \u00b7 haproxy \u00b7 trixie \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Latest</strong> security update for <strong>haproxy</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6732-1 \u00b7 Issued: December 24, 2026</p>\n<p>Several vulnerabilities were discovered in HAProxy, a fast and reliable load balancing reverse proxy, which could result in denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155440\">CVE-2026-155440</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-158572\">CVE-2026-158572</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-158573\">CVE-2026-158573</a></li>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-158614\">CVE-2026-158614</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> haproxy 3.0.11-1+deb13u6 (trixie)</p>",
   "id": "DSA-6732-1",
