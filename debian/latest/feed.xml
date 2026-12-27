@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Sun, 27 Dec 2026 19:47:40 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:47:36 +0000</lastBuildDate>
 <item>
 <title>Latest · emacs · trixie · CVSS 7.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6733-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:emacs</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>emacs</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6733-1 · Issued: December 27, 2026</p>
+<p>Multiple security vulnerabilities were discovered in GNU Emacs, which could result in arbitrary command execution.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.8 · CVE-2026-96442</li>
 <li>CVSS 7.8 · CVE-2026-149590</li>
