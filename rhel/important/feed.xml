@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 02:48:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 03:47:26 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -1810,115 +1810,6 @@
 <li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
 </ul>
 <p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.26.7-2.el10_2.10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-bad-free · RHEL 10.0 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119853</link>
-<guid isPermaLink="false">RHSA-2026:119853</guid>
-<pubDate>Mon, 21 Dec 2026 03:42:35 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:gstreamer1-plugins-bad-free</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119853 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.24.11-3.el10_0.9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gdm · RHEL 9.6 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119861</link>
-<guid isPermaLink="false">RHSA-2026:119861</guid>
-<pubDate>Mon, 21 Dec 2026 03:40:50 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:gdm</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdm</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119861 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-133445 — gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication</li>
-</ul>
-<p><strong>Fixed packages:</strong> gdm 40.1-34.el9_6.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-good · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119845</link>
-<guid isPermaLink="false">RHSA-2026:119845</guid>
-<pubDate>Mon, 21 Dec 2026 03:31:58 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:gstreamer1-plugins-good</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119845 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135214 — gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>
-<li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.22.12-7.el9_8.10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · cockpit · RHEL 10.0 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119851</link>
-<guid isPermaLink="false">RHSA-2026:119851</guid>
-<pubDate>Mon, 21 Dec 2026 03:14:49 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:cockpit</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>cockpit</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119851 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-91150 — cockpit: cockpit: Denial of Service via unbounded fragmented WebSocket messages</li>
-<li>CVSS 7.3 · CVE-2026-91151 — cockpit: Cockpit: Local privilege escalation via insecure symlink handling in public key addition helper</li>
-</ul>
-<p><strong>Fixed packages:</strong> cockpit 334.4-1.el10_0</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-good · RHEL 9.6 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119843</link>
-<guid isPermaLink="false">RHSA-2026:119843</guid>
-<pubDate>Mon, 21 Dec 2026 03:04:05 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:gstreamer1-plugins-good</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119843 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135214 — gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>
-<li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.22.12-5.el9_6.8</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gdm · RHEL 9.8 EUS · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119850</link>
-<guid isPermaLink="false">RHSA-2026:119850</guid>
-<pubDate>Mon, 21 Dec 2026 03:02:29 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:gdm</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gdm</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119850 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-133445 — gdm: gdm: Local privilege escalation via crafted environment variable during session reauthentication</li>
-</ul>
-<p><strong>Fixed packages:</strong> gdm 40.1-44.el9_8.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-good · RHEL 10.2 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119846</link>
-<guid isPermaLink="false">RHSA-2026:119846</guid>
-<pubDate>Mon, 21 Dec 2026 03:01:44 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:gstreamer1-plugins-good</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-good</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119846 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135214 — gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the RTP JPEG 2000 depayloader</li>
-<li>CVSS 7.5 · CVE-2026-135216 — gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the MPA-ROBUST RTP depayloader</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-good 1.26.7-2.el10_2.11</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
