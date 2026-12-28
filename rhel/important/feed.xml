@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 03:47:26 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -1730,86 +1730,6 @@
 </ul>
 <p class="cve-more">…and 1 more CVE</p>
 <p><strong>Fixed packages:</strong> postgresql-odbc 18.00.0006-1.el10_0</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · openssh · RHEL 9.6 EUS · CVSS 7.0</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119837</link>
-<guid isPermaLink="false">RHSA-2026:119837</guid>
-<pubDate>Mon, 21 Dec 2026 04:20:02 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:openssh</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openssh</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:119837 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.0 · CVE-2026-106583 — openssh: openssh: Command injection via unvalidated command-line username</li>
-<li>CVSS 6.5 · CVE-2026-106585 — openssh: openssh: Denial of service via oversized decompressed packets</li>
-<li>CVSS 5.9 · CVE-2026-60000 — openssh: OpenSSH: Denial of Service via excessive GSSAPI authentication attempts</li>
-<li>CVSS 5.6 · CVE-2026-73282 — openssh: OpenSSH: Information disclosure and data corruption via use-after-free in ssh client</li>
-<li>CVSS 5.3 · CVE-2026-106553 — openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication</li>
-</ul>
-<p class="cve-more">…and 2 more CVEs</p>
-<p><strong>Fixed packages:</strong> openssh 8.7p1-45.el9_6.6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-bad-free · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119854</link>
-<guid isPermaLink="false">RHSA-2026:119854</guid>
-<pubDate>Mon, 21 Dec 2026 04:18:17 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:gstreamer1-plugins-bad-free</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119854 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.22.12-7.el9_8.6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · httpd:2.4 · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119836</link>
-<guid isPermaLink="false">RHSA-2026:119836</guid>
-<pubDate>Mon, 21 Dec 2026 04:08:57 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>httpd:2.4</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119836 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-130807 — httpd: mod_ssl UAF in connection shutdown with HTTP/2</li>
-<li>CVSS 7.4 · CVE-2026-121991 — httpd: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient</li>
-<li>CVSS 5.9 · CVE-2026-106165 — httpd: mod_ssl HTTP/2 per-location authentication bypass</li>
-</ul>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1 · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119863</link>
-<guid isPermaLink="false">RHSA-2026:119863</guid>
-<pubDate>Mon, 21 Dec 2026 04:05:07 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:gstreamer1</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119863 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-145199 — gstreamer1: gstreamer: uncontrolled recursion in caps/value and FLV AMF metadata parsing leading to stack exhaustion</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1 1.16.1-4.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · gstreamer1-plugins-bad-free · RHEL 10.2 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119855</link>
-<guid isPermaLink="false">RHSA-2026:119855</guid>
-<pubDate>Mon, 21 Dec 2026 04:01:27 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.2 EUS</category>
-<category>pkg:gstreamer1-plugins-bad-free</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>gstreamer1-plugins-bad-free</strong> — Red Hat Enterprise Linux 10.2 Extended Update Support.<br/>Advisory: RHSA-2026:119855 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
-</ul>
-<p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.26.7-2.el10_2.10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
