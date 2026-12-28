@@ -4,7 +4,22 @@
 <title>Ubuntu Unclassified Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose CVEs carry no Ubuntu Security Team priority yet; a notice leaves this set for its priority set as soon as a priority is published for any of its CVEs — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 28 Dec 2026 13:47:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:48:01 +0000</lastBuildDate>
+<item>
+<title>Unclassified · curl · noble, jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9929-1</link>
+<guid isPermaLink="false">USN-9929-1</guid>
+<pubDate>Mon, 28 Dec 2026 12:45:59 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:curl</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>curl</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9929-1 · Issued: December 28, 2026</p>
+<p>USN-8670-2 and USN-8487-1 introduced regressions in curl.</p>
+<p><strong>Fixed packages:</strong> curl 8.5.0-2ubuntu10.18 (noble), curl 7.81.0-1ubuntu1.33 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Unclassified · vim · jammy</title>
 <link>https://ubuntu.com/security/notices/USN-8171-2</link>
@@ -62,21 +77,6 @@
 <li>CVE-2026-159651</li>
 </ul>
 <p><strong>Fixed packages:</strong> anacron 2.3-50ubuntu1.1 (stonking)</p>
-<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Unclassified · vim · noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-8101-2</link>
-<guid isPermaLink="false">USN-8101-2</guid>
-<pubDate>Wed, 16 Dec 2026 15:26:57 +0000</pubDate>
-<category>Unclassified</category>
-<category>priority:none</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:vim</category>
-<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>vim</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8101-2 · Issued: December 16, 2026</p>
-<p>USN-8101-1 introduced a regression in Vim.</p>
-<p><strong>Fixed packages:</strong> vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>
 <p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

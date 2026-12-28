@@ -1,5 +1,49 @@
 [
  {
+  "title": "LTS \u00b7 docker.io \u00b7 bookworm \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>docker.io</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5014-1 \u00b7 Issued: December 28, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33747\">CVE-2026-33747</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-36623\">CVE-2024-36623</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33997\">CVE-2026-33997</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-24557\">CVE-2024-24557</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-34040\">CVE-2026-34040</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> docker.io 20.10.24+dfsg1-1+deb12u2 (bookworm)</p>",
+  "id": "DLA-5014-1",
+  "stream": "DLA",
+  "package": "docker.io",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "20.10.24+dfsg1-1+deb12u2"
+  },
+  "fixed_packages": [
+   "docker.io 20.10.24+dfsg1-1+deb12u2 (bookworm)"
+  ],
+  "date": "2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5014-1",
+  "cves": [
+   {
+    "id": "CVE-2026-33747",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2024-36623",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2026-33997",
+    "cvss": 8.1
+   },
+   {
+    "id": "CVE-2024-24557",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-34040",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 8
+ },
+ {
   "title": "LTS \u00b7 ntfs-3g \u00b7 bookworm \u00b7 CVSS 7.5",
   "body_html": "<p><strong>LTS</strong> security update for <strong>ntfs-3g</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5013-1 \u00b7 Issued: December 27, 2026</p>\n<p>Several vulnerabilities were discovered in ntfs-3g, a read/write NTFS driver for FUSE. A local attacker mounting a crafted NTFS image with a setuid-root ntfs-3g binary or creating special files on a volume mounted with the special_files=wsl option could disclose process heap or stack memory,\u2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156906\">CVE-2026-156906</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156908\">CVE-2026-156908</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156899\">CVE-2026-156899</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156904\">CVE-2026-156904</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ntfs-3g 1:2022.10.3-1+deb12u5 (bookworm)</p>",
   "id": "DLA-5013-1",
