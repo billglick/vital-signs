@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 06:47:33 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:47:24 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -1435,109 +1435,6 @@
 <li>CVSS 7.5 · CVE-2026-135217 — gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// URIs in legacy adaptive streaming demuxer manifest handling</li>
 </ul>
 <p><strong>Fixed packages:</strong> gstreamer1-plugins-bad-free 1.22.12-5.el9_6.9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · thunderbird · RHEL 10.3 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119881</link>
-<guid isPermaLink="false">RHSA-2026:119881</guid>
-<pubDate>Mon, 21 Dec 2026 07:33:33 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:thunderbird</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>thunderbird</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:119881 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-144689 — rnp: rnp: Denial of service via heap-based buffer overflow during DSA signature verification</li>
-<li>CVSS 7.5 · CVE-2026-144690 — rnp: RNP: Information disclosure via cryptographic decryption oracle</li>
-<li>CVSS 7.5 · CVE-2026-144697 — rnp: rnp: Denial of service via unbounded decompression of compressed data packets</li>
-</ul>
-<p><strong>Fixed packages:</strong> thunderbird 153.9.0-2.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · freerdp · RHEL 10.0 EUS · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119849</link>
-<guid isPermaLink="false">RHSA-2026:119849</guid>
-<pubDate>Mon, 21 Dec 2026 07:31:20 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:freerdp</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>freerdp</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:119849 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-137456 — freerdp: freerdp: Arbitrary code execution via drawing bounds integer overflow</li>
-<li>CVSS 7.5 · CVE-2026-137452 — freerdp: freerdp: Denial of Service via race condition in asynchronous device redirection</li>
-<li>CVSS 7.5 · CVE-2026-137455 — freerdp: freerdp: Denial of Service via premature data packets in proxy</li>
-<li>CVSS 7.5 · CVE-2026-137457 — freerdp: freerdp: Unauthenticated input injection via fast-path input handlers</li>
-<li>CVSS 7.5 · CVE-2026-137459 — freerdp: FreeRDP: Denial of Service via unbounded resource consumption in the Progressive codec</li>
-</ul>
-<p class="cve-more">…and 2 more CVEs</p>
-<p><strong>Fixed packages:</strong> freerdp 3.33.1-1.el10_0</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · tuned · RHEL 8.10 · CVSS 7.0</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119890</link>
-<guid isPermaLink="false">RHSA-2026:119890</guid>
-<pubDate>Mon, 21 Dec 2026 07:22:31 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:tuned</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>tuned</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119890 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.0 · CVE-2026-137974 — tuned: Local privilege escalation through untrusted mount table parsing in the spindown-disk profile</li>
-</ul>
-<p><strong>Fixed packages:</strong> tuned 2.22.1-8.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs:24 · RHEL 8.10 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119871</link>
-<guid isPermaLink="false">RHSA-2026:119871</guid>
-<pubDate>Mon, 21 Dec 2026 07:12:01 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs:24</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119871 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143942 — nodejs: Node.js: User impersonation via incomplete TLS renegotiation certificate validation</li>
-<li>CVSS 7.5 · CVE-2026-143941 — nodejs: Node.js: Denial of Service via use-after-free in HTTP/2 stream resets</li>
-<li>CVSS 7.5 · CVE-2026-143948 — nodejs: Node.js: Denial of service via unhandled passphrase prompt during PEM public key parsing</li>
-<li>CVSS 7.4 · CVE-2026-143943 — nodejs: Node.js: Server impersonation via improper IPv6 TLS hostname verification</li>
-</ul>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · openssl · RHEL 9.8 EUS · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119893</link>
-<guid isPermaLink="false">RHSA-2026:119893</guid>
-<pubDate>Mon, 21 Dec 2026 07:08:11 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:openssl</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>openssl</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:119893 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-107494 — openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing</li>
-<li>CVSS 7.5 · CVE-2026-124709 — openssl: openssl: Denial of Service via memory leak in QUIC stream handling</li>
-<li>CVSS 5.9 · CVE-2026-84786 — openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing</li>
-<li>CVSS 5.9 · CVE-2026-107496 — openssl: openssl: Denial of Service via crafted EC certificate in CMS encryption</li>
-<li>CVSS 5.4 · CVE-2026-95691 — openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing</li>
-</ul>
-<p class="cve-more">…and 2 more CVEs</p>
-<p><strong>Fixed packages:</strong> openssl 3.5.10-1.el9_8</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · fontforge · RHEL 8.10 · CVSS 7.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:119892</link>
-<guid isPermaLink="false">RHSA-2026:119892</guid>
-<pubDate>Mon, 21 Dec 2026 06:52:16 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:fontforge</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>fontforge</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:119892 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.8 · CVE-2026-135295 — fontforge: FontForge: Arbitrary code execution via crafted PCF font file</li>
-</ul>
-<p><strong>Fixed packages:</strong> fontforge 20200314-8.el8_10</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
