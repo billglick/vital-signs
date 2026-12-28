@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 15:47:45 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:47:24 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -921,56 +921,6 @@
 <li>CVSS 7.5 · CVE-2026-125945 — valkey: Valkey Sentinel: Arbitrary code execution via configuration directive injection</li>
 </ul>
 <p><strong>Fixed packages:</strong> redis 6.2.24-3.el9_9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · valkey · RHEL 9.9 · CVSS 8.8</title>
-<link>https://access.redhat.com/errata/RHSA-2026:120219</link>
-<guid isPermaLink="false">RHSA-2026:120219</guid>
-<pubDate>Mon, 21 Dec 2026 16:46:12 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.9</category>
-<category>pkg:valkey</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>valkey</strong> — Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:120219 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-125939 — valkey: Valkey: Arbitrary code execution via improper connection cleanup in script debugger</li>
-<li>CVSS 8.8 · CVE-2026-125941 — valkey: Valkey: Heap buffer overflow via integer overflow in string argument parsing</li>
-<li>CVSS 8.8 · CVE-2026-125944 — valkey: Valkey: Credential disclosure via spoofed Sentinel configuration messages</li>
-</ul>
-<p><strong>Fixed packages:</strong> valkey 8.1.13-1.el9_9</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nodejs26 · RHEL 10.3 · CVSS 8.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:120563</link>
-<guid isPermaLink="false">RHSA-2026:120563</guid>
-<pubDate>Mon, 21 Dec 2026 16:23:11 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.3</category>
-<category>pkg:nodejs26</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nodejs26</strong> — Red Hat Enterprise Linux 10.<br/>Advisory: RHSA-2026:120563 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.1 · CVE-2026-143945 — nodejs: Node.js: Arbitrary code execution via malformed JSON parsing</li>
-</ul>
-<p><strong>Fixed packages:</strong> nodejs26 26.15.1-1.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · grub2 · RHEL 8.10 · CVSS 8.2</title>
-<link>https://access.redhat.com/errata/RHSA-2026:120575</link>
-<guid isPermaLink="false">RHSA-2026:120575</guid>
-<pubDate>Mon, 21 Dec 2026 15:56:21 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:grub2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>grub2</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:120575 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.2 · CVE-2026-136524 — grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after DYNCMD removal</li>
-<li>CVSS 8.2 · CVE-2026-138620 — grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu</li>
-<li>CVSS 8.1 · CVE-2026-92728 — grub2: Heap out-of-bounds write in grub2 DNS response parsing due to reparse accumulation in recv_hook</li>
-<li>CVSS 7.5 · CVE-2026-136678 — grub2: grub2: out-of-bounds NULL write in XFS single-extent directory parsing via untrusted leaf_count</li>
-</ul>
-<p><strong>Fixed packages:</strong> grub2 2.02-170.el8_10.6</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

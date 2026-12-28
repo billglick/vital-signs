@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 15:47:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:47:47 +0000</lastBuildDate>
 <item>
 <title>LTS · docker.io · bookworm · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5014-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:docker.io</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>docker.io</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5014-1 · Issued: December 28, 2026</p>
+<p>Multiple vulnerabilities were discovered in the Docker container engine and in the bundled BuildKit build toolkit, which may result in privilege escalation, arbitrary file access on the host, or bypass of authorization policies.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2026-33747</li>
 <li>CVSS 8.1 · CVE-2024-36623</li>

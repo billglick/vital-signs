@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 docker.io \u00b7 bookworm \u00b7 CVSS 9.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>docker.io</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5014-1 \u00b7 Issued: December 28, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33747\">CVE-2026-33747</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-36623\">CVE-2024-36623</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33997\">CVE-2026-33997</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-24557\">CVE-2024-24557</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-34040\">CVE-2026-34040</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> docker.io 20.10.24+dfsg1-1+deb12u2 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>docker.io</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5014-1 \u00b7 Issued: December 28, 2026</p>\n<p>Multiple vulnerabilities were discovered in the Docker container engine and in the bundled BuildKit build toolkit, which may result in privilege escalation, arbitrary file access on the host, or bypass of authorization policies.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33747\">CVE-2026-33747</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-36623\">CVE-2024-36623</a></li>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33997\">CVE-2026-33997</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2024-24557\">CVE-2024-24557</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-34040\">CVE-2026-34040</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 3 more CVEs</p>\n<p><strong>Fixed packages:</strong> docker.io 20.10.24+dfsg1-1+deb12u2 (bookworm)</p>",
   "id": "DLA-5014-1",
   "stream": "DLA",
   "package": "docker.io",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 9.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple vulnerabilities were discovered in the Docker container engine and in the bundled BuildKit build toolkit, which may result in privilege escalation, arbitrary file access on the host, or bypass of authorization policies.",
   "cve_total": 8
  },
  {
