@@ -1,5 +1,45 @@
 [
  {
+  "title": "LTS \u00b7 ntfs-3g \u00b7 bookworm \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>ntfs-3g</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5013-1 \u00b7 Issued: December 27, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156906\">CVE-2026-156906</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156908\">CVE-2026-156908</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156899\">CVE-2026-156899</a></li>\n<li>CVSS 5.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156904\">CVE-2026-156904</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ntfs-3g 1:2022.10.3-1+deb12u5 (bookworm)</p>",
+  "id": "DLA-5013-1",
+  "stream": "DLA",
+  "package": "ntfs-3g",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1:2022.10.3-1+deb12u5"
+  },
+  "fixed_packages": [
+   "ntfs-3g 1:2022.10.3-1+deb12u5 (bookworm)"
+  ],
+  "date": "2026-12-27",
+  "pubDate": "Sun, 27 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5013-1",
+  "cves": [
+   {
+    "id": "CVE-2026-156906",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-156908",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-156899",
+    "cvss": 5.1
+   },
+   {
+    "id": "CVE-2026-156904",
+    "cvss": 5.1
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 4
+ },
+ {
   "title": "LTS \u00b7 connman \u00b7 bookworm \u00b7 CVSS 9.0",
   "body_html": "<p><strong>LTS</strong> security update for <strong>connman</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5012-1 \u00b7 Issued: December 27, 2026</p>\n<p>Two vulnerabilities were discovered in connman, a command-line network manager designed for use on embedded devices, which may result in information disclosure, denial of service or potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-32743\">CVE-2025-32743</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-32366\">CVE-2025-32366</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> connman 1.41-3+deb12u1 (bookworm)</p>",
   "id": "DLA-5012-1",
