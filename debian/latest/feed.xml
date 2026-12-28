@@ -4,7 +4,28 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 20:47:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:47:44 +0000</lastBuildDate>
+<item>
+<title>Latest · mariadb · trixie · CVSS 7.5</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6735-1</link>
+<guid isPermaLink="false">DSA-6735-1</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:mariadb</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>mariadb</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6735-1 · Issued: December 28, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-101679</li>
+<li>CVSS 7.5 · CVE-2026-101796</li>
+<li>CVSS 7.4 · CVE-2026-101775</li>
+<li>CVSS 6.5 · CVE-2026-101608</li>
+<li>CVSS 6.5 · CVE-2026-101725</li>
+</ul>
+<p class="cve-more">…and 8 more CVEs</p>
+<p><strong>Fixed packages:</strong> mariadb 1:11.8.10+ds-0+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · condor · trixie</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6734-1</link>

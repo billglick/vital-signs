@@ -1,5 +1,49 @@
 [
  {
+  "title": "Latest \u00b7 mariadb \u00b7 trixie \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>mariadb</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6735-1 \u00b7 Issued: December 28, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101679\">CVE-2026-101679</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101796\">CVE-2026-101796</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101775\">CVE-2026-101775</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101608\">CVE-2026-101608</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101725\">CVE-2026-101725</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 8 more CVEs</p>\n<p><strong>Fixed packages:</strong> mariadb 1:11.8.10+ds-0+deb13u1 (trixie)</p>",
+  "id": "DSA-6735-1",
+  "stream": "DSA",
+  "package": "mariadb",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "1:11.8.10+ds-0+deb13u1"
+  },
+  "fixed_packages": [
+   "mariadb 1:11.8.10+ds-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6735-1",
+  "cves": [
+   {
+    "id": "CVE-2026-101679",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-101796",
+    "cvss": 7.5
+   },
+   {
+    "id": "CVE-2026-101775",
+    "cvss": 7.4
+   },
+   {
+    "id": "CVE-2026-101608",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-101725",
+    "cvss": 6.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 13
+ },
+ {
   "title": "Latest \u00b7 condor \u00b7 trixie",
   "body_html": "<p><strong>Latest</strong> security update for <strong>condor</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6734-1 \u00b7 Issued: December 28, 2026</p>\n<p>Multiple security vulnerabilities were discovered in HTCondor, a distributed workload management system, which could result in impersonation attacks, denial of service or privilege escalation.</p>\n<p><strong>Fixed packages:</strong> condor 23.9.6+dfsg-2.1+deb13u1 (trixie)</p>",
   "id": "DSA-6734-1",
