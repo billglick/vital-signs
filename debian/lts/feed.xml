@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Sun, 27 Dec 2026 23:48:38 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:47:40 +0000</lastBuildDate>
 <item>
 <title>LTS · connman · bookworm · CVSS 9.0</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5012-1</link>
@@ -15,6 +15,7 @@
 <category>bookworm</category>
 <category>pkg:connman</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>connman</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5012-1 · Issued: December 27, 2026</p>
+<p>Two vulnerabilities were discovered in connman, a command-line network manager designed for use on embedded devices, which may result in information disclosure, denial of service or potentially the execution of arbitrary code.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.0 · CVE-2025-32743</li>
 <li>CVSS 4.8 · CVE-2025-32366</li>
@@ -188,108 +189,6 @@
 </ul>
 <p class="cve-more">…and 12 more CVEs</p>
 <p><strong>Fixed packages:</strong> lemonldap-ng 2.16.1+ds-deb12u11 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · djangorestframework · bookworm · CVSS 7.5</title>
-<link>https://security-tracker.debian.org/tracker/DLA-5002-1</link>
-<guid isPermaLink="false">DLA-5002-1</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:djangorestframework</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>djangorestframework</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5002-1 · Issued: December 21, 2026</p>
-<p>Three vulnerabilities were discovered in Django REST framework, a toolkit built on top of Django for creating Web / HTTP APIs.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-114136</li>
-<li>CVSS 7.5 · CVE-2026-114138</li>
-<li>CVSS 7.4 · CVE-2026-114137</li>
-</ul>
-<p><strong>Fixed packages:</strong> djangorestframework 3.14.0-2+deb12u2 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · libwebsockets · bookworm · CVSS 9.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-5001-1</link>
-<guid isPermaLink="false">DLA-5001-1</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:libwebsockets</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>libwebsockets</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5001-1 · Issued: December 21, 2026</p>
-<p>Multiple vulnerabilities were found in libwebsockets, a lightweight C library for WebSocket and HTTP clients and servers, which could result in denial of service or possibly the execution of arbitrary code.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.8 · CVE-2026-19773</li>
-<li>CVSS 7.5 · CVE-2025-11678</li>
-<li>CVSS 7.5 · CVE-2026-95114</li>
-<li>CVSS 7.5 · CVE-2026-95115</li>
-<li>CVSS 6.3 · CVE-2025-11677</li>
-</ul>
-<p class="cve-more">…and 1 more CVE</p>
-<p><strong>Fixed packages:</strong> libwebsockets 4.1.6-3+deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · chromium · bookworm · CVSS 9.6</title>
-<link>https://security-tracker.debian.org/tracker/DLA-5000-1</link>
-<guid isPermaLink="false">DLA-5000-1</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:chromium</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>chromium</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5000-1 · Issued: December 21, 2026</p>
-<p>Security issues were discovered in Chromium which could result in the execution of arbitrary code, denial of service, or information disclosure.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.6 · CVE-2026-121035</li>
-<li>CVSS 9.6 · CVE-2026-121185</li>
-<li>CVSS 9.6 · CVE-2026-121189</li>
-<li>CVSS 9.6 · CVE-2026-153128</li>
-<li>CVSS 9.6 · CVE-2026-153232</li>
-</ul>
-<p class="cve-more">…and 21 more CVEs</p>
-<p><strong>Fixed packages:</strong> chromium 156.0.8078.159-1~deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · flatpak · bookworm · CVSS 8.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4999-1</link>
-<guid isPermaLink="false">DLA-4999-1</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:flatpak</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>flatpak</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4999-1 · Issued: December 21, 2026</p>
-<p>Multiple security vulnerabilities were discovered in Flatpak, an application deployment framework for desktop apps.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-96275</li>
-<li>CVSS 8.2 · CVE-2026-133842</li>
-<li>CVSS 7.5 · CVE-2026-96280</li>
-<li>CVSS 7.4 · CVE-2026-90616</li>
-<li>CVSS 7.4 · CVE-2026-96808</li>
-</ul>
-<p class="cve-more">…and 12 more CVEs</p>
-<p><strong>Fixed packages:</strong> flatpak 1.16.6-1~deb12u1 (bookworm)</p>
-<p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>LTS · bubblewrap · bookworm · CVSS 8.8</title>
-<link>https://security-tracker.debian.org/tracker/DLA-4998-1</link>
-<guid isPermaLink="false">DLA-4998-1</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<category>LTS</category>
-<category>DLA</category>
-<category>bookworm</category>
-<category>pkg:bubblewrap</category>
-<content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>bubblewrap</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-4998-1 · Issued: December 21, 2026</p>
-<p>A security hole was found in bubblewrap, an utility to launch unprivileged containers. This vulnerability affects Flatpak if a malicious or compromised app is used, and potentially affects other app frameworks that work in a similar way.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.8 · CVE-2026-87766</li>
-</ul>
-<p><strong>Fixed packages:</strong> bubblewrap 0.12.0-1~deb12u1 (bookworm)</p>
 <p><em>Set: LTS (DLA — release in long-term support). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian LTS Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

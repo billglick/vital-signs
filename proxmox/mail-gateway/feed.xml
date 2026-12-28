@@ -4,7 +4,7 @@
 <title>Proxmox Mail Gateway Security Advisories</title>
 <link>https://forum.proxmox.com/</link>
 <description>Proxmox Security Advisories (PSA) affecting Proxmox Mail Gateway, issued by Proxmox Server Solutions GmbH on the Proxmox Support Forum. Proxmox assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD), where an advisory mentions CVE IDs, are shown for information only. Unofficial filtered view. Source data: Proxmox Security Advisories via the Proxmox Support Forum; each item links to the original advisory.</description>
-<lastBuildDate>Sun, 27 Dec 2026 23:48:57 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:47:59 +0000</lastBuildDate>
 <item>
 <title>Proxmox Mail Gateway · proxmox-spamassassin · CVSS 10.0</title>
 <link>https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878989</link>
@@ -86,18 +86,5 @@
 <p>Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding corresponding entries to the product-specific user configuration file).</p>
 <p><strong>Fixed packages:</strong> libpve-access-control &gt;= 9.2.5, pmg-api &gt;= 9.1.11, librust-proxmox-auth-api-dev &gt;= 1.0.6-1, proxmox-backup-server &gt;= 4.2.16-3, proxmox-datacenter-manager &gt;= 1.2.2</p>
 <p><em>Set: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway, Proxmox Datacenter Manager. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Proxmox Mail Gateway · proxmox-widget-toolkit</title>
-<link>https://forum.proxmox.com/threads/proxmox-mail-gateway-security-advisories.149333/post-878820</link>
-<guid isPermaLink="false">PSA-2026-00139-1</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<category>Proxmox Mail Gateway</category>
-<category>line:PMG</category>
-<category>pkg:proxmox-widget-toolkit</category>
-<content:encoded><![CDATA[<p><strong>Proxmox Mail Gateway</strong> security advisory: <strong>PMG: missing encoding of list items for quarantine users</strong>.<br/>Advisory: PSA-2026-00139-1 · Issued: December 21, 2026 · Affects: Proxmox Mail Gateway</p>
-<p>The combobox widget listing all users with items in their Spam Quarantine, and the widget listing users with entries in their User Block-/Welcomelist did not properly encode the e-mail address rendered, allowing for XSS.</p>
-<p><strong>Fixed packages:</strong> proxmox-widget-toolkit &gt;= 5.2.24</p>
-<p><em>Set: Proxmox Mail Gateway. Proxmox assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Proxmox Security Advisories (Proxmox Server Solutions GmbH), posted on the Proxmox Support Forum — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

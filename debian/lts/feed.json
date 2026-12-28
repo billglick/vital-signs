@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 connman \u00b7 bookworm \u00b7 CVSS 9.0",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>connman</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5012-1 \u00b7 Issued: December 27, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-32743\">CVE-2025-32743</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-32366\">CVE-2025-32366</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> connman 1.41-3+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>connman</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5012-1 \u00b7 Issued: December 27, 2026</p>\n<p>Two vulnerabilities were discovered in connman, a command-line network manager designed for use on embedded devices, which may result in information disclosure, denial of service or potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-32743\">CVE-2025-32743</a></li>\n<li>CVSS 4.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-32366\">CVE-2025-32366</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> connman 1.41-3+deb12u1 (bookworm)</p>",
   "id": "DLA-5012-1",
   "stream": "DLA",
   "package": "connman",
@@ -28,7 +28,7 @@
   ],
   "worst_cvss": 9.0,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Two vulnerabilities were discovered in connman, a command-line network manager designed for use on embedded devices, which may result in information disclosure, denial of service or potentially the execution of arbitrary code.\n\nCVE-2025-32366\n\nparse_rr in dnsproxy.c has a memcpy length that depends on an RR RDLENGTH value, without a check for whether the sum of the current position and the length exceeds the maximum. Consequently, the length may be larger than the amount of remaining packet data, and values of stack memory locations may be sent over the network in a response.\n\nCVE-2025-32743\n\nThe lookup string in ns_resolv in dnsproxy.c can be NULL or an empty string when the TC (Truncated) bit is set in a DNS response. This allows attackers to cause a denial of service (application crash) or possibly execute arbitrary code, because those lookup values lead to incorrect length calculations and incorrect memcpy operations.",
   "cve_total": 2
  },
  {
