@@ -4,7 +4,35 @@
 <title>Ubuntu Unclassified Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose CVEs carry no Ubuntu Security Team priority yet; a notice leaves this set for its priority set as soon as a priority is published for any of its CVEs — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 28 Dec 2026 12:47:46 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:47:47 +0000</lastBuildDate>
+<item>
+<title>Unclassified · vim · jammy</title>
+<link>https://ubuntu.com/security/notices/USN-8171-2</link>
+<guid isPermaLink="false">USN-8171-2</guid>
+<pubDate>Mon, 28 Dec 2026 12:08:49 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>jammy</category>
+<category>pkg:vim</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>vim</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8171-2 · Issued: December 28, 2026</p>
+<p>USN-8171-1 introduced a regression in Vim</p>
+<p><strong>Fixed packages:</strong> vim 2:8.2.3995-1ubuntu2.38 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Unclassified · pillow · jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9064-3</link>
+<guid isPermaLink="false">USN-9064-3</guid>
+<pubDate>Mon, 28 Dec 2026 11:31:56 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>jammy</category>
+<category>pkg:pillow</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>pillow</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9064-3 · Issued: December 28, 2026</p>
+<p>USN-9064-1 introduced a regression in Pillow</p>
+<p><strong>Fixed packages:</strong> pillow 9.0.1-1ubuntu0.8 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Unclassified · php8.1 · jammy</title>
 <link>https://ubuntu.com/security/notices/USN-9888-4</link>
@@ -49,38 +77,6 @@
 <content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>vim</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8101-2 · Issued: December 16, 2026</p>
 <p>USN-8101-1 introduced a regression in Vim.</p>
 <p><strong>Fixed packages:</strong> vim 2:9.1.0016-1ubuntu7.22 (noble), vim 2:8.2.3995-1ubuntu2.37 (jammy)</p>
-<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Unclassified · rsync · noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9222-2</link>
-<guid isPermaLink="false">USN-9222-2</guid>
-<pubDate>Wed, 16 Dec 2026 13:55:47 +0000</pubDate>
-<category>Unclassified</category>
-<category>priority:none</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:rsync</category>
-<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>rsync</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9222-2 · Issued: December 16, 2026</p>
-<p>USN-9222-1 introduced a regression in rsync</p>
-<p><strong>Fixed packages:</strong> rsync 3.2.8-0ubuntu0.24.04.2 (noble), rsync 3.2.8-0ubuntu0.22.04.2 (jammy)</p>
-<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Unclassified · hplip · stonking, resolute, noble, jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9037-3</link>
-<guid isPermaLink="false">USN-9037-3</guid>
-<pubDate>Wed, 16 Dec 2026 12:48:39 +0000</pubDate>
-<category>Unclassified</category>
-<category>priority:none</category>
-<category>stonking</category>
-<category>resolute</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:hplip</category>
-<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>hplip</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9037-3 · Issued: December 16, 2026</p>
-<p>USN-9037-1 introduced a regression in HPLIP</p>
-<p><strong>Fixed packages:</strong> hplip 3.24.4+dfsg0-0ubuntu10.4 (stonking), hplip 3.24.4+dfsg0-0ubuntu8.5 (resolute), hplip 3.23.12+dfsg0-0ubuntu5.5 (noble), hplip 3.21.12+dfsg0-1ubuntu0.5 (jammy)</p>
 <p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

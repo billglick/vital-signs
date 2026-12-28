@@ -1,5 +1,44 @@
 [
  {
+  "title": "Medium \u00b7 sudo \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.0",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>sudo</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9928-1 \u00b7 Issued: December 28, 2026</p>\n<p>Sudo could be made to crash or run programs as an administrator.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155025\">CVE-2026-155025</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155918\">CVE-2026-155918</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> sudo 1.9.17p2-7ubuntu5.2 (stonking), sudo 1.9.17p2-1ubuntu3.4 (resolute), sudo 1.9.15p5-3ubuntu5.24.04.6 (noble), sudo 1.9.9-1ubuntu2.9 (jammy)</p>",
+  "id": "USN-9928-1",
+  "package": "sudo",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "sudo 1.9.17p2-7ubuntu5.2 (stonking)",
+   "sudo 1.9.17p2-1ubuntu3.4 (resolute)",
+   "sudo 1.9.15p5-3ubuntu5.24.04.6 (noble)",
+   "sudo 1.9.9-1ubuntu2.9 (jammy)"
+  ],
+  "date": "2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 10:30:27 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9928-1",
+  "cves": [
+   {
+    "id": "CVE-2026-155025",
+    "priority": "medium",
+    "cvss": 7.0
+   },
+   {
+    "id": "CVE-2026-155918",
+    "priority": "medium",
+    "cvss": 7.0
+   }
+  ],
+  "worst_cvss": 7.0,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Sudo could be made to crash or run programs as an administrator.",
+  "cve_total": 2
+ },
+ {
   "title": "Medium \u00b7 expat \u00b7 resolute, noble, jammy \u00b7 CVSS 8.2",
   "body_html": "<p><strong>Medium</strong> security update for <strong>expat</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9925-1 \u00b7 Issued: December 24, 2026</p>\n<p>Expat could be made to crash if it received specially crafted input.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154165\">CVE-2026-154165</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> expat 2.7.4-1ubuntu0.6 (resolute), expat 2.6.1-2ubuntu0.10 (noble), expat 2.4.7-1ubuntu0.14 (jammy)</p>",
   "id": "USN-9925-1",

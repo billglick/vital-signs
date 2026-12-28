@@ -1,5 +1,49 @@
 [
  {
+  "title": "Unclassified \u00b7 vim \u00b7 jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>vim</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-8171-2 \u00b7 Issued: December 28, 2026</p>\n<p>USN-8171-1 introduced a regression in Vim</p>\n<p><strong>Fixed packages:</strong> vim 2:8.2.3995-1ubuntu2.38 (jammy)</p>",
+  "id": "USN-8171-2",
+  "package": "vim",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "vim 2:8.2.3995-1ubuntu2.38 (jammy)"
+  ],
+  "date": "2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 12:08:49 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-8171-2",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-8171-1 introduced a regression in Vim",
+  "cve_total": 0
+ },
+ {
+  "title": "Unclassified \u00b7 pillow \u00b7 jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>pillow</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9064-3 \u00b7 Issued: December 28, 2026</p>\n<p>USN-9064-1 introduced a regression in Pillow</p>\n<p><strong>Fixed packages:</strong> pillow 9.0.1-1ubuntu0.8 (jammy)</p>",
+  "id": "USN-9064-3",
+  "package": "pillow",
+  "releases": [
+   "jammy"
+  ],
+  "release_label": "Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "pillow 9.0.1-1ubuntu0.8 (jammy)"
+  ],
+  "date": "2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 11:31:56 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9064-3",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "USN-9064-1 introduced a regression in Pillow",
+  "cve_total": 0
+ },
+ {
   "title": "Unclassified \u00b7 php8.1 \u00b7 jammy",
   "body_html": "<p><strong>Unclassified</strong> security update for <strong>php8.1</strong> \u2014 Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9888-4 \u00b7 Issued: December 28, 2026</p>\n<p>USN-9888-1 introduced a regression in PHP</p>\n<p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.32 (jammy)</p>",
   "id": "USN-9888-4",
