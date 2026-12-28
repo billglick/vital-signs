@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 condor \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>condor</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6734-1 \u00b7 Issued: December 28, 2026</p>\n<p><strong>Fixed packages:</strong> condor 23.9.6+dfsg-2.1+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>condor</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6734-1 \u00b7 Issued: December 28, 2026</p>\n<p>Multiple security vulnerabilities were discovered in HTCondor, a distributed workload management system, which could result in impersonation attacks, denial of service or privilege escalation.</p>\n<p><strong>Fixed packages:</strong> condor 23.9.6+dfsg-2.1+deb13u1 (trixie)</p>",
   "id": "DSA-6734-1",
   "stream": "DSA",
   "package": "condor",
@@ -19,7 +19,7 @@
   "cves": [],
   "worst_cvss": null,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple security vulnerabilities were discovered in HTCondor, a distributed workload management system, which could result in impersonation attacks, denial of service or privilege escalation.",
   "cve_total": 0
  },
  {
