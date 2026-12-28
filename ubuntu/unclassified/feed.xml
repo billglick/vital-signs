@@ -4,7 +4,21 @@
 <title>Ubuntu Unclassified Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose CVEs carry no Ubuntu Security Team priority yet; a notice leaves this set for its priority set as soon as a priority is published for any of its CVEs — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Mon, 28 Dec 2026 11:47:49 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:47:46 +0000</lastBuildDate>
+<item>
+<title>Unclassified · php8.1 · jammy</title>
+<link>https://ubuntu.com/security/notices/USN-9888-4</link>
+<guid isPermaLink="false">USN-9888-4</guid>
+<pubDate>Mon, 28 Dec 2026 11:03:33 +0000</pubDate>
+<category>Unclassified</category>
+<category>priority:none</category>
+<category>jammy</category>
+<category>pkg:php8.1</category>
+<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>php8.1</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9888-4 · Issued: December 28, 2026</p>
+<p>USN-9888-1 introduced a regression in PHP</p>
+<p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.32 (jammy)</p>
+<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Unclassified · anacron · stonking</title>
 <link>https://ubuntu.com/security/notices/USN-9926-1</link>
@@ -67,20 +81,6 @@
 <content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>hplip</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9037-3 · Issued: December 16, 2026</p>
 <p>USN-9037-1 introduced a regression in HPLIP</p>
 <p><strong>Fixed packages:</strong> hplip 3.24.4+dfsg0-0ubuntu10.4 (stonking), hplip 3.24.4+dfsg0-0ubuntu8.5 (resolute), hplip 3.23.12+dfsg0-0ubuntu5.5 (noble), hplip 3.21.12+dfsg0-1ubuntu0.5 (jammy)</p>
-<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Unclassified · python-certbot · stonking</title>
-<link>https://ubuntu.com/security/notices/USN-9809-2</link>
-<guid isPermaLink="false">USN-9809-2</guid>
-<pubDate>Wed, 16 Dec 2026 12:41:11 +0000</pubDate>
-<category>Unclassified</category>
-<category>priority:none</category>
-<category>stonking</category>
-<category>pkg:python-certbot</category>
-<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>python-certbot</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-9809-2 · Issued: December 16, 2026</p>
-<p>The default ECDSA curve type was changed to P-384.</p>
-<p><strong>Fixed packages:</strong> python-certbot 5.5.0-2ubuntu0.1 (stonking)</p>
 <p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

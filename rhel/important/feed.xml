@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 11:47:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:47:25 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -1181,26 +1181,6 @@
 <li>CVSS 7.9 · CVE-2026-119614 — criu: criu: external mount key delimiter injection allows host path bind-mount on restore</li>
 </ul>
 <p><strong>Fixed packages:</strong> criu 4.2-10.el10_3</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · kernel · RHEL 9.8 EUS · CVSS 9.1</title>
-<link>https://access.redhat.com/errata/RHSA-2026:120197</link>
-<guid isPermaLink="false">RHSA-2026:120197</guid>
-<pubDate>Mon, 21 Dec 2026 12:37:30 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>pkg:kernel</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>kernel</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support.<br/>Advisory: RHSA-2026:120197 · Issued: December 21, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 9.1 · CVE-2026-80789 — kernel: nvmet-tcp: bound SGL data length before allocating command buffers</li>
-<li>CVSS 7.8 · CVE-2026-90049 — kernel: net: skbuff: don&#x27;t skb_tx_error() the source skb in skb_zerocopy()</li>
-<li>CVSS 7.8 · CVE-2026-90435 — kernel: RDMA/mlx5: Fix integer overflow of user QP buffer size</li>
-<li>CVSS 7.8 · CVE-2026-143113 — kernel: kernel: Out-of-bounds write via malformed RSA CRT key parameters in CAAM driver</li>
-<li>CVSS 7.8 · CVE-2026-143204 — kernel: kernel: Denial of service via invalid TCP socket state transitions</li>
-</ul>
-<p class="cve-more">…and 22 more CVEs</p>
-<p><strong>Fixed packages:</strong> kernel 5.14.0-687.77.1.el9_8</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
