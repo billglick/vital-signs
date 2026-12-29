@@ -1,5 +1,72 @@
 [
  {
+  "title": "Latest \u00b7 pound \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>pound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6737-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>Fixed packages:</strong> pound 4.16-3+deb13u1 (trixie)</p>",
+  "id": "DSA-6737-1",
+  "stream": "DSA",
+  "package": "pound",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.16-3+deb13u1"
+  },
+  "fixed_packages": [
+   "pound 4.16-3+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6737-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 0
+ },
+ {
+  "title": "Latest \u00b7 xen \u00b7 trixie \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>xen</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6736-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119786\">CVE-2026-119786</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119787\">CVE-2026-119787</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142562\">CVE-2026-142562</a></li>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142565\">CVE-2026-142565</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142560\">CVE-2026-142560</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 16 more CVEs</p>\n<p><strong>Fixed packages:</strong> xen 4.20.5+48-g22126b6311-0+deb13u1 (trixie)</p>",
+  "id": "DSA-6736-1",
+  "stream": "DSA",
+  "package": "xen",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.20.5+48-g22126b6311-0+deb13u1"
+  },
+  "fixed_packages": [
+   "xen 4.20.5+48-g22126b6311-0+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6736-1",
+  "cves": [
+   {
+    "id": "CVE-2026-119786",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-119787",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-142562",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-142565",
+    "cvss": 9.1
+   },
+   {
+    "id": "CVE-2026-142560",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 9.8,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 21
+ },
+ {
   "title": "Latest \u00b7 mariadb \u00b7 trixie \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Latest</strong> security update for <strong>mariadb</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6735-1 \u00b7 Issued: December 28, 2026</p>\n<p>Several vulnerabilities have been discovered in the MariaDB database server, which could result in (post authentication) remote code execution, server takeover via replication component, or denial of service.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101679\">CVE-2026-101679</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101796\">CVE-2026-101796</a></li>\n<li>CVSS 7.4 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101775\">CVE-2026-101775</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101608\">CVE-2026-101608</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-101725\">CVE-2026-101725</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 8 more CVEs</p>\n<p><strong>Fixed packages:</strong> mariadb 1:11.8.10+ds-0+deb13u1 (trixie)</p>",
   "id": "DSA-6735-1",

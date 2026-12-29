@@ -4,7 +4,41 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 29 Dec 2026 10:47:34 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:47:44 +0000</lastBuildDate>
+<item>
+<title>Latest · pound · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6737-1</link>
+<guid isPermaLink="false">DSA-6737-1</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:pound</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>pound</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6737-1 · Issued: December 29, 2026</p>
+<p><strong>Fixed packages:</strong> pound 4.16-3+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · xen · trixie · CVSS 9.8</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6736-1</link>
+<guid isPermaLink="false">DSA-6736-1</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:xen</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>xen</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6736-1 · Issued: December 29, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-119786</li>
+<li>CVSS 9.8 · CVE-2026-119787</li>
+<li>CVSS 9.8 · CVE-2026-142562</li>
+<li>CVSS 9.1 · CVE-2026-142565</li>
+<li>CVSS 7.5 · CVE-2026-142560</li>
+</ul>
+<p class="cve-more">…and 16 more CVEs</p>
+<p><strong>Fixed packages:</strong> xen 4.20.5+48-g22126b6311-0+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · mariadb · trixie · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6735-1</link>
