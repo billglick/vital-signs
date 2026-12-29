@@ -1,5 +1,33 @@
 [
  {
+  "title": "Latest \u00b7 exim4 \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>exim4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6738-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-161324\">CVE-2026-161324</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u8 (trixie)</p>",
+  "id": "DSA-6738-1",
+  "stream": "DSA",
+  "package": "exim4",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "4.98.2-1+deb13u8"
+  },
+  "fixed_packages": [
+   "exim4 4.98.2-1+deb13u8 (trixie)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6738-1",
+  "cves": [
+   {
+    "id": "CVE-2026-161324",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 1
+ },
+ {
   "title": "Latest \u00b7 pound \u00b7 trixie",
   "body_html": "<p><strong>Latest</strong> security update for <strong>pound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6737-1 \u00b7 Issued: December 29, 2026</p>\n<p>Two security vulnerabilities were discovered in Pound, a reverse proxy, load balancer and HTTPS front-end for Web servers, which could result in a BasicAuth bypass or incomplete enforcement of TrustedIP restrictions.</p>\n<p><strong>Fixed packages:</strong> pound 4.16-3+deb13u1 (trixie)</p>",
   "id": "DSA-6737-1",

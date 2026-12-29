@@ -4,7 +4,23 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 29 Dec 2026 20:47:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:47:39 +0000</lastBuildDate>
+<item>
+<title>Latest · exim4 · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6738-1</link>
+<guid isPermaLink="false">DSA-6738-1</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:exim4</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>exim4</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6738-1 · Issued: December 29, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-161324</li>
+</ul>
+<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u8 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · pound · trixie</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6737-1</link>
