@@ -1,5 +1,69 @@
 [
  {
+  "title": "Medium \u00b7 jpeg-xl \u00b7 stonking, resolute, noble",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>jpeg-xl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9931-1 \u00b7 Issued: December 29, 2026</p>\n<p>libjxl could crash or run programs when processing a specially crafted image.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-158231\">CVE-2026-158231</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> jpeg-xl 0.11.2-5.1ubuntu1.2 (stonking), jpeg-xl 0.11.1-6ubuntu4.5 (resolute), jpeg-xl 0.7.0-10.2ubuntu6.1+esm2 (noble)</p>",
+  "id": "USN-9931-1",
+  "package": "jpeg-xl",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "jpeg-xl 0.11.2-5.1ubuntu1.2 (stonking)",
+   "jpeg-xl 0.11.1-6ubuntu4.5 (resolute)",
+   "jpeg-xl 0.7.0-10.2ubuntu6.1+esm2 (noble)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 05:16:56 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9931-1",
+  "cves": [
+   {
+    "id": "CVE-2026-158231",
+    "priority": "medium",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "libjxl could crash or run programs when processing a specially crafted image.",
+  "cve_total": 1
+ },
+ {
+  "title": "Medium \u00b7 rsyslog \u00b7 resolute, noble, jammy \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>rsyslog</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9930-1 \u00b7 Issued: December 29, 2026</p>\n<p>rsyslog could be made to overwrite files.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151656\">CVE-2026-151656</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> rsyslog 8.2512.0-1ubuntu4.6 (resolute), rsyslog 8.2312.0-3ubuntu9.8 (noble), rsyslog 8.2112.0-2ubuntu2.9 (jammy)</p>",
+  "id": "USN-9930-1",
+  "package": "rsyslog",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "rsyslog 8.2512.0-1ubuntu4.6 (resolute)",
+   "rsyslog 8.2312.0-3ubuntu9.8 (noble)",
+   "rsyslog 8.2112.0-2ubuntu2.9 (jammy)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 03:03:45 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9930-1",
+  "cves": [
+   {
+    "id": "CVE-2026-151656",
+    "priority": "medium",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "rsyslog could be made to overwrite files.",
+  "cve_total": 1
+ },
+ {
   "title": "Medium \u00b7 sudo \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.0",
   "body_html": "<p><strong>Medium</strong> security update for <strong>sudo</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9928-1 \u00b7 Issued: December 28, 2026</p>\n<p>Sudo could be made to crash or run programs as an administrator.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155025\">CVE-2026-155025</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-155918\">CVE-2026-155918</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> sudo 1.9.17p2-7ubuntu5.2 (stonking), sudo 1.9.17p2-1ubuntu3.4 (resolute), sudo 1.9.15p5-3ubuntu5.24.04.6 (noble), sudo 1.9.9-1ubuntu2.9 (jammy)</p>",
   "id": "USN-9928-1",

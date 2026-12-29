@@ -4,7 +4,45 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Tue, 29 Dec 2026 06:47:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:47:46 +0000</lastBuildDate>
+<item>
+<title>Medium · jpeg-xl · stonking, resolute, noble</title>
+<link>https://ubuntu.com/security/notices/USN-9931-1</link>
+<guid isPermaLink="false">USN-9931-1</guid>
+<pubDate>Tue, 29 Dec 2026 05:16:56 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>pkg:jpeg-xl</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>jpeg-xl</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9931-1 · Issued: December 29, 2026</p>
+<p>libjxl could crash or run programs when processing a specially crafted image.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-158231 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> jpeg-xl 0.11.2-5.1ubuntu1.2 (stonking), jpeg-xl 0.11.1-6ubuntu4.5 (resolute), jpeg-xl 0.7.0-10.2ubuntu6.1+esm2 (noble)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Medium · rsyslog · resolute, noble, jammy · CVSS 7.8</title>
+<link>https://ubuntu.com/security/notices/USN-9930-1</link>
+<guid isPermaLink="false">USN-9930-1</guid>
+<pubDate>Tue, 29 Dec 2026 03:03:45 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:rsyslog</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>rsyslog</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9930-1 · Issued: December 29, 2026</p>
+<p>rsyslog could be made to overwrite files.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.8 · CVE-2026-151656 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> rsyslog 8.2512.0-1ubuntu4.6 (resolute), rsyslog 8.2312.0-3ubuntu9.8 (noble), rsyslog 8.2112.0-2ubuntu2.9 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Medium · sudo · stonking, resolute, noble, jammy · CVSS 7.0</title>
 <link>https://ubuntu.com/security/notices/USN-9928-1</link>
