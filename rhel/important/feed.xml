@@ -4,7 +4,7 @@
 <title>RHEL Important Security Advisories</title>
 <link>https://access.redhat.com/errata/</link>
 <description>Red Hat Enterprise Linux security advisories rated Important (the severity one step below Critical in Red Hat's rating scale), for the latest RHEL releases and supported EUS streams, all packages — enriched with per-CVE descriptions, CVSS scores, fixed package versions. Unofficial filtered view. Source data: Red Hat Security Data (https://access.redhat.com/security/data), licensed under CC BY 4.0; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 29 Dec 2026 15:47:27 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 16:47:29 +0000</lastBuildDate>
 <item>
 <title>Important · kernel live patch (kpatch) · RHEL 9.9 · CVSS 7.8</title>
 <link>https://access.redhat.com/errata/RHSA-2026:122207</link>
@@ -270,64 +270,6 @@
 <li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
 </ul>
 <p><strong>Fixed packages:</strong> nss 3.124.0-8.el9_6</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nss · RHEL 8.10 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:121554</link>
-<guid isPermaLink="false">RHSA-2026:121554</guid>
-<pubDate>Tue, 22 Dec 2026 16:36:06 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 8.10</category>
-<category>pkg:nss</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nss</strong> — Red Hat Enterprise Linux 8.<br/>Advisory: RHSA-2026:121554 · Issued: December 22, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
-</ul>
-<p><strong>Fixed packages:</strong> nss 3.124.0-9.el8_10</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · rust-sequoia-sqv · RHEL 10.0 EUS · CVSS 7.4</title>
-<link>https://access.redhat.com/errata/RHSA-2026:121578</link>
-<guid isPermaLink="false">RHSA-2026:121578</guid>
-<pubDate>Tue, 22 Dec 2026 16:30:51 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 10.0 EUS</category>
-<category>pkg:rust-sequoia-sqv</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>rust-sequoia-sqv</strong> — Red Hat Enterprise Linux 10.0 Extended Update Support.<br/>Advisory: RHSA-2026:121578 · Issued: December 22, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.4 · CVE-2026-42784 — sequoia-openpgp: sequoia-openpgp: Cryptographic integrity compromise via key flag confusion</li>
-</ul>
-<p><strong>Fixed packages:</strong> rust-sequoia-sqv 1.3.0-2.el10_0.1</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · nss · RHEL 9.8 EUS, RHEL 9.9 · CVSS 7.5</title>
-<link>https://access.redhat.com/errata/RHSA-2026:121541</link>
-<guid isPermaLink="false">RHSA-2026:121541</guid>
-<pubDate>Tue, 22 Dec 2026 16:26:41 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.8 EUS</category>
-<category>RHEL 9.9</category>
-<category>pkg:nss</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>nss</strong> — Red Hat Enterprise Linux 9.8 Extended Update Support, Red Hat Enterprise Linux 9.<br/>Advisory: RHSA-2026:121541 · Issued: December 22, 2026</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 7.5 · CVE-2026-149235 — nss: Race condition, use-after-free in the Libraries component in NSS</li>
-</ul>
-<p><strong>Fixed packages:</strong> nss 3.124.0-8.el9_8</p>
-<p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Important · awscli2 · RHEL 9.6 EUS</title>
-<link>https://access.redhat.com/errata/RHSA-2026:121563</link>
-<guid isPermaLink="false">RHSA-2026:121563</guid>
-<pubDate>Tue, 22 Dec 2026 15:53:57 +0000</pubDate>
-<category>Important</category>
-<category>RHEL 9.6 EUS</category>
-<category>pkg:awscli2</category>
-<content:encoded><![CDATA[<p><strong>Important</strong> security update for <strong>awscli2</strong> — Red Hat Enterprise Linux 9.6 Extended Update Support.<br/>Advisory: RHSA-2026:121563 · Issued: December 22, 2026</p>
-<p><strong>Fixed packages:</strong> awscli2 2.15.31-3.el9_6.1</p>
 <p><em>Severity: Important (Red Hat rating). Data: Red Hat Security Data, licensed CC BY 4.0 — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 pound \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>pound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6737-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>Fixed packages:</strong> pound 4.16-3+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>pound</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6737-1 \u00b7 Issued: December 29, 2026</p>\n<p>Two security vulnerabilities were discovered in Pound, a reverse proxy, load balancer and HTTPS front-end for Web servers, which could result in a BasicAuth bypass or incomplete enforcement of TrustedIP restrictions.</p>\n<p><strong>Fixed packages:</strong> pound 4.16-3+deb13u1 (trixie)</p>",
   "id": "DSA-6737-1",
   "stream": "DSA",
   "package": "pound",
@@ -19,12 +19,12 @@
   "cves": [],
   "worst_cvss": null,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Two security vulnerabilities were discovered in Pound, a reverse proxy, load balancer and HTTPS front-end for Web servers, which could result in a BasicAuth bypass or incomplete enforcement of TrustedIP restrictions.",
   "cve_total": 0
  },
  {
   "title": "Latest \u00b7 xen \u00b7 trixie \u00b7 CVSS 9.8",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>xen</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6736-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119786\">CVE-2026-119786</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119787\">CVE-2026-119787</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142562\">CVE-2026-142562</a></li>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142565\">CVE-2026-142565</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142560\">CVE-2026-142560</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 16 more CVEs</p>\n<p><strong>Fixed packages:</strong> xen 4.20.5+48-g22126b6311-0+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>xen</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6736-1 \u00b7 Issued: December 29, 2026</p>\n<p>Multiple vulnerabilities have been discovered in the Xen hypervisor, which could result in privilege escalation, denial of service or information disclosure.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119786\">CVE-2026-119786</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119787\">CVE-2026-119787</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142562\">CVE-2026-142562</a></li>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142565\">CVE-2026-142565</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142560\">CVE-2026-142560</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 16 more CVEs</p>\n<p><strong>Fixed packages:</strong> xen 4.20.5+48-g22126b6311-0+deb13u1 (trixie)</p>",
   "id": "DSA-6736-1",
   "stream": "DSA",
   "package": "xen",
@@ -63,7 +63,7 @@
   ],
   "worst_cvss": 9.8,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Multiple vulnerabilities have been discovered in the Xen hypervisor, which could result in privilege escalation, denial of service or information disclosure.",
   "cve_total": 21
  },
  {

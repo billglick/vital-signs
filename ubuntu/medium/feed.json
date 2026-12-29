@@ -1,5 +1,76 @@
 [
  {
+  "title": "Medium \u00b7 sqlite3 \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>sqlite3</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9927-1 \u00b7 Issued: December 29, 2026</p>\n<p>Several security issues were fixed in SQLite.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154739\">CVE-2026-154739</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154740\">CVE-2026-154740</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> sqlite3 3.53.4-2ubuntu0.2 (stonking), sqlite3 3.46.1-9ubuntu0.7 (resolute), sqlite3 3.45.1-1ubuntu2.15 (noble), sqlite3 3.37.2-2ubuntu0.13 (jammy)</p>",
+  "id": "USN-9927-1",
+  "package": "sqlite3",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "sqlite3 3.53.4-2ubuntu0.2 (stonking)",
+   "sqlite3 3.46.1-9ubuntu0.7 (resolute)",
+   "sqlite3 3.45.1-1ubuntu2.15 (noble)",
+   "sqlite3 3.37.2-2ubuntu0.13 (jammy)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 12:31:46 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9927-1",
+  "cves": [
+   {
+    "id": "CVE-2026-154739",
+    "priority": "medium",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-154740",
+    "priority": "medium",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Several security issues were fixed in SQLite.",
+  "cve_total": 2
+ },
+ {
+  "title": "Medium \u00b7 condor \u00b7 stonking, resolute, noble \u00b7 CVSS 8.1",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>condor</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9933-1 \u00b7 Issued: December 29, 2026</p>\n<p>Several security issues were fixed in HTCondor.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-30093\">CVE-2025-30093</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> condor 25.12.2+dfsg-1ubuntu0.1 (stonking), condor 25.6.1+dfsg-1ubuntu0.1 (resolute), condor 23.4.0+dfsg-1ubuntu4.2 (noble)</p>",
+  "id": "USN-9933-1",
+  "package": "condor",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "condor 25.12.2+dfsg-1ubuntu0.1 (stonking)",
+   "condor 25.6.1+dfsg-1ubuntu0.1 (resolute)",
+   "condor 23.4.0+dfsg-1ubuntu4.2 (noble)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 12:02:10 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9933-1",
+  "cves": [
+   {
+    "id": "CVE-2025-30093",
+    "priority": "medium",
+    "cvss": 8.1
+   }
+  ],
+  "worst_cvss": 8.1,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Several security issues were fixed in HTCondor.",
+  "cve_total": 1
+ },
+ {
   "title": "Medium \u00b7 charls \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.5",
   "body_html": "<p><strong>Medium</strong> security update for <strong>charls</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9932-1 \u00b7 Issued: December 29, 2026</p>\n<p>CharLS could expose sensitive information if it processed a specially crafted image.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-160089\">CVE-2026-160089</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> charls 2.4.2-2ubuntu0.26.10.1 (stonking), charls 2.4.2-2ubuntu0.26.04.1 (resolute), charls 2.4.2-2ubuntu0.24.04.1~esm1 (noble), charls 2.3.4-1ubuntu0.1~esm1 (jammy)</p>",
   "id": "USN-9932-1",
