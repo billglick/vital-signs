@@ -4,7 +4,27 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Tue, 29 Dec 2026 08:47:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:47:44 +0000</lastBuildDate>
+<item>
+<title>Medium · charls · stonking, resolute, noble, jammy · CVSS 7.5</title>
+<link>https://ubuntu.com/security/notices/USN-9932-1</link>
+<guid isPermaLink="false">USN-9932-1</guid>
+<pubDate>Tue, 29 Dec 2026 07:45:39 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>stonking</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:charls</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>charls</strong> — Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9932-1 · Issued: December 29, 2026</p>
+<p>CharLS could expose sensitive information if it processed a specially crafted image.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 7.5 · CVE-2026-160089 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> charls 2.4.2-2ubuntu0.26.10.1 (stonking), charls 2.4.2-2ubuntu0.26.04.1 (resolute), charls 2.4.2-2ubuntu0.24.04.1~esm1 (noble), charls 2.3.4-1ubuntu0.1~esm1 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Medium · jpeg-xl · stonking, resolute, noble</title>
 <link>https://ubuntu.com/security/notices/USN-9931-1</link>

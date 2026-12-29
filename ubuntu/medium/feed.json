@@ -1,5 +1,39 @@
 [
  {
+  "title": "Medium \u00b7 charls \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>charls</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9932-1 \u00b7 Issued: December 29, 2026</p>\n<p>CharLS could expose sensitive information if it processed a specially crafted image.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-160089\">CVE-2026-160089</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> charls 2.4.2-2ubuntu0.26.10.1 (stonking), charls 2.4.2-2ubuntu0.26.04.1 (resolute), charls 2.4.2-2ubuntu0.24.04.1~esm1 (noble), charls 2.3.4-1ubuntu0.1~esm1 (jammy)</p>",
+  "id": "USN-9932-1",
+  "package": "charls",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "charls 2.4.2-2ubuntu0.26.10.1 (stonking)",
+   "charls 2.4.2-2ubuntu0.26.04.1 (resolute)",
+   "charls 2.4.2-2ubuntu0.24.04.1~esm1 (noble)",
+   "charls 2.3.4-1ubuntu0.1~esm1 (jammy)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 07:45:39 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9932-1",
+  "cves": [
+   {
+    "id": "CVE-2026-160089",
+    "priority": "medium",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 7.5,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "CharLS could expose sensitive information if it processed a specially crafted image.",
+  "cve_total": 1
+ },
+ {
   "title": "Medium \u00b7 jpeg-xl \u00b7 stonking, resolute, noble",
   "body_html": "<p><strong>Medium</strong> security update for <strong>jpeg-xl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9931-1 \u00b7 Issued: December 29, 2026</p>\n<p>libjxl could crash or run programs when processing a specially crafted image.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-158231\">CVE-2026-158231</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> jpeg-xl 0.11.2-5.1ubuntu1.2 (stonking), jpeg-xl 0.11.1-6ubuntu4.5 (resolute), jpeg-xl 0.7.0-10.2ubuntu6.1+esm2 (noble)</p>",
   "id": "USN-9931-1",
