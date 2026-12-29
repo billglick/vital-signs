@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 23:47:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:47:41 +0000</lastBuildDate>
 <item>
 <title>Latest · mariadb · trixie · CVSS 7.5</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6735-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:mariadb</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>mariadb</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6735-1 · Issued: December 28, 2026</p>
+<p>Several vulnerabilities have been discovered in the MariaDB database server, which could result in (post authentication) remote code execution, server takeover via replication component, or denial of service.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 7.5 · CVE-2026-101679</li>
 <li>CVSS 7.5 · CVE-2026-101796</li>
@@ -106,50 +107,6 @@
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>sudo</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6727-2 · Issued: December 23, 2026</p>
 <p>Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.</p>
 <p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u9 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · lemonldap-ng · trixie</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6730-1</link>
-<guid isPermaLink="false">DSA-6730-1</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:lemonldap-ng</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>lemonldap-ng</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6730-1 · Issued: December 22, 2026</p>
-<p>Multiple vulnerabilities were discovered in LemonLDAP::NG, a Web-SSO system, which may result in authentication bypass, privilege escalation, information disclosure, cross-site scripting, server-side request forgery or denial of service.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-129497</li>
-<li>CVE-2026-129498</li>
-<li>CVE-2026-129499</li>
-<li>CVE-2026-135672</li>
-<li>CVE-2026-135680</li>
-</ul>
-<p class="cve-more">…and 12 more CVEs</p>
-<p><strong>Fixed packages:</strong> lemonldap-ng 2.21.2+ds-1+deb13u6 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · mediawiki · trixie · CVSS 8.7</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6729-1</link>
-<guid isPermaLink="false">DSA-6729-1</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:mediawiki</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>mediawiki</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6729-1 · Issued: December 22, 2026</p>
-<p>Multiple security issues were discovered in MediaWiki, a website engine for collaborative work, which could result in information disclosure, clickjacking, open redirects, authorisation bypass, cross-site scripting or denial of service.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 8.7 · CVE-2026-151292</li>
-<li>CVSS 8.5 · CVE-2026-151291</li>
-<li>CVSS 6.9 · CVE-2026-151261</li>
-<li>CVSS 6.9 · CVE-2026-151265</li>
-<li>CVSS 6.9 · CVE-2026-151274</li>
-</ul>
-<p class="cve-more">…and 13 more CVEs</p>
-<p><strong>Fixed packages:</strong> mediawiki 1:1.43.14+dfsg-1~deb13u1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

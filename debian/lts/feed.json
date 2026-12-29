@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 imagemagick \u00b7 bookworm \u00b7 CVSS 8.2",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>imagemagick</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5015-1 \u00b7 Issued: December 28, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140364\">CVE-2026-140364</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140370\">CVE-2026-140370</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140373\">CVE-2026-140373</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140360\">CVE-2026-140360</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140374\">CVE-2026-140374</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 18 more CVEs</p>\n<p><strong>Fixed packages:</strong> imagemagick 8:6.9.11.60+dfsg-1.6+deb12u17 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>imagemagick</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5015-1 \u00b7 Issued: December 28, 2026</p>\n<p>Multiple security vulnerabilities were discovered in imagemagick, a software suite used for editing and manipulating digital images, which could lead to denial of service, information disclosure or potentially arbitrary code execution if malformed images are processed.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140364\">CVE-2026-140364</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140370\">CVE-2026-140370</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140373\">CVE-2026-140373</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140360\">CVE-2026-140360</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140374\">CVE-2026-140374</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 18 more CVEs</p>\n<p><strong>Fixed packages:</strong> imagemagick 8:6.9.11.60+dfsg-1.6+deb12u17 (bookworm)</p>",
   "id": "DLA-5015-1",
   "stream": "DLA",
   "package": "imagemagick",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 8.2,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple security vulnerabilities were discovered in imagemagick, a software suite used for editing and manipulating digital images, which could lead to denial of service, information disclosure or potentially arbitrary code execution if malformed images are processed.",
   "cve_total": 23
  },
  {
