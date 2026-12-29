@@ -1,5 +1,29 @@
 [
  {
+  "title": "Unclassified \u00b7 ukui-control-center \u00b7 resolute, noble",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>ukui-control-center</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9935-1 \u00b7 Issued: December 29, 2026</p>\n<p>UKUI Control Center could be made to run programs as an administrator.</p>\n<p><strong>Fixed packages:</strong> ukui-control-center 4.20.0.1-0ubuntu2.1 (resolute), ukui-control-center 3.22.1.28-1ubuntu0.1 (noble)</p>",
+  "id": "USN-9935-1",
+  "package": "ukui-control-center",
+  "releases": [
+   "resolute",
+   "noble"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble)",
+  "fixed_packages": [
+   "ukui-control-center 4.20.0.1-0ubuntu2.1 (resolute)",
+   "ukui-control-center 3.22.1.28-1ubuntu0.1 (noble)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 17:27:40 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9935-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "UKUI Control Center could be made to run programs as an administrator.",
+  "cve_total": 0
+ },
+ {
   "title": "Unclassified \u00b7 curl \u00b7 noble, jammy",
   "body_html": "<p><strong>Unclassified</strong> security update for <strong>curl</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9929-1 \u00b7 Issued: December 28, 2026</p>\n<p>USN-8670-2 and USN-8487-1 introduced regressions in curl.</p>\n<p><strong>Fixed packages:</strong> curl 8.5.0-2ubuntu10.18 (noble), curl 7.81.0-1ubuntu1.33 (jammy)</p>",
   "id": "USN-9929-1",
