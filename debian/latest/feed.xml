@@ -4,9 +4,9 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 22:47:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:47:52 +0000</lastBuildDate>
 <item>
-<title>Latest · activemq · trixie</title>
+<title>Latest · activemq · trixie · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6742-1</link>
 <guid isPermaLink="false">DSA-6742-1</guid>
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
@@ -16,11 +16,11 @@
 <category>pkg:activemq</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>activemq</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6742-1 · Issued: December 30, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2025-66168</li>
-<li>CVE-2026-33227</li>
-<li>CVE-2026-39304</li>
-<li>CVE-2026-46605</li>
-<li>CVE-2026-49270</li>
+<li>CVSS 8.8 · CVE-2025-66168</li>
+<li>CVSS 7.5 · CVE-2026-39304</li>
+<li>CVSS 7.5 · CVE-2026-49432</li>
+<li>CVSS 7.5 · CVE-2026-49434</li>
+<li>CVSS 7.5 · CVE-2026-50734</li>
 </ul>
 <p class="cve-more">…and 12 more CVEs</p>
 <p><strong>Fixed packages:</strong> activemq 5.17.6+dfsg-2+deb13u1 (trixie)</p>
