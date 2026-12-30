@@ -1,5 +1,49 @@
 [
  {
+  "title": "Latest \u00b7 linux \u00b7 trixie \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>linux</strong> \u2014 Debian (trixie).<br/>Advisory: DSA-6739-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89637\">CVE-2026-89637</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139120\">CVE-2026-139120</a></li>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146029\">CVE-2026-146029</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146275\">CVE-2026-146275</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146330\">CVE-2026-146330</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 431 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.12.123-1 (trixie)</p>",
+  "id": "DSA-6739-1",
+  "stream": "DSA",
+  "package": "linux",
+  "release": "trixie",
+  "release_label": "Debian (trixie)",
+  "releases": {
+   "trixie": "6.12.123-1"
+  },
+  "fixed_packages": [
+   "linux 6.12.123-1 (trixie)"
+  ],
+  "date": "2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6739-1",
+  "cves": [
+   {
+    "id": "CVE-2026-89637",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-139120",
+    "cvss": 9.8
+   },
+   {
+    "id": "CVE-2026-146029",
+    "cvss": 9.1
+   },
+   {
+    "id": "CVE-2026-146275",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-146330",
+    "cvss": 8.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 436
+ },
+ {
   "title": "Latest \u00b7 exim4 \u00b7 trixie \u00b7 CVSS 5.9",
   "body_html": "<p><strong>Latest</strong> security update for <strong>exim4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6738-1 \u00b7 Issued: December 29, 2026</p>\n<p>Several vulnerabilities were discovered in the Exim mail transport agent, which could result in denial of service or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-161324\">CVE-2026-161324</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u8 (trixie)</p>",
   "id": "DSA-6738-1",
