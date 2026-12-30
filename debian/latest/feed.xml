@@ -4,7 +4,7 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Tue, 29 Dec 2026 23:47:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:47:41 +0000</lastBuildDate>
 <item>
 <title>Latest · exim4 · trixie · CVSS 5.9</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6738-1</link>
@@ -15,6 +15,7 @@
 <category>trixie</category>
 <category>pkg:exim4</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>exim4</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6738-1 · Issued: December 29, 2026</p>
+<p>Several vulnerabilities were discovered in the Exim mail transport agent, which could result in denial of service or privilege escalation.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 5.9 · CVE-2026-161324</li>
 </ul>
@@ -131,34 +132,6 @@
 <li>CVSS 5.9 · CVE-2026-158614</li>
 </ul>
 <p><strong>Fixed packages:</strong> haproxy 3.0.11-1+deb13u6 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · spip · trixie</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6731-1</link>
-<guid isPermaLink="false">DSA-6731-1</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:spip</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>spip</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6731-1 · Issued: December 23, 2026</p>
-<p>Several vulnerabilities were discovered in SPIP, a website engine for publishing, which could result in cross-site scripting, server-side request forgery, cross-site request forgery, cache poisoning, deserialization of untrusted data and command injection.</p>
-<p><strong>Fixed packages:</strong> spip 4.4.34+dfsg-0+deb13u1 (trixie)</p>
-<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Latest · sudo · trixie</title>
-<link>https://security-tracker.debian.org/tracker/DSA-6727-2</link>
-<guid isPermaLink="false">DSA-6727-2</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<category>Latest</category>
-<category>DSA</category>
-<category>trixie</category>
-<category>pkg:sudo</category>
-<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>sudo</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6727-2 · Issued: December 23, 2026</p>
-<p>Multiple vulnerabilities were fixed in sudo, a program designed to provide limited super user privileges to specific users.</p>
-<p><strong>Fixed packages:</strong> sudo 1.9.16p2-3+deb13u9 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

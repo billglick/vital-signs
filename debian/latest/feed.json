@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 exim4 \u00b7 trixie \u00b7 CVSS 5.9",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>exim4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6738-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-161324\">CVE-2026-161324</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u8 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>exim4</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6738-1 \u00b7 Issued: December 29, 2026</p>\n<p>Several vulnerabilities were discovered in the Exim mail transport agent, which could result in denial of service or privilege escalation.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 5.9 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-161324\">CVE-2026-161324</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> exim4 4.98.2-1+deb13u8 (trixie)</p>",
   "id": "DSA-6738-1",
   "stream": "DSA",
   "package": "exim4",
@@ -24,7 +24,7 @@
   ],
   "worst_cvss": 5.9,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Several vulnerabilities were discovered in the Exim mail transport agent, which could result in denial of service or privilege escalation.",
   "cve_total": 1
  },
  {

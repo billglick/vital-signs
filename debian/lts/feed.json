@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 samba \u00b7 bookworm \u00b7 CVSS 8.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>samba</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5016-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-58221\">CVE-2026-58221</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-58222\">CVE-2026-58222</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-110538\">CVE-2026-110538</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135115\">CVE-2026-135115</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 23 more CVEs</p>\n<p><strong>Fixed packages:</strong> samba 2:4.17.12+dfsg-0+deb12u5 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>samba</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5016-1 \u00b7 Issued: December 30, 2026</p>\n<p>Several vulnerabilities were discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which could result in denial of service, information disclosure, SMB session takeover, privilege escalation, domain takeover or arbitrary code execution.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-58221\">CVE-2026-58221</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-58222\">CVE-2026-58222</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-110538\">CVE-2026-110538</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-135115\">CVE-2026-135115</a></li>\n<li>CVSS 8.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120972\">CVE-2026-120972</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 23 more CVEs</p>\n<p><strong>Fixed packages:</strong> samba 2:4.17.12+dfsg-0+deb12u5 (bookworm)</p>",
   "id": "DLA-5016-1",
   "stream": "DLA",
   "package": "samba",
@@ -40,8 +40,36 @@
   ],
   "worst_cvss": 8.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Several vulnerabilities were discovered in Samba, a SMB/CIFS file, print, and login server for Unix, which could result in denial of service, information disclosure, SMB session takeover, privilege escalation, domain takeover or arbitrary code execution.\n\nTo fix CVE-2026-126983, support for AES-128-GMAC SMB signing has been removed, as in upstream Samba and Debian 13. Signed SMB 3.1.1 connections now use AES-128-CMAC instead and can be noticeably slower on fast networks. If \"server smb3 signing algorithms\" or \"client smb3 signing algorithms\" in smb.conf lists only AES-128-GMAC, SMB2 and SMB3 connections will fail until the setting is removed or AES-128-CMAC is added to it. The setting \"-AES-128-GMAC\", recommended by the upstream advisory, is harmless and can be kept.\n\nIf pam_winbind is configured to create home directories (mkhomedir), make sure that their paths (e.g. \"template homedir\") do not end with a slash. Otherwise, a new home directory can be left owned by root if its parent directory does not exist yet.",
   "cve_total": 28
+ },
+ {
+  "title": "LTS \u00b7 ruby-mustache \u00b7 bookworm \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>ruby-mustache</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5017-1 \u00b7 Issued: December 29, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-130001\">CVE-2026-130001</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ruby-mustache 1.1.1-2+deb12u1 (bookworm)</p>",
+  "id": "DLA-5017-1",
+  "stream": "DLA",
+  "package": "ruby-mustache",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.1.1-2+deb12u1"
+  },
+  "fixed_packages": [
+   "ruby-mustache 1.1.1-2+deb12u1 (bookworm)"
+  ],
+  "date": "2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5017-1",
+  "cves": [
+   {
+    "id": "CVE-2026-130001",
+    "cvss": 9.8
+   }
+  ],
+  "worst_cvss": 9.8,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 1
  },
  {
   "title": "LTS \u00b7 imagemagick \u00b7 bookworm \u00b7 CVSS 8.2",
