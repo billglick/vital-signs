@@ -1,5 +1,33 @@
 [
  {
+  "title": "Unclassified \u00b7 liquidsoap, ocaml-cry \u00b7 stonking, resolute, noble, jammy",
+  "body_html": "<p><strong>Unclassified</strong> security update for <strong>liquidsoap, ocaml-cry</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9938-1 \u00b7 Issued: December 30, 2026</p>\n<p>ocaml-cry and Liquidsoap could be made to expose sensitive information over the network.</p>\n<p><strong>Fixed packages:</strong> liquidsoap 2.4.2-1ubuntu1.1 (stonking), liquidsoap 2.4.0-1ubuntu0.1 (resolute), liquidsoap 2.2.4-1ubuntu0.1 (noble), ocaml-cry 0.6.5-1ubuntu0.1 (jammy)</p>",
+  "id": "USN-9938-1",
+  "package": "liquidsoap, ocaml-cry",
+  "releases": [
+   "stonking",
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "liquidsoap 2.4.2-1ubuntu1.1 (stonking)",
+   "liquidsoap 2.4.0-1ubuntu0.1 (resolute)",
+   "liquidsoap 2.2.4-1ubuntu0.1 (noble)",
+   "ocaml-cry 0.6.5-1ubuntu0.1 (jammy)"
+  ],
+  "date": "2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 13:01:27 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9938-1",
+  "cves": [],
+  "worst_cvss": null,
+  "max_priority": null,
+  "severity": "Unclassified",
+  "summary": "ocaml-cry and Liquidsoap could be made to expose sensitive information over the network.",
+  "cve_total": 0
+ },
+ {
   "title": "Unclassified \u00b7 ukui-control-center \u00b7 resolute, noble",
   "body_html": "<p><strong>Unclassified</strong> security update for <strong>ukui-control-center</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9935-1 \u00b7 Issued: December 29, 2026</p>\n<p>UKUI Control Center could be made to run programs as an administrator.</p>\n<p><strong>Fixed packages:</strong> ukui-control-center 4.20.0.1-0ubuntu2.1 (resolute), ukui-control-center 3.22.1.28-1ubuntu0.1 (noble)</p>",
   "id": "USN-9935-1",

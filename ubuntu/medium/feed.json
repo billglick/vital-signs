@@ -1,5 +1,57 @@
 [
  {
+  "title": "Medium \u00b7 graphviz \u00b7 resolute, noble, jammy \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>graphviz</strong> \u2014 Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9936-1 \u00b7 Issued: December 30, 2026</p>\n<p>Graphviz could be made to crash or run programs as your login if it opened a specially crafted file.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-71499\">CVE-2025-71499</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-71493\">CVE-2025-71493</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-71488\">CVE-2025-71488</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-71501\">CVE-2025-71501</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-71496\">CVE-2025-71496</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 5 more CVEs</p>\n<p><strong>Fixed packages:</strong> graphviz 14.1.2-1ubuntu1+esm1 (resolute), graphviz 2.42.2-9ubuntu0.1+esm1 (noble), graphviz 2.42.2-6ubuntu0.1+esm2 (jammy)</p>",
+  "id": "USN-9936-1",
+  "package": "graphviz",
+  "releases": [
+   "resolute",
+   "noble",
+   "jammy"
+  ],
+  "release_label": "Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy)",
+  "fixed_packages": [
+   "graphviz 14.1.2-1ubuntu1+esm1 (resolute)",
+   "graphviz 2.42.2-9ubuntu0.1+esm1 (noble)",
+   "graphviz 2.42.2-6ubuntu0.1+esm2 (jammy)"
+  ],
+  "date": "2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 11:07:45 +0000",
+  "link": "https://ubuntu.com/security/notices/USN-9936-1",
+  "cves": [
+   {
+    "id": "CVE-2025-71499",
+    "priority": "medium",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2025-71493",
+    "priority": "medium",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2025-71488",
+    "priority": "medium",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2025-71501",
+    "priority": "medium",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2025-71496",
+    "priority": "medium",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 7.8,
+  "max_priority": "medium",
+  "severity": "Medium",
+  "summary": "Graphviz could be made to crash or run programs as your login if it opened a specially crafted file.",
+  "cve_total": 10
+ },
+ {
   "title": "Medium \u00b7 cryptsetup \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 7.0",
   "body_html": "<p><strong>Medium</strong> security update for <strong>cryptsetup</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9934-1 \u00b7 Issued: December 29, 2026</p>\n<p>Several security issues were fixed in cryptsetup.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154197\">CVE-2026-154197</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.0 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154195\">CVE-2026-154195</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33948\">CVE-2026-33948</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> cryptsetup 2:2.8.7-1ubuntu3.1 (stonking), cryptsetup 2:2.8.4-1ubuntu4.1 (resolute), cryptsetup 2:2.7.0-1ubuntu4.4 (noble), cryptsetup 2:2.4.3-1ubuntu1.5 (jammy)</p>",
   "id": "USN-9934-1",
