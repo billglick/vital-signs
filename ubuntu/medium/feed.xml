@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 30 Dec 2026 19:48:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:47:48 +0000</lastBuildDate>
 <item>
 <title>Medium · graphviz · resolute, noble, jammy · CVSS 7.8</title>
 <link>https://ubuntu.com/security/notices/USN-9936-1</link>
@@ -226,24 +226,6 @@
 <li>CVSS 3.1 · CVE-2026-148716 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> glibc 2.44-1ubuntu2.3 (stonking), glibc 2.43-2ubuntu2.9 (resolute), glibc 2.39-0ubuntu8.14 (noble), glibc 2.35-0ubuntu3.20 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · libheif · noble, jammy · CVSS 6.5</title>
-<link>https://ubuntu.com/security/notices/USN-9916-1</link>
-<guid isPermaLink="false">USN-9916-1</guid>
-<pubDate>Wed, 23 Dec 2026 19:57:09 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>noble</category>
-<category>jammy</category>
-<category>pkg:libheif</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libheif</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9916-1 · Issued: December 23, 2026</p>
-<p>USN-7952-1 introduced a regression in libheif.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVSS 6.5 · CVE-2025-68431 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> libheif 1.17.6-1ubuntu4.12 (noble), libheif 1.12.0-2ubuntu0.1~esm7 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>

@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 linux \u00b7 bookworm \u00b7 CVSS 9.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>linux</strong> \u2014 Debian (bookworm).<br/>Advisory: DLA-5019-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74752\">CVE-2026-74752</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89637\">CVE-2026-89637</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93799\">CVE-2026-93799</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146330\">CVE-2026-146330</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-40303\">CVE-2025-40303</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 309 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.1.196-1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>linux</strong> \u2014 Debian (bookworm).<br/>Advisory: DLA-5019-1 \u00b7 Issued: December 30, 2026</p>\n<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74752\">CVE-2026-74752</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89637\">CVE-2026-89637</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93799\">CVE-2026-93799</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146330\">CVE-2026-146330</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-40303\">CVE-2025-40303</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 309 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.1.196-1 (bookworm)</p>",
   "id": "DLA-5019-1",
   "stream": "DLA",
   "package": "linux",
@@ -40,12 +40,12 @@
   ],
   "worst_cvss": 9.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.",
   "cve_total": 314
  },
  {
   "title": "LTS \u00b7 ark \u00b7 bookworm \u00b7 CVSS 2.5",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>ark</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5018-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131961\">CVE-2026-131961</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ark 4:22.12.3-1+deb12u2 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>ark</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5018-1 \u00b7 Issued: December 30, 2026</p>\n<p>It was discovered that Ark, the KDE archive utility, did not terminate command-line options when passing archive entry names to external extraction tools.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 2.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-131961\">CVE-2026-131961</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> ark 4:22.12.3-1+deb12u2 (bookworm)</p>",
   "id": "DLA-5018-1",
   "stream": "DLA",
   "package": "ark",
@@ -68,7 +68,7 @@
   ],
   "worst_cvss": 2.5,
   "severity": "LTS",
-  "summary": "",
+  "summary": "It was discovered that Ark, the KDE archive utility, did not terminate command-line options when passing archive entry names to external extraction tools. An attacker who supplies a crafted archive could cause selective extraction of a chosen entry to write files outside the directory the user selected.\n\nCVE-2026-131961\n\nArk passes archive entry names to the command-line tools behind its 7-Zip, RAR, ARJ, and Unarchiver plugins without a preceding -- separator. A crafted entry name could be interpreted as an option by those tools, writing extracted files outside the selected destination directory. The Zip plugin also adds the -- separator for consistency.",
   "cve_total": 1
  },
  {
