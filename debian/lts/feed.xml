@@ -4,7 +4,7 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 03:47:34 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:47:40 +0000</lastBuildDate>
 <item>
 <title>LTS · samba · bookworm · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5016-1</link>
@@ -37,6 +37,7 @@
 <category>bookworm</category>
 <category>pkg:ruby-mustache</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>ruby-mustache</strong> — Debian 12 (bookworm).<br/>Advisory: DLA-5017-1 · Issued: December 29, 2026</p>
+<p>A vulnerability was found in Mustache, a logic-less template library for Ruby, which could let an attacker who controls a template run code, read files, or stall or stop the process.</p>
 <p><strong>What it fixes:</strong></p><ul>
 <li>CVSS 9.8 · CVE-2026-130001</li>
 </ul>
