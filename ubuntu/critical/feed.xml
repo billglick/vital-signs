@@ -4,7 +4,73 @@
 <title>Ubuntu Critical Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is critical — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Wed, 30 Dec 2026 12:47:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:47:43 +0000</lastBuildDate>
+<item>
+<title>Critical · linux-realtime · stonking · CVSS 9.8</title>
+<link>https://ubuntu.com/security/notices/USN-9939-1</link>
+<guid isPermaLink="false">USN-9939-1</guid>
+<pubDate>Wed, 30 Dec 2026 13:07:42 +0000</pubDate>
+<category>Critical</category>
+<category>priority:critical</category>
+<category>stonking</category>
+<category>pkg:linux-realtime</category>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>linux-realtime</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-9939-1 · Issued: December 30, 2026</p>
+<p>Several security issues were fixed in the Linux kernel.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-143156 — Ubuntu priority: medium</li>
+<li>CVSS 9.8 · CVE-2026-138816 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-100051 — Ubuntu priority: high</li>
+<li>CVSS 9.8 · CVE-2026-99310 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-99366 — Ubuntu priority: critical</li>
+</ul>
+<p class="cve-more">…and 2549 more CVEs</p>
+<p><strong>Fixed packages:</strong> linux-realtime 7.3.0-23.23.1 (stonking)</p>
+<p><em>Severity: Critical (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: critical). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Critical · linux-realtime · resolute · CVSS 9.8</title>
+<link>https://ubuntu.com/security/notices/USN-9940-1</link>
+<guid isPermaLink="false">USN-9940-1</guid>
+<pubDate>Wed, 30 Dec 2026 13:07:09 +0000</pubDate>
+<category>Critical</category>
+<category>priority:critical</category>
+<category>resolute</category>
+<category>pkg:linux-realtime</category>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>linux-realtime</strong> — Ubuntu 26.04 LTS (resolute).<br/>Advisory: USN-9940-1 · Issued: December 30, 2026</p>
+<p>Several security issues were fixed in the Linux kernel.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-99306 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-99634 — Ubuntu priority: medium</li>
+<li>CVSS 9.8 · CVE-2026-138816 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-100051 — Ubuntu priority: high</li>
+<li>CVSS 9.8 · CVE-2026-99676 — Ubuntu priority: critical</li>
+</ul>
+<p class="cve-more">…and 1115 more CVEs</p>
+<p><strong>Fixed packages:</strong> linux-realtime 7.0.0-56.56.1 (resolute)</p>
+<p><em>Severity: Critical (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: critical). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Critical · linux-realtime-7.0 · noble · CVSS 9.8</title>
+<link>https://ubuntu.com/security/notices/USN-9897-2</link>
+<guid isPermaLink="false">USN-9897-2</guid>
+<pubDate>Wed, 30 Dec 2026 13:06:27 +0000</pubDate>
+<category>Critical</category>
+<category>priority:critical</category>
+<category>noble</category>
+<category>pkg:linux-realtime-7.0</category>
+<content:encoded><![CDATA[<p><strong>Critical</strong> security update for <strong>linux-realtime-7.0</strong> — Ubuntu 24.04 LTS (noble).<br/>Advisory: USN-9897-2 · Issued: December 30, 2026</p>
+<p>Several security issues were fixed in the Linux kernel.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 9.8 · CVE-2026-99306 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-138816 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-100051 — Ubuntu priority: high</li>
+<li>CVSS 9.8 · CVE-2026-99310 — Ubuntu priority: critical</li>
+<li>CVSS 9.8 · CVE-2026-99362 — Ubuntu priority: critical</li>
+</ul>
+<p class="cve-more">…and 850 more CVEs</p>
+<p><strong>Fixed packages:</strong> linux-realtime-7.0 7.0.0-56.56.1~24.04.1 (noble)</p>
+<p><em>Severity: Critical (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: critical). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Critical · linux-xilinx · noble · CVSS 10.0</title>
 <link>https://ubuntu.com/security/notices/USN-9905-1</link>
