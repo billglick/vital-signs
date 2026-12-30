@@ -1,5 +1,49 @@
 [
  {
+  "title": "Latest \u00b7 activemq \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>activemq</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6742-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2025-66168\">CVE-2025-66168</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-33227\">CVE-2026-33227</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-39304\">CVE-2026-39304</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-46605\">CVE-2026-46605</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49270\">CVE-2026-49270</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> activemq 5.17.6+dfsg-2+deb13u1 (trixie)</p>",
+  "id": "DSA-6742-1",
+  "stream": "DSA",
+  "package": "activemq",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "5.17.6+dfsg-2+deb13u1"
+  },
+  "fixed_packages": [
+   "activemq 5.17.6+dfsg-2+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6742-1",
+  "cves": [
+   {
+    "id": "CVE-2025-66168",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-33227",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-39304",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-46605",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-49270",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 17
+ },
+ {
   "title": "Latest \u00b7 imagemagick \u00b7 trixie \u00b7 CVSS 8.2",
   "body_html": "<p><strong>Latest</strong> security update for <strong>imagemagick</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6741-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140363\">CVE-2026-140363</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140364\">CVE-2026-140364</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140370\">CVE-2026-140370</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140373\">CVE-2026-140373</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140360\">CVE-2026-140360</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 23 more CVEs</p>\n<p><strong>Fixed packages:</strong> imagemagick 8:7.1.1.43+dfsg1-1+deb13u16 (trixie)</p>",
   "id": "DSA-6741-1",
