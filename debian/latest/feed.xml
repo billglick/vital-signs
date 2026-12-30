@@ -4,7 +4,44 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 18:48:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 19:47:56 +0000</lastBuildDate>
+<item>
+<title>Latest · imagemagick · trixie · CVSS 8.2</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6741-1</link>
+<guid isPermaLink="false">DSA-6741-1</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:imagemagick</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>imagemagick</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6741-1 · Issued: December 30, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.2 · CVE-2026-140363</li>
+<li>CVSS 8.2 · CVE-2026-140364</li>
+<li>CVSS 8.2 · CVE-2026-140370</li>
+<li>CVSS 8.2 · CVE-2026-140373</li>
+<li>CVSS 7.5 · CVE-2026-140360</li>
+</ul>
+<p class="cve-more">…and 23 more CVEs</p>
+<p><strong>Fixed packages:</strong> imagemagick 8:7.1.1.43+dfsg1-1+deb13u16 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Latest · collectd · trixie</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6740-1</link>
+<guid isPermaLink="false">DSA-6740-1</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:collectd</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>collectd</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6740-1 · Issued: December 30, 2026</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVE-2026-116601</li>
+</ul>
+<p><strong>Fixed packages:</strong> collectd 5.12.0-26+deb13u1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · linux · trixie · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6739-1</link>

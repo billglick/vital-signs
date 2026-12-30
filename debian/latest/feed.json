@@ -1,5 +1,77 @@
 [
  {
+  "title": "Latest \u00b7 imagemagick \u00b7 trixie \u00b7 CVSS 8.2",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>imagemagick</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6741-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140363\">CVE-2026-140363</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140364\">CVE-2026-140364</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140370\">CVE-2026-140370</a></li>\n<li>CVSS 8.2 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140373\">CVE-2026-140373</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-140360\">CVE-2026-140360</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 23 more CVEs</p>\n<p><strong>Fixed packages:</strong> imagemagick 8:7.1.1.43+dfsg1-1+deb13u16 (trixie)</p>",
+  "id": "DSA-6741-1",
+  "stream": "DSA",
+  "package": "imagemagick",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "8:7.1.1.43+dfsg1-1+deb13u16"
+  },
+  "fixed_packages": [
+   "imagemagick 8:7.1.1.43+dfsg1-1+deb13u16 (trixie)"
+  ],
+  "date": "2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6741-1",
+  "cves": [
+   {
+    "id": "CVE-2026-140363",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-140364",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-140370",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-140373",
+    "cvss": 8.2
+   },
+   {
+    "id": "CVE-2026-140360",
+    "cvss": 7.5
+   }
+  ],
+  "worst_cvss": 8.2,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 28
+ },
+ {
+  "title": "Latest \u00b7 collectd \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>collectd</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6740-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-116601\">CVE-2026-116601</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> collectd 5.12.0-26+deb13u1 (trixie)</p>",
+  "id": "DSA-6740-1",
+  "stream": "DSA",
+  "package": "collectd",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "5.12.0-26+deb13u1"
+  },
+  "fixed_packages": [
+   "collectd 5.12.0-26+deb13u1 (trixie)"
+  ],
+  "date": "2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6740-1",
+  "cves": [
+   {
+    "id": "CVE-2026-116601",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 1
+ },
+ {
   "title": "Latest \u00b7 linux \u00b7 trixie \u00b7 CVSS 9.8",
   "body_html": "<p><strong>Latest</strong> security update for <strong>linux</strong> \u2014 Debian (trixie).<br/>Advisory: DSA-6739-1 \u00b7 Issued: December 30, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89637\">CVE-2026-89637</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-139120\">CVE-2026-139120</a></li>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146029\">CVE-2026-146029</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146275\">CVE-2026-146275</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146330\">CVE-2026-146330</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 431 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.12.123-1 (trixie)</p>",
   "id": "DSA-6739-1",
