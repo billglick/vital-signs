@@ -4,9 +4,9 @@
 <title>Debian LTS Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian LTS Advisories (DLA) for the release in long-term support, issued by the Debian LTS Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Thu, 31 Dec 2026 17:47:45 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:47:39 +0000</lastBuildDate>
 <item>
-<title>LTS · linux · bookworm</title>
+<title>LTS · linux · bookworm · CVSS 7.8</title>
 <link>https://security-tracker.debian.org/tracker/DLA-5021-1</link>
 <guid isPermaLink="false">DLA-5021-1</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
@@ -16,11 +16,11 @@
 <category>pkg:linux</category>
 <content:encoded><![CDATA[<p><strong>LTS</strong> security update for <strong>linux</strong> — Debian (bookworm).<br/>Advisory: DLA-5021-1 · Issued: December 31, 2026</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-146253</li>
-<li>CVE-2026-146366</li>
-<li>CVE-2026-157800</li>
-<li>CVE-2026-157801</li>
-<li>CVE-2026-157802</li>
+<li>CVSS 7.8 · CVE-2026-146253</li>
+<li>CVSS 7.8 · CVE-2026-157835</li>
+<li>CVSS 7.8 · CVE-2026-157836</li>
+<li>CVSS 7.8 · CVE-2026-157841</li>
+<li>CVSS 7.5 · CVE-2026-157800</li>
 </ul>
 <p class="cve-more">…and 13 more CVEs</p>
 <p><strong>Fixed packages:</strong> linux 6.1.197-1 (bookworm)</p>

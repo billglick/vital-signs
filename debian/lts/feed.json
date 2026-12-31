@@ -1,7 +1,7 @@
 [
  {
-  "title": "LTS \u00b7 linux \u00b7 bookworm",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>linux</strong> \u2014 Debian (bookworm).<br/>Advisory: DLA-5021-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146253\">CVE-2026-146253</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146366\">CVE-2026-146366</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157800\">CVE-2026-157800</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157801\">CVE-2026-157801</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157802\">CVE-2026-157802</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.1.197-1 (bookworm)</p>",
+  "title": "LTS \u00b7 linux \u00b7 bookworm \u00b7 CVSS 7.8",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>linux</strong> \u2014 Debian (bookworm).<br/>Advisory: DLA-5021-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146253\">CVE-2026-146253</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157835\">CVE-2026-157835</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157836\">CVE-2026-157836</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157841\">CVE-2026-157841</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157800\">CVE-2026-157800</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 13 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.1.197-1 (bookworm)</p>",
   "id": "DLA-5021-1",
   "stream": "DLA",
   "package": "linux",
@@ -19,26 +19,26 @@
   "cves": [
    {
     "id": "CVE-2026-146253",
-    "cvss": null
+    "cvss": 7.8
    },
    {
-    "id": "CVE-2026-146366",
-    "cvss": null
+    "id": "CVE-2026-157835",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-157836",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-157841",
+    "cvss": 7.8
    },
    {
     "id": "CVE-2026-157800",
-    "cvss": null
-   },
-   {
-    "id": "CVE-2026-157801",
-    "cvss": null
-   },
-   {
-    "id": "CVE-2026-157802",
-    "cvss": null
+    "cvss": 7.5
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 7.8,
   "severity": "LTS",
   "summary": "",
   "cve_total": 18
