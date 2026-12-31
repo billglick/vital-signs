@@ -1,5 +1,28 @@
 [
  {
+  "title": "LTS \u00b7 srt \u00b7 bookworm",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>srt</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5023-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>Fixed packages:</strong> srt 1.5.1-1+deb12u3 (bookworm)</p>",
+  "id": "DLA-5023-1",
+  "stream": "DLA",
+  "package": "srt",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "1.5.1-1+deb12u3"
+  },
+  "fixed_packages": [
+   "srt 1.5.1-1+deb12u3 (bookworm)"
+  ],
+  "date": "2026-12-31",
+  "pubDate": "Thu, 31 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5023-1",
+  "cves": [],
+  "worst_cvss": null,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 0
+ },
+ {
   "title": "LTS \u00b7 python-django \u00b7 bookworm \u00b7 CVSS 9.8",
   "body_html": "<p><strong>LTS</strong> security update for <strong>python-django</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5022-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132092\">CVE-2026-132092</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125673\">CVE-2026-125673</a></li>\n<li>CVSS 2.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119642\">CVE-2026-119642</a></li>\n<li>CVSS 2.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127929\">CVE-2026-127929</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> python-django 3:3.2.25-0+deb12u8 (bookworm)</p>",
   "id": "DLA-5022-1",
