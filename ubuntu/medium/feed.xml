@@ -4,7 +4,65 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Thu, 31 Dec 2026 09:47:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 10:49:02 +0000</lastBuildDate>
+<item>
+<title>Medium · libbluray · resolute, noble, jammy · CVSS 5.5</title>
+<link>https://ubuntu.com/security/notices/USN-9943-1</link>
+<guid isPermaLink="false">USN-9943-1</guid>
+<pubDate>Thu, 31 Dec 2026 08:21:22 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:libbluray</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libbluray</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9943-1 · Issued: December 31, 2026</p>
+<p>libbluray could be made to crash if it opened specially crafted Blu-ray media.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 5.5 · CVE-2026-112282 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> libbluray 1:1.4.1-1ubuntu0.1~esm1 (resolute), libbluray 1:1.3.4-1ubuntu0.1~esm1 (noble), libbluray 1:1.3.1-1ubuntu0.1~esm1 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Medium · sox · noble, jammy · CVSS 6.1</title>
+<link>https://ubuntu.com/security/notices/USN-9942-1</link>
+<guid isPermaLink="false">USN-9942-1</guid>
+<pubDate>Thu, 31 Dec 2026 08:02:24 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:sox</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>sox</strong> — Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9942-1 · Issued: December 31, 2026</p>
+<p>Several security issues were fixed in SoX.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 6.1 · CVE-2026-111157 — Ubuntu priority: medium</li>
+<li>CVSS 5.5 · CVE-2026-129264 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> sox 14.4.2+git20190427-4ubuntu0.1~esm1 (noble), sox 14.4.2+git20190427-2+deb11u2ubuntu0.22.04.1+esm1 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
+<item>
+<title>Medium · libtirpc · resolute, noble, jammy · CVSS 6.5</title>
+<link>https://ubuntu.com/security/notices/USN-9941-1</link>
+<guid isPermaLink="false">USN-9941-1</guid>
+<pubDate>Thu, 31 Dec 2026 07:47:28 +0000</pubDate>
+<category>Medium</category>
+<category>priority:medium</category>
+<category>resolute</category>
+<category>noble</category>
+<category>jammy</category>
+<category>pkg:libtirpc</category>
+<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>libtirpc</strong> — Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9941-1 · Issued: December 31, 2026</p>
+<p>Several security issues were fixed in libtirpc.</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 6.5 · CVE-2026-85231 — Ubuntu priority: medium</li>
+<li>CVSS 5.3 · CVE-2026-85977 — Ubuntu priority: medium</li>
+</ul>
+<p><strong>Fixed packages:</strong> libtirpc 1.3.7-0.1ubuntu0.1 (resolute), libtirpc 1.3.4+ds-1.1ubuntu0.1 (noble), libtirpc 1.3.2-2ubuntu0.2 (jammy)</p>
+<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Medium · graphviz · resolute, noble, jammy · CVSS 7.8</title>
 <link>https://ubuntu.com/security/notices/USN-9936-1</link>
