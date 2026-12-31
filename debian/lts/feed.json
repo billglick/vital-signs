@@ -1,5 +1,49 @@
 [
  {
+  "title": "LTS \u00b7 wpa \u00b7 bookworm \u00b7 CVSS 7.1",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>wpa</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5020-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78807\">CVE-2026-78807</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149800\">CVE-2026-149800</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156776\">CVE-2026-156776</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156772\">CVE-2026-156772</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156775\">CVE-2026-156775</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> wpa 2:2.10-12+deb12u4 (bookworm)</p>",
+  "id": "DLA-5020-1",
+  "stream": "DLA",
+  "package": "wpa",
+  "release": "bookworm",
+  "release_label": "Debian 12 (bookworm)",
+  "releases": {
+   "bookworm": "2:2.10-12+deb12u4"
+  },
+  "fixed_packages": [
+   "wpa 2:2.10-12+deb12u4 (bookworm)"
+  ],
+  "date": "2026-12-31",
+  "pubDate": "Thu, 31 Dec 2026 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DLA-5020-1",
+  "cves": [
+   {
+    "id": "CVE-2026-78807",
+    "cvss": 7.1
+   },
+   {
+    "id": "CVE-2026-149800",
+    "cvss": 6.5
+   },
+   {
+    "id": "CVE-2026-156776",
+    "cvss": 6.3
+   },
+   {
+    "id": "CVE-2026-156772",
+    "cvss": 4.3
+   },
+   {
+    "id": "CVE-2026-156775",
+    "cvss": 4.3
+   }
+  ],
+  "worst_cvss": 7.1,
+  "severity": "LTS",
+  "summary": "",
+  "cve_total": 5
+ },
+ {
   "title": "LTS \u00b7 linux \u00b7 bookworm \u00b7 CVSS 9.8",
   "body_html": "<p><strong>LTS</strong> security update for <strong>linux</strong> \u2014 Debian (bookworm).<br/>Advisory: DLA-5019-1 \u00b7 Issued: December 30, 2026</p>\n<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-74752\">CVE-2026-74752</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-89637\">CVE-2026-89637</a></li>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157840\">CVE-2026-157840</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-93799\">CVE-2026-93799</a></li>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146330\">CVE-2026-146330</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 309 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.1.196-1 (bookworm)</p>",
   "id": "DLA-5019-1",
