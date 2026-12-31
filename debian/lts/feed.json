@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 wpa \u00b7 bookworm \u00b7 CVSS 7.1",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>wpa</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5020-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78807\">CVE-2026-78807</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149800\">CVE-2026-149800</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156776\">CVE-2026-156776</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156772\">CVE-2026-156772</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156775\">CVE-2026-156775</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> wpa 2:2.10-12+deb12u4 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>wpa</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5020-1 \u00b7 Issued: December 31, 2026</p>\n<p>Multiple vulnerabilities have been found in wpa (wpa_supplicant and hostapd).</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-78807\">CVE-2026-78807</a></li>\n<li>CVSS 6.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-149800\">CVE-2026-149800</a></li>\n<li>CVSS 6.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156776\">CVE-2026-156776</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156772\">CVE-2026-156772</a></li>\n<li>CVSS 4.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-156775\">CVE-2026-156775</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> wpa 2:2.10-12+deb12u4 (bookworm)</p>",
   "id": "DLA-5020-1",
   "stream": "DLA",
   "package": "wpa",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 7.1,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Multiple vulnerabilities have been found in wpa (wpa_supplicant and hostapd).\n\nCVE-2026-78807\n\nwpa_supplicant did not check that a cached PMKSA entry selected in the driver-based path belonged to the same network and used the same key management as the current connection. A malicious access point with valid credentials for one configured network could make wpa_supplicant appear to be connected to a different one.\n\nCVE-2026-149800\n\nA NULL pointer dereference in the handling of DPP GAS requests allowed an unauthenticated attacker within radio range to crash wpa_supplicant when operating as an access point or a P2P group owner.\n\nCVE-2026-156772\n\nWhen Fast BSS Transition (FT, IEEE 802.11r) is used together with Protected Management Frames (PMF), hostapd updated the state of an existing association on receiving an unauthenticated FT Authentication frame. An attacker within radio range could replay such a frame to disconnect a station despite PMF.\n\nCVE-2026-156775\n\nhostapd skipped the SA Query procedure, which protects existing associations when PMF is used, for any station whose last authentication attempt used FT. An attacker within radio range could use spoofed frames to disconnect a station despite PMF.\n\nCVE-2026-156776\n\nA use-after-free was found in the EAPOL authenticator state machine of hostapd. The known way to trigger it requires Wi-Fi 7 multi-link operation, which the version in Debian 12 does not support.",
   "cve_total": 5
  },
  {
