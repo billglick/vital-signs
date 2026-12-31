@@ -862,8 +862,8 @@
   "cve_total": 1
  },
  {
-  "title": "Medium \u00b7 talloc \u00b7 noble, jammy \u00b7 CVSS 8.1",
-  "body_html": "<p><strong>Medium</strong> security update for <strong>talloc</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9881-1 \u00b7 Issued: December 17, 2026</p>\n<p>A security issue was fixed in talloc.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> talloc 2.4.2-1ubuntu0.1 (noble), talloc 2.3.3-2ubuntu0.1 (jammy)</p>",
+  "title": "Medium \u00b7 talloc \u00b7 noble, jammy \u00b7 CVSS 7.5",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>talloc</strong> \u2014 Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9881-1 \u00b7 Issued: December 17, 2026</p>\n<p>A security issue was fixed in talloc.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p><strong>Fixed packages:</strong> talloc 2.4.2-1ubuntu0.1 (noble), talloc 2.3.3-2ubuntu0.1 (jammy)</p>",
   "id": "USN-9881-1",
   "package": "talloc",
   "releases": [
@@ -882,10 +882,10 @@
    {
     "id": "CVE-2026-151236",
     "priority": "medium",
-    "cvss": 8.1
+    "cvss": 7.5
    }
   ],
-  "worst_cvss": 8.1,
+  "worst_cvss": 7.5,
   "max_priority": "medium",
   "severity": "Medium",
   "summary": "A security issue was fixed in talloc.",
