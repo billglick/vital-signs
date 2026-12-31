@@ -4,7 +4,7 @@
 <title>Ubuntu Medium Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose highest Ubuntu Security Team CVE priority is medium — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:49:13 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 13:49:05 +0000</lastBuildDate>
 <item>
 <title>Medium · libbluray · resolute, noble, jammy · CVSS 5.5</title>
 <link>https://ubuntu.com/security/notices/USN-9943-1</link>
@@ -245,23 +245,6 @@
 <li>CVSS 8.2 · CVE-2026-154165 — Ubuntu priority: medium</li>
 </ul>
 <p><strong>Fixed packages:</strong> expat 2.7.4-1ubuntu0.6 (resolute), expat 2.6.1-2ubuntu0.10 (noble), expat 2.4.7-1ubuntu0.14 (jammy)</p>
-<p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Medium · php8.1 · jammy</title>
-<link>https://ubuntu.com/security/notices/USN-9924-1</link>
-<guid isPermaLink="false">USN-9924-1</guid>
-<pubDate>Thu, 24 Dec 2026 12:54:59 +0000</pubDate>
-<category>Medium</category>
-<category>priority:medium</category>
-<category>jammy</category>
-<category>pkg:php8.1</category>
-<content:encoded><![CDATA[<p><strong>Medium</strong> security update for <strong>php8.1</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9924-1 · Issued: December 24, 2026</p>
-<p>PHP could be made to run programs if it received specially crafted network traffic.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-129289 — Ubuntu priority: medium</li>
-</ul>
-<p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.31 (jammy)</p>
 <p><em>Severity: Medium (Vital Signs set by Ubuntu priority: highest Ubuntu priority among its CVEs: medium). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
