@@ -1,5 +1,37 @@
 [
  {
+  "title": "Latest \u00b7 libimage-exiftool-perl \u00b7 trixie",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>libimage-exiftool-perl</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6744-1 \u00b7 Issued: January 2, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-7580\">CVE-2026-7580</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151084\">CVE-2026-151084</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)</p>",
+  "id": "DSA-6744-1",
+  "stream": "DSA",
+  "package": "libimage-exiftool-perl",
+  "release": "trixie",
+  "release_label": "Debian 13 (trixie)",
+  "releases": {
+   "trixie": "13.25+dfsg-1+deb13u1"
+  },
+  "fixed_packages": [
+   "libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)"
+  ],
+  "date": "2027-01-02",
+  "pubDate": "Sat, 02 Jan 2027 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6744-1",
+  "cves": [
+   {
+    "id": "CVE-2026-7580",
+    "cvss": null
+   },
+   {
+    "id": "CVE-2026-151084",
+    "cvss": null
+   }
+  ],
+  "worst_cvss": null,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 2
+ },
+ {
   "title": "Latest \u00b7 linux \u00b7 trixie \u00b7 CVSS 8.8",
   "body_html": "<p><strong>Latest</strong> security update for <strong>linux</strong> \u2014 Debian (trixie).<br/>Advisory: DSA-6743-1 \u00b7 Issued: January 1, 2027</p>\n<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-68304\">CVE-2025-68304</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146253\">CVE-2026-146253</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157835\">CVE-2026-157835</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157836\">CVE-2026-157836</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157841\">CVE-2026-157841</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 15 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.12.124-1 (trixie)</p>",
   "id": "DSA-6743-1",
