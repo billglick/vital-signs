@@ -4,7 +4,7 @@
 <title>Ubuntu Unclassified Security Advisories</title>
 <link>https://ubuntu.com/security/notices</link>
 <description>Ubuntu Security Notices (USNs) whose CVEs carry no Ubuntu Security Team priority yet; a notice leaves this set for its priority set as soon as a priority is published for any of its CVEs — one of the levels of Ubuntu's own priority scale — for the standard-support Ubuntu releases (the current interim release and the LTS releases in standard support; ESM releases excluded). A notice's set is the maximum priority across its CVEs; CVSS scores are shown for detail only. Unofficial filtered view. Source data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed under CC BY-SA 4.0; each item links to the original notice.</description>
-<lastBuildDate>Fri, 01 Jan 2027 09:48:58 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:48:48 +0000</lastBuildDate>
 <item>
 <title>Unclassified · liquidsoap, ocaml-cry · stonking, resolute, noble, jammy</title>
 <link>https://ubuntu.com/security/notices/USN-9938-1</link>
@@ -92,23 +92,6 @@
 <content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>php8.1</strong> — Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9888-4 · Issued: December 28, 2026</p>
 <p>USN-9888-1 introduced a regression in PHP</p>
 <p><strong>Fixed packages:</strong> php8.1 8.1.2-1ubuntu2.32 (jammy)</p>
-<p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
-</item>
-<item>
-<title>Unclassified · anacron · stonking</title>
-<link>https://ubuntu.com/security/notices/USN-9926-1</link>
-<guid isPermaLink="false">USN-9926-1</guid>
-<pubDate>Fri, 25 Dec 2026 10:15:48 +0000</pubDate>
-<category>Unclassified</category>
-<category>priority:none</category>
-<category>stonking</category>
-<category>pkg:anacron</category>
-<content:encoded><![CDATA[<p><strong>Unclassified</strong> security update for <strong>anacron</strong> — Ubuntu 26.10 (stonking).<br/>Advisory: USN-9926-1 · Issued: December 25, 2026</p>
-<p>Anacron could be made to run programs as an administrator.</p>
-<p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-159651</li>
-</ul>
-<p><strong>Fixed packages:</strong> anacron 2.3-50ubuntu1.1 (stonking)</p>
 <p><em>Severity: Unclassified (Vital Signs set by Ubuntu priority: no Ubuntu priority published for its CVEs yet). Data: Ubuntu Security Notices and CVE records (Canonical), via the canonical/ubuntu-security-notices data mirror, licensed CC BY-SA 4.0 — original notice linked above.</em></p>]]></content:encoded>
 </item>
 </channel></rss>
