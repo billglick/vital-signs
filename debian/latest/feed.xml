@@ -4,7 +4,28 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 01 Jan 2027 04:47:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 05:47:45 +0000</lastBuildDate>
+<item>
+<title>Latest · linux · trixie · CVSS 8.8</title>
+<link>https://security-tracker.debian.org/tracker/DSA-6743-1</link>
+<guid isPermaLink="false">DSA-6743-1</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Latest</category>
+<category>DSA</category>
+<category>trixie</category>
+<category>pkg:linux</category>
+<content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>linux</strong> — Debian (trixie).<br/>Advisory: DSA-6743-1 · Issued: January 1, 2027</p>
+<p><strong>What it fixes:</strong></p><ul>
+<li>CVSS 8.8 · CVE-2025-68304</li>
+<li>CVSS 7.8 · CVE-2026-146253</li>
+<li>CVSS 7.8 · CVE-2026-157835</li>
+<li>CVSS 7.8 · CVE-2026-157836</li>
+<li>CVSS 7.8 · CVE-2026-157841</li>
+</ul>
+<p class="cve-more">…and 15 more CVEs</p>
+<p><strong>Fixed packages:</strong> linux 6.12.124-1 (trixie)</p>
+<p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
+</item>
 <item>
 <title>Latest · activemq · trixie · CVSS 8.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6742-1</link>

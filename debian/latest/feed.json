@@ -1,5 +1,49 @@
 [
  {
+  "title": "Latest \u00b7 linux \u00b7 trixie \u00b7 CVSS 8.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>linux</strong> \u2014 Debian (trixie).<br/>Advisory: DSA-6743-1 \u00b7 Issued: January 1, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-68304\">CVE-2025-68304</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146253\">CVE-2026-146253</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157835\">CVE-2026-157835</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157836\">CVE-2026-157836</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157841\">CVE-2026-157841</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 15 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.12.124-1 (trixie)</p>",
+  "id": "DSA-6743-1",
+  "stream": "DSA",
+  "package": "linux",
+  "release": "trixie",
+  "release_label": "Debian (trixie)",
+  "releases": {
+   "trixie": "6.12.124-1"
+  },
+  "fixed_packages": [
+   "linux 6.12.124-1 (trixie)"
+  ],
+  "date": "2027-01-01",
+  "pubDate": "Fri, 01 Jan 2027 00:00:00 +0000",
+  "link": "https://security-tracker.debian.org/tracker/DSA-6743-1",
+  "cves": [
+   {
+    "id": "CVE-2025-68304",
+    "cvss": 8.8
+   },
+   {
+    "id": "CVE-2026-146253",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-157835",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-157836",
+    "cvss": 7.8
+   },
+   {
+    "id": "CVE-2026-157841",
+    "cvss": 7.8
+   }
+  ],
+  "worst_cvss": 8.8,
+  "severity": "Latest",
+  "summary": "",
+  "cve_total": 20
+ },
+ {
   "title": "Latest \u00b7 activemq \u00b7 trixie \u00b7 CVSS 8.8",
   "body_html": "<p><strong>Latest</strong> security update for <strong>activemq</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6742-1 \u00b7 Issued: December 30, 2026</p>\n<p>Multiple security vulnerabilities were discovered in Apache ActiveMQ, which could result in spoofing, denial of service or authorisation bypass.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-66168\">CVE-2025-66168</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-39304\">CVE-2026-39304</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49432\">CVE-2026-49432</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-49434\">CVE-2026-49434</a></li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-50734\">CVE-2026-50734</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 12 more CVEs</p>\n<p><strong>Fixed packages:</strong> activemq 5.17.6+dfsg-2+deb13u1 (trixie)</p>",
   "id": "DSA-6742-1",
