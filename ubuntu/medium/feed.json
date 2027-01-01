@@ -777,7 +777,7 @@
  },
  {
   "title": "Medium \u00b7 curl \u00b7 stonking, resolute, noble, jammy \u00b7 CVSS 9.1",
-  "body_html": "<p><strong>Medium</strong> security update for <strong>curl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9886-1 \u00b7 Issued: December 18, 2026</p>\n<p>Several security issues were fixed in curl.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-8926\">CVE-2026-8926</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111950\">CVE-2026-111950</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111952\">CVE-2026-111952</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111482\">CVE-2026-111482</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-124334\">CVE-2026-124334</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 7 more CVEs</p>\n<p><strong>Fixed packages:</strong> curl 8.20.0-2ubuntu11.2 (stonking), curl 8.18.0-1ubuntu2.9 (resolute), curl 8.5.0-2ubuntu10.17 (noble), curl 7.81.0-1ubuntu1.32 (jammy)</p>",
+  "body_html": "<p><strong>Medium</strong> security update for <strong>curl</strong> \u2014 Ubuntu 26.10 (stonking), Ubuntu 26.04 LTS (resolute), Ubuntu 24.04 LTS (noble), Ubuntu 22.04 LTS (jammy).<br/>Advisory: USN-9886-1 \u00b7 Issued: December 18, 2026</p>\n<p>Several security issues were fixed in curl.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.1 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-8926\">CVE-2026-8926</a> \u2014 Ubuntu priority: low</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111950\">CVE-2026-111950</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111952\">CVE-2026-111952</a> \u2014 Ubuntu priority: medium</li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111481\">CVE-2026-111481</a> \u2014 Ubuntu priority: medium</li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-111482\">CVE-2026-111482</a> \u2014 Ubuntu priority: medium</li>\n</ul>\n<p class=\"cve-more\">\u2026and 7 more CVEs</p>\n<p><strong>Fixed packages:</strong> curl 8.20.0-2ubuntu11.2 (stonking), curl 8.18.0-1ubuntu2.9 (resolute), curl 8.5.0-2ubuntu10.17 (noble), curl 7.81.0-1ubuntu1.32 (jammy)</p>",
   "id": "USN-9886-1",
   "package": "curl",
   "releases": [
@@ -813,12 +813,12 @@
     "cvss": 7.5
    },
    {
-    "id": "CVE-2026-111482",
+    "id": "CVE-2026-111481",
     "priority": "medium",
-    "cvss": null
+    "cvss": 5.3
    },
    {
-    "id": "CVE-2026-124334",
+    "id": "CVE-2026-111482",
     "priority": "medium",
     "cvss": null
    }
