@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 linux \u00b7 trixie \u00b7 CVSS 8.8",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>linux</strong> \u2014 Debian (trixie).<br/>Advisory: DSA-6743-1 \u00b7 Issued: January 1, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-68304\">CVE-2025-68304</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146253\">CVE-2026-146253</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157835\">CVE-2026-157835</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157836\">CVE-2026-157836</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157841\">CVE-2026-157841</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 15 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.12.124-1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>linux</strong> \u2014 Debian (trixie).<br/>Advisory: DSA-6743-1 \u00b7 Issued: January 1, 2027</p>\n<p>Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 8.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2025-68304\">CVE-2025-68304</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146253\">CVE-2026-146253</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157835\">CVE-2026-157835</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157836\">CVE-2026-157836</a></li>\n<li>CVSS 7.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-157841\">CVE-2026-157841</a></li>\n</ul>\n<p class=\"cve-more\">\u2026and 15 more CVEs</p>\n<p><strong>Fixed packages:</strong> linux 6.12.124-1 (trixie)</p>",
   "id": "DSA-6743-1",
   "stream": "DSA",
   "package": "linux",
@@ -40,7 +40,7 @@
   ],
   "worst_cvss": 8.8,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Several vulnerabilities have been discovered in the Linux kernel that may lead to a privilege escalation, denial of service or information leaks.",
   "cve_total": 20
  },
  {
