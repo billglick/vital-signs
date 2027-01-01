@@ -24,7 +24,7 @@
  },
  {
   "title": "LTS \u00b7 python-django \u00b7 bookworm \u00b7 CVSS 9.8",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>python-django</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5022-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132092\">CVE-2026-132092</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125673\">CVE-2026-125673</a></li>\n<li>CVSS 2.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119642\">CVE-2026-119642</a></li>\n<li>CVSS 2.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127929\">CVE-2026-127929</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> python-django 3:3.2.25-0+deb12u8 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>python-django</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5022-1 \u00b7 Issued: December 31, 2026</p>\n<p>Four vulnerabilities were discovered in Django, a popular Python-based web development framework:</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-132092\">CVE-2026-132092</a></li>\n<li>CVSS 3.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-125673\">CVE-2026-125673</a></li>\n<li>CVSS 2.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-119642\">CVE-2026-119642</a></li>\n<li>CVSS 2.7 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-127929\">CVE-2026-127929</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> python-django 3:3.2.25-0+deb12u8 (bookworm)</p>",
   "id": "DLA-5022-1",
   "stream": "DLA",
   "package": "python-django",
@@ -59,7 +59,7 @@
   ],
   "worst_cvss": 9.8,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Four vulnerabilities were discovered in Django, a popular Python-based web development framework:\n\nCVE-2026-119642\n\nThe admin changelist allowed staff users with view permission on a registered model with a custom OneToOneField primary key to enumerate related model data via repeated lookup searches using the \"pk\" alias in the query string.\n\nCVE-2026-125673\n\nUpdateCacheMiddleware and the cache_page() method were affected by a bug in build_absolute_uri() which incorrectly normalised request paths containing '.' or '..' segments. Under certain deployment and URL configurations, this could have allowed an unauthenticated attacker to poison the cache, causing cached responses to be served for unintended URLs.\n\nCVE-2026-127929\n\nThe admin changelist allowed staff users with view permission on a registered model to enumerate model values via repeated lookup searches using crafted query strings that reference reverse relations. Exploitation required knowledge of related model names or 'related_query_name' overrides.\n\nCVE-2026-132092\n\nThe 'range' and 'in' lookups were subject to SQL injection in a query involving aliases or key transforms containing percent signs.",
   "cve_total": 4
  },
  {
