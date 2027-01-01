@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 srt \u00b7 bookworm",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>srt</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5023-1 \u00b7 Issued: December 31, 2026</p>\n<p><strong>Fixed packages:</strong> srt 1.5.1-1+deb12u3 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>srt</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5023-1 \u00b7 Issued: December 31, 2026</p>\n<p>Package : srt Version : 1.5.1-1+deb12u3 Debian Bug : 1159383</p>\n<p><strong>Fixed packages:</strong> srt 1.5.1-1+deb12u3 (bookworm)</p>",
   "id": "DLA-5023-1",
   "stream": "DLA",
   "package": "srt",
@@ -19,7 +19,7 @@
   "cves": [],
   "worst_cvss": null,
   "severity": "LTS",
-  "summary": "",
+  "summary": "Package : srt Version : 1.5.1-1+deb12u3 Debian Bug : 1159383\n\nSecure Reliable Transport (SRT) is a latency-aware UDP-based transport library for live video streaming, with command-line tools shipped in srt-tools.\n\nSeveral issues were found in srt. They can lead to denial of service, memory corruption, injection of data into encrypted sessions, or the overwriting of files by srt-file-transmit.\n\nGHSA-m96h-3rc9-xx6h\n\nA CONCLUSION handshake packet specifying a very small Maximum Segment Size caused the listener to allocate an undersized response buffer and write the handshake extension past its end, which could crash the listener or corrupt memory.\n\nsrt-file-transmit file overwrite and path traversal\n\nIn listener mode, srt-file-transmit used the StreamID supplied by the caller as the destination filename.",
   "cve_total": 0
  },
  {
