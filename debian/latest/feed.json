@@ -1,7 +1,7 @@
 [
  {
-  "title": "Latest \u00b7 libimage-exiftool-perl \u00b7 trixie",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>libimage-exiftool-perl</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6744-1 \u00b7 Issued: January 2, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-7580\">CVE-2026-7580</a></li>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151084\">CVE-2026-151084</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)</p>",
+  "title": "Latest \u00b7 libimage-exiftool-perl \u00b7 trixie \u00b7 CVSS 9.8",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>libimage-exiftool-perl</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6744-1 \u00b7 Issued: January 2, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151084\">CVE-2026-151084</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-7580\">CVE-2026-7580</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)</p>",
   "id": "DSA-6744-1",
   "stream": "DSA",
   "package": "libimage-exiftool-perl",
@@ -18,15 +18,15 @@
   "link": "https://security-tracker.debian.org/tracker/DSA-6744-1",
   "cves": [
    {
-    "id": "CVE-2026-7580",
-    "cvss": null
+    "id": "CVE-2026-151084",
+    "cvss": 9.8
    },
    {
-    "id": "CVE-2026-151084",
-    "cvss": null
+    "id": "CVE-2026-7580",
+    "cvss": 5.3
    }
   ],
-  "worst_cvss": null,
+  "worst_cvss": 9.8,
   "severity": "Latest",
   "summary": "",
   "cve_total": 2

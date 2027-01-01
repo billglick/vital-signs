@@ -4,9 +4,9 @@
 <title>Debian Latest Security Advisories</title>
 <link>https://security-tracker.debian.org/</link>
 <description>Debian Security Advisories (DSA) for the current stable release, issued by the Debian Security Team. Debian assigns no severity ratings; CVE scores from the U.S. National Vulnerability Database (NVD) are shown for information only. Unofficial filtered view. Source data: Debian Security Advisories via the Debian Security Tracker; each item links to the original advisory.</description>
-<lastBuildDate>Fri, 01 Jan 2027 18:47:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 19:47:44 +0000</lastBuildDate>
 <item>
-<title>Latest · libimage-exiftool-perl · trixie</title>
+<title>Latest · libimage-exiftool-perl · trixie · CVSS 9.8</title>
 <link>https://security-tracker.debian.org/tracker/DSA-6744-1</link>
 <guid isPermaLink="false">DSA-6744-1</guid>
 <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
@@ -16,8 +16,8 @@
 <category>pkg:libimage-exiftool-perl</category>
 <content:encoded><![CDATA[<p><strong>Latest</strong> security update for <strong>libimage-exiftool-perl</strong> — Debian 13 (trixie).<br/>Advisory: DSA-6744-1 · Issued: January 2, 2027</p>
 <p><strong>What it fixes:</strong></p><ul>
-<li>CVE-2026-7580</li>
-<li>CVE-2026-151084</li>
+<li>CVSS 9.8 · CVE-2026-151084</li>
+<li>CVSS 5.3 · CVE-2026-7580</li>
 </ul>
 <p><strong>Fixed packages:</strong> libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)</p>
 <p><em>Set: Latest (DSA — current stable release). Debian assigns no severity ratings; the CVE scores shown are from the U.S. National Vulnerability Database (NVD), for information only. Data: Debian Security Tracker (Debian Security Team) — original advisory linked above.</em></p>]]></content:encoded>
