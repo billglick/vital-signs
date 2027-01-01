@@ -1,7 +1,7 @@
 [
  {
   "title": "Latest \u00b7 libimage-exiftool-perl \u00b7 trixie \u00b7 CVSS 9.8",
-  "body_html": "<p><strong>Latest</strong> security update for <strong>libimage-exiftool-perl</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6744-1 \u00b7 Issued: January 2, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151084\">CVE-2026-151084</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-7580\">CVE-2026-7580</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)</p>",
+  "body_html": "<p><strong>Latest</strong> security update for <strong>libimage-exiftool-perl</strong> \u2014 Debian 13 (trixie).<br/>Advisory: DSA-6744-1 \u00b7 Issued: January 2, 2027</p>\n<p>Two vulnerabilities were discovered in ExifTool, a Perl library and command-line tool for reading and writing metadata in multimedia files. An attacker could use a specially crafted file to execute arbitrary Perl code with the privileges of the user running ExifTool.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 9.8 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151084\">CVE-2026-151084</a></li>\n<li>CVSS 5.3 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-7580\">CVE-2026-7580</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> libimage-exiftool-perl 13.25+dfsg-1+deb13u1 (trixie)</p>",
   "id": "DSA-6744-1",
   "stream": "DSA",
   "package": "libimage-exiftool-perl",
@@ -28,7 +28,7 @@
   ],
   "worst_cvss": 9.8,
   "severity": "Latest",
-  "summary": "",
+  "summary": "Two vulnerabilities were discovered in ExifTool, a Perl library and command-line tool for reading and writing metadata in multimedia files. An attacker could use a specially crafted file to execute arbitrary Perl code with the privileges of the user running ExifTool.\n\nCVE-2026-151084\n\nExifTool could interpret JSON data as Perl code when copying tags from an image or JSON file or when reading metadata with the Struct option enabled. The -tagsFromFile option and tag redirections enable Struct by default.\n\nCVE-2026-7580\n\nExifTool did not properly escape units of measurement in GM video metadata. This could lead to code execution when extracting embedded metadata with the -ee option.",
   "cve_total": 2
  },
  {
