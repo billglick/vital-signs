@@ -1,7 +1,7 @@
 [
  {
   "title": "LTS \u00b7 talloc \u00b7 bookworm \u00b7 CVSS 7.5",
-  "body_html": "<p><strong>LTS</strong> security update for <strong>talloc</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5024-1 \u00b7 Issued: January 2, 2027</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> talloc 2.4.0-f2+deb12u1 (bookworm)</p>",
+  "body_html": "<p><strong>LTS</strong> security update for <strong>talloc</strong> \u2014 Debian 12 (bookworm).<br/>Advisory: DLA-5024-1 \u00b7 Issued: January 2, 2027</p>\n<p>It was discovered that talloc, a hierarchical memory allocator used by Samba and other programs, truncated large element counts to 32 bits in its array functions, which could result in a heap-based buffer overflow, leading to denial of service or potentially the execution of arbitrary code.</p>\n<p><strong>What it fixes:</strong></p><ul>\n<li>CVSS 7.5 \u00b7 <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151236\">CVE-2026-151236</a></li>\n</ul>\n<p><strong>Fixed packages:</strong> talloc 2.4.0-f2+deb12u1 (bookworm)</p>",
   "id": "DLA-5024-1",
   "stream": "DLA",
   "package": "talloc",
@@ -24,7 +24,7 @@
   ],
   "worst_cvss": 7.5,
   "severity": "LTS",
-  "summary": "",
+  "summary": "It was discovered that talloc, a hierarchical memory allocator used by Samba and other programs, truncated large element counts to 32 bits in its array functions, which could result in a heap-based buffer overflow, leading to denial of service or potentially the execution of arbitrary code.\n\nPrograms are only protected once they have been rebuilt against the fixed talloc. Samba has been rebuilt in version 2:4.17.12+dfsg-0+deb12u6, so please upgrade both. Locally built programs that use talloc need a rebuild as well.\n\nThe update doesn't restart ctdb. On clusters, please restart it on every node, one after the other.",
   "cve_total": 1
  },
  {
